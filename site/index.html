@@ -2,6 +2,7 @@
 <html lang="nb">
 <head>
 <meta charset="utf-8">
+<meta name="color-scheme" content="light only">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>AFB eksamen og flashcards</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -17,7 +18,7 @@
 @font-face{font-family:"Kaluk Black";src:url(kaluk-black.ttf) format("truetype");font-weight:100 900;font-display:swap}
 @font-face{font-family:"Kaluk Head";src:url(kaluk-semibold.ttf) format("truetype");font-weight:100 900;font-display:swap}
 @font-face{font-family:"Kaluk Sans";src:url(kaluk-vf.ttf) format("truetype");font-weight:100 900;font-style:normal;font-display:swap}
-:root{color-scheme:light dark;--bg:light-dark(#fbfcf7,#1c0100);--ink:light-dark(#3a0300,#fbfcf7);--mute:light-dark(rgb(58 3 0/.66),rgb(229 183 150/.8));--line:light-dark(rgb(229 183 150/.55),rgb(229 183 150/.18));--soft:light-dark(rgb(229 183 150/.2),rgb(229 183 150/.08));--red:light-dark(#bd0100,#ff4a3a);--redbg:light-dark(rgb(244 0 0/.08),rgb(244 0 0/.18));--blue:light-dark(#3a0300,#e5b796);--bluebg:light-dark(rgb(229 183 150/.32),rgb(229 183 150/.14));--hl:#c5db00;--hlbg:light-dark(rgb(197 219 0/.22),rgb(197 219 0/.16));--ok:light-dark(#5a6600,#c5db00);--okbg:light-dark(rgb(197 219 0/.2),rgb(197 219 0/.12));--bad:light-dark(#bd0100,#ff4a3a);--band:#c90500}
+:root{color-scheme:light;--bg:light-dark(#fbfcf7,#1c0100);--ink:light-dark(#3a0300,#fbfcf7);--mute:light-dark(rgb(58 3 0/.66),rgb(229 183 150/.8));--line:light-dark(rgb(229 183 150/.55),rgb(229 183 150/.18));--soft:light-dark(rgb(229 183 150/.2),rgb(229 183 150/.08));--red:light-dark(#bd0100,#ff4a3a);--redbg:light-dark(rgb(244 0 0/.08),rgb(244 0 0/.18));--blue:light-dark(#3a0300,#e5b796);--bluebg:light-dark(rgb(229 183 150/.32),rgb(229 183 150/.14));--hl:#c5db00;--hlbg:light-dark(rgb(197 219 0/.22),rgb(197 219 0/.16));--ok:light-dark(#5a6600,#c5db00);--okbg:light-dark(rgb(197 219 0/.2),rgb(197 219 0/.12));--bad:light-dark(#bd0100,#ff4a3a);--band:#c90500}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
 html,body{margin:0}
@@ -273,6 +274,7 @@ body.exam-on nav a:not([aria-current]){pointer-events:none;opacity:.4}
 .stn{grid-area:n;font-weight:600;font-size:15px}.stbar{grid-area:b;height:10px;border-radius:9px;background:var(--soft);overflow:hidden}.stbar i{display:block;height:100%;border-radius:9px}
 .stv{grid-area:v;text-align:right;font-weight:700;font-size:14px}.std{grid-area:d;font-size:12px;color:var(--mute);margin-top:3px}
 @media(max-width:700px){.stnums{grid-template-columns:repeat(2,minmax(0,1fr))}.str{grid-template-columns:minmax(0,1fr) 52px;grid-template-areas:"n v" "b b" "d d"}.stbar{margin-top:6px}.rb{padding:8px 2px}.rb b{font-size:13px}nav a{padding:9px 9px;font-size:13px}}
+@media(max-width:700px){nav{flex-wrap:nowrap;gap:3px}nav a{white-space:nowrap;padding:9px 8px!important;font-size:12.5px!important;border-radius:10px 10px 0 0}nav a[aria-current=page]{letter-spacing:.01em}}
 /* Roligere oppsett */
 .ctrl.main{gap:10px;margin-top:14px}
 .ctrl.main .btn{min-width:56px;font-size:17px}

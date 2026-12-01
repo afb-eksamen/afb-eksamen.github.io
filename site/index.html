@@ -176,8 +176,8 @@ dialog.ed textarea:focus,dialog.ed select:focus{outline:2px solid var(--red);bor
 #toast{position:fixed;left:50%;bottom:24px;transform:translate(-50%,20px);background:var(--ink);color:var(--bg);padding:10px 18px;border-radius:999px;font-size:14px;opacity:0;pointer-events:none;transition:.25s;z-index:99}
 #toast.on{opacity:1;transform:translate(-50%,0)}
 
-.acctbtn{margin-left:auto;align-self:center;background:rgba(255,255,255,.14);color:#fff;border:1px solid rgba(255,255,255,.35);border-radius:999px;padding:7px 16px;font-weight:600;font-size:14px;cursor:pointer;margin-bottom:8px}
-.acctbtn:hover{background:rgba(255,255,255,.25)}
+.acctbtn{margin-left:auto;align-self:center;background:rgba(255,255,255,.14);color:#fff;border:2px solid #c5db00;border-radius:999px;padding:6px 16px;font-weight:600;font-size:14px;cursor:pointer;margin-bottom:8px}
+.acctbtn:hover{background:rgba(255,255,255,.25)}.acctbtn:focus-visible{outline:2px solid #c5db00;outline-offset:2px}
 dialog.ed input{width:100%;border:1px solid var(--line);border-radius:10px;padding:10px 12px;background:var(--bg);font:16px/1.4 Inter,sans-serif}
 dialog.ed input:focus{outline:2px solid var(--red);border-color:transparent}
 .ed .err{color:var(--bad);font-size:14px;min-height:1em;margin:0}

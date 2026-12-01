@@ -1,0 +1,102 @@
+{
+ "title": "Fordøyelsessystemets anatomi",
+ "flash": [
+  {
+   "q": "Matens vei",
+   "a": "Munnhule → svelg (pharynx) → spiserør (oesophagus) → magesekk → pylorus (nedre magemunn) → <b>duodenum (tolvfingertarmen) → jejunum (tomtarmen) → ileum</b> (krummtarmen) → cøkum → colon ascendens → transversum → descendens → sigmoideum → rektum (endetarmen) → anus (endetarmsåpningen)."
+  },
+  {
+   "q": "Tynntarmens deler",
+   "a": "<b>Duodenum (tolvfingertarmen), jejunum (tomtarmen), ileum</b> (i den rekkefølgen). Til sammen 5–6 m."
+  },
+  {
+   "q": "Spyttkjertlene",
+   "a": "<b>Gl. parotis</b> (foran øret), <b>gl. submandibularis</b> (under kjeven), <b>gl. sublingualis</b> (under tungen)."
+  },
+  {
+   "q": "Pylorus (nedre magemunn)",
+   "a": "Ringmuskel mellom magesekken og duodenum (tolvfingertarmen)."
+  },
+  {
+   "q": "Tykktarmens deler",
+   "a": "<b>Cøkum</b> med appendix (blindtarmens vedheng) → colon <b>ascendens</b> → <b>transversum</b> → <b>descendens</b> → <b>sigmoideum</b>."
+  },
+  {
+   "q": "Hvor ligger leveren?",
+   "a": "Øverst til høyre i buken, <b>bak høyre ribbeinsbue</b>, under diafragma (mellomgulvet)."
+  },
+  {
+   "q": "Ductus choledochus (felles gallegang) og pancreaticus",
+   "a": "Gallegangen og pankreasgangen munner sammen i <b>papilla Vateri</b> i duodenum (tolvfingertarmen)."
+  },
+  {
+   "q": "Hvor ligger pankreas (bukspyttkjertelen)?",
+   "a": "Bak magesekken, <b>retroperitonealt</b>. Hodet i buen av duodenum (tolvfingertarmen)."
+  },
+  {
+   "q": "Intra- og retroperitoneale organer",
+   "a": "<b>Intra:</b> magesekk, jejunum (tomtarmen), ileum (krummtarmen), colon transversum. <b>Retro:</b> pankreas (bukspyttkjertelen), nyrene, deler av duodenum (tolvfingertarmen), colon ascendens/descendens, aorta (hovedpulsåren)."
+  },
+  {
+   "q": "Portvenen (v. portae)",
+   "a": "Venøst blod fra tarm, magesekk, milt og pankreas (bukspyttkjertelen) <b>til leveren</b>."
+  },
+  {
+   "q": "Førstepassasjemetabolisme",
+   "a": "Legemidler som svelges passerer leveren og brytes delvis ned før systemkretsløpet. Gir lavere <b>biotilgjengelighet</b>."
+  },
+  {
+   "q": "Tre arterier til bukorganene",
+   "a": "<b>Truncus coeliacus</b> (bukarteriestammen), <b>a. mesenterica superior</b> (øvre tarmkrøsarterie) og <b>inferior</b>."
+  }
+ ],
+ "deep": [
+  {
+   "title": "Fordøyelseskanalen",
+   "fig": "fordoyelse",
+   "body": "<p><b>Kanalen:</b> munn, svelg, spiserør, magesekk, tynntarm, tykktarm, endetarm, anus.</p><p><b>Organene utenfor:</b> spyttkjertler, lever med galleblære, bukspyttkjertel. Galle og bukspytt tømmes i <b>duodenum</b>.</p>"
+  },
+  {
+   "title": "Bukhinnen og portvenen",
+   "body": "<p>Peritoneum parietale kler bukveggen, viscerale kler organene. Krøset (mesenteriet) fester tynntarmen. Alt venøst blod fra tarmen går via <b>portvenen</b> til leveren først.</p>"
+  }
+ ],
+ "quiz": [
+  {
+   "q": "Hvilke deler består tynntarmen av?",
+   "options": [
+    "Cøkum, colon og sigmoideum",
+    "Duodenum, jejunum og ileum",
+    "Rektum og anus",
+    "Øsofagus og pylorus"
+   ],
+   "correct": 1,
+   "expl": "",
+   "src": "NOKUT des. 2025; des. 2016"
+  },
+  {
+   "q": "Hvilken struktur er riktig plassert?",
+   "options": [
+    "Milten øverst til høyre",
+    "Tonsillene øverst i nesehulen",
+    "Leveren bak høyre ribbeinsbue",
+    "Pankreas foran leveren på høyre side"
+   ],
+   "correct": 2,
+   "expl": "",
+   "src": "NOKUT apr. 2021, oppg. 82"
+  },
+  {
+   "q": "Riktig rekkefølge i tynntarmen fra ventrikkelen?",
+   "options": [
+    "Duodenum, jejunum, ileum",
+    "Duodenum, ileum, jejunum",
+    "Ileum, duodenum, jejunum",
+    "Jejunum, ileum, duodenum"
+   ],
+   "correct": 0,
+   "expl": "",
+   "src": "NOKUT apr. 2023, oppg. 35"
+  }
+ ]
+}

@@ -1,0 +1,165 @@
+{
+ "title": "Blodtyper: AB0 og Rhesus",
+ "flash": [
+  {
+   "q": "Hva bestemmer blodtypen?",
+   "a": "<b>Antigener</b> på erytrocyttenes overflate."
+  },
+  {
+   "q": "AB0: antistoffer i plasma",
+   "a": "Vi har antistoffer <b>mot antigenene vi selv ikke har</b>."
+  },
+  {
+   "q": "Blodtype A",
+   "a": "Antigen A, <b>anti-B</b> i plasma."
+  },
+  {
+   "q": "Blodtype B",
+   "a": "Antigen B, <b>anti-A</b> i plasma."
+  },
+  {
+   "q": "Blodtype AB",
+   "a": "Antigen A og B, <b>ingen</b> antistoffer. Universalmottaker av erytrocytter."
+  },
+  {
+   "q": "Blodtype 0",
+   "a": "Ingen antigener, <b>anti-A og anti-B</b>. Universalgiver av erytrocytter."
+  },
+  {
+   "q": "Hvorfor er 0 Rh− universalgiver?",
+   "a": "Ingen A-, B- eller D-antigener som mottakerens antistoffer kan binde seg til."
+  },
+  {
+   "q": "Har Rh-negative anti-D fra før?",
+   "a": "<b>Nei.</b> De lager det først etter kontakt med Rh-positivt blod (transfusjon, fødsel, abort)."
+  },
+  {
+   "q": "RhD-immunisering i svangerskap",
+   "a": "Rh− mor får anti-D etter fødsel av Rh+ barn. <b>IgG</b> krysser morkaken (placenta) i neste svangerskap og bryter ned fosterets erytrocytter."
+  },
+  {
+   "q": "Hvorfor gir ikke AB0 samme problem i svangerskap?",
+   "a": "AB0-antistoffene er <b>IgM</b> (store) og krysser ikke morkaken (placenta)."
+  },
+  {
+   "q": "Plasma: universalgiver",
+   "a": "<b>AB-plasma</b> (ingen antistoffer)."
+  },
+  {
+   "q": "Agglutinasjon og hemolyse",
+   "a": "Uforlikelig blod: erytrocyttene <b>klumper seg</b> og <b>sprekker</b>."
+  },
+  {
+   "q": "Felle: Finnes det «anti-0»?",
+   "a": "Nei. Det finnes ikke noe 0-antigen."
+  },
+  {
+   "q": "Transfusjon: når observere ekstra nøye?",
+   "a": "De <b>første 15 minuttene</b>. Kontroller identitet før start."
+  }
+ ],
+ "deep": [
+  {
+   "title": "AB0-systemet",
+   "fig": "ab0",
+   "body": "<table><tr><th>Type</th><th>Antigen</th><th>Antistoff</th></tr><tr><td>A</td><td>A</td><td>anti-B</td></tr><tr><td>B</td><td>B</td><td>anti-A</td></tr><tr><td>AB</td><td>A og B</td><td>ingen</td></tr><tr><td>0</td><td>ingen</td><td>anti-A og anti-B</td></tr></table><p class='tip'>Erytrocytter: 0 Rh− gir til alle, AB Rh+ tar fra alle. Plasma: omvendt.</p>"
+  },
+  {
+   "title": "Rhesus og svangerskap",
+   "fig": "rhesus",
+   "body": "<ol><li>Rh− mor, Rh+ barn.</li><li>Ved fødsel kommer fosterblod over til mor → hun lager <b>anti-D</b>.</li><li>Neste Rh+ barn: anti-D (IgG) krysser morkaken → hemolyse hos fosteret.</li></ol><p class='tip'>Forebygges med anti-D-profylakse.</p>"
+  }
+ ],
+ "quiz": [
+  {
+   "q": "Hvilke antistoffer finnes hos en person med blodtype B?",
+   "options": [
+    "Antistoff A",
+    "Ingen antistoffer",
+    "Antistoff B",
+    "Både A og B"
+   ],
+   "correct": 0,
+   "expl": "",
+   "src": "NOKUT apr. 2026, oppg. 26; des. 2023"
+  },
+  {
+   "q": "Hvilken blodtype må mottakeren ha for å få erytrocytter av type AB Rh−?",
+   "options": [
+    "0 Rh−",
+    "A Rh+",
+    "AB Rh+",
+    "B Rh−"
+   ],
+   "correct": 2,
+   "expl": "",
+   "src": "NOKUT des. 2020"
+  },
+  {
+   "q": "Erytrocytter med kun B-antigen tilhører blodtype",
+   "options": [
+    "0",
+    "A",
+    "AB",
+    "B"
+   ],
+   "correct": 3,
+   "expl": "",
+   "src": "NOKUT des. 2020"
+  }
+ ],
+ "tf": [
+  {
+   "q": "Antistoffer i plasma hos en person med blodtype 0",
+   "src": "NOKUT des. 2020, oppg. 11",
+   "items": [
+    [
+     "Anti-A",
+     true
+    ],
+    [
+     "Anti-B",
+     true
+    ],
+    [
+     "Ingen antistoffer",
+     false
+    ],
+    [
+     "Anti-0",
+     false
+    ]
+   ]
+  },
+  {
+   "q": "Antistoffer i plasma hos en person med blodtype A",
+   "src": "NOKUT apr. 2021, oppg. 85",
+   "items": [
+    [
+     "Anti-A",
+     false
+    ],
+    [
+     "Anti-B",
+     true
+    ],
+    [
+     "Ingen antistoffer",
+     false
+    ]
+   ]
+  }
+ ],
+ "open": [
+  {
+   "q": "Forklar AB0-systemet med begrepene antigener og antistoffer, og hvorfor 0 er universalgiver av erytrocytter.",
+   "a": "Erytrocyttene har <b>antigener</b> etter blodtypen: A, B, begge eller ingen (2 p). <b>Antistoffer mot antigenene man mangler</b> (1 p). Type 0 har <b>ingen antigener</b>, så mottakerens antistoffer har ingenting å binde (1 p), og kan gis til alle (1 p).",
+   "src": "NOKUT des. 2024; des. 2021; aug. 2017; aug. 2018"
+  },
+  {
+   "q": "Forklar hvorfor Rh-negative ikke kan få Rh-positivt blod.",
+   "a": "De mangler D-antigen. Første overføring gir <b>anti-D</b> (immunisering). Ved ny overføring angriper anti-D erytrocyttene: <b>agglutinasjon og hemolyse</b>.",
+   "src": "NOKUT aug. 2020, oppg. 4f"
+  }
+ ]
+}

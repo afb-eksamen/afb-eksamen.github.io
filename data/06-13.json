@@ -1,0 +1,130 @@
+{
+ "title": "Hjernenerver og perifere nerver",
+ "flash": [
+  {
+   "q": "Hvor mange par hjernenerver og spinalnerver?",
+   "a": "<b>12 par</b> hjernenerver og <b>31 par</b> spinalnerver (8 C, 12 T, 5 L, 5 S, 1 Co)."
+  },
+  {
+   "q": "N. opticus (II)",
+   "a": "Sensoriske fibrer fra <b>netthinnen</b> (synet)."
+  },
+  {
+   "q": "N. oculomotorius (III)",
+   "a": "Regulerer <b>pupillenes størrelse</b> og de fleste øyemusklene."
+  },
+  {
+   "q": "N. trigeminus (V)",
+   "a": "<b>Følelse i ansiktshuden</b> (tre grener) og tyggemuskulaturen."
+  },
+  {
+   "q": "N. facialis (VII)",
+   "a": "Motorisk til <b>ansiktets mimiske muskler</b>. Skade: hengende munnvik."
+  },
+  {
+   "q": "N. vestibulocochlearis (VIII)",
+   "a": "<b>Hørsel og balanse</b> fra det indre øret."
+  },
+  {
+   "q": "N. vagus (X)",
+   "a": "Viktigste <b>parasympatiske</b> nerve: hjertet, luftveiene, bukorganene."
+  },
+  {
+   "q": "N. phrenicus (mellomgulvsnerven)",
+   "a": "Fra <b>C3–C5</b>, innerverer <b>diafragma</b> (mellomgulvet)."
+  },
+  {
+   "q": "Nervene i armen",
+   "a": "<b>N. radialis (spolebeinsnerven), n. medianus (midtnerven), n. ulnaris</b> (albuenerven), fra plexus brachialis."
+  },
+  {
+   "q": "N. ischiadicus (setenerven)",
+   "a": "Kroppens største nerve, <b>langs baksiden av låret</b>. Deler seg i n. tibialis og n. fibularis."
+  },
+  {
+   "q": "Lys i høyre øye: hva skjer med pupillene?",
+   "a": "<b>Begge</b> blir mindre. Inn via n. opticus (synsnerven), ut via n. oculomotorius (øyebevegelsesnerven)."
+  }
+ ],
+ "deep": [
+  {
+   "title": "Hjernenervene du må kunne",
+   "fig": "hjernenerver",
+   "body": "<table><tr><th>Nr.</th><th>Nerve</th><th>Funksjon</th></tr><tr><td>II</td><td>opticus</td><td>syn</td></tr><tr><td>III</td><td>oculomotorius</td><td>pupiller, øyemuskler</td></tr><tr><td>V</td><td>trigeminus</td><td>følelse i ansiktet, tygging</td></tr><tr><td>VII</td><td>facialis</td><td>mimikk</td></tr><tr><td>VIII</td><td>vestibulocochlearis</td><td>hørsel, balanse</td></tr><tr><td>X</td><td>vagus</td><td>parasympatisk til organene</td></tr></table>"
+  }
+ ],
+ "quiz": [
+  {
+   "q": "Hva skjer dersom du lyser på pupillen i det høyre øyet?",
+   "options": [
+    "Begge pupillene blir mindre",
+    "Høyre blir mindre, venstre uendret",
+    "Høyre blir større, venstre uendret",
+    "Begge blir større"
+   ],
+   "correct": 0,
+   "expl": "Direkte og konsensuell lysrefleks.",
+   "src": "NOKUT apr. 2021, oppg. 103"
+  },
+  {
+   "q": "Hva heter hjernenerven som leder sensoriske nervefibrer fra øynene?",
+   "options": [
+    "N. opticus",
+    "N. facialis",
+    "N. vagus",
+    "N. vestibulocochlearis"
+   ],
+   "correct": 0,
+   "expl": "",
+   "src": "NOKUT apr. 2017, oppg. 5.8"
+  }
+ ],
+ "match": [
+  {
+   "q": "Sett sammen riktige beskrivelser med hjernenervene.",
+   "src": "NOKUT apr. 2021, oppg. 26",
+   "pairs": [
+    [
+     "N. opticus",
+     "Sensoriske fibrer fra netthinnen"
+    ],
+    [
+     "N. trigeminus",
+     "Sensoriske fibrer fra huden i ansiktet"
+    ],
+    [
+     "N. facialis",
+     "Motoriske fibrer til mimisk muskulatur"
+    ],
+    [
+     "N. vestibulocochlearis",
+     "Sensoriske fibrer fra det indre øret"
+    ]
+   ]
+  }
+ ],
+ "tf": [
+  {
+   "q": "Utsagn om nervene",
+   "src": "NOKUT apr. 2021, oppg. 28",
+   "items": [
+    [
+     "N. phrenicus går ut fra sakral del av ryggmargen",
+     false
+    ],
+    [
+     "N. phrenicus innerverer abdominalmusklene",
+     false
+    ],
+    [
+     "N. opticus har fibrer som regulerer pupillstørrelsen",
+     false
+    ],
+    [
+     "N. ischiadicus går langs baksiden av låret",
+     true
+    ]
+   ]
+  }
+ ]
+}

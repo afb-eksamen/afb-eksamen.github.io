@@ -1,0 +1,43 @@
+{
+ "title": "Hjernens blodforsyning",
+ "flash": [
+  {
+   "q": "A. carotis interna",
+   "a": "Gren av a. carotis communis (felles halspulsåre). Forsyner <b>fremre</b> del av hjernen."
+  },
+  {
+   "q": "A. vertebralis (ryggvirvelarterien)",
+   "a": "Opp gjennom halsvirvlene. Forsyner <b>bakre</b> del: hjernestammen, lillehjernen (cerebellum), occipitallappen."
+  },
+  {
+   "q": "Willis' ring (circulus arteriosus)",
+   "a": "Ring av kar under hjernen som gir <b>reserve</b> hvis én åre tettes."
+  },
+  {
+   "q": "A. cerebri anterior",
+   "a": "Innsiden av frontal- og parietallappen. Slag: lammelse mest i <b>beinet</b>."
+  },
+  {
+   "q": "A. cerebri media",
+   "a": "Sideflaten: motorisk/sensorisk bark for ansikt og arm, språkområdene. <b>Vanligst rammet</b> ved slag."
+  },
+  {
+   "q": "A. cerebri posterior",
+   "a": "Occipitallappen (synsbarken). Slag: <b>synsfeltutfall</b>."
+  }
+ ],
+ "deep": [
+  {
+   "title": "Fra halsen til hjernen",
+   "fig": "hjerneblod",
+   "body": "<p>A. carotis communis → <b>a. carotis interna</b> (fremre del). <b>A. vertebralis</b> (bakre del). De kobles i <b>Willis' ring</b>, og derfra går a. cerebri <b>anterior</b>, <b>media</b> og <b>posterior</b>.</p><p class='tip'>A. cerebri media rammes oftest: lammelse i ansikt og arm på motsatt side, og språkvansker.</p>"
+  }
+ ],
+ "open": [
+  {
+   "q": "Nevn arteriene som forsyner hjernen, og hvilken som oftest rammes ved hjerneslag.",
+   "a": "A. carotis communis → a. carotis interna, og a. vertebralis. Videre a. cerebri anterior, media og posterior. <b>A. cerebri media</b> rammes oftest.",
+   "src": "Øvingsoppgave"
+  }
+ ]
+}

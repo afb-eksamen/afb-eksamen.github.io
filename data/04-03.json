@@ -1,0 +1,9 @@
+{"title":"Genotype og fenotype","flash":[
+{"q":"Hva er et allel?","a":"En <b>variant (utgave) av et gen</b>. Vi har to av hvert gen: ett fra mor og ett fra far."},
+{"q":"Genotype","a":"<b>Kombinasjonen av alleler</b> (AA, Aa, aa). «Oppskriften»."},
+{"q":"Fenotype","a":"Hvordan egenskapen <b>kommer til uttrykk</b> (det vi ser eller måler). «Resultatet»."},
+{"q":"Homozygot","a":"To <b>like</b> alleler (AA eller aa)."},
+{"q":"Heterozygot","a":"To <b>ulike</b> alleler (Aa)."},
+{"q":"Kan to personer ha samme fenotype med ulik genotype?","a":"Ja. Hvis A er dominant, ser <b>AA og Aa</b> like ut."}],
+"deep":[],
+"match":[{"q":"Finn riktig beskrivelse til begrepene.","src":"NOKUT des. 2018, oppg. 1d","pairs":[["Kromosom","Inneholder et DNA-molekyl med mange gener"],["Zygote","Resultat av sammensmeltning av sædcelle og eggcelle"],["Fenotype","Særegent uttrykk for en arvelig egenskap"],["Heterozygot","De to allelene av samme gen er forskjellige"],["Meiose","Celledeling som bare foregår i testikler og eggstokker"]]}]}

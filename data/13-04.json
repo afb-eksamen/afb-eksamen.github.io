@@ -1,0 +1,63 @@
+{
+ "title": "Lymfatiske organer",
+ "notion": "4173e1e711e9813f80c7f65e0dd9a438",
+ "flash": [
+  {
+   "q": "Hvilke er de primære lymfatiske organene?",
+   "a": "<b>Rød beinmarg</b> og <b>thymus</b> (brisselen). Her lages og modnes lymfocyttene."
+  },
+  {
+   "q": "Hvilke er de sekundære lymfatiske organene?",
+   "a": "<b>Lymfeknuter</b>, <b>tonsiller</b> (svelgmandler), <b>milten</b> og <b>lymfatisk vev i tarmen</b>. Her møter lymfocyttene antigenene."
+  },
+  {
+   "q": "Hva gjør lymfeknutene?",
+   "a": "500–1000 «vaktposter» langs lymfeårene som <b>filtrerer lymfen</b>. Ved infeksjon formerer lymfocyttene seg, og knuten blir hoven og øm."
+  },
+  {
+   "q": "Hva gjør milten?",
+   "a": "<b>Filtrerer blodet</b>. Hvit pulpa: lymfocytter som reagerer på antigener. Rød pulpa: bryter ned gamle erytrocytter."
+  },
+  {
+   "q": "Hvor ligger thymus (brisselen), og hva skjer der?",
+   "a": "Bak brystbeinet (sternum). <b>T-lymfocyttene modnes</b> her (T for thymus). Krymper etter puberteten."
+  },
+  {
+   "q": "Hvorfor «patruljerer» lymfocyttene?",
+   "a": "Hver lymfocytt passer bare til ett antigen. Ved å sirkulere mellom blod, lymfe og lymfatisk vev øker sjansen for at riktig lymfocytt møter «sitt» antigen."
+  }
+ ],
+ "deep": [
+  {
+   "title": "Primære og sekundære lymfatiske organer",
+   "fig": "lymfeorganer",
+   "body": "<table><tr><th></th><th>Organ</th><th>Funksjon</th></tr><tr><td><b>Primære</b></td><td>Rød beinmarg</td><td>Stamceller til alle blodceller. B-lymfocyttene modnes her.</td></tr><tr><td><b>Primære</b></td><td>Thymus</td><td>T-lymfocyttene modnes her.</td></tr><tr><td>Sekundære</td><td>Lymfeknuter</td><td>Filtrerer lymfen, lymfocytter møter antigen.</td></tr><tr><td>Sekundære</td><td>Tonsiller</td><td>Fanger mikrober fra munn og nese.</td></tr><tr><td>Sekundære</td><td>Milten</td><td>Filtrerer blodet, bryter ned gamle erytrocytter.</td></tr><tr><td>Sekundære</td><td>Lymfevev i tarmen</td><td>Forsvar mot mikrober i tarmen (Peyers flekker).</td></tr></table>"
+  }
+ ],
+ "quiz": [
+  {
+   "q": "Hvilket utsagn om leukocytter er riktig?",
+   "options": [
+    "Alle leukocytter utvikles fra stamceller i leveren",
+    "B-lymfocytter fagocytterer infiserte celler",
+    "T-lymfocytter lager antistoffer",
+    "B-lymfocytter modnes i beinmargen og T-lymfocytter i thymus"
+   ],
+   "correct": 3,
+   "expl": "B = beinmarg, T = thymus.",
+   "src": "NOKUT des. 2023, oppg. 47"
+  },
+  {
+   "q": "Hvilket av disse er et primært lymfatisk organ?",
+   "options": [
+    "Milten",
+    "Thymus",
+    "Lymfeknuter",
+    "Tonsillene"
+   ],
+   "correct": 1,
+   "expl": "Primære: rød beinmarg og thymus. Resten er sekundære.",
+   "src": "Øvingsoppgave"
+  }
+ ]
+}

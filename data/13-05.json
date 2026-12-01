@@ -1,0 +1,177 @@
+{
+ "title": "B- og T-lymfocytter og antistoffer",
+ "notion": "4173e1e711e981eaa166c615a0e2670b",
+ "flash": [
+  {
+   "q": "Hvorfor er det ervervede forsvaret «spesifikt»?",
+   "a": "Hver B- og T-lymfocytt har én bestemt <b>antigenreseptor</b> som bare passer til ett antigen, som to legoklosser."
+  },
+  {
+   "q": "Hva betyr det at lymfocytter «klones»?",
+   "a": "De deler seg til mange <b>like celler med samme antigenreseptor</b>, så det blir mange celler rettet mot akkurat dette antigenet."
+  },
+  {
+   "q": "Hva blir aktiverte B-lymfocytter til?",
+   "a": "<b>Plasmaceller</b> (lager antistoffer) og <b>B-hukommelsesceller</b>."
+  },
+  {
+   "q": "Hva er antistoffer, og hvor virker de?",
+   "a": "<b>Proteiner</b> (immunglobuliner) som virker <b>ekstracellulært</b> ved å binde seg til antigenet."
+  },
+  {
+   "q": "Hva kan antistoffer gjøre når de binder seg?",
+   "a": "Øke <b>fagocytosen</b>, hindre at mikroben <b>fester seg</b>, aktivere <b>komplement</b>, <b>inaktivere toksiner</b> og nøytralisere virus. Y-formen med to bindingsseter kan klumpe mikrober sammen."
+  },
+  {
+   "q": "IgG",
+   "a": "Vanligst i blodet, lages i størst mengde, og <b>går over morkaken</b> (placenta)."
+  },
+  {
+   "q": "IgM",
+   "a": "Lages <b>først</b> ved en ny infeksjon."
+  },
+  {
+   "q": "IgA",
+   "a": "I <b>slimhinner, spytt og morsmelk</b>."
+  },
+  {
+   "q": "IgE",
+   "a": "<b>Allergi</b> og parasitter."
+  },
+  {
+   "q": "Hva gjør T-drepeceller (CD8)?",
+   "a": "Gjenkjenner infiserte celler og kreftceller som viser fremmed antigen på <b>MHC I</b>, og <b>dreper dem direkte</b> med giftstoffer."
+  },
+  {
+   "q": "Hva gjør T-hjelpeceller (CD4)?",
+   "a": "«Dirigenten»: gjenkjenner antigen på <b>MHC II</b> og skiller ut <b>cytokiner</b> som aktiverer B-celler, T-drepeceller og fagocytter. Hiv angriper dem."
+  },
+  {
+   "q": "Humoralt vs. cellemediert forsvar",
+   "a": "<b>B-celler</b> = humoralt («flytende», antistoffer, ekstracellulært). <b>T-celler</b> = cellemediert (angriper selv, intracellulære infeksjoner)."
+  },
+  {
+   "q": "Hvordan lærer immunforsvaret å skille «selv» fra «fremmed»?",
+   "a": "Lymfocytter som binder seg til kroppens egne celler, blir slått av eller dør (<b>apoptose</b>) tidlig i fosterlivet."
+  },
+  {
+   "q": "Primær vs. sekundær respons",
+   "a": "<b>Primær:</b> noen dager, IgM først. <b>Sekundær:</b> hukommelsesceller gir mye mer antistoff (særlig IgG) mye raskere."
+  },
+  {
+   "q": "Felle: Lager T-lymfocytter antistoffer eller antigener?",
+   "a": "Ingen av delene. <b>Plasmaceller</b> (fra B-lymfocytter) lager antistoffer. Antigener kommer fra mikroben."
+  }
+ ],
+ "deep": [
+  {
+   "title": "Tre faser i den spesifikke responsen",
+   "fig": "spesifikk-faser",
+   "body": "<p><b>Gjenkjenning og aktivering → mobilisering og bekjempelse → minne.</b></p><ol><li>En fagocytt spiser mikroben og <b>viser fram antigenet</b> til T-hjelpecellene.</li><li>T-hjelpecellene slår alarm med <b>cytokiner</b> og aktiverer B- og T-lymfocyttene som passer.</li><li>Lymfocyttene <b>klones</b>.</li><li>Noen blir <b>hukommelsesceller</b>.</li></ol>"
+  },
+  {
+   "title": "Fra B-celle til antistoff",
+   "fig": "b-celle-antistoff",
+   "body": "<ol><li>B-cellen i en lymfeknute <b>gjenkjenner</b> antigenet med reseptoren sin, tar mikroben inn og bryter den ned.</li><li>Den viser antigenet på MHC. En <b>T-hjelpecelle</b> gir «klarsignal» med cytokiner. Uten dette lages ingen antistoffer.</li><li>B-cellen <b>klones</b>.</li><li>De fleste blir <b>plasmaceller</b> som lager antistoffer.</li><li>Antistoffene merker mikroben så <b>fagocytter</b> spiser den.</li><li>Noen antistoffer sirkulerer lenge (kan påvises i blodprøve).</li><li>Noen blir <b>B-hukommelsesceller</b>.</li></ol><p class='tip'>Et antistoff er egentlig en <b>løs utgave av B-cellens reseptor</b>. Y-formet med to bindingsseter.</p>",
+   "figNote": "Notatene har egne figurer av B-cellens respons trinn for trinn."
+  },
+  {
+   "title": "Slik avslører T-drepecellen en infisert celle",
+   "fig": "t-dreper",
+   "body": "<ul><li>Virus gjemmer seg <b>inne i cellene</b>, der antistoffer og fagocytter ikke når dem.</li><li>Alle celler viser biter av proteinene sine på <b>MHC I</b>. Infiserte celler viser også <b>virusantigen</b>.</li><li>En T-drepecelle med passende reseptor binder seg og skiller ut <b>giftstoffer</b> som dreper cellen.</li><li>T-drepecellen overlever og kan drepe flere.</li></ul>"
+  },
+  {
+   "title": "T-hjelpecellen: dirigenten",
+   "fig": "t-hjelper",
+   "body": "<ol><li>En fagocytt spiser et virus og viser fram antigenet på MHC II.</li><li>T-hjelpecellen med riktig reseptor binder seg og <b>klones</b>.</li><li>Klonene aktiverer <b>B-celler</b> (som da kan lage antistoffer), <b>T-drepeceller</b> og <b>fagocytter</b> med cytokiner.</li><li>Noen blir <b>T-hjelpe-hukommelsesceller</b>.</li></ol>"
+  }
+ ],
+ "quiz": [
+  {
+   "q": "Hvilket utsagn om funksjonen til antistoffer er riktig?",
+   "options": [
+    "De kan øke produksjonen av antigener i kroppen",
+    "De kan bidra til å øke fagocytose av mikrober",
+    "De kan hindre B-lymfocytter i å produsere plasmaceller",
+    "De kan uskadeliggjøre makrofager"
+   ],
+   "correct": 1,
+   "expl": "Antistoffer merker mikroben så fagocyttene lettere spiser den.",
+   "src": "NOKUT apr. 2026, oppg. 25"
+  },
+  {
+   "q": "Hvilket utsagn om lymfocytter er riktig?",
+   "options": [
+    "Lymfocytter tilhører barriereforsvaret",
+    "B-lymfocytter produserer antistoffer",
+    "T-lymfocytter produserer antigener",
+    "Lymfocytter er ikke involvert i immunisering ved vaksinering"
+   ],
+   "correct": 1,
+   "expl": "Det er plasmacellene, som utvikles fra B-lymfocytter, som skiller ut antistoffene.",
+   "src": "NOKUT des. 2016; aug. 2022, oppg. 15"
+  },
+  {
+   "q": "Hva er antigener?",
+   "options": [
+    "Molekyler som kan aktivere det ervervede spesifikke immunsystemet",
+    "Proteiner som ødelegger bakteriers cellemembran",
+    "Signalstoffer som regulerer produksjon av leukocytter",
+    "Proteiner fra T-lymfocytter som aktiverer B-lymfocytter"
+   ],
+   "correct": 0,
+   "expl": "Alternativ 2 er komplement, 3 er cytokiner.",
+   "src": "NOKUT des. 2022, oppg. 23"
+  },
+  {
+   "q": "Hvilken funksjon har antistoffer?",
+   "options": [
+    "Hindre B-lymfocytter i å lage plasmaceller",
+    "Nøytralisere virus og hindre virusinfeksjon",
+    "Uskadeliggjøre makrofager",
+    "Øke produksjonen av antigener"
+   ],
+   "correct": 1,
+   "expl": "Antistoffer kan binde seg til virus så de ikke fester seg til cellene.",
+   "src": "NOKUT des. 2022, oppg. 25"
+  },
+  {
+   "q": "Hvilket utsagn om antistoffer er riktig?",
+   "options": [
+    "Proteiner fra T-celler som aktiverer B-celler",
+    "Skilles ut fra B-lymfocytter og deltar i immunresponsen",
+    "Skilles ut fra beinmargen og aktiverer immunsystemet",
+    "Hormoner som aktiverer immunsystemet"
+   ],
+   "correct": 1,
+   "expl": "Antistoffer skilles ut fra plasmaceller (B-lymfocytter).",
+   "src": "NOKUT apr. 2023, oppg. 41"
+  }
+ ],
+ "match": [
+  {
+   "q": "Hvilke funksjoner passer for B- og T-lymfocytter?",
+   "src": "NOKUT apr. 2021, oppg. 84",
+   "pairs": [
+    [
+     "B-lymfocytter",
+     "Lager antistoffer"
+    ],
+    [
+     "T-lymfocytter",
+     "Angriper virusinfiserte celler"
+    ],
+    [
+     "B-lymfocytter ",
+     "Angriper antigener som ikke er inne i celler"
+    ]
+   ]
+  }
+ ],
+ "fill": [
+  {
+   "src": "NOKUT des. 2020, oppg. 14",
+   "text": "Det spesifikke immunforsvaret består av to komponenter: [B- og T-celler|indre og ytre|fagocytter og histamin]. Cellene i det spesifikke immunforsvaret produseres i [beinmargen|thymus|milten]. Når en [B-lymfocytt|T-lymfocytt|fagocytt] binder til seg et kroppsfremmed antigen, blir det produsert store mengder [antistoff|antigen]. [T-drepeceller|T-hjelpeceller|B-plasmaceller] identifiserer og ødelegger celler som er infisert og presenterer kroppsfremmede [antigener|immunglobuliner|cytokiner]."
+  }
+ ]
+}

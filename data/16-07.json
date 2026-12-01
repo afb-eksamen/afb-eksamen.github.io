@@ -1,0 +1,101 @@
+{
+ "title": "Tykktarmen, endetarmen og bukhinnen",
+ "flash": [
+  {
+   "q": "Tykktarmens slimhinne",
+   "a": "<b>Ingen villi eller mikrovilli</b>, men krypter og <b>mange slimceller</b>."
+  },
+  {
+   "q": "Tykktarmens funksjoner",
+   "a": "Tar opp <b>Na⁺ og vann</b>, bakterier lager <b>gass og vitamin K</b>, slimproduksjon, <b>lagrer avføring</b>."
+  },
+  {
+   "q": "Hvor er det flest bakterier i tarmen?",
+   "a": "I <b>tykktarmen</b>."
+  },
+  {
+   "q": "Taeniae (lengdebånd) og haustra",
+   "a": "Tre langsgående muskelbånd (<b>taeniae</b>) rynker tarmen til utposninger (<b>haustra</b>)."
+  },
+  {
+   "q": "Massebevegelser",
+   "a": "Opptil 4 ganger daglig. Skyver avføringen mot endetarmen og gir trang."
+  },
+  {
+   "q": "Avføringsrefleksen",
+   "a": "Strekk i rektum (endetarmen) → refleks → <b>indre analsfinkter</b> (glatt) slapper av. <b>Ytre</b> (tverrstripet) er <b>viljestyrt</b>."
+  },
+  {
+   "q": "Bukhinnen (peritoneum)",
+   "a": "To lag: <b>parietalt</b> (bukveggen) og <b>visceralt</b> (organene). Peritonealhulen har litt glidevæske."
+  },
+  {
+   "q": "Krøset (mesenteriet)",
+   "a": "Fester tynntarmen til bakre bukvegg. Blodårer, lymfe og nerver går her."
+  },
+  {
+   "q": "Tynntarm vs. tykktarm",
+   "a": "Tynn: 3–5 m, villi, <b>absorpsjon</b>. Tykk: 1,5 m, krypter, <b>vann, Na⁺, vitamin K, lager</b>."
+  }
+ ],
+ "deep": [
+  {
+   "title": "Tykktarmen",
+   "fig": "tykktarm",
+   "body": "<p>Cøkum (med appendix) → colon ascendens → transversum → descendens → sigmoideum → rektum → analkanal.</p><table><tr><th></th><th>Tynntarm</th><th>Tykktarm</th></tr><tr><td>Lengde</td><td>3–5 m</td><td>1,5 m</td></tr><tr><td>Slimhinne</td><td>villi, mikrovilli</td><td>krypter, slimceller</td></tr><tr><td>Oppgave</td><td>absorpsjon</td><td>vann, Na⁺, vit. K, lager</td></tr></table>"
+  }
+ ],
+ "tf": [
+  {
+   "q": "Riktig eller galt?",
+   "src": "NOKUT des. 2020, oppg. 30",
+   "items": [
+    [
+     "Tykktarmen har færre bakterier enn jejunum",
+     false
+    ],
+    [
+     "Tarmbakterier lager K-vitamin",
+     true
+    ],
+    [
+     "Slimhinnen i tykktarmen har mikrovilli",
+     false
+    ],
+    [
+     "Tarmbakterier danner gasser",
+     true
+    ]
+   ]
+  },
+  {
+   "q": "Peritoneum",
+   "src": "NOKUT apr. 2022, oppg. 19",
+   "items": [
+    [
+     "Det parietale laget kler bukveggens innside",
+     true
+    ],
+    [
+     "Peritoneum består av to lag",
+     true
+    ],
+    [
+     "Peritoneum lager væske som fyller bukhulen",
+     false
+    ],
+    [
+     "Nyrene ligger bak peritoneum",
+     true
+    ]
+   ]
+  }
+ ],
+ "open": [
+  {
+   "q": "Beskriv tre av tykktarmens funksjoner.",
+   "a": "<b>Reabsorpsjon av vann og elektrolytter</b>, <b>bakteriell nedbrytning</b> (vitamin K), <b>slimproduksjon</b>, <b>lagring og transport</b> av avføring.",
+   "src": "NOKUT apr. 2018; aug. 2020"
+  }
+ ]
+}

@@ -1,0 +1,127 @@
+{
+ "title": "Ledd",
+ "flash": [
+  {
+   "q": "Ekte og uekte ledd",
+   "a": "<b>Ekte (synovialledd):</b> leddhule, god bevegelse (kne, hofte, skulder). <b>Uekte:</b> fibrøse (skallesømmer) og bruskforbindelser (symfysen, mellomvirvelskiver)."
+  },
+  {
+   "q": "Synovialleddets deler",
+   "a": "<b>Leddflater</b> med <b>leddbrusk</b>, <b>leddkapsel</b>, <b>synovialhinne</b>, <b>leddhule med synovialvæske</b>, <b>leddbånd</b>."
+  },
+  {
+   "q": "Leddbrusk",
+   "a": "Glatt hyalin brusk, <b>lite friksjon</b>, <b>ingen blodårer eller nerver</b>."
+  },
+  {
+   "q": "Synovialhinnen",
+   "a": "Kler innsiden av kapselen og <b>lager leddvæsken</b>."
+  },
+  {
+   "q": "Synovialvæsken",
+   "a": "<b>Smører</b> leddet og <b>ernærer brusken</b>."
+  },
+  {
+   "q": "Leddbånd (ligamenter)",
+   "a": "<b>Fast fibret bindevev</b> som holder knoklene sammen."
+  },
+  {
+   "q": "Kuleledd, hengselledd, glideledd",
+   "a": "<b>Kule:</b> hofte, skulder. <b>Hengsel:</b> albue, kne, fingre. <b>Glide:</b> håndrotsknokler, leddtagger i ryggen."
+  },
+  {
+   "q": "Supinasjon og pronasjon",
+   "a": "<b>Supinasjon:</b> tommel ut, radius (spolebeinet) og ulna (albuebeinet) parallelle. <b>Pronasjon:</b> tommel inn, de krysser."
+  },
+  {
+   "q": "Bruskvev",
+   "a": "<b>Slitesterkt, elastisk</b> og sterkt. Ingen blodårer."
+  }
+ ],
+ "deep": [
+  {
+   "title": "Synovialleddet",
+   "fig": "synovialledd",
+   "body": "<table><tr><th>Del</th><th>Funksjon</th></tr><tr><td>Leddbrusk</td><td>glatt, lite friksjon, uten blodårer og nerver</td></tr><tr><td>Leddkapsel</td><td>fast bindevev rundt</td></tr><tr><td>Synovialhinne</td><td>lager leddvæske</td></tr><tr><td>Synovialvæske</td><td>smører og ernærer</td></tr><tr><td>Leddbånd</td><td>holder knoklene sammen</td></tr></table>"
+  }
+ ],
+ "quiz": [
+  {
+   "q": "Hvilket utsagn om bruskvev er riktig?",
+   "options": [
+    "Består hovedsakelig av kalsium og fosfat",
+    "Slitesterkt, elastisk, stor mekanisk styrke",
+    "Inneholder blodårer",
+    "Osteoblaster lager brusk"
+   ],
+   "correct": 1,
+   "expl": "",
+   "src": "NOKUT apr. 2021, oppg. 61"
+  },
+  {
+   "q": "Hvor finnes et synovialledd?",
+   "options": [
+    "I hodeskallen",
+    "I symfysen",
+    "I kneet",
+    "I håndroten"
+   ],
+   "correct": 2,
+   "expl": "",
+   "src": "NOKUT apr. 2023, oppg. 16"
+  },
+  {
+   "q": "Hvilket utsagn om synovialledd er riktig?",
+   "options": [
+    "Liten bevegelse",
+    "Leddbrusken øker friksjonen",
+    "Synovialvæsken er utenfor leddhulen",
+    "Leddflatene har brusk med helt glatt overflate"
+   ],
+   "correct": 3,
+   "expl": "",
+   "src": "NOKUT apr. 2024, oppg. 41"
+  }
+ ],
+ "match": [
+  {
+   "q": "Funksjon og del av synovialleddet.",
+   "src": "NOKUT des. 2020, oppg. 24",
+   "pairs": [
+    [
+     "Fibret bindevev som avgrenser leddet",
+     "Leddkapselen"
+    ],
+    [
+     "Kledd med hyalinbrusk som tåler belastning",
+     "Leddflater"
+    ],
+    [
+     "Uten blodårer og nerver, glatt",
+     "Leddbrusken"
+    ],
+    [
+     "Kler innsiden av leddkapselen",
+     "Synovialhinne"
+    ],
+    [
+     "Smører og ernærer leddbrusken",
+     "Synovialvæske"
+    ]
+   ]
+  }
+ ],
+ "fill": [
+  {
+   "src": "NOKUT des. 2021, oppg. 29",
+   "text": "Synovialledd har leddflater kledd med [brusk|beinceller|glatt muskulatur|periost]. Knoklene holdes sammen av [fast fibret bindevev|løst bindevev|flerlaget plateepitel]. Strukturene kalles [ligamenter|lameller|ligander]. Leddbrusken [mangler nerver|har rikelig blodårer|tåler lite belastning]."
+  }
+ ],
+ "open": [
+  {
+   "q": "Beskriv et synovialledd.",
+   "a": "Beinendene er dekket av <b>hyalin leddbrusk</b>. Rundt er en <b>leddkapsel</b>, kledd innvendig med <b>synovialhinne</b> som lager <b>leddvæske</b>. Mellom beinendene er en <b>leddhule</b>. Forsterkes av <b>leddbånd</b>.",
+   "src": "NOKUT apr. 2017, oppg. 4c"
+  }
+ ]
+}

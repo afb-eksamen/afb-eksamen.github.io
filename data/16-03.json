@@ -1,0 +1,66 @@
+{
+ "title": "Munnhulen, spytt og svelging",
+ "flash": [
+  {
+   "q": "Tannens deler og lag",
+   "a": "<b>Krone, hals, rot</b>. Utenfra: <b>emalje</b> → <b>dentin</b> → <b>tannpulpa</b> (blodårer, nerver) → rotkanal. Festet i kjevebeinet, omgitt av tannkjøtt."
+  },
+  {
+   "q": "Tennenes og tungens funksjon",
+   "a": "<b>Tennene</b> knuser maten (større flate for enzymer). <b>Tungen</b> blander med spytt, former matbiten og skyver den mot svelget (pharynx)."
+  },
+  {
+   "q": "Spyttets funksjoner",
+   "a": "<b>Smører</b>, bløtgjør, letter svelging, <b>nøytraliserer syre</b>, <b>amylase</b> (stivelse), <b>lysozym og antistoffer</b>."
+  },
+  {
+   "q": "Hvor mye spytt per døgn?",
+   "a": "Ca. <b>1–2 liter</b>, nøytralt."
+  },
+  {
+   "q": "Svelgerefleksen",
+   "a": "Stemmebåndene lukkes, <b>strupelokket</b> (epiglottis) dekker luftrøret (trachea), strupehodet (larynx) trekkes opp."
+  },
+  {
+   "q": "Hvordan kommer maten ned spiserøret (oesophagus)?",
+   "a": "<b>Reflekser og peristaltikk</b> (ikke tyngdekraften)."
+  },
+  {
+   "q": "Nedre lukkemekanisme i spiserøret (oesophagus)",
+   "a": "Hindrer <b>saltsyre</b> i å komme opp (refluks)."
+  },
+  {
+   "q": "Spiserørets (oesophagus) epitel",
+   "a": "<b>Flerlaget plateepitel</b> (tåler slitasje). Ca. 25–30 cm, bak luftrøret (trachea)."
+  }
+ ],
+ "deep": [
+  {
+   "title": "Tannen",
+   "fig": "tann",
+   "body": "<p><b>Emalje</b> (hardest), <b>dentin</b>, <b>pulpa</b> med blodårer og nerver, <b>rotkanal</b>. Krone over tannkjøttet, rot i kjevebeinet.</p>"
+  },
+  {
+   "title": "Spytt og svelging",
+   "body": "<p>Tre par spyttkjertler: parotis, submandibularis, sublingualis. Spyttet: 99 % vann, mucin, amylase, lysozym, antistoffer, HCO₃⁻.</p><p>Svelgingen starter viljestyrt og går over i en refleks. Peristaltikk frakter maten til magesekken.</p>"
+  }
+ ],
+ "fill": [
+  {
+   "src": "NOKUT des. 2020, oppg. 28",
+   "text": "I munnen starter nedbrytningen med [nøytralt|surt|basisk] spytt som inneholder [amylase|protease|lipase]. Det starter nedbrytningen av [karbohydrater|fett|proteiner]. Maten går ned spiserøret som følge av [reflekser|tyngdekraften|trykkforskjeller]. I ventrikkelen skilles det ut [pepsinogen|amylase|lipase], som bryter ned [protein|fett|karbohydrater]. Magesaften får [saltsyre|mucin|albumin], som gjør pH [lavere|høyere|nøytral]. Parietalcellene skiller ut [intrinsik faktor|mucin], som trengs for opptak av [vitamin B12|aminosyrer|vitamin D4]."
+  }
+ ],
+ "open": [
+  {
+   "q": "Nevn tennenes og tungens funksjoner, og beskriv spyttets funksjoner.",
+   "a": "<b>Tennene</b> deler og tygger. <b>Tungen</b> blander, former matbiten, starter svelging, smak. <b>Spyttet</b> fukter, inneholder <b>amylase</b>, <b>lysozym</b> og antistoffer, løser smaksstoffer og renser munnhulen.",
+   "src": "NOKUT des. 2017; aug. 2019"
+  },
+  {
+   "q": "Beskriv oppbygningen av en tann.",
+   "a": "Krone, hals og rot. Emalje, dentin og pulpa med blodårer og nerver, som fortsetter i rotkanalen. Tannkjøtt rundt, festet i kjevebeinet.",
+   "src": "Øvingsoppgave; NOKUT aug. 2019, oppg. 4a"
+  }
+ ]
+}

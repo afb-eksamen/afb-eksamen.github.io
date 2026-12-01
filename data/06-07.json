@@ -1,0 +1,176 @@
+{
+ "title": "Hjernens deler",
+ "flash": [
+  {
+   "q": "Storhjernen (cerebrum)",
+   "a": "Øverst og størst. <b>Bevisste funksjoner</b>: tanker, språk, sanser, viljestyrte bevegelser. Halvdelene bundet av <b>corpus callosum</b> (hjernebjelken)."
+  },
+  {
+   "q": "Mellomhjernen (diencephalon)",
+   "a": "Midt i hjernen. Inneholder <b>talamus og hypotalamus</b>."
+  },
+  {
+   "q": "Hjernestammens deler (ovenfra)",
+   "a": "<b>Mesencephalon</b> (midthjernen), <b>pons</b>, <b>medulla oblongata</b> (den forlengede marg)."
+  },
+  {
+   "q": "Hjernestammens funksjoner",
+   "a": "Forbindelse ryggmarg–hjerne, <b>søvn og våkenhet</b>, <b>blodtrykk</b> (sirkulasjonssenteret), <b>respirasjon</b>, reflekser."
+  },
+  {
+   "q": "Hvor ligger hjernestammen i forhold til lillehjernen (cerebellum)?",
+   "a": "<b>Ventralt</b> (foran)."
+  },
+  {
+   "q": "Lillehjernen (cerebellum)",
+   "a": "<b>Koordinerte bevegelser og balanse.</b> Sammenligner planlagt med faktisk bevegelse."
+  },
+  {
+   "q": "Talamus",
+   "a": "<b>Koplingsstasjon</b>: nesten alle sanseimpulser (unntatt lukt) har synapse her før hjernebarken."
+  },
+  {
+   "q": "Hypotalamus",
+   "a": "Samordner nerve- og hormonsystem: <b>autonome</b> nervesystem, hypofysen, <b>temperatur</b>, <b>osmolaritet og tørst</b>, sult, seksualatferd."
+  },
+  {
+   "q": "Basalgangliene",
+   "a": "Grå substans dypt i storhjernen (cerebrum): <b>planlegging av bevegelser</b>. Dopamin, Parkinson."
+  },
+  {
+   "q": "Bindeledd mellom medulla spinalis (ryggmargen) og cerebrum (storhjernen)",
+   "a": "<b>Hjernestammen.</b>"
+  },
+  {
+   "q": "Hjerneslag: to typer",
+   "a": "<b>Hjerneinfarkt</b> (propp, vanligst) og <b>hjerneblødning</b>. FAST: Fjes, Arm, Språk, Tid."
+  }
+ ],
+ "deep": [
+  {
+   "title": "Hjernens fire hoveddeler",
+   "fig": "hjernedeler",
+   "body": "<table><tr><th>Del</th><th>Funksjon</th></tr><tr><td><b>Storhjernen</b></td><td>bevisste funksjoner, bark ytterst</td></tr><tr><td><b>Mellomhjernen</b></td><td>talamus (koplingsstasjon), hypotalamus (homeostase)</td></tr><tr><td><b>Hjernestammen</b></td><td>søvn/våkenhet, blodtrykk, respirasjon</td></tr><tr><td><b>Lillehjernen</b></td><td>koordinasjon og balanse</td></tr></table>"
+  },
+  {
+   "title": "Hypotalamus: sjefen",
+   "body": "<ul><li>Kontrollsenter for det <b>autonome</b> nervesystemet</li><li>Styrer <b>hormonsystemet</b> via hypofysen</li><li><b>Temperaturregulering</b></li><li>Registrerer <b>osmolaritet</b>, regulerer <b>tørst</b></li><li><b>Sult</b> og appetitt</li><li>Seksualatferd</li></ul>"
+  }
+ ],
+ "quiz": [
+  {
+   "q": "Hvilket område i CNS er bindeledd mellom medulla spinalis og cerebrum?",
+   "options": [
+    "Basalgangliene",
+    "Cerebellum",
+    "Hypofysen",
+    "Hjernestammen"
+   ],
+   "correct": 3,
+   "expl": "",
+   "src": "NOKUT apr. 2021, oppg. 93"
+  },
+  {
+   "q": "Hvor ligger senteret for temperaturregulering og registrering av osmolaritet?",
+   "options": [
+    "Talamus",
+    "Hypotalamus",
+    "Cerebellum",
+    "Hjernestammen"
+   ],
+   "correct": 1,
+   "expl": "",
+   "src": "NOKUT apr. 2021, oppg. 96"
+  },
+  {
+   "q": "Hva er cerebellums funksjoner?",
+   "options": [
+    "Hørsel og luktesans",
+    "Koordinasjon og balanse",
+    "Språkforståelse og tale",
+    "Regulering av puls og blodtrykk"
+   ],
+   "correct": 1,
+   "expl": "",
+   "src": "NOKUT apr. 2017; apr. 2021, oppg. 98"
+  }
+ ],
+ "tf": [
+  {
+   "q": "Utsagn om hjernestammen",
+   "src": "NOKUT apr. 2021, oppg. 27",
+   "items": [
+    [
+     "Den øverste delen består av hypotalamus og talamus",
+     false
+    ],
+    [
+     "Den er plassert dorsalt for lillehjernen",
+     false
+    ],
+    [
+     "Den har betydning for søvn og bevissthetsnivå",
+     true
+    ],
+    [
+     "Den inneholder senter for blodtrykksregulering",
+     true
+    ]
+   ]
+  }
+ ],
+ "match": [
+  {
+   "q": "Finn riktig funksjon til strukturene.",
+   "src": "NOKUT des. 2017, oppg. 5b; aug. 2019, oppg. 6a",
+   "pairs": [
+    [
+     "Cerebellum",
+     "Balanse og koordinasjon av bevegelser"
+    ],
+    [
+     "Basalgangliene",
+     "Planlegging av bevegelser med motorisk bark"
+    ],
+    [
+     "Talamus",
+     "Koblingsstasjon for sensoriske baner"
+    ],
+    [
+     "Hypotalamus",
+     "Temperaturregulering og kontroll over hormonsystemet"
+    ],
+    [
+     "Hjernestammen",
+     "Regulerer bevissthetsnivå, blodtrykk og respirasjon"
+    ],
+    [
+     "Brocas område",
+     "Talesenter/språkproduksjon"
+    ]
+   ]
+  },
+  {
+   "q": "Koble funksjon til struktur.",
+   "src": "NOKUT apr. 2022, oppg. 40",
+   "pairs": [
+    [
+     "Hypotalamus",
+     "Osmolaritet og tørstfølelse"
+    ],
+    [
+     "Hippocampus",
+     "Hukommelse og læring"
+    ],
+    [
+     "Brocas område",
+     "Språkproduksjon"
+    ],
+    [
+     "Hjernestammen",
+     "Blodtrykk og hjertefrekvens"
+    ]
+   ]
+  }
+ ]
+}

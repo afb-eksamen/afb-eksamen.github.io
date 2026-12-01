@@ -1,0 +1,118 @@
+{
+ "title": "Kvinnens kjønnsorganer",
+ "flash": [
+  {
+   "q": "Vulva",
+   "a": "Samlebetegnelse for de <b>ytre</b> kjønnsorganene."
+  },
+  {
+   "q": "Ytre og indre kjønnsorganer hos kvinnen",
+   "a": "<b>Ytre:</b> store og små kjønnslepper, klitoris. <b>Indre:</b> skjeden, livmoren (uterus), egglederne, eggstokkene (ovarium)."
+  },
+  {
+   "q": "Skjeden (vagina)",
+   "a": "Ca. 10 cm muskelrør til livmorhalsen (cervix). Tar imot sæd, <b>fødselskanal</b>, sur pH (3,5–4,5) beskytter."
+  },
+  {
+   "q": "Livmorhalsen (cervix) og livmortappen",
+   "a": "Cervix (livmorhalsen) er nederste del av livmoren (uterus). <b>Livmortappen</b> (portio) er nederste del av cervix og stikker ned i skjeden."
+  },
+  {
+   "q": "Livmorveggens tre lag",
+   "a": "<b>Endometriet</b> (slimhinne, egget fester seg), <b>myometriet</b> (glatt muskel, rier), <b>perimetriet</b> (bukhinne)."
+  },
+  {
+   "q": "Egglederne",
+   "a": "Fra eggstokkene (ovarium) til livmoren (uterus). Fimbriene fanger egget. <b>Befruktningen</b> skjer vanligvis her."
+  },
+  {
+   "q": "Eggstokkene (ovarier)",
+   "a": "Lager <b>eggceller</b>, <b>østrogen</b> og <b>progesteron</b>."
+  },
+  {
+   "q": "Hva er uterus (livmoren)?",
+   "a": "<b>Livmoren (uterus).</b>"
+  },
+  {
+   "q": "Hvor fester det befruktede egget seg?",
+   "a": "I <b>endometriet</b> i livmoren (uterus)."
+  }
+ ],
+ "deep": [
+  {
+   "title": "Kvinnens indre kjønnsorganer",
+   "fig": "kvinne",
+   "body": "<table><tr><th>Struktur</th><th>Funksjon</th></tr><tr><td>Eggstokker</td><td>eggceller, østrogen, progesteron</td></tr><tr><td>Eggledere</td><td>transport, befruktning</td></tr><tr><td>Livmor</td><td>fosterutvikling (endometriet)</td></tr><tr><td>Livmorhals/livmortapp</td><td>overgang til skjeden</td></tr><tr><td>Skjede</td><td>tar imot sæd, fødselskanal</td></tr></table><p class='trap'>Befruktningen skjer i <b>egglederen</b>, ikke i cervix.</p>"
+  }
+ ],
+ "quiz": [
+  {
+   "q": "Hvilket utsagn er riktig?",
+   "options": [
+    "Egglederne forbinder uterus og vagina",
+    "Uterus og vagina ligger ventralt for urinblæren",
+    "Befruktningen skjer i cervix uteri",
+    "Livmortappen er nederste del av cervix uteri"
+   ],
+   "correct": 3,
+   "expl": "",
+   "src": "NOKUT apr. 2021; aug. 2022"
+  },
+  {
+   "q": "Hva er uterus?",
+   "options": [
+    "Eggstokk",
+    "Livmor",
+    "Eggleder",
+    "Skjede"
+   ],
+   "correct": 1,
+   "expl": "",
+   "src": "NOKUT apr. 2017, oppg. 5.17"
+  },
+  {
+   "q": "Hvor lagres og modnes eggceller?",
+   "options": [
+    "I ovariene",
+    "I uterus",
+    "I vagina",
+    "I egglederne"
+   ],
+   "correct": 0,
+   "expl": "",
+   "src": "NOKUT des. 2023; des. 2022"
+  },
+  {
+   "q": "Hva er vulva?",
+   "options": [
+    "De ytre kjønnsorganene hos kvinnen",
+    "De små kjønnsleppene",
+    "De indre kjønnsorganene",
+    "De store kjønnsleppene"
+   ],
+   "correct": 0,
+   "expl": "",
+   "src": "NOKUT apr. 2024, oppg. 34"
+  }
+ ],
+ "match": [
+  {
+   "q": "Hvor skjer det?",
+   "src": "NOKUT des. 2022, oppg. 39–41",
+   "pairs": [
+    [
+     "Eggceller lagres og modnes",
+     "Eggstokkene"
+    ],
+    [
+     "Befruktning",
+     "Egglederen"
+    ],
+    [
+     "Fosteret vokser og utvikles",
+     "Livmoren"
+    ]
+   ]
+  }
+ ]
+}

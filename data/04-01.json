@@ -1,0 +1,98 @@
+{
+ "title": "Mitose og meiose",
+ "flash": [
+  {
+   "q": "Hva er arv i genetisk sammenheng?",
+   "a": "Overføring av <b>gener fra foreldre til barn</b>, via kjønnscellene."
+  },
+  {
+   "q": "Mitose: hva, hvor, resultat?",
+   "a": "Vanlig celledeling i kroppsceller. <b>2 like datterceller</b> med <b>46</b> kromosomer (diploide). Vekst og reparasjon."
+  },
+  {
+   "q": "Meiose: hva, hvor, resultat?",
+   "a": "Reduksjonsdeling i <b>testikler og eggstokker</b> (ovarium). To delinger → <b>4 ulike celler</b> med <b>23</b> kromosomer (haploide)."
+  },
+  {
+   "q": "Hvorfor blir søsken ulike?",
+   "a": "Meiose gir <b>genetisk variasjon</b>: tilfeldig fordeling av kromosomer fra mor og far, og <b>overkrysning</b>."
+  },
+  {
+   "q": "Hvordan dannes kjønnscellene?",
+   "a": "Ved <b>meiose</b>."
+  },
+  {
+   "q": "Felle: Hvor mange kromosomer har en zygote?",
+   "a": "<b>46</b>, ikke 23."
+  }
+ ],
+ "deep": [
+  {
+   "title": "Mitose og meiose side om side",
+   "fig": "mitose-meiose",
+   "body": "<table><tr><th></th><th>Mitose</th><th>Meiose</th></tr><tr><td>Hvor</td><td>kroppsceller (hud, tarm, beinmarg)</td><td>testikler og eggstokker</td></tr><tr><td>Delinger</td><td>én</td><td>to</td></tr><tr><td>Resultat</td><td>2 like celler</td><td>4 ulike celler</td></tr><tr><td>Kromosomer</td><td>46 (diploid)</td><td>23 (haploid)</td></tr><tr><td>Hensikt</td><td>vekst, fornyelse, reparasjon</td><td>kjønnet formering</td></tr></table>"
+  }
+ ],
+ "quiz": [
+  {
+   "q": "Hvilket utsagn er riktig?",
+   "options": [
+    "Meiose foregår i alle kroppens celler",
+    "Ved mitose dannes to datterceller med identisk DNA og 46 kromosomer i hver",
+    "Kjønnskromosomene X og Z styrer kjønnsutvikling",
+    "En zygote inneholder 23 kromosomer"
+   ],
+   "correct": 1,
+   "expl": "Kjønnskromosomene er X og Y, og zygoten har 46.",
+   "src": "NOKUT des. 2021; des. 2020; apr. 2018; aug. 2019"
+  },
+  {
+   "q": "Hvilket utsagn om celledeling er riktig?",
+   "options": [
+    "Meiose foregår i alle organer unntatt testikler og eggstokker",
+    "Mitose er det samme som reduksjonsdeling",
+    "Ved mitose dannes to nye celler med samme antall kromosomer som den opprinnelige",
+    "Ved meiose dannes to nye celler med 46 kromosomer"
+   ],
+   "correct": 2,
+   "expl": "Meiose er reduksjonsdelingen.",
+   "src": "NOKUT apr. 2017, oppg. 5.2"
+  },
+  {
+   "q": "Hvilket utsagn er riktig?",
+   "options": [
+    "Ved mitose dannes en celle med 23 kromosomer",
+    "Ved meiose dannes en celle med 46 kromosomer",
+    "Kjønnscellene dannes ved meiose",
+    "En zygote inneholder 23 kromosomer"
+   ],
+   "correct": 2,
+   "expl": "",
+   "src": "NOKUT apr. 2022, oppg. 31"
+  }
+ ],
+ "tf": [
+  {
+   "q": "Utsagn om celler og gener",
+   "src": "NOKUT apr. 2021, oppg. 16",
+   "items": [
+    [
+     "Et allel er en variant av et gen",
+     true
+    ],
+    [
+     "Ved mitose dannes datterceller med 46 kromosomer",
+     true
+    ],
+    [
+     "Proteiner produseres på ribosomene",
+     true
+    ],
+    [
+     "En diploid celle består av 23 kromosomer",
+     false
+    ]
+   ]
+  }
+ ]
+}

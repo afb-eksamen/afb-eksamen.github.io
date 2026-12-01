@@ -1,0 +1,125 @@
+{
+ "title": "Øvre og nedre luftveier",
+ "flash": [
+  {
+   "q": "Øvre luftveier",
+   "a": "<b>Nesehulen</b> (med bihuler), <b>munnhulen</b>, <b>svelget</b> (pharynx) og <b>strupehodet</b> (larynx) med strupelokket (epiglottis) og stemmebåndene."
+  },
+  {
+   "q": "Nedre luftveier",
+   "a": "<b>Luftrøret</b> (trachea) → hovedbronkier → bronkier → bronkioler → <b>alveoler</b>, i lungene."
+  },
+  {
+   "q": "Hva gjør de øvre luftveiene med innåndingsluften?",
+   "a": "<b>Renser, varmer og fukter</b> den."
+  },
+  {
+   "q": "Strupelokket (epiglottis)",
+   "a": "Legger seg over inngangen til strupehodet (larynx) ved svelging, så mat ikke går i luftrøret (trachea)."
+  },
+  {
+   "q": "Strupehodet (larynx)",
+   "a": "Leder luft til luftrøret (trachea), beskytter (hosterefleks) og lager <b>stemme</b>."
+  },
+  {
+   "q": "Bihulene",
+   "a": "<b>Kjevebihulene</b> (sinus maxillaris) i kinnet og <b>pannebihulene</b> (sinus frontalis)."
+  },
+  {
+   "q": "Hvor mange lapper har lungene?",
+   "a": "Høyre <b>3</b>, venstre <b>2</b> (plass til hjertet)."
+  },
+  {
+   "q": "Hva holder luftrøret (trachea) åpent?",
+   "a": "<b>C-formede bruskringer.</b>"
+  },
+  {
+   "q": "Latin: cavum nasi (nesehulen), farynx, larynx (strupehodet), trakea (luftrøret), pulmones",
+   "a": "Nesehulen, svelget (pharynx), strupehodet (larynx), luftrøret (trachea), lungene."
+  },
+  {
+   "q": "Adrenalins virkning på luftveiene",
+   "a": "Glatt muskulatur slapper av → luftveiene <b>utvides</b>."
+  }
+ ],
+ "deep": [
+  {
+   "title": "Luftveiene fra nese til alveoler",
+   "fig": "luftveier",
+   "body": "<p><b>Øvre:</b> nesehule (bihuler) → svelg → strupehode (epiglottis, stemmebånd).</p><p><b>Nedre:</b> luftrør → hovedbronkier → bronkier → bronkioler → alveoler.</p><p class='tip'>Den høyre hovedbronkien er bredere og mer loddrett.</p>",
+   "figNote": "Eksamen bruker ofte en nummerert luftveisfigur (8 strukturer). Notatene har figurene."
+  }
+ ],
+ "quiz": [
+  {
+   "q": "Hvilket utsagn om luftveiene er riktig?",
+   "options": [
+    "Alveoleveggene består av respiratorisk epitel og glatt muskulatur",
+    "Pharynx hindrer mat i å komme ned i luftveiene",
+    "Epiglottis dekker åpningen til larynx ved svelging",
+    "Trachea går gjennom diafragma"
+   ],
+   "correct": 2,
+   "expl": "",
+   "src": "NOKUT aug. 2021, oppg. 51"
+  }
+ ],
+ "match": [
+  {
+   "q": "Rekkefølge fra nesen og nedover.",
+   "src": "NOKUT aug. 2021, oppg. 4",
+   "pairs": [
+    [
+     "Steg 2",
+     "Trachea"
+    ],
+    [
+     "Steg 3",
+     "Hovedbronkier"
+    ],
+    [
+     "Steg 4",
+     "Bronkier"
+    ],
+    [
+     "Steg 5",
+     "Bronkioler"
+    ],
+    [
+     "Steg 6",
+     "Alveoler"
+    ]
+   ]
+  },
+  {
+   "q": "Latin og norsk",
+   "src": "NOKUT des. 2016; aug. 2018",
+   "pairs": [
+    [
+     "Cavum nasi",
+     "Nesehulen"
+    ],
+    [
+     "Pharynx",
+     "Svelget"
+    ],
+    [
+     "Epiglottis",
+     "Strupelokket"
+    ],
+    [
+     "Larynx",
+     "Strupehodet"
+    ],
+    [
+     "Trachea",
+     "Luftrøret"
+    ],
+    [
+     "Sinus frontalis",
+     "Pannebihulen"
+    ]
+   ]
+  }
+ ]
+}

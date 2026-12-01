@@ -1,0 +1,110 @@
+{
+ "title": "Muskeltyper og funksjoner",
+ "flash": [
+  {
+   "q": "Skjelettmuskulatur",
+   "a": "<b>Tverrstripet</b>, <b>viljestyrt</b>, somatisk-motorisk. Festet til skjelettet, diafragma (mellomgulvet), tungen."
+  },
+  {
+   "q": "Glatt muskulatur",
+   "a": "Ikke tverrstripet, <b>ikke viljestyrt</b>. Autonomt og hormoner. Tarm, bronkier, blodårer, urinblære, indre lukkemuskel."
+  },
+  {
+   "q": "Hjertemuskulatur",
+   "a": "<b>Tverrstripet</b>, ikke viljestyrt. Egen pacemaker, påvirkes av det autonome."
+  },
+  {
+   "q": "Glatt muskel: spesielt",
+   "a": "Kan holde spenning lenge uten å bli sliten, bruker lite energi."
+  },
+  {
+   "q": "Musklenes funksjoner",
+   "a": "<b>Bevegelse</b>, <b>holdning</b>, støtte og beskyttelse, <b>lukkemuskler</b>, <b>peristaltikk</b>, <b>regulering av blodstrøm</b>, <b>varme</b>, <b>ventilasjon</b>."
+  },
+  {
+   "q": "Glatt muskulaturs funksjoner",
+   "a": "Lukkemuskler, peristaltikk, blodårenes diameter og blodtrykk, luftveienes diameter."
+  }
+ ],
+ "deep": [
+  {
+   "title": "Tre muskeltyper",
+   "fig": "muskeltyper",
+   "body": "<table><tr><th></th><th>Skjelett</th><th>Glatt</th><th>Hjerte</th></tr><tr><td>Tverrstripet</td><td>ja</td><td>nei</td><td>ja</td></tr><tr><td>Viljestyrt</td><td>ja</td><td>nei</td><td>nei</td></tr><tr><td>Styres av</td><td>somatisk-motorisk</td><td>autonomt, hormoner</td><td>egen pacemaker + autonomt</td></tr></table>"
+  }
+ ],
+ "quiz": [
+  {
+   "q": "Hvilket utsagn om muskulatur er riktig?",
+   "options": [
+    "Biceps brachii er glatt muskulatur",
+    "Urinblære og blodårer er tverrstripet",
+    "Skjelettmuskulatur styres autonomt",
+    "M. quadriceps femoris styres somatisk-motorisk"
+   ],
+   "correct": 3,
+   "expl": "",
+   "src": "NOKUT apr. 2018, oppg. 7.8"
+  },
+  {
+   "q": "Hvilket utsagn om muskulatur er riktig?",
+   "options": [
+    "Hjertemuskulatur er viljestyrt",
+    "Skjelettmuskulatur er ikke viljestyrt",
+    "Skjelettmuskulatur finnes i blodårer",
+    "Glatt muskulatur er ikke viljestyrt og finnes i indre organer og blodårer"
+   ],
+   "correct": 3,
+   "expl": "",
+   "src": "NOKUT aug. 2019, oppg. 7.4"
+  }
+ ],
+ "match": [
+  {
+   "q": "Muskeltype og hvor den finnes.",
+   "src": "NOKUT aug. 2021, oppg. 8",
+   "pairs": [
+    [
+     "I tarmveggen",
+     "Glatt"
+    ],
+    [
+     "I atriene",
+     "Hjerte"
+    ],
+    [
+     "I bronkiene",
+     "Glatt "
+    ],
+    [
+     "I diafragma",
+     "Skjelett"
+    ],
+    [
+     "I koronararteriene",
+     "Glatt  "
+    ],
+    [
+     "I tungen",
+     "Skjelett "
+    ],
+    [
+     "I urinblæren",
+     "Glatt   "
+    ]
+   ]
+  }
+ ],
+ "open": [
+  {
+   "q": "Beskriv fire funksjoner muskelvev har.",
+   "a": "Bevegelse; kontroll av kroppsåpninger; peristaltikk; regulering av blodstrøm; støtte og beskyttelse; varme; ventilasjon.",
+   "src": "NOKUT des. 2025; des. 2017; aug. 2020"
+  },
+  {
+   "q": "Beskriv to funksjoner til glatt muskulatur.",
+   "a": "Lukkemuskler, peristaltikk, blodårenes diameter og blodtrykket, luftveienes diameter.",
+   "src": "NOKUT apr. 2026, oppg. 30"
+  }
+ ]
+}

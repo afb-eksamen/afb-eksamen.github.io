@@ -1,0 +1,449 @@
+<!DOCTYPE html>
+<html lang="nb">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AFB eksamen og flashcards</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+/* PALETT alabaster #fbfcf7, zinger #c5db00, blush #e5b796, crimson #f40000, garnet #bd0100, noir #3a0300
+   VOICE everyday study tool: calm, clear, quick to use with one hand on a phone
+   IDEA an anatomy atlas plate: arterial red title band, venous blue as support, highlighter yellow for "kan"
+   PICTURE the live card itself, large and centred; figures are schematic atlas drawings in the same red/blue
+   COLOUR white paper, ink #17181c, artery red #b3261e band, vein blue #2a58a8, highlighter #ffd43b; night #121317
+   TYPE Plus Jakarta Sans 800 display + Inter text
+   LAYOUT red band with title and tabs on one line; tool below at up to 1100px; phone stacks filters above the card */
+@font-face{font-family:"Kaluk Head";src:url(kaluk-semibold.ttf) format("truetype");font-weight:100 900;font-display:swap}
+@font-face{font-family:"Kaluk Sans";src:url(kaluk-vf.ttf) format("truetype");font-weight:100 900;font-style:normal;font-display:swap}
+:root{color-scheme:light dark;--bg:light-dark(#fbfcf7,#1c0100);--ink:light-dark(#3a0300,#fbfcf7);--mute:light-dark(rgb(58 3 0/.66),rgb(229 183 150/.8));--line:light-dark(rgb(229 183 150/.55),rgb(229 183 150/.18));--soft:light-dark(rgb(229 183 150/.2),rgb(229 183 150/.08));--red:light-dark(#bd0100,#ff4a3a);--redbg:light-dark(rgb(244 0 0/.08),rgb(244 0 0/.18));--blue:light-dark(#3a0300,#e5b796);--bluebg:light-dark(rgb(229 183 150/.32),rgb(229 183 150/.14));--hl:#c5db00;--hlbg:light-dark(rgb(197 219 0/.22),rgb(197 219 0/.16));--ok:light-dark(#5a6600,#c5db00);--okbg:light-dark(rgb(197 219 0/.2),rgb(197 219 0/.12));--bad:light-dark(#bd0100,#ff4a3a);--band:#c90500}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html,body{margin:0}
+body{background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2{font-family:"Kaluk Head",Inter,sans-serif;font-weight:600}h3{font-family:"Kaluk Sans",Inter,sans-serif;font-weight:600}h1,h2,h3{line-height:1.1;letter-spacing:-.02em;margin:0}
+button,select,input{font:inherit;color:inherit}
+button{cursor:pointer}
+:focus-visible{outline:3px solid var(--blue);outline-offset:2px}
+.top{background:var(--band);color:#fff;padding:clamp(48px,8vw,110px) max(2.5vw,14px) 0;position:relative;overflow:hidden;isolation:isolate}
+.top::before{content:"";position:absolute;inset:0;z-index:-1;background:url(header.jpg) center 25%/cover no-repeat;mix-blend-mode:multiply;opacity:.3}
+.top .in{max-width:1400px;margin:0 auto;display:flex;flex-wrap:wrap;align-items:end;gap:10px 28px}
+.top h1{font:600 clamp(32px,5vw,64px)/1.02 "Kaluk Head",system-ui,sans-serif;letter-spacing:-.01em;text-transform:uppercase;padding-bottom:16px;text-wrap:balance;text-shadow:0 2px 18px rgba(0,0,0,.18)}
+.top h1 small{display:block;text-transform:none;font:500 clamp(15px,1.6vw,20px)/1.35 "Kaluk Sans",Inter,sans-serif;letter-spacing:-.005em;opacity:.9;margin-top:10px;text-shadow:none}
+nav{display:flex;gap:4px;flex-wrap:wrap;margin-left:auto}
+nav a{color:#fff;text-decoration:none;padding:10px 14px;border-radius:10px 10px 0 0;font-weight:600;font-size:15px;opacity:.85}
+nav a:hover{opacity:1;background:rgba(255,255,255,.12)}
+nav a[aria-current=page]{background:var(--bg);color:var(--red);opacity:1}
+main{max-width:1400px;margin:0 auto;padding:22px max(2.5vw,14px) 60px}
+.bar{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin-bottom:18px}
+.bar select{min-height:44px;padding:8px 12px;border:1px solid var(--line);border-radius:10px;background:var(--bg);font-size:16px;max-width:100%}
+.seg{display:inline-flex;border:1px solid var(--line);border-radius:10px;overflow:hidden}
+.seg button{border:0;background:none;padding:10px 14px;min-height:44px;font-size:15px}
+.seg button[aria-pressed=true]{background:var(--ink);color:var(--bg)}
+.btn{border:1px solid var(--line);background:var(--bg);border-radius:10px;padding:10px 16px;min-height:44px;font-weight:600;font-size:15px}
+.btn:hover{border-color:var(--mute)}
+.btn.pri{background:var(--red);border-color:var(--red);color:#fff}
+.btn.kan[aria-pressed=true]{background:var(--hl);border-color:#a9bd00;color:#3a0300}
+.btn.star[aria-pressed=true]{color:#bd0100;border-color:#bd0100}
+.count{color:var(--mute);font-size:14px;margin-left:auto;white-space:nowrap}
+.card:has(.aimg:not([hidden])){min-height:min(68vh,540px);width:min(840px,100%)}
+.stage{display:grid;place-items:center;perspective:1600px}
+.card{width:min(760px,100%);min-height:min(56vh,420px);position:relative;transform-style:preserve-3d;transition:transform .45s cubic-bezier(.2,.7,.3,1);cursor:pointer}
+.card.flip{transform:rotateY(180deg)}
+.face{position:absolute;inset:0;backface-visibility:hidden;border-radius:18px;padding:28px clamp(20px,4vw,44px);display:flex;flex-direction:column;justify-content:center;border:1px solid var(--line);background:var(--bg);box-shadow:0 1px 0 var(--line),0 12px 30px -18px rgba(0,0,0,.35);overflow:auto}
+.face.front{border-top:8px solid var(--red)}
+.face.back{transform:rotateY(180deg);border-top:8px solid var(--blue);background:var(--soft)}
+.face .lab{position:absolute;top:14px;left:clamp(20px,4vw,44px);right:16px;font:500 13px/1.4 "Kaluk Sans",Inter,sans-serif;color:var(--mute)}
+.face .q{font:600 clamp(22px,3vw,30px)/1.25 "Kaluk Head",sans-serif;letter-spacing:-.01em;text-wrap:balance}
+.face .a{font-size:clamp(17px,2.2vw,20px);line-height:1.5}
+[hidden]{display:none!important}
+.face .aimg{display:block;max-width:100%;max-height:min(40vh,340px);object-fit:contain;margin:14px auto 0;border-radius:10px;background:#fff}
+.imgrow{margin-top:8px}
+.imgrow label{cursor:pointer}
+.stage.over .card{outline:3px dashed var(--blue);outline-offset:6px;border-radius:18px}
+.face .hint{position:absolute;bottom:12px;right:18px;font-size:13px;color:var(--mute)}
+.card.known .front::after{content:"Kan";position:absolute;top:12px;right:16px;background:var(--hl);color:#3a0300;font:700 13px Inter;padding:2px 10px;border-radius:99px}
+.ctrl{display:flex;flex-wrap:wrap;justify-content:center;gap:10px;margin-top:20px}
+.prog{height:6px;background:var(--soft);border-radius:9px;overflow:hidden;width:min(760px,100%);margin:14px auto 0}
+.prog i{display:block;height:100%;background:var(--hl)}
+.empty{padding:40px 20px;text-align:center;color:var(--mute);border:1px dashed var(--line);border-radius:16px}
+.parts{display:grid;gap:30px}
+.part h2{font-size:22px;margin-bottom:12px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,250px),1fr));gap:12px}
+.ch{border:1px solid var(--line);border-radius:14px;padding:16px;display:flex;flex-direction:column;gap:8px;background:var(--bg)}
+.ch .n{font:600 30px/1 "Kaluk Head",sans-serif;color:var(--red)}
+.ch h3{font-size:17px}
+.ch p{margin:0;font-size:14px;color:var(--mute)}
+.ch .acts{display:flex;gap:6px;flex-wrap:wrap;margin-top:auto}
+.ch .acts button{border:1px solid var(--line);background:none;border-radius:8px;padding:8px 10px;font-size:14px;font-weight:600;min-height:40px}
+.meter{height:6px;background:var(--soft);border-radius:9px;overflow:hidden}
+.meter i{display:block;height:100%;background:var(--hl)}
+.small{font-size:13px;color:var(--mute)}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(9em,1fr));gap:12px;margin-bottom:28px}
+.stat{background:var(--soft);border-radius:14px;padding:16px}
+.stat b{display:block;font:600 clamp(28px,4vw,40px)/1 "Kaluk Head",sans-serif;color:var(--red)}
+.sec{margin:34px 0 14px;padding-top:14px;border-top:2px solid var(--ink);font-size:clamp(20px,2.6vw,26px)}
+.deep{border:1px solid var(--line);border-radius:16px;padding:clamp(16px,3vw,26px);margin-bottom:16px;display:grid;gap:14px}
+.deep.hasfig{grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);align-items:start}
+.deep h3{font-size:20px;grid-column:1/-1}
+.deep .body{font-size:16px}
+.deep .body p,.deep .body ul,.deep .body ol{margin:0 0 10px}
+.deep .body li{margin-bottom:4px}
+.deep table,.qa table{border-collapse:collapse;width:100%;font-size:15px}
+.deep th,.deep td{border-bottom:1px solid var(--line);padding:7px 8px;text-align:left;vertical-align:top}
+.deep th{background:var(--soft)}
+.tw{overflow-x:auto}
+.tip,.trap{padding:10px 14px;border-radius:10px;margin:8px 0 0!important}
+.tip{background:var(--bluebg)}
+.trap{background:var(--hlbg)}
+.fig{background:var(--soft);border-radius:12px;padding:8px}
+.fig svg{display:block;width:100%;height:auto}
+.fignote{font-size:13px;color:var(--mute);margin-top:6px}
+.slot{position:relative;min-width:0}
+.deep:not(.hasfig) .slot{grid-column:1/-1}
+.slot .fig img{display:block;width:100%;height:auto;border-radius:8px}
+.slot.over .fig,.slot.over .tools{outline:2px dashed var(--blue);outline-offset:3px}
+.slot:focus-visible{outline:2px solid var(--blue);outline-offset:3px;border-radius:12px}
+.slot .tools{display:flex;gap:6px;flex-wrap:wrap;margin-top:8px;align-items:center}
+.slot .tools label,.slot .tools button{font:600 13px Inter,system-ui,sans-serif;border:1px solid var(--line);border-radius:8px;padding:6px 10px;background:var(--bg);color:var(--ink);cursor:pointer;min-height:32px;display:inline-flex;align-items:center}
+.slot .tools label:hover,.slot .tools button:hover{border-color:var(--blue)}
+.slot .tools .tip{font-size:12px;color:var(--mute)}
+.slot input{position:absolute;width:1px;height:1px;opacity:0}
+.slot [hidden]{display:none!important}
+.own{grid-column:1/-1;display:grid;gap:10px}
+.own .imgs{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,220px),1fr));gap:10px}
+.own figure{margin:0;position:relative;border:1px solid var(--line);border-radius:10px;overflow:hidden;background:var(--soft)}
+.own img{display:block;width:100%;height:auto}
+.own figure button{position:absolute;top:6px;right:6px;border:0;border-radius:8px;background:rgba(0,0,0,.6);color:#fff;padding:6px 10px;font-size:13px}
+.drop{border:1.5px dashed var(--line);border-radius:10px;padding:12px;display:flex;flex-wrap:wrap;gap:10px;align-items:center;font-size:14px;color:var(--mute)}
+.drop.over{border-color:var(--blue);background:var(--bluebg)}
+.drop label{border:1px solid var(--line);border-radius:8px;padding:8px 12px;font-weight:600;color:var(--ink);cursor:pointer;background:var(--bg);min-height:40px;display:inline-flex;align-items:center}
+.drop input{position:absolute;width:1px;height:1px;opacity:0}
+.toc{display:flex;gap:8px;overflow-x:auto;padding-bottom:6px;margin-bottom:6px}
+.toc a{flex:none;font-size:14px;color:var(--blue);text-decoration:none;border:1px solid var(--line);border-radius:99px;padding:6px 12px}
+.qa{border:1px solid var(--line);border-radius:18px;padding:clamp(20px,3.5vw,34px);margin-bottom:clamp(28px,4vw,44px);background:var(--bg);box-shadow:0 2px 10px rgba(0,0,0,.04)}
+.qa .src{font:500 13px/1.4 "Kaluk Sans",Inter,sans-serif;color:var(--mute);margin-bottom:10px}
+.qa .qq{font-weight:600;font-size:18px;line-height:1.45;margin-bottom:18px}
+.opts{display:grid;gap:10px}
+.opts button{text-align:left;border:1px solid var(--line);background:var(--bg);border-radius:10px;padding:11px 14px;min-height:44px;font-size:16px}
+.opts button:hover:not(:disabled){border-color:var(--mute)}
+.opts button.right{background:var(--okbg);border-color:var(--ok)}
+.opts button.wrong{background:var(--redbg);border-color:var(--bad)}
+.opts button:disabled{cursor:default}
+.expl{margin-top:10px;padding:10px 14px;border-radius:10px;background:var(--soft);font-size:15px}
+.expl b.ok{color:var(--ok)}.expl b.no{color:var(--bad)}
+.rows{display:grid;gap:8px}
+.row{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.2fr);gap:10px;align-items:center;padding:10px 0;border-bottom:1px solid var(--line)}
+.row select{min-height:44px;width:100%;padding:8px;border:1px solid var(--line);border-radius:8px;background:var(--bg);font-size:16px}
+.row.right select{border-color:var(--ok);background:var(--okbg)}
+.row.wrong select{border-color:var(--bad);background:var(--redbg)}
+.tf{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:10px;align-items:center;padding:10px 0;border-bottom:1px solid var(--line)}
+.tf .seg button{min-width:72px}
+.tf.right{color:var(--ok)}.tf.wrong{color:var(--bad)}
+.fill{line-height:2.4;font-size:16px}
+.fill select{min-height:38px;padding:4px 6px;border:1px solid var(--line);border-radius:8px;background:var(--bg);font-size:15px;max-width:100%}
+.fill select.right{border-color:var(--ok);background:var(--okbg)}
+.fill select.wrong{border-color:var(--bad);background:var(--redbg)}
+.score{position:sticky;top:0;z-index:2;background:var(--bg);padding:10px 0;border-bottom:1px solid var(--line);margin-bottom:14px;display:flex;flex-wrap:wrap;gap:10px;align-items:center}
+.score b{font:600 22px "Kaluk Head",sans-serif}
+svg .t{fill:var(--ink);font:500 14px Inter,sans-serif}
+svg .ts{fill:var(--mute);font:400 12px Inter,sans-serif}
+svg .th{fill:var(--ink);font:700 14px Inter,sans-serif}
+svg .bx{fill:var(--bg);stroke:var(--mute);stroke-width:.8}
+svg .r{fill:var(--redbg);stroke:var(--red);stroke-width:.8}
+svg .b{fill:var(--bluebg);stroke:var(--blue);stroke-width:.8}
+svg .y{fill:var(--hlbg);stroke:#8a9a00;stroke-width:.8}
+svg .g{fill:var(--okbg);stroke:var(--ok);stroke-width:.8}
+svg .ln{stroke:var(--mute);stroke-width:1.4;fill:none}
+svg .lr{stroke:var(--red);stroke-width:2;fill:none}
+svg .lb{stroke:var(--blue);stroke-width:2;fill:none}
+svg .tr{fill:var(--red);font:700 14px Inter,sans-serif}svg .tb{fill:var(--blue);font:700 14px Inter,sans-serif}
+svg .fr{fill:var(--red)}svg .fb{fill:var(--blue)}svg .fm{fill:var(--mute)}
+footer{max-width:1400px;margin:0 auto;padding:0 max(2.5vw,14px) 40px;font-size:13px;color:var(--mute)}
+@media(max-width:700px){.deep.hasfig{grid-template-columns:minmax(0,1fr)}.row{grid-template-columns:minmax(0,1fr)}nav{margin-left:0;width:100%}nav a{padding:10px 10px;font-size:14px}.count{margin-left:0}}
+@media(prefers-reduced-motion:reduce){.card{transition:none}}
+.acctp{text-align:center;margin:18px 0 0}.acct{font-size:13px;color:var(--mute)}.acct b{color:var(--ink)}
+dialog.ed{border:1px solid var(--line);border-radius:18px;padding:0;width:min(640px,94vw);background:var(--bg);color:var(--ink);box-shadow:0 20px 60px rgba(0,0,0,.3)}
+dialog.ed::backdrop{background:rgba(20,0,0,.45)}
+dialog.ed form{padding:clamp(20px,4vw,32px);display:grid;gap:14px}
+dialog.ed h2{font-size:26px}
+dialog.ed label{display:grid;gap:6px;font:600 14px/1.3 "Kaluk Sans",Inter,sans-serif}
+dialog.ed textarea,dialog.ed select{width:100%;border:1px solid var(--line);border-radius:10px;padding:10px 12px;background:var(--bg);font:16px/1.5 Inter,sans-serif;resize:vertical}
+dialog.ed textarea:focus,dialog.ed select:focus{outline:2px solid var(--red);border-color:transparent}
+.edrow{display:flex;gap:8px;flex-wrap:wrap;align-items:center}
+.btn.danger{color:var(--bad);border-color:var(--bad)}
+#toast{position:fixed;left:50%;bottom:24px;transform:translate(-50%,20px);background:var(--ink);color:var(--bg);padding:10px 18px;border-radius:999px;font-size:14px;opacity:0;pointer-events:none;transition:.25s;z-index:99}
+#toast.on{opacity:1;transform:translate(-50%,0)}
+/* Skriv svaret: mørk quiz, etter brukerens AFB-quiz */
+.qz{--q-bg:#f3f3f1;--q-panel:#ffffff;--q-line:#e0b8b4;--q-ink:#1d1d22;--q-mute:#6a6a72;--q-acc:#d40000;--q-lil:#13254a;--q-teal:#13254a;--q-good:#4f7a00;--q-bad:#d40000;--q-red:#d40000;background:var(--q-bg);color:var(--q-ink);border-radius:18px;padding:clamp(18px,3.5vw,40px);max-width:900px;margin:0 auto;box-shadow:0 6px 24px rgba(0,0,0,.08);border:1px solid #e6e6e2}
+.qz h2{font-size:clamp(24px,3vw,34px);margin-bottom:6px}
+.qz .sub{color:var(--q-mute);margin:0 0 20px}
+.qz .lab{font:600 12px/1 "Kaluk Sans",Inter,sans-serif;text-transform:uppercase;letter-spacing:.08em;color:var(--q-mute);margin:20px 0 10px}
+.qz .chips{display:flex;flex-wrap:wrap;gap:8px}
+.qz .chip{background:#fff;border:1px solid var(--q-red);border-radius:999px;padding:8px 14px;font-size:14px}
+.qz .chip:hover{background:#fdeceb}.qz .chip[aria-pressed=true]{background:var(--q-red);border-color:var(--q-red);color:#fff;font-weight:600}
+.qz .chip small{opacity:.7;margin-left:4px}
+.qz .go{background:var(--q-red);color:#fff;border:0;border-radius:12px;padding:13px 26px;font-weight:700;font-size:16px;margin-top:26px}
+.qz .go:disabled{opacity:.4;cursor:default}
+.qz .ghost{background:#fff;border:1px solid var(--q-red);color:var(--q-ink);border-radius:12px;padding:12px 20px;font-weight:600;margin-top:26px}
+.qz .zbar{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;font-size:14px;color:var(--q-mute)}
+.qz .zbar b{color:var(--q-ink)}
+.qz .zprog{height:4px;background:var(--q-line);border-radius:4px;margin:10px 0 24px;overflow:hidden}.qz .zprog i{display:block;height:100%;background:var(--q-red)}
+.qz .tag{color:var(--q-teal);font:600 13px/1.3 "Kaluk Sans",Inter,sans-serif;text-transform:uppercase;letter-spacing:.06em}
+.qz .head{font:600 clamp(26px,4vw,40px)/1.1 "Kaluk Head",sans-serif;margin:6px 0 4px}
+.qz .qq{font-size:clamp(18px,2.2vw,22px);line-height:1.45;margin:18px 0}
+.qz .o{color:var(--q-acc);font-weight:600}.qz .l{color:var(--q-lil);font-weight:600}
+.qz .wag{display:grid;grid-template-columns:repeat(10,1fr);gap:6px;margin-top:10px}
+.qz .wag button{background:#fff;border:1px solid var(--q-red);border-radius:10px;padding:12px 0;font-weight:700;font-size:17px}
+.qz .wag button:hover,.qz .wag button:active{background:var(--q-red);border-color:var(--q-red);color:#fff}
+.qz textarea{width:100%;min-height:90px;background:#fff;border:1px solid var(--q-red);border-radius:12px;color:var(--q-ink);padding:14px;font:17px/1.5 Inter,sans-serif;resize:vertical}
+.qz textarea:focus{outline:2px solid var(--q-red);border-color:transparent}
+.qz .zrow{display:flex;gap:10px;flex-wrap:wrap;align-items:center}
+.qz .fb{border-radius:14px;padding:18px 20px;margin-top:18px;background:var(--q-panel);border-left:5px solid var(--q-good)}
+.qz .fb.bad{border-left-color:var(--q-bad)}
+.qz .fb .v{font:600 20px/1.2 "Kaluk Head",sans-serif}.qz .fb.good .v{color:var(--q-good)}.qz .fb.bad .v{color:var(--q-bad)}
+.qz .fb .you{color:var(--q-mute);font-size:14px;margin-top:6px}
+.qz .fb .ans{margin-top:12px;font-weight:600}.qz .fb .ans span{color:var(--q-lil)}
+.qz .fb p{margin:8px 0 0;color:#3d3d45}
+.qz .big{font:600 clamp(48px,9vw,84px)/1 "Kaluk Head",sans-serif;color:var(--q-acc)}
+.qz .zstat{display:grid;grid-template-columns:minmax(120px,1fr) 2fr auto;gap:8px 14px;align-items:center;font-size:14px;margin-top:8px}
+.qz .zstat .m{height:8px;background:var(--q-line);border-radius:6px;overflow:hidden}.qz .zstat .m i{display:block;height:100%;background:var(--q-teal)}
+.qz kbd{font:12px Inter,sans-serif;border:1px solid var(--q-line);border-radius:5px;padding:1px 5px;color:var(--q-mute)}
+@media(max-width:560px){.qz .wag{grid-template-columns:repeat(5,1fr)}}
+
+.qz .ztop{display:flex;justify-content:space-between;gap:10px;margin:-6px 0 16px}.qz .zback{background:none;border:0;padding:6px 0;color:var(--q-red);font-weight:600;font-size:14px}.qz .zback:hover{text-decoration:underline}.qz .chip small{color:var(--q-mute)}.qz .chip[aria-pressed=true] small{color:#fff}.qz .ghost:hover{background:#fdeceb}.qz .go:hover{background:#b00000}.qz .zprog{background:#e6e6e2}.qz .fb{box-shadow:0 1px 3px rgba(0,0,0,.06)}
+</style>
+</head>
+<body>
+<header class="top"><div class="in">
+<h1>Anatomi, fysiologi og biokjemi<small>Eksamensoppgaver, flashcards og skriveøving for nasjonal deleksamen AFB</small></h1>
+<nav id="nav"><a href="#flashcards">Flashcards</a><a href="#eksamen">Eksamen</a><a href="#skriv">Skriv svaret</a></nav>
+
+</div></header>
+<main id="app"><p class="empty" id="loading">Laster kortene …</p></main>
+<footer>Laget fra notatene «Anatomi, fysiologi og biokjemi 2026». Eksamensoppgaver og fasit fra NOKUT, nasjonal deleksamen AFB. Valgt eksamen og hvilke kort du kan, huskes i denne nettleseren.</footer>
+<script src="quizq.js"></script>
+<script>
+{
+const $=s=>document.querySelector(s);
+const app=$('#app');
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const store={get(k,d){try{const v=localStorage.getItem('afb.'+k);return v?JSON.parse(v):d}catch(e){return d}},set(k,v){try{localStorage.setItem('afb.'+k,JSON.stringify(v))}catch(e){}}};
+let D=null,FIG={};
+const S={ch:0,sec:-1,mode:'alle',exam:store.get('exam','2026-04'),i:0,flip:false,order:null};
+const known=new Set(store.get('known',[])),stars=new Set(store.get('stars',[]));
+const save=()=>{store.set('known',[...known]);store.set('stars',[...stars]);store.set('ch',S.ch);store.set('sec',S.sec);store.set('mode',S.mode)};
+const shuffle=a=>{a=a.slice();for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a};
+
+function allCards(){const out=[];D.chapters.forEach(c=>(c.sections||[]).forEach((s,si)=>(s.flash||[]).forEach((f,fi)=>{const id=`${c.n}-${si}-${fi}`,e=MINE.get('e-'+id);out.push(e?{id,ch:c.n,si,sec:s.title,cht:c.title,q:md(e.q),a:md(e.a),edited:true,base:f}:{id,ch:c.n,si,sec:s.title,cht:c.title,q:f.q,a:f.a})})));
+ [...MINE.values()].filter(x=>x.kind=='own').sort((a,b)=>(a.t||0)-(b.t||0)).forEach(x=>{const ch=D.chapters.find(c=>c.n==x.ch);out.push({id:x._id,ch:ch?ch.n:0,si:-1,sec:'Mitt kort',cht:ch?ch.title:'Mine kort',q:md(x.q),a:md(x.a),own:true})});return out}
+/* ---------- Egne kort og redigering ---------- */
+const MINE=new Map(store.get('mine',[]).map(x=>[x._id,x]));let CDB=null,UID=null,UNAME='',CLOUD=false;
+const md=t=>esc(t).replace(/\*\*([^*]+)\*\*/g,'<b>$1</b>').replace(/\n/g,'<br>');
+const unhtml=h=>{const d=document.createElement('div');d.innerHTML=String(h).replace(/<br\s*\/?>/gi,'\n').replace(/<\/?b>/gi,'**').replace(/<\/?strong>/gi,'**');return d.textContent};
+const saveLocal=()=>store.set('mine',[...MINE.values()]);
+async function putMine(id,obj){obj={...obj,_id:id};MINE.set(id,obj);
+ if(CLOUD){try{const {_id,...body}=obj;await CDB.collection('data/users/'+UID).doc(id).set(body)}catch(e){toast('Klarte ikke å lagre på kontoen din. Prøv igjen.');throw e}}else saveLocal()}
+async function delMine(id){MINE.delete(id);if(CLOUD){try{await CDB.collection('data/users/'+UID).doc(id).delete()}catch(e){toast('Klarte ikke å slette. Prøv igjen.')}}else saveLocal()}
+function toast(m){let t=$('#toast');if(!t){t=document.createElement('div');t.id='toast';document.body.appendChild(t)}t.textContent=m;t.classList.add('on');clearTimeout(t._h);t._h=setTimeout(()=>t.classList.remove('on'),3200)}
+function acctLine(){return CLOUD?`<span class="acct">Innlogget${UNAME?' som <b>'+esc(UNAME)+'</b>':''} · egne kort lagres på kontoen din</span>`:`<span class="acct">Egne kort lagres i denne nettleseren${CDB===false?'':' · logg inn på Claude for å lagre dem på kontoen din'}</span>`}
+(async()=>{try{if(!window.claude||!claude.use)return;const u=await claude.use('user');if(!u)return;UID=await u.id();if(!UID)return;
+ try{const me=await u.me();UNAME=(me&&me.name)||''}catch(e){}
+ CDB=await claude.use('db');if(!CDB)return;
+ const local=[...MINE.values()];let first=true;
+ CDB.collection('data/users/'+UID).onSnapshot(snap=>{CLOUD=true;MINE.clear();snap.docs.forEach(d=>{const x=d.data();if(x)MINE.set(d.id,{...x,_id:d.id})});
+  if(first&&!snap.metadata.fromCache){first=false;const miss=local.filter(x=>!MINE.has(x._id));miss.forEach(x=>putMine(x._id,x).catch(()=>{}));if(miss.length){store.set('mine',[]);toast(`${miss.length} kort fra nettleseren ble flyttet til kontoen din.`)}}
+  if(D&&view()=='flashcards'&&!$('#edDlg[open]'))vFlash()},e=>{CLOUD=false});
+}catch(e){}})();
+function openEditor(c){const own=c&&c.own,isNew=!c;const dlg=document.createElement('dialog');dlg.id='edDlg';dlg.className='ed';
+ const q=isNew?'':own?MINE.get(c.id).q:c.edited?MINE.get('e-'+c.id).q:unhtml(c.q),a=isNew?'':own?MINE.get(c.id).a:c.edited?MINE.get('e-'+c.id).a:unhtml(c.a);
+ const chNow=isNew?(S.ch||0):own?(MINE.get(c.id).ch||0):0;
+ dlg.innerHTML=`<form method="dialog"><h2>${isNew?'Nytt flashcard':own?'Rediger kortet ditt':'Rediger kort'}</h2>
+ ${isNew||own?`<label>Kapittel<select name="ch"><option value="0">Ingen (bare «Mine kort»)</option>${D.chapters.filter(c=>(c.sections||[]).length).map(c=>`<option value="${c.n}" ${chNow==c.n?'selected':''}>${c.n}. ${esc(c.title)}</option>`).join('')}</select></label>`:`<p class="small">Endringen gjelder bare for deg. Originalen kan hentes tilbake når som helst.</p>`}
+ <label>Forside (spørsmål)<textarea name="q" rows="3" required></textarea></label>
+ <label>Bakside (svar)<textarea name="a" rows="5" required></textarea></label>
+ <p class="small">Tips: **fet skrift** med to stjerner. Linjeskift beholdes.</p>
+ <div class="edrow"><button class="btn pri" value="save">Lagre</button><button class="btn" value="cancel" formnovalidate>Avbryt</button><span style="flex:1"></span>${own?`<button class="btn danger" value="del" formnovalidate>Slett kortet</button>`:''}${c&&c.edited?`<button class="btn" value="reset" formnovalidate>Tilbake til original</button>`:''}</div></form>`;
+ document.body.appendChild(dlg);dlg.querySelector('[name=q]').value=q;dlg.querySelector('[name=a]').value=a;
+ dlg.addEventListener('close',async()=>{const v=dlg.returnValue,f=dlg.querySelector('form');const Q=f.q.value.trim(),A=f.a.value.trim();dlg.remove();
+  try{if(v=='save'&&Q&&A){if(isNew){const id='c-'+Date.now().toString(36)+Math.random().toString(36).slice(2,6);await putMine(id,{kind:'own',q:Q,a:A,ch:+f.ch.value,t:Date.now()});S.mode='mine';S.ch=+f.ch.value;S.sec=-1;S.order=null;save();S.i=Math.max(0,deck().findIndex(x=>x.id==id));toast('Kortet er lagret.')}
+   else if(own){await putMine(c.id,{...MINE.get(c.id),q:Q,a:A,ch:+f.ch.value});toast('Kortet er oppdatert.')}
+   else{await putMine('e-'+c.id,{kind:'edit',card:c.id,q:Q,a:A,t:Date.now()});toast('Endringen er lagret.')}}
+  else if(v=='del'&&confirm('Slette dette kortet?')){await delMine(c.id);toast('Kortet er slettet.')}
+  else if(v=='reset'){await delMine('e-'+c.id);toast('Kortet er tilbake til originalen.')}}catch(e){}
+  S.flip=false;vFlash()});
+ dlg.showModal();dlg.querySelector('[name=q]').focus()}
+
+function chapterSel(withAll){return `<select id="chSel" aria-label="Kapittel">${withAll?`<option value="0">Alle kapitler</option>`:''}${D.chapters.map(c=>`<option value="${c.n}" ${S.ch==c.n?'selected':''} ${(c.sections||[]).length?'':'disabled'}>${c.n}. ${esc(c.title)}</option>`).join('')}</select>`}
+function secSel(){const c=D.chapters.find(c=>c.n==S.ch);if(!c)return'';return `<select id="secSel" aria-label="Tema"><option value="-1">Alle temaer</option>${c.sections.map((s,i)=>`<option value="${i}" ${S.sec==i?'selected':''}>${esc(s.title)}</option>`).join('')}</select>`}
+function bindSel(after){const a=$('#chSel');if(a)a.onchange=()=>{S.ch=+a.value;S.sec=-1;S.i=0;S.order=null;save();after()};const b=$('#secSel');if(b)b.onchange=()=>{S.sec=+b.value;S.i=0;S.order=null;save();after()}}
+function firstCh(){const c=D.chapters.find(c=>(c.sections||[]).length);return c?c.n:1}
+
+/* ---------- Oversikt ---------- */
+function vOversikt(){
+ const cards=allCards();const k=cards.filter(c=>known.has(c.id)).length;
+ const nDeep=D.chapters.reduce((n,c)=>n+(c.sections||[]).reduce((m,s)=>m+(s.deep||[]).length,0),0);
+ const nQ=D.chapters.reduce((n,c)=>n+(c.sections||[]).reduce((m,s)=>m+qCount(s),0),0);
+ app.innerHTML=`<div class="stats"><div class="stat"><b>${cards.length}</b>flashcards</div><div class="stat"><b>${k}</b>kan du (${cards.length?Math.round(k/cards.length*100):0} %)</div><div class="stat"><b>${nDeep}</b>utdypende kort</div><div class="stat"><b>${nQ}</b>eksamens- og øvingsoppgaver</div></div>
+ <div class="parts">${D.parts.map((p,pi)=>`<section class="part"><h2>${esc(p)}</h2><div class="grid">${D.chapters.filter(c=>c.part==pi).map(c=>{const cc=cards.filter(x=>x.ch==c.n),kk=cc.filter(x=>known.has(x.id)).length,has=(c.sections||[]).length;return `<article class="ch"><span class="n">${c.n}</span><h3>${esc(c.title)}</h3><p>${esc(c.desc)}</p>${has?`<div class="meter" title="${kk} av ${cc.length} kan"><i style="width:${cc.length?kk/cc.length*100:0}%"></i></div><span class="small">${kk} av ${cc.length} kort kan · ${c.sections.length} temaer</span><div class="acts"><button data-go="flashcards" data-ch="${c.n}">Flashcards</button><button data-go="utdypende" data-ch="${c.n}">Utdypende</button><button data-go="quiz" data-ch="${c.n}">Oppgaver</button></div>`:`<span class="small">Ikke lagt inn ennå</span>`}</article>`}).join('')}</div></section>`).join('')}</div>`;
+ app.querySelectorAll('[data-go]').forEach(b=>b.onclick=()=>{S.ch=+b.dataset.ch;S.sec=-1;S.i=0;S.order=null;save();if(b.dataset.go=='quiz'){S.exam='';store.set('exam','');location.hash='eksamen';return}location.hash=b.dataset.go});
+}
+
+/* ---------- Flashcards ---------- */
+function deck(){let c=allCards();if(S.ch)c=c.filter(x=>x.ch==S.ch);if(S.ch&&S.sec>=0)c=c.filter(x=>x.si==S.sec);if(S.mode=='ikke')c=c.filter(x=>!known.has(x.id));if(S.mode=='stjerne')c=c.filter(x=>stars.has(x.id));if(S.mode=='mine')c=c.filter(x=>x.own||x.edited);
+ if(S.order){const m=new Map(c.map(x=>[x.id,x]));const o=S.order.filter(id=>m.has(id)).map(id=>m.get(id));if(o.length==c.length)return o}return c}
+function vFlash(){
+ const d=deck();if(S.i>=d.length)S.i=Math.max(0,d.length-1);const c=d[S.i];
+ app.innerHTML=`<div class="bar">${chapterSel(true)}${S.ch?secSel():''}<div class="seg" role="group" aria-label="Utvalg">${[['alle','Alle'],['ikke','Kan ikke ennå'],['stjerne','Stjernemerket'],['mine','Mine kort']].map(([v,l])=>`<button data-m="${v}" aria-pressed="${S.mode==v}">${l}</button>`).join('')}</div><span class="count">${d.length?`Kort ${S.i+1} av ${d.length}`:''}</span></div>
+ ${c?`<div class="stage"><div class="card ${S.flip?'flip':''} ${known.has(c.id)?'known':''}" id="card" tabindex="0" role="button" aria-label="Snu kortet"><div class="face front"><span class="lab">${c.ch?c.ch+". ":""}${esc(c.cht)} · ${esc(c.sec)}${c.edited?" · redigert av deg":""}</span><div class="q">${c.q}</div><span class="hint">Trykk for å snu</span></div><div class="face back"><span class="lab">Svar</span><div class="a">${c.a}</div><img class="aimg" id="aimg" alt="Eget bilde" hidden></div></div></div>
+ <div class="prog"><i style="width:${(S.i+1)/d.length*100}%"></i></div>
+ <div class="ctrl"><button class="btn" id="prev">← Forrige</button><button class="btn pri" id="flipB">Snu</button><button class="btn" id="next">Neste →</button><button class="btn kan" id="kan" aria-pressed="${known.has(c.id)}">${known.has(c.id)?'✓ Kan':'Kan'}</button><button class="btn star" id="star" aria-pressed="${stars.has(c.id)}" aria-label="Stjernemerk">${stars.has(c.id)?'★':'☆'}</button><button class="btn" id="shuf">Stokk</button><button class="btn" id="edit">✎ Rediger</button><button class="btn" id="newc">+ Nytt kort</button></div>
+ <div class="ctrl imgrow"><label class="btn"><span id="imgLab">Legg til bilde</span><input type="file" accept="image/*" id="imgIn" hidden></label><button class="btn" id="imgDel" hidden>Fjern bilde</button></div>`
+ :`<div class="empty">${S.mode=='ikke'?'Du kan alle kortene i dette utvalget. Bra jobbet!':S.mode=='stjerne'?'Ingen stjernemerkede kort her ennå.':S.mode=='mine'?'Du har ikke laget eller redigert noen kort her ennå.':'Ingen kort her ennå.'}<p><button class="btn pri" id="newc">+ Lag et nytt kort</button></p></div>`}<p class="acctp">${acctLine()}</p>`;
+ bindSel(vFlash);
+ app.querySelectorAll('[data-m]').forEach(b=>b.onclick=()=>{S.mode=b.dataset.m;S.i=0;S.flip=false;save();vFlash()});
+ $('#newc').onclick=()=>openEditor(null);
+ if(!c)return;
+ $('#edit').onclick=()=>openEditor(c);
+ const flip=()=>{S.flip=!S.flip;$('#card').classList.toggle('flip',S.flip)};
+ $('#card').onclick=flip;$('#flipB').onclick=flip;
+ $('#prev').onclick=()=>go(-1);$('#next').onclick=()=>go(1);
+ $('#kan').onclick=()=>{known.has(c.id)?known.delete(c.id):known.add(c.id);save();if(S.mode=='ikke'&&known.has(c.id)){S.flip=false;vFlash()}else vFlash()};
+ $('#star').onclick=()=>{stars.has(c.id)?stars.delete(c.id):stars.add(c.id);save();vFlash()};
+ $('#shuf').onclick=()=>{S.order=shuffle(deck().map(x=>x.id));S.i=0;S.flip=false;vFlash()};
+ const key='f:'+c.id,img=$('#aimg'),lab=$('#imgLab'),del=$('#imgDel'),inp=$('#imgIn'),stage=app.querySelector('.stage');
+ const draw=async()=>{if(URLS[key]){URL.revokeObjectURL(URLS[key]);delete URLS[key]}const l=await imgsFor(key),x=l[l.length-1];if(!img.isConnected)return;
+  if(x){const u=URL.createObjectURL(x.blob);URLS[key]=u;img.src=u;img.hidden=false;lab.textContent='Bytt bilde';del.hidden=false}else{img.hidden=true;img.removeAttribute('src');lab.textContent='Legg til bilde';del.hidden=true}};
+ const take=async files=>{const f=[...files].find(x=>x&&x.type&&x.type.startsWith('image/'));if(!f)return;await clearImgs(key);await addImg(key,f);await draw();if(!S.flip)flip()};
+ inp.onchange=()=>{take(inp.files);inp.value=''};
+ del.onclick=async()=>{await clearImgs(key);draw()};
+ stage.ondragover=e=>{e.preventDefault();stage.classList.add('over')};stage.ondragleave=()=>stage.classList.remove('over');stage.ondrop=e=>{e.preventDefault();stage.classList.remove('over');take(e.dataTransfer.files)};
+ FLASHPASTE=take;
+ draw();
+}
+let FLASHPASTE=null;
+document.addEventListener('paste',e=>{if(view()!='flashcards'||!FLASHPASTE)return;const fs=[...(e.clipboardData?.items||[])].filter(i=>i.type.startsWith('image/')).map(i=>i.getAsFile());if(fs.length){e.preventDefault();FLASHPASTE(fs)}});
+function go(n){const d=deck();if(!d.length)return;S.i=(S.i+n+d.length)%d.length;S.flip=false;vFlash()}
+document.addEventListener('keydown',e=>{if(view()!='flashcards'||/SELECT|INPUT/.test(e.target.tagName))return;if(e.key==' '){e.preventDefault();$('#card')?.click()}else if(e.key=='ArrowRight')go(1);else if(e.key=='ArrowLeft')go(-1);else if(e.key.toLowerCase()=='k')$('#kan')?.click()});
+
+/* ---------- Utdypende ---------- */
+let db=null;
+function idb(){return new Promise(r=>{try{const q=indexedDB.open('afb-bilder',1);q.onupgradeneeded=()=>q.result.createObjectStore('img',{keyPath:'id',autoIncrement:true}).createIndex('card','card');q.onsuccess=()=>{db=q.result;r(db)};q.onerror=()=>r(null)}catch(e){r(null)}})}
+function imgsFor(card){return new Promise(r=>{if(!db)return r([]);try{const q=db.transaction('img').objectStore('img').index('card').getAll(card);q.onsuccess=()=>r(q.result||[]);q.onerror=()=>r([])}catch(e){r([])}})}
+function addImg(card,blob){return new Promise(r=>{if(!db)return r();const t=db.transaction('img','readwrite');t.objectStore('img').add({card,blob,t:Date.now()});t.oncomplete=r;t.onerror=r})}
+function delImg(id){return new Promise(r=>{if(!db)return r();const t=db.transaction('img','readwrite');t.objectStore('img').delete(id);t.oncomplete=r;t.onerror=r})}
+const ORIG={},URLS={};
+async function clearImgs(card){for(const x of await imgsFor(card))await delImg(x.id)}
+async function drawSlot(el){const card=el.dataset.card,art=el.closest('.deep'),fig=el.querySelector('.fig'),lab=el.querySelector('label span'),o=ORIG[card];
+ if(URLS[card]){URL.revokeObjectURL(URLS[card]);delete URLS[card]}
+ const list=await imgsFor(card),last=list[list.length-1];
+ if(last){const u=URL.createObjectURL(last.blob);URLS[card]=u;fig.innerHTML=`<img src="${u}" alt="Eget bilde">`;fig.hidden=false;art.classList.add('hasfig');lab.textContent='Bytt bilde'}
+ else{fig.innerHTML=o||'';fig.hidden=!o;art.classList.toggle('hasfig',!!o);lab.textContent=o?'Bytt bilde':'Legg til bilde'}}
+function vDeep(){
+ if(!S.ch)S.ch=firstCh();
+ const c=D.chapters.find(x=>x.n==S.ch);const secs=(c.sections||[]).map((s,i)=>[s,i]).filter(([s,i])=>S.sec<0||S.sec==i);
+ app.innerHTML=`<div class="bar">${chapterSel(false)}${secSel()}</div>${S.sec<0?`<div class="toc">${c.sections.map((s,i)=>`<a href="#utdypende" data-jump="d${i}">${esc(s.title)}</a>`).join('')}</div>`:''}
+ ${secs.map(([s,i])=>`<h2 class="sec" id="d${i}">${esc(s.title)}</h2>${(s.deep||[]).length?s.deep.map((d,j)=>{const id=`${c.n}-${i}-d${j}`,f=d.fig&&FIG[d.fig];return `<article class="deep ${f?'hasfig':''}"><h3>${esc(d.title)}</h3><div class="body tw">${d.body}</div>${(ORIG[id]=f||'','')}<div class="slot" data-card="${id}" tabindex="0" aria-label="Bilde. Dra inn eller lim inn et bilde for å bytte."><div class="fig" ${f?'':'hidden'}>${f||''}</div>${d.figNote?`<p class="fignote">${esc(d.figNote)}</p>`:''}<div class="tools"><label><span>${f?'Bytt bilde':'Legg til bilde'}</span><input type="file" accept="image/*"></label></div></div></article>`}).join(''):'<p class="small">Ingen utdypende kort for dette temaet.</p>'}`).join('')}`;
+ bindSel(vDeep);
+ app.querySelectorAll('[data-jump]').forEach(a=>a.onclick=e=>{e.preventDefault();document.getElementById(a.dataset.jump)?.scrollIntoView({behavior:'smooth'})});
+ app.querySelectorAll('.slot').forEach(el=>{drawSlot(el);const card=el.dataset.card,inp=el.querySelector('input');
+  const take=async files=>{const f=[...files].find(x=>x&&x.type&&x.type.startsWith('image/'));if(!f)return;await clearImgs(card);await addImg(card,f);drawSlot(el)};
+  inp.onchange=()=>{take(inp.files);inp.value=''};
+  el.ondragover=e=>{e.preventDefault();el.classList.add('over')};el.ondragleave=()=>el.classList.remove('over');el.ondrop=e=>{e.preventDefault();el.classList.remove('over');take(e.dataTransfer.files)};
+  el.onpaste=e=>{const fs=[...e.clipboardData.items].filter(i=>i.type.startsWith('image/')).map(i=>i.getAsFile());if(fs.length){e.preventDefault();take(fs)}}});
+}
+
+/* ---------- Quiz ---------- */
+function qCount(s){return (s.quiz||[]).length+(s.match||[]).length+(s.tf||[]).length+(s.fill||[]).length+(s.open||[]).length}
+const QS={right:0,done:0};
+const MND={jan:1,feb:2,mar:3,apr:4,mai:5,jun:6,jul:7,aug:8,sep:9,okt:10,nov:11,des:12},MNAVN=['','januar','februar','mars','april','mai','juni','juli','august','september','oktober','november','desember'];
+let EX=null;
+function toItems(s,ch){const a=[];(s.quiz||[]).forEach(q=>a.push({k:'mc',...q}));(s.tf||[]).forEach(q=>a.push({k:'tf',...q}));(s.match||[]).forEach(q=>a.push({k:'match',...q}));(s.fill||[]).forEach(q=>a.push({k:'fill',...q}));(s.open||[]).forEach(q=>a.push({k:'open',...q}));return a.map(x=>({...x,s:ch.n+'. '+ch.title+' · '+s.title,ch:ch.n}))}
+function examIndex(){if(EX)return EX;EX={};const re=/(jan|feb|apr|mai|jun|aug|sep|okt|nov|des)\.?\s+(20\d\d)(?:[^;]*?oppg\.\s*([\d.]+))?/g;
+ D.chapters.forEach(c=>(c.sections||[]).forEach(s=>toItems(s,c).forEach(it=>{const seen=new Set();let m;re.lastIndex=0;
+  while((m=re.exec(it.src||''))){const key=m[2]+'-'+String(MND[m[1]]).padStart(2,'0');if(seen.has(key))continue;seen.add(key);const nr=m[3]?parseFloat(m[3]):999;(EX[key]=EX[key]||[]).push({...it,nr})}
+  if(!seen.size)(EX['ovelse']=EX['ovelse']||[]).push({...it,nr:999})})));
+ Object.values(EX).forEach(l=>l.sort((a,b)=>a.nr-b.nr||a.ch-b.ch));return EX}
+function exName(k){if(k=='ovelse')return 'Øvingsoppgaver (ikke fra eksamen)';const [y,m]=k.split('-');return 'NOKUT '+MNAVN[+m]+' '+y}
+function examSel(){const ex=examIndex(),keys=Object.keys(ex).filter(k=>k!='ovelse').sort().reverse();if(ex.ovelse)keys.push('ovelse');
+ return `<select id="exSel" aria-label="Velg eksamen"><option value="" ${!S.exam?'selected':''}>Per kapittel (øving)</option><optgroup label="Hele eksamener">${keys.map(k=>`<option value="${k}" ${S.exam==k?'selected':''}>${exName(k)} · ${ex[k].length} oppg.</option>`).join('')}</optgroup></select>`}
+function vQuiz(){
+ if(!S.ch)S.ch=firstCh();
+ const ex=examIndex();if(S.exam&&!ex[S.exam])S.exam='';
+ let items=[];
+ if(S.exam)items=ex[S.exam].slice();
+ else{const c=D.chapters.find(x=>x.n==S.ch);(c.sections||[]).forEach((s,i)=>{if(S.sec>=0&&S.sec!=i)return;items.push(...toItems(s,c).map(x=>({...x,s:s.title})))})}
+ if(S.qshuf)items=shuffle(items);
+ QS.right=0;QS.done=0;let total=0;
+ const html=items.map((q,n)=>{const head=S.exam?`<div class="src"><b>${q.nr<999?'Oppgave '+q.nr:'Oppgave'}</b> · ${esc(q.s)}${q.src?' · '+esc(q.src):''}</div>`:`<div class="src">${esc(q.s)}${q.src?' · '+esc(q.src):''}</div>`;
+  if(q.k=='mc'){total++;const o=shuffle(q.options.map((t,i)=>({t,i})));return `<div class="qa" data-k="mc" data-c="${q.correct}">${head}<div class="qq">${esc(q.q)}</div><div class="opts">${o.map(x=>`<button data-i="${x.i}">${esc(x.t)}</button>`).join('')}</div><div class="expl" hidden>${esc(q.expl||'')}</div></div>`}
+  if(q.k=='tf'){total+=q.items.length;return `<div class="qa">${head}<div class="qq">${esc(q.q)}: riktig eller galt?</div>${q.items.map(([t,v])=>`<div class="tf" data-v="${v}"><span>${esc(t)}</span><div class="seg"><button data-a="true">Riktig</button><button data-a="false">Galt</button></div></div>`).join('')}</div>`}
+  if(q.k=='match'){total++;const opts=shuffle([...new Set(q.pairs.map(p=>p[1]))]);return `<div class="qa" data-k="match">${head}<div class="qq">${esc(q.q)}</div><div class="rows">${q.pairs.map(([l,r])=>`<div class="row" data-r="${esc(r)}"><span>${esc(l.trim())}</span><select><option value="">Velg …</option>${opts.map(o=>`<option>${esc(o)}</option>`).join('')}</select></div>`).join('')}</div><div class="ctrl" style="justify-content:flex-start"><button class="btn pri" data-chk>Sjekk svar</button></div></div>`}
+  if(q.k=='open'){total++;return `<div class="qa" data-k="open">${head}<div class="qq">${esc(q.q)}</div><p class="small">Svar for deg selv eller skriv det ned, og sjekk så fasit.</p><div class="ctrl" style="justify-content:flex-start"><button class="btn pri" data-show>Vis fasit</button></div><div class="expl" hidden><div>${q.a}</div><div class="ctrl" style="justify-content:flex-start;margin-top:10px"><button class="btn" data-self="1">Jeg kunne det</button><button class="btn" data-self="0">Ikke helt ennå</button></div></div></div>`}
+  if(q.k=='fill'){total++;let t=esc(q.text).replace(/\[([^\]]+)\]/g,(m,g)=>{const a=g.split('|');return `<select data-r="${a[0]}"><option value="">…</option>${shuffle(a).map(o=>`<option>${o}</option>`).join('')}</select>`});return `<div class="qa" data-k="fill">${head}<div class="qq">Fyll inn riktige ord.</div><div class="fill">${t}</div><div class="ctrl" style="justify-content:flex-start"><button class="btn pri" data-chk>Sjekk svar</button></div></div>`}
+ }).join('');
+ app.innerHTML=`<div class="bar">${examSel()}${S.exam?'':chapterSel(false)+secSel()}<button class="btn" id="qsh">${S.qshuf?'Vis i rekkefølge':'Stokk oppgavene'}</button><button class="btn" id="qre">Start på nytt</button></div><div class="score"><b id="sc">0 av ${total}</b><span class="small">riktige · ${items.length} oppgaver i dette utvalget</span></div>${html||'<div class="empty">Ingen oppgaver her ennå.</div>'}`;
+ bindSel(vQuiz);$('#exSel').onchange=e=>{S.exam=e.target.value;store.set('exam',S.exam);S.qshuf=false;vQuiz()};
+ $('#qsh').onclick=()=>{S.qshuf=!S.qshuf;vQuiz()};$('#qre').onclick=vQuiz;
+ const upd=(ok)=>{QS.done++;if(ok)QS.right++;$('#sc').textContent=`${QS.right} av ${total}`};
+ app.querySelectorAll('.qa[data-k=mc]').forEach(el=>{const c=+el.dataset.c;el.querySelectorAll('.opts button').forEach(b=>b.onclick=()=>{const ok=+b.dataset.i==c;el.querySelectorAll('.opts button').forEach(x=>{x.disabled=true;if(+x.dataset.i==c)x.classList.add('right')});if(!ok)b.classList.add('wrong');const ex=el.querySelector('.expl');ex.innerHTML=`<b class="${ok?'ok':'no'}">${ok?'Riktig.':'Ikke riktig.'}</b> `+ex.innerHTML;ex.hidden=false;upd(ok)})});
+ app.querySelectorAll('.tf').forEach(el=>el.querySelectorAll('button').forEach(b=>b.onclick=()=>{if(el.dataset.done)return;el.dataset.done=1;const ok=b.dataset.a==el.dataset.v;b.setAttribute('aria-pressed','true');el.classList.add(ok?'right':'wrong');el.querySelector('span').insertAdjacentHTML('beforeend',` <b>${ok?'✓':'✗'} ${el.dataset.v=='true'?'Riktig':'Galt'}</b>`);upd(ok)}));
+ app.querySelectorAll('[data-show]').forEach(b=>b.onclick=()=>{b.closest('.qa').querySelector('.expl').hidden=false;b.remove()});
+ app.querySelectorAll('[data-self]').forEach(b=>b.onclick=()=>{const el=b.closest('.qa');if(el.dataset.done)return;el.dataset.done=1;el.querySelectorAll('[data-self]').forEach(x=>x.disabled=true);b.setAttribute('aria-pressed','true');b.style.borderColor=b.dataset.self=='1'?'var(--ok)':'var(--bad)';upd(b.dataset.self=='1')});
+ app.querySelectorAll('[data-chk]').forEach(b=>b.onclick=()=>{const el=b.closest('.qa');if(el.dataset.done)return;let all=true;
+  if(el.dataset.k=='match')el.querySelectorAll('.row').forEach(r=>{const v=r.querySelector('select').value,ok=v==r.dataset.r;r.classList.add(ok?'right':'wrong');if(!ok){all=false;r.insertAdjacentHTML('beforeend',`<span class="small" style="grid-column:1/-1">Riktig: ${esc(r.dataset.r)}</span>`)}});
+  else el.querySelectorAll('select').forEach(s=>{const ok=s.value==s.dataset.r;s.classList.add(ok?'right':'wrong');if(!ok){all=false;s.insertAdjacentHTML('afterend',` <span class="small">(${esc(s.dataset.r)})</span>`)}});
+  el.dataset.done=1;b.disabled=true;b.textContent=all?'Alt riktig':'Rettet';upd(all)});
+}
+
+/* ---------- Skriv svaret ---------- */
+const Z={sel:new Set(),n:20,list:[],i:0,score:0,res:[],w:0,stage:'start'};
+const fmtQ=t=>esc(t).replace(/\*([^*]+)\*/g,'<span class="o">$1</span>').replace(/_([^_]+)_/g,'<span class="l">$1</span>');
+const zShuf=a=>{a=a.slice();for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a};
+function vSkriv(){({start:zStart,wager:zWager,q:zQ,end:zEnd})[Z.stage]();app.querySelectorAll('[data-zback]').forEach(b=>b.onclick=()=>{Z.stage='start';vSkriv();window.scrollTo(0,0)});app.querySelectorAll('[data-zend]').forEach(b=>b.onclick=()=>{Z.stage='end';vSkriv();window.scrollTo(0,0)})}
+function zStart(){const T=window.QZ_TOPICS,cnt=t=>QZ.filter(q=>q.t==t).length;
+ app.innerHTML=`<div class="qz"><h2>Skriv svaret</h2><p class="sub">Velg tema og skriv svaret med egne ord. ${QZ.length} spørsmål.</p>
+ <div class="lab">Tema</div><div class="chips"><button class="chip" data-t="*" aria-pressed="${Z.sel.size==0}">Alle</button>${T.map(t=>`<button class="chip" data-t="${esc(t)}" aria-pressed="${Z.sel.has(t)}">${esc(t)}<small>${cnt(t)}</small></button>`).join('')}</div>
+ <div class="lab">Antall spørsmål</div><div class="chips">${[10,20,40,0].map(n=>`<button class="chip" data-n="${n}" aria-pressed="${Z.n==n}">${n||'Alle'}</button>`).join('')}</div>
+ <button class="go" id="zgo">Start</button></div>`;
+ app.querySelectorAll('[data-t]').forEach(b=>b.onclick=()=>{const t=b.dataset.t;if(t=='*')Z.sel.clear();else Z.sel.has(t)?Z.sel.delete(t):Z.sel.add(t);zStart()});
+ app.querySelectorAll('[data-n]').forEach(b=>b.onclick=()=>{Z.n=+b.dataset.n;zStart()});
+ $('#zgo').onclick=()=>{let pool=QZ.filter(q=>!Z.sel.size||Z.sel.has(q.t));pool=zShuf(pool);if(Z.n)pool=pool.slice(0,Z.n);zBegin(pool)}}
+function zBegin(list){Z.list=list;Z.i=0;Z.score=0;Z.res=[];Z.w=1;Z.fb=null;Z.stage='q';vSkriv();window.scrollTo(0,0)}
+function zBar(){const n=Z.list.length;return `<div class="ztop"><button class="zback" data-zback>← Tilbake til tema</button><button class="zback" data-zend>Avslutt og se resultat</button></div><div class="zbar"><span>Spørsmål <b>${Z.i+1}</b> av ${n}</span><span>Riktige <b>${Z.score}</b></span></div><div class="zprog"><i style="width:${Z.i/n*100}%"></i></div>`}
+function zWager(){const q=Z.list[Z.i];
+ app.innerHTML=`<div class="qz">${zBar()}<div class="tag">${esc(q.t)} · ${esc(q.s)}</div><div class="head">${esc(q.h)}</div>
+ <div class="lab">Hvor sikker er du? Sats poeng</div><div class="wag">${[1,2,3,4,5,6,7,8,9,10].map(w=>`<button data-w="${w}">${w}</button>`).join('')}</div>
+ <p class="sub" style="margin-top:12px">Riktig gir +sats, feil gir −sats. Tast 1–9 eller 0 for 10.</p>
+ </div>`;
+ app.querySelectorAll('[data-w]').forEach(b=>b.onclick=()=>zSetW(+b.dataset.w));}
+function zSetW(w){Z.w=w;Z.stage='q';Z.fb=null;vSkriv()}
+function zQ(){const q=Z.list[Z.i],f=Z.fb;
+ app.innerHTML=`<div class="qz">${zBar()}<div class="tag">${esc(q.t)} · ${esc(q.s)}</div><div class="head">${esc(q.h)}</div>
+ <div class="qq">${fmtQ(q.q)}</div>
+ ${f?zFb(q,f):`<textarea id="zin" placeholder="Skriv svaret ditt …" aria-label="Svar"></textarea><div class="zrow" style="margin-top:12px"><button class="go" id="zsub" style="margin-top:0">Svar</button><button class="ghost" id="zskip" style="margin-top:0">Vet ikke</button><span class="sub" style="margin:0"><kbd>Enter</kbd> for å svare</span></div>`}</div>`;
+ if(!f){const inp=$('#zin');inp.focus();inp.onkeydown=e=>{if(e.key=='Enter'&&!e.shiftKey){e.preventDefault();zAns(inp.value)}};$('#zsub').onclick=()=>zAns(inp.value);$('#zskip').onclick=()=>zAns('')}
+ else{$('#znext').onclick=zNext;const o=$('#zover');if(o)o.onclick=()=>{f.ok=true;f.over=true;Z.score+=1;Z.res[Z.res.length-1].ok=true;vSkriv()};$('#znext').focus()}}
+function zAns(txt){const q=Z.list[Z.i],ok=!!txt.trim()&&qzGrade(q,txt);Z.score+=ok?1:0;Z.res.push({q,ok,w:Z.w});Z.fb={ok,txt};vSkriv()}
+function zFb(q,f){return `<div class="fb ${f.ok?'good':'bad'}"><div class="v">${f.ok?(f.over?'Godkjent av deg':'Riktig'):'Ikke riktig'}</div>
+ ${f.txt.trim()?`<div class="you">Du svarte: ${esc(f.txt)}</div>`:''}<div class="ans">Svar: <span>${esc(q.d)}</span></div>${q.e?`<p>${esc(q.e)}</p>`:''}</div>
+ <div class="zrow"><button class="go" id="znext">${Z.i+1<Z.list.length?'Neste':'Se resultat'}</button>${!f.ok?`<button class="ghost" id="zover">Jeg hadde egentlig rett</button>`:''}</div>`}
+function zNext(){Z.i++;Z.fb=null;Z.stage=Z.i<Z.list.length?'q':'end';vSkriv();window.scrollTo(0,0)}
+function zEnd(){const r=Z.res,ok=r.filter(x=>x.ok).length,by={};r.forEach(x=>{(by[x.q.t]??={n:0,ok:0}).n++;if(x.ok)by[x.q.t].ok++});const miss=r.filter(x=>!x.ok).map(x=>x.q);
+ app.innerHTML=`<div class="qz"><div class="tag">Resultat</div><div class="big">${ok} av ${r.length}</div><p class="sub">riktige${r.length?` (${Math.round(ok/r.length*100)} %)`:''}</p>
+ ${r.length?`<div class="lab">Per tema</div>${Object.entries(by).map(([t,v])=>`<div class="zstat"><span>${esc(t)}</span><span class="m"><i style="width:${v.ok/v.n*100}%"></i></span><b>${v.ok}/${v.n}</b></div>`).join('')}`:''}
+ ${miss.length?`<div class="lab">Bommet på</div>${miss.map(q=>`<p style="margin:6px 0"><b>${esc(q.h)}:</b> <span style="color:var(--q-lil)">${esc(q.d)}</span></p>`).join('')}`:''}
+ <div class="zrow">${miss.length?`<button class="go" id="zmiss">Øv på de ${miss.length} du bommet på</button>`:''}<button class="${miss.length?'ghost':'go'}" id="znew">Ny runde</button></div></div>`;
+ if(miss.length)$('#zmiss').onclick=()=>zBegin(zShuf(miss));$('#znew').onclick=()=>{Z.stage='start';vSkriv()}}
+addEventListener('keydown',e=>{if(view()!='skriv'||Z.stage!='wager'||e.target.matches('input,textarea'))return;if(/^[0-9]$/.test(e.key)){zSetW(e.key=='0'?10:+e.key)}});
+
+/* ---------- Ruting ---------- */
+const views={eksamen:vQuiz,flashcards:vFlash,skriv:vSkriv};
+function view(){const h=location.hash.slice(1);return views[h]?h:'flashcards'}
+function route(){if(!D)return;const v=view();document.querySelectorAll('nav a').forEach(a=>{if(a.getAttribute('href')=='#'+(v=='quiz'?'eksamen':v))a.setAttribute('aria-current','page');else a.removeAttribute('aria-current')});S.flip=false;views[v]();if(v!='flashcards')window.scrollTo(0,0)}
+addEventListener('hashchange',route);
+Promise.all([fetch('data.json').then(r=>r.json()),Promise.resolve({}),idb()]).then(([d,f])=>{D=d;FIG=f;if(S.ch&&!D.chapters.find(c=>c.n==S.ch&&(c.sections||[]).length))S.ch=0;route()}).catch(e=>{app.innerHTML='<div class="empty">Klarte ikke å laste kortene. Prøv å laste siden på nytt.</div>'});
+}
+</script>
+</body>
+</html>

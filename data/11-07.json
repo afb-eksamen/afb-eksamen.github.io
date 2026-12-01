@@ -1,0 +1,90 @@
+{
+ "title": "Kapillærutveksling og lymfe",
+ "flash": [
+  {
+   "q": "Hvordan utveksles stoffer i kapillærene?",
+   "a": "Ved <b>diffusjon</b> gjennom den tynne veggen. Blodceller og de fleste proteiner blir i blodet."
+  },
+  {
+   "q": "Hydrostatisk trykk i kapillærene",
+   "a": "Blodtrykket <b>presser væske ut</b>, mest i den arterielle enden."
+  },
+  {
+   "q": "Proteinosmotisk trykk",
+   "a": "Plasmaproteinene (særlig <b>albumin</b>) <b>trekker væske inn</b>, mest i den venøse enden."
+  },
+  {
+   "q": "Hvilket plasmaprotein betyr mest for væskefordelingen?",
+   "a": "<b>Albumin.</b>"
+  },
+  {
+   "q": "For lite albumin",
+   "a": "Lavere proteinosmotisk trykk → væske blir i vevet → <b>ødem</b>."
+  },
+  {
+   "q": "Årsaker til ødem",
+   "a": "Økt hydrostatisk trykk (hjertesvikt), lavt albumin, eller svikt i lymfedrenasjen."
+  },
+  {
+   "q": "Lymfekapillærer",
+   "a": "Blindt avsluttede rør som tar opp overskuddsvæske og proteiner (<b>lymfe</b>)."
+  },
+  {
+   "q": "Hvor føres lymfen tilbake til blodet?",
+   "a": "I de store <b>venene ved kragebeina</b> (v. subclavia). Ductus thoracicus (brystgangen) på venstre side."
+  },
+  {
+   "q": "Lymfesystemets funksjoner",
+   "a": "<b>Drenerer vevsvæske</b>, <b>immunforsvar</b> (lymfeknuter), <b>transporterer fett</b> (kylomikroner) fra tarmen."
+  },
+  {
+   "q": "Hva gir mer lymfevæske?",
+   "a": "<b>Økt hydrostatisk trykk i vevsvæsken.</b>"
+  }
+ ],
+ "deep": [
+  {
+   "title": "To krefter over kapillærveggen",
+   "fig": "kapillar",
+   "body": "<p><b>Hydrostatisk trykk</b> presser væske ut (arteriell ende). <b>Proteinosmotisk trykk</b> fra albumin trekker væske inn (venøs ende). Litt mer går ut enn inn, og <b>lymfen</b> tar overskuddet.</p>"
+  }
+ ],
+ "quiz": [
+  {
+   "q": "Hvilket alternativ fører til mer lymfevæske?",
+   "options": [
+    "Redusert hydrostatisk trykk i kapillærene",
+    "Økt hydrostatisk trykk i vevsvæsken",
+    "Redusert proteinosmotisk trykk i plasma",
+    "Redusert arteriolediameter"
+   ],
+   "correct": 1,
+   "expl": "",
+   "src": "NOKUT des. 2020"
+  },
+  {
+   "q": "Hvilket utsagn om albumin er riktig?",
+   "options": [
+    "Har betydning for det osmotiske trykket i blodet",
+    "Viktig i koagulasjonen",
+    "Viktig for reabsorpsjon i distale tubuli",
+    "Er et antistoff"
+   ],
+   "correct": 0,
+   "expl": "",
+   "src": "NOKUT apr. 2021, oppg. 119"
+  }
+ ],
+ "open": [
+  {
+   "q": "Hvilket plasmaprotein betyr mest for væskefordelingen, og hva skjer ved for lite av det?",
+   "a": "<b>Albumin</b>, som gir det kolloidosmotiske trykket. For lite gir lavere trykk, så væske blir i vevet: <b>ødem</b> og redusert blodvolum.",
+   "src": "NOKUT apr. 2023, oppg. 6"
+  },
+  {
+   "q": "Beskriv to funksjoner til lymfesystemet.",
+   "a": "<b>Drenerer vevsvæske</b> tilbake til blodet, <b>immunforsvar</b> (lymfeknuter), og <b>transporterer fett</b> fra tarmen.",
+   "src": "NOKUT des. 2018, oppg. 2c"
+  }
+ ]
+}

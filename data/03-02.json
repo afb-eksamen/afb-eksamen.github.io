@@ -1,0 +1,11 @@
+{"title":"Cellemembranen","flash":[
+{"q":"Hvordan er cellemembranen bygd opp?","a":"<b>To lag fosfolipider</b>: hydrofile hoder ut mot væsken, hydrofobe haler innover. Med membranproteiner og kolesterol."},
+{"q":"Nevn fem typer membranproteiner","a":"<b>Reseptorer, ionekanaler, ionepumper, enzymer, antigener.</b>"},
+{"q":"Hva betyr semipermeabel?","a":"Selektivt gjennomtrengelig: <b>vann slipper gjennom, store molekyler ikke</b>."},
+{"q":"Hva slipper lett gjennom membranen?","a":"<b>Vann, O₂, CO₂</b> og fettløselige stoffer. Ioner og store vannløselige molekyler trenger kanaler eller transportproteiner."},
+{"q":"Hva er cellemembranens funksjoner?","a":"<b>Skiller ICV og ECV</b>, er semipermeabel, <b>regulerer transport</b> og står for <b>kommunikasjon</b> (reseptorer)."},
+{"q":"Felle: Er innsiden av membranen positiv?","a":"Nei, innsiden er <b>negativ</b> i forhold til utsiden."}],
+"deep":[{"title":"Fosfolipid-dobbeltlaget","fig":"membran","body":"<p>Hodene er <b>hydrofile</b> og vender mot vann på begge sider. Halene er <b>hydrofobe</b> og vender mot hverandre. Midten er derfor fettaktig: fettløselige stoffer slipper lett gjennom, ioner trenger hjelp.</p><p class='tip'>Samme logikk forklarer blod-hjerne-barrieren.</p>"}],
+"quiz":[{"q":"Hvilken påstand om cellemembranen er riktig?","options":["Den er ugjennomtrengelig for vann","Den består av nukleinsyrer","Den inneholder fosfolipider","Innsiden er positivt ladet i forhold til utsiden"],"correct":2,"expl":"Innsiden er negativ.","src":"NOKUT des. 2021; des. 2023; aug. 2022"},
+{"q":"Hva innebærer det at cellemembranen er semipermeabel?","options":["Vann slipper inn, men ikke ut","Membranen er ikke gjennomtrengelig for vann","De fleste molekyler slipper gjennom, men ikke vann","Vann slipper gjennom, mens store molekyler ikke slipper gjennom"],"correct":3,"expl":"Selektivt gjennomtrengelig.","src":"NOKUT aug. 2021, oppg. 106"},
+{"q":"Hvilken påstand om cellemembranen er riktig?","options":["Den er ikke gjennomtrengelig for vann","Den består av nukleinsyrer","Den har antigener på overflaten","Innsiden er positivt ladd"],"correct":2,"expl":"F.eks. blodtypeantigener.","src":"NOKUT aug. 2018, oppg. 7.2"}]}

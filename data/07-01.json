@@ -1,0 +1,149 @@
+{
+ "title": "Sanseceller og reseptortyper",
+ "flash": [
+  {
+   "q": "Hva er en sansecelle?",
+   "a": "En celle som omdanner et stimulus til <b>elektriske signaler</b> (transduksjon)."
+  },
+  {
+   "q": "Persepsjon vs. refleks",
+   "a": "<b>Persepsjon:</b> bevisst tolkning i <b>hjernebarken</b>. <b>Refleks:</b> ubevisst, via ryggmarg eller hjernestamme."
+  },
+  {
+   "q": "Hvordan kodes et sterkere stimulus?",
+   "a": "<b>Flere aksjonspotensialer per sekund</b> (høyere frekvens)."
+  },
+  {
+   "q": "Mekanoreseptorer",
+   "a": "Berøring, trykk, <b>strekk</b>, vibrasjon. F.eks. hårceller i øret, muskelspoler, <b>baroreseptorer</b>."
+  },
+  {
+   "q": "Kjemoreseptorer",
+   "a": "Kjemiske stoffer: lukt, smak, O₂, CO₂, H⁺ (pH)."
+  },
+  {
+   "q": "Termoreseptorer",
+   "a": "<b>Varme og kulde</b>, i huden og hypotalamus."
+  },
+  {
+   "q": "Fotoreseptorer",
+   "a": "<b>Lys</b>: staver og tapper i netthinnen."
+  },
+  {
+   "q": "Nociseptorer",
+   "a": "<b>Vevsskade</b>: intense mekaniske, svært høye/lave temperaturer og kjemiske stimuli."
+  },
+  {
+   "q": "Perifere kjemoreseptorer",
+   "a": "pO₂ og pCO₂ i <b>arterieblodet</b>."
+  },
+  {
+   "q": "Sentrale kjemoreseptorer",
+   "a": "pCO₂ og <b>H⁺</b> i vevsvæsken i hjernen."
+  },
+  {
+   "q": "Osmoreseptorer",
+   "a": "Konsentrasjonen av løste stoffer (i hypotalamus)."
+  },
+  {
+   "q": "Baroreseptorer",
+   "a": "<b>Strekk i arterieveggen</b> (blodtrykket). I aortabuen og a. carotis (halspulsåren). Mekanoreseptorer. Sender til sirkulasjonssenteret i medulla oblongata (den forlengede marg)."
+  },
+  {
+   "q": "Adaptasjon",
+   "a": "Ved konstant stimulus blir reseptorene <b>mindre følsomme</b>. Vi slutter å kjenne klærne."
+  },
+  {
+   "q": "Reseptivt felt",
+   "a": "Hudområdet <b>én sensorisk nervefiber</b> forsyner. Små felt på fingertuppene, store på ryggen."
+  }
+ ],
+ "deep": [
+  {
+   "title": "Fem reseptortyper",
+   "fig": "reseptorer",
+   "body": "<table><tr><th>Type</th><th>Stimulus</th><th>Eksempel</th></tr><tr><td>Mekano</td><td>trykk, strekk, lyd</td><td>hud, øret, muskelspoler, baroreseptorer</td></tr><tr><td>Kjemo</td><td>stoffer, pH, gasser</td><td>lukt, smak, O₂/CO₂/H⁺</td></tr><tr><td>Termo</td><td>varme, kulde</td><td>hud, hypotalamus</td></tr><tr><td>Foto</td><td>lys</td><td>staver, tapper</td></tr><tr><td>Noci</td><td>vevsskade</td><td>frie nerveender</td></tr></table>"
+  }
+ ],
+ "quiz": [
+  {
+   "q": "Hvilket utsagn om reseptorer er riktig?",
+   "options": [
+    "Fotoreseptorer er plassert i synsbarken i temporallappen",
+    "Kjemoreseptorer registrerer sammentrekning i blæremuskulaturen",
+    "I aorta og a. carotis finnes baroreseptorer og kjemoreseptorer",
+    "Mekanoreseptorer i mellomøret stimuleres av lydbølger"
+   ],
+   "correct": 2,
+   "expl": "Hårcellene sitter i det indre øret.",
+   "src": "NOKUT aug. 2021, oppg. 92"
+  }
+ ],
+ "match": [
+  {
+   "q": "Sett sammen sansereseptor med riktig stimulus.",
+   "src": "NOKUT aug. 2021, oppg. 33; apr. 2023, oppg. 21",
+   "pairs": [
+    [
+     "Lys",
+     "Fotoreseptor"
+    ],
+    [
+     "Kulde",
+     "Termoreseptor"
+    ],
+    [
+     "Strekk",
+     "Mekanoreseptor"
+    ],
+    [
+     "pH",
+     "Kjemoreseptor"
+    ]
+   ]
+  },
+  {
+   "q": "Hva gir de ulike reseptorene informasjon om?",
+   "src": "NOKUT des. 2020, oppg. 22",
+   "pairs": [
+    [
+     "Perifere kjemoreseptorer",
+     "Arterieblodets pO₂ og pCO₂"
+    ],
+    [
+     "Sentrale kjemoreseptorer",
+     "pCO₂ og H⁺ i vevsvæsken"
+    ],
+    [
+     "Termoreseptorer",
+     "Varme og kulde"
+    ],
+    [
+     "Osmoreseptorer",
+     "Konsentrasjon av stoffer i en væske"
+    ],
+    [
+     "Baroreseptorer",
+     "Strekk i arterieveggen"
+    ],
+    [
+     "Nociseptorer",
+     "Vevsskade"
+    ]
+   ]
+  }
+ ],
+ "fill": [
+  {
+   "src": "NOKUT apr. 2022, oppg. 42",
+   "text": "Baroreseptorene i aortabuen og i a. carotis er en type [mekanoreseptorer|fotoreseptorer|kjemoreseptorer|termoreseptorer]. De sender nerveimpulser til sirkulasjonssenteret i [medulla oblongata|lillehjernen|hypofysen|basalgangliene]."
+  }
+ ],
+ "open": [
+  {
+   "q": "Nevn tre typer sansereseptorer og ett stimulus hver av dem reagerer på.",
+   "a": "<b>Mekanoreseptorer:</b> trykk, strekk, lyd. <b>Termoreseptorer:</b> varme/kulde. <b>Kjemoreseptorer:</b> H⁺, CO₂, O₂. <b>Fotoreseptorer:</b> lys. <b>Nociseptorer:</b> vevsskade.",
+   "src": "NOKUT des. 2025; aug. 2022; des. 2023"
+  }
+ ]
+}

@@ -1,0 +1,11 @@
+{"title":"Nyrenes funksjoner","flash":[
+{"q":"Nyrenes hovedfunksjoner","a":"Skiller ut <b>avfall</b>, legemidler og gift; regulerer <b>vann</b> (ADH), <b>salter</b> (aldosteron), <b>syre-base</b>, <b>blodtrykk</b> (renin); lager <b>EPO</b>; aktiverer <b>vitamin D</b>."},
+{"q":"Vitamin D i nyrene","a":"Aktiveres til <b>kalsitriol</b> (stimulert av PTH). Øker Ca²⁺-opptak i tarmen og reabsorpsjon i nyrene."},
+{"q":"Renin","a":"Enzym fra nyrene ved lavt blodtrykk i afferent arteriol. Starter <b>RAAS</b>."},
+{"q":"Nyrene ved acidose","a":"<b>Sekrerer mer H⁺</b>, reabsorberer HCO₃⁻ og lager ny HCO₃⁻."},
+{"q":"Nyrene ved alkalose","a":"Skiller ut <b>mer HCO₃⁻</b> og sekrerer mindre H⁺."},
+{"q":"Lagrer nyrene glukose?","a":"<b>Nei.</b> Men de kan drive glukoneogenese."},
+{"q":"Tre systemer for pH","a":"<b>Buffere</b> (sekunder), <b>lungene</b> (minutter, CO₂), <b>nyrene</b> (timer–døgn)."}],
+"deep":[{"title":"Nyrenes jobber","fig":"nyrefunksjoner","body":"<table><tr><th>Funksjon</th><th>Hvordan</th></tr><tr><td>Avfall</td><td>urea, kreatinin, legemidler</td></tr><tr><td>Vann</td><td>ADH</td></tr><tr><td>Salter</td><td>aldosteron</td></tr><tr><td>Syre-base</td><td>H⁺ ut, HCO₃⁻ inn</td></tr><tr><td>Blodtrykk</td><td>blodvolum og renin</td></tr><tr><td>Erytrocytter</td><td>EPO</td></tr><tr><td>Kalsium</td><td>vitamin D → kalsitriol</td></tr></table>"}],
+"tf":[{"q":"Utsagn om nyrene","src":"NOKUT apr. 2021, oppg. 10","items":[["Lagrer glukose",false],["Danner hormonet erytropoietin",true],["Omdanner vitamin D til kalsitriol",true],["Danner enzymet renin",true]]}],
+"open":[{"q":"Nevn fem eller seks av nyrenes funksjoner.","a":"Skiller ut <b>avfall</b>, regulerer <b>væske</b>, <b>elektrolytter</b>, <b>syre-base</b> og <b>blodtrykk</b> (renin), lager <b>EPO</b>, aktiverer <b>vitamin D</b>, glukoneogenese.","src":"NOKUT des. 2018, oppg. 5a; des. 2022, oppg. 31"}]}

@@ -1,0 +1,175 @@
+{
+ "title": "Hormoner og endokrine kjertler",
+ "flash": [
+  {
+   "q": "Hva er et hormon?",
+   "a": "Et <b>kjemisk signalstoff</b> fra endokrine kjertler som går med <b>blodet</b> og påvirker målceller med riktig reseptor."
+  },
+  {
+   "q": "Hva er en målcelle?",
+   "a": "En celle som har <b>reseptorer</b> for hormonet."
+  },
+  {
+   "q": "Lokalt virkende (parakrine) hormoner",
+   "a": "Går via <b>vevsvæsken</b> til celler i nærheten. F.eks. histamin, prostaglandiner."
+  },
+  {
+   "q": "Endokrin vs. eksokrin kjertel",
+   "a": "<b>Endokrin:</b> ingen utførselsgang, hormoner til blodet. <b>Eksokrin:</b> utførselsgang til en overflate."
+  },
+  {
+   "q": "Pankreas (bukspyttkjertelen): endokrin eller eksokrin?",
+   "a": "<b>Begge</b>: insulin og glukagon endokrint, enzymer (lipase, amylase, protease) eksokrint."
+  },
+  {
+   "q": "Fettløselige hormoner",
+   "a": "Steroider (kortisol, kjønnshormoner, aldosteron) og T3/T4: reseptor <b>inne i cellen</b>, endrer genavlesning, <b>tregt</b>."
+  },
+  {
+   "q": "Vannløselige hormoner",
+   "a": "Proteinhormoner (insulin, glukagon, GH, ADH): reseptor <b>på overflaten</b>, sekundære budbringere, <b>raskt</b>."
+  },
+  {
+   "q": "Epifysen",
+   "a": "<b>Melatonin</b>: døgnrytme."
+  },
+  {
+   "q": "Skjoldkjertelen og biskjoldkjertlene",
+   "a": "Skjoldkjertelen <b>på halsen</b>: T3, T4. Biskjoldkjertlene bak den: <b>PTH</b> (kalsium)."
+  },
+  {
+   "q": "Hormoner fra nyrene",
+   "a": "<b>EPO</b>, <b>renin</b> og aktivt <b>vitamin D</b> (kalsitriol)."
+  },
+  {
+   "q": "Hormon fra hjertet",
+   "a": "<b>ANP</b>: mer Na⁺ og vann ut i urinen."
+  },
+  {
+   "q": "Hormonsystemets fire hovedområder",
+   "a": "Omsetning av næringsstoffer, <b>vekst og utvikling</b>, <b>væske- og elektrolyttbalanse</b>, <b>forplantning</b>."
+  }
+ ],
+ "deep": [
+  {
+   "title": "Kjertlene og hormonene",
+   "fig": "kjertler",
+   "body": "<table><tr><th>Kjertel</th><th>Hormoner</th></tr><tr><td>Hypotalamus</td><td>releasing-hormoner, ADH, oksytocin</td></tr><tr><td>Hypofysens forlapp</td><td>GH, ACTH, TSH, FSH, LH, prolaktin</td></tr><tr><td>Epifysen</td><td>melatonin</td></tr><tr><td>Skjoldkjertelen</td><td>T3, T4</td></tr><tr><td>Biskjoldkjertlene</td><td>PTH</td></tr><tr><td>Binyrebarken</td><td>aldosteron, kortisol, androgener</td></tr><tr><td>Binyremargen</td><td>adrenalin</td></tr><tr><td>Pankreas</td><td>insulin, glukagon</td></tr><tr><td>Testikler / eggstokker</td><td>testosteron / østrogen, progesteron</td></tr></table>"
+  },
+  {
+   "title": "To typer hormoner",
+   "body": "<table><tr><th></th><th>Fettløselige</th><th>Vannløselige</th></tr><tr><td>Eksempel</td><td>kortisol, kjønnshormoner, T3/T4</td><td>insulin, glukagon, GH, ADH</td></tr><tr><td>Reseptor</td><td>inne i cellen</td><td>på overflaten</td></tr><tr><td>Virkning</td><td>endrer genavlesning</td><td>sekundære budbringere</td></tr><tr><td>Tempo</td><td>tregt, langvarig</td><td>raskt</td></tr></table>"
+  }
+ ],
+ "quiz": [
+  {
+   "q": "Hvilket alternativ er et eksempel på et hormon?",
+   "options": [
+    "Kortisol",
+    "Glyserol",
+    "HDL",
+    "Renin"
+   ],
+   "correct": 0,
+   "expl": "Renin er et enzym.",
+   "src": "NOKUT aug. 2021, oppg. 39"
+  },
+  {
+   "q": "Hvor finner vi skjoldkjertelen?",
+   "options": [
+    "På halsen",
+    "I hjernen",
+    "I abdomen",
+    "I brystkassen"
+   ],
+   "correct": 0,
+   "expl": "",
+   "src": "NOKUT aug. 2021, oppg. 90"
+  }
+ ],
+ "fill": [
+  {
+   "src": "NOKUT aug. 2021, oppg. 35",
+   "text": "Eksokrin utskilling skjer når stoffer skilles ut til [en overflate|blodet]. Endokrine kjertler har [ikke utførselsgang|utførselsgang]. Bukspyttkjertelen skiller ut insulin og glukagon [endokrint|eksokrint] og lipase, amylase og protease [eksokrint|endokrint]. Biskjoldkjertlene er [endokrine|eksokrine] kjertler som regulerer innholdet av [kalsium|kalium] i kroppen."
+  }
+ ],
+ "match": [
+  {
+   "q": "Koble hormon og effekt.",
+   "src": "NOKUT apr. 2022, oppg. 35; des. 2023, oppg. 32",
+   "pairs": [
+    [
+     "Insulin",
+     "Lagring av glukose som glykogen"
+    ],
+    [
+     "PTH",
+     "Øker frigjøring av kalsium fra beinvev"
+    ],
+    [
+     "T3 og T4",
+     "Stimulerer basalmetabolismen"
+    ],
+    [
+     "Adrenalin",
+     "Avslappende på glatt muskulatur i luftveiene"
+    ]
+   ]
+  },
+  {
+   "q": "Koble hormonet med organet der det produseres.",
+   "src": "NOKUT des. 2022, oppg. 20",
+   "pairs": [
+    [
+     "Glukagon",
+     "Bukspyttkjertel"
+    ],
+    [
+     "Oksytocin",
+     "Hypotalamus"
+    ],
+    [
+     "Adrenalin",
+     "Binyremarg"
+    ],
+    [
+     "Progesteron",
+     "Eggstokker"
+    ],
+    [
+     "Insulin",
+     "Bukspyttkjertel "
+    ]
+   ]
+  },
+  {
+   "q": "Koble hormonene med riktig funksjon.",
+   "src": "NOKUT apr. 2024, oppg. 25",
+   "pairs": [
+    [
+     "Kortisol",
+     "Hemmer immunsystemet"
+    ],
+    [
+     "PTH",
+     "Øker frigjøring av kalsium fra beinvev"
+    ],
+    [
+     "FSH",
+     "Stimulerer produksjon og modning av sædceller"
+    ],
+    [
+     "EPO",
+     "Stimulerer produksjon av erytrocytter"
+    ]
+   ]
+  }
+ ],
+ "open": [
+  {
+   "q": "Nevn seks endokrine kjertler.",
+   "a": "Hypofysen, hypotalamus, skjoldkjertelen, biskjoldkjertlene, binyrene, langerhanske øyer i pankreas, eggstokkene, testiklene, epifysen.",
+   "src": "NOKUT aug. 2017, oppg. 3c"
+  }
+ ]
+}

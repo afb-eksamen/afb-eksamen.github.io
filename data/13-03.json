@@ -1,0 +1,38 @@
+{
+ "title": "Inflammasjon og medfødt forsvar",
+ "notion": "4173e1e711e981b788e9c83729c35f3f",
+ "flash": [
+  {"q": "Hva er inflammasjon?", "a": "En <b>generell immunreaksjon</b> fra det <b>indre medfødte</b> forsvaret som skal bryte ned og fjerne det som er fremmed. Ikke det samme som infeksjon."},
+  {"q": "Nevn de fem tegnene på lokal inflammasjon", "a": "<b>Rødme</b> (rubor), <b>varme</b> (calor), <b>hevelse</b> (tumor), <b>smerte</b> (dolor) og <b>nedsatt funksjon</b> (functio laesa)."},
+  {"q": "Hva gir rødme og varme ved inflammasjon?", "a": "<b>Histamin</b> fra mastceller <b>utvider arteriolene</b> → mer varmt blod til området."},
+  {"q": "Hva gir hevelse ved inflammasjon?", "a": "Histamin gjør <b>endotelet mer gjennomtrengelig</b> → væske og plasmaproteiner lekker ut → ødem."},
+  {"q": "Hva gir smerte ved inflammasjon?", "a": "<b>Prostaglandiner</b> stimulerer smertereseptorene. Trykk fra hevelsen bidrar."},
+  {"q": "Hvilke celler kommer først til et betent område?", "a": "<b>Nøytrofile granulocytter</b>. Makrofager kommer litt senere og rydder opp."},
+  {"q": "Hva er kjemotakse og diapedese?", "a": "<b>Kjemotakse:</b> cellene tiltrekkes av signalstoffer. <b>Diapedese:</b> cellene vandrer ut gjennom kapillærveggen."},
+  {"q": "Hva gjør komplementsystemet?", "a": "Ca. 20 plasmaproteiner fra leveren som <b>merker mikrober</b> (fremmer fagocytose), <b>lager hull i bakteriers cellemembran</b> og forsterker antistoffene."},
+  {"q": "Felle: Hemmer komplement fagocytosen?", "a": "Nei, komplement <b>fremmer</b> fagocytosen."},
+  {"q": "Hva er interferon?", "a": "Et cytokin fra <b>virusinfiserte celler</b> som varsler nabocellene. Viktig mot <b>virus og kreft</b>, og ved autoimmune sykdommer."},
+  {"q": "Hva er CRP?", "a": "Et <b>akuttfaseprotein</b> fra leveren ved betennelse. Måles i blodprøver som tegn på betennelse."},
+  {"q": "Hva gjør cytokiner ved inflammasjon?", "a": "Tilkaller flere immunceller og får beinmargen til å <b>lage og slippe ut flere leukocytter</b>."},
+  {"q": "Felle: Gir histamin vasokonstriksjon?", "a": "Nei. Histamin gir <b>vasodilatasjon</b> og kapillærlekkasje."},
+  {"q": "Hva er funksjonen til mastceller ved lokal inflammasjon?", "a": "Ligger i bindevevet og <b>frigjør histamin</b> (og prostaglandiner, cytokiner) → vasodilatasjon, økt permeabilitet og tiltrekking av leukocytter."}
+ ],
+ "deep": [
+  {"title": "Forløpet ved en lokal inflammasjon", "fig": "inflammasjon-forlop",
+   "body": "<ol><li><b>Varsling:</b> makrofager i vevet oppdager det fremmede, fagocytterer og skiller ut <b>cytokiner</b>. Skadde celler skiller ut kjemokiner.</li><li><b>Økt blodtilførsel:</b> mastceller frigjør <b>histamin</b>, som utvider arteriolene og gjør kapillærene lekke.</li><li><b>Nøytrofile</b> kommer først (kjemotakse, diapedese) og fagocytterer.</li><li><b>Makrofager</b> kommer senere og rydder opp.</li><li>Vanligvis <b>tilheling</b>. Ellers arrvev, abscess eller kronisk betennelse.</li></ol>"},
+  {"title": "Fem tegn og hvorfor de oppstår", "fig": "inflammasjon-tegn",
+   "body": "<table><tr><th>Tegn</th><th>Hvorfor</th></tr><tr><td><b>Rødme</b> og <b>varme</b></td><td>Histamin utvider arteriolene → mer blod</td></tr><tr><td><b>Hevelse</b></td><td>Histamin gjør endotelet lekkere → ødem</td></tr><tr><td><b>Smerte</b></td><td>Prostaglandiner stimulerer smertereseptorer</td></tr><tr><td><b>Nedsatt funksjon</b></td><td>Smerte og hevelse</td></tr></table><p class='tip'>Eksamenspoeng (apr. 2026): histamin → dilatasjon (1,5 p), histamin → permeabilitet (1 p), prostaglandiner → smerte (1 p), nedsatt funksjon (0,5 p).</p>"},
+  {"title": "Stoffene i det medfødte forsvaret",
+   "body": "<ul><li><b>Komplement:</b> merker mikrober, lager hull i bakteriemembranen.</li><li><b>Cytokiner:</b> beskjeder mellom immunceller, øker produksjonen av leukocytter.</li><li><b>Interferon:</b> fra virusinfiserte celler, bremser virusspredning.</li><li><b>CRP:</b> akuttfaseprotein fra leveren.</li><li><b>Puss:</b> døde leukocytter (særlig nøytrofile), mikrober, dødt vev og vevsvæske.</li><li><b>NK-celler:</b> dreper celler som ikke viser MHC I normalt.</li></ul>"}
+ ],
+ "quiz": [
+  {"q": "Hvilke blodceller fagocytterer kroppsfremmed materiale ved en betennelse?", "options": ["Mastceller og plasmaceller", "B- og T-lymfocytter", "Makrofager og nøytrofile granulocytter", "Trombocytter og erytrocytter"], "correct": 2, "expl": "Fagocytter = makrofager + nøytrofile.", "src": "NOKUT apr. 2017; aug. 2019; aug. 2022"},
+  {"q": "Hva forårsaker rødme og varme ved lokal inflammasjon i huden?", "options": ["Vasokonstriksjon av arteriolene", "Histamin gir vasodilatasjon av arteriolene", "Prostaglandiner stimulerer smertereseptorer", "Nøytrofile skiller ut varme"], "correct": 1, "expl": "Vasodilatasjon gir mer varmt blod fra kjernen til området.", "src": "NOKUT apr. 2023, oppg. 43"}
+ ],
+ "tf": [
+  {"q": "Utsagn om betennelsesreaksjonen", "src": "NOKUT apr. 2021, oppg. 24; des. 2020, oppg. 15; apr. 2021, oppg. 23", "items": [["Histamin fører til vasokonstriksjon", false], ["Histamin fører til kapillærlekkasje", true], ["Prostaglandiner stimulerer smertereseptorer", true], ["Rød beinmarg skiller ut flere granulocytter og monocytter", true], ["Feber reduserer fagocytose", false], ["Nøytrofile granulocytter skiller ut histamin", false], ["Fagocytose hemmes av proteiner i komplementsystemet", false], ["Mastceller skiller ut histamin", true]]}
+ ],
+ "match": [
+  {"q": "Koble beskrivelsene med riktig begrep.", "src": "NOKUT apr. 2026, oppg. 24", "pairs": [["Makrofager", "Fagocytterer mikroorganismer"], ["Basofile granulocytter", "Skiller ut histamin"], ["Antistoffer", "Binder seg til antigen"], ["Cytokiner", "Regulerer produksjon og differensiering av leukocytter"]]}
+ ]
+}

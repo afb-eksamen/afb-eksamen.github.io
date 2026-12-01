@@ -1,0 +1,146 @@
+{
+ "title": "Eggcelleproduksjon og kjønnshormonene",
+ "flash": [
+  {
+   "q": "FSH hos kvinner",
+   "a": "Fra hypofysens forlapp. Får <b>folliklene</b> til å vokse og lage østrogen."
+  },
+  {
+   "q": "LH hos kvinner",
+   "a": "Utløser <b>eggløsningen</b>. Follikkelen blir til <b>det gule legemet</b>, som lager progesteron."
+  },
+  {
+   "q": "Østrogen",
+   "a": "Fra folliklene (senere placenta). Bygger opp <b>endometriet</b> (proliferasjon)."
+  },
+  {
+   "q": "Progesteron",
+   "a": "Fra det gule legemet (senere placenta). Gjør endometriet <b>klart for et befruktet egg</b> (sekresjon), opprettholder svangerskapet, gjør cervixslimet <b>seigere</b>."
+  },
+  {
+   "q": "Eggcelleproduksjon",
+   "a": "Alle umodne eggceller lages <b>før fødselen</b> og stopper i meiose I. Fra puberteten modnes én per syklus. Meiose II fullføres bare ved befruktning."
+  },
+  {
+   "q": "Primær og sekundær oocytt",
+   "a": "<b>Primær:</b> 46 kromosomer, stoppet i meiose I. <b>Sekundær:</b> 23 kromosomer etter eggløsning."
+  },
+  {
+   "q": "Østrogenets virkninger",
+   "a": "Primære og sekundære kjønnskarakteristika (bryster, fettfordeling), lengdevekst, bygger endometriet, styrker beinvev, kjønnsdrift."
+  },
+  {
+   "q": "Overgangsalderen",
+   "a": "Tomt for follikler → østrogen og progesteron faller → <b>FSH og LH øker</b>. Tynnere slimhinner, hetetokter, osteoporose."
+  },
+  {
+   "q": "Prolaktin og oksytocin",
+   "a": "<b>Prolaktin:</b> produksjon av melk. <b>Oksytocin:</b> utdriving av melk og livmorkontraksjoner."
+  },
+  {
+   "q": "Placenta (morkaken) som endokrin kjertel",
+   "a": "Lager <b>hCG</b> (holder det gule legemet i gang), senere <b>østrogen og progesteron</b>."
+  },
+  {
+   "q": "Fødselens tre faser",
+   "a": "<b>Åpningsfasen</b>, <b>utdrivningsfasen</b>, <b>etterbyrdsfasen</b>."
+  },
+  {
+   "q": "Råmelk",
+   "a": "Første melk med mye protein, mye <b>antistoffer</b> fra mor."
+  }
+ ],
+ "deep": [
+  {
+   "title": "Hormonene",
+   "fig": "kjonnshormoner",
+   "body": "<table><tr><th>Hormon</th><th>Fra</th><th>Virkning</th></tr><tr><td>FSH</td><td>hypofysens forlapp</td><td>follikkelvekst, sædproduksjon</td></tr><tr><td>LH</td><td>hypofysens forlapp</td><td>eggløsning, gule legeme, testosteron</td></tr><tr><td>Østrogen</td><td>follikler, placenta</td><td>bygger endometriet</td></tr><tr><td>Progesteron</td><td>gule legeme, placenta</td><td>sekresjon i endometriet</td></tr><tr><td>Prolaktin</td><td>hypofysens forlapp</td><td>melkeproduksjon</td></tr><tr><td>Oksytocin</td><td>hypofysens baklapp</td><td>utdriving av melk, rier</td></tr></table>"
+  },
+  {
+   "title": "Svangerskap og fødsel",
+   "body": "<p>Zygote → morula → <b>blastocyst</b>, som fester seg i endometriet. Placenta er fosterets lunger, nyrer og tarm, og lager hCG, østrogen og progesteron.</p><p>Tre trimestre. Fødsel: åpningsfase, utdrivningsfase, etterbyrdsfase (opptil 500 ml blodtap).</p>"
+  }
+ ],
+ "match": [
+  {
+   "q": "Hormon og funksjon.",
+   "src": "NOKUT apr. 2021, oppg. 13; aug. 2022, oppg. 28",
+   "pairs": [
+    [
+     "Eggmodning, sædproduksjon",
+     "FSH"
+    ],
+    [
+     "Eggløsning, øker progesteron og testosteron",
+     "LH"
+    ],
+    [
+     "Sekresjon i endometriet",
+     "Progesteron"
+    ],
+    [
+     "Sekundære mannlige kjønnskarakteristika",
+     "Testosteron"
+    ],
+    [
+     "Produksjon av brystmelk",
+     "Prolaktin"
+    ],
+    [
+     "Utdriving av brystmelk",
+     "Oksytocin"
+    ]
+   ]
+  }
+ ],
+ "tf": [
+  {
+   "q": "Østrogen",
+   "src": "NOKUT aug. 2021, oppg. 12",
+   "items": [
+    [
+     "Produseres i placenta",
+     true
+    ],
+    [
+     "Stimulerer vekst av endometriet",
+     true
+    ],
+    [
+     "Stimulerer utdriving av melk",
+     false
+    ],
+    [
+     "Synker etter menopausen",
+     true
+    ]
+   ]
+  },
+  {
+   "q": "Hormonvirkninger",
+   "src": "NOKUT apr. 2023, oppg. 47",
+   "items": [
+    [
+     "FSH bidrar til eggmodning, østrogen og sædproduksjon",
+     true
+    ],
+    [
+     "Progesteron gjør cervixslimet tynnere",
+     false
+    ]
+   ]
+  }
+ ],
+ "open": [
+  {
+   "q": "Nevn eggstokkenes funksjoner.",
+   "a": "<b>Modner og frigjør eggceller</b> og lager <b>østrogen og progesteron</b>.",
+   "src": "NOKUT des. 2016, oppg. 4h"
+  },
+  {
+   "q": "Beskriv tre virkninger av østrogen.",
+   "a": "<b>Kvinnelige kjønnskarakteristika</b>, <b>bygger opp endometriet</b>, tyntflytende cervixslim ved eggløsning, <b>styrker beinvev</b>, lengdevekst, tilbakekobling på FSH/LH.",
+   "src": "NOKUT aug. 2020, oppg. 4c"
+  }
+ ]
+}

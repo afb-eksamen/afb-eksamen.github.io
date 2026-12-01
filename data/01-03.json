@@ -1,0 +1,113 @@
+{
+ "title": "Latinske benevnelser og forkortelser",
+ "flash": [
+  {
+   "q": "a. (aa.)",
+   "a": "<b>arteria</b>: pulsåre. F.eks. a. carotis communis (felles halspulsåre)."
+  },
+  {
+   "q": "v. (vv.)",
+   "a": "<b>vena</b>: vene. F.eks. v. cava superior (øvre hulvene)."
+  },
+  {
+   "q": "n. (nn.)",
+   "a": "<b>nervus</b>: nerve. F.eks. n. phrenicus (mellomgulvsnerven)."
+  },
+  {
+   "q": "m. (mm.)",
+   "a": "<b>musculus</b>: muskel. F.eks. m. deltoideus (deltamuskelen)."
+  },
+  {
+   "q": "cor / pulmo / hepar (leveren) / ren (nyren)",
+   "a": "<b>Hjerte / lunge / lever / nyre</b>."
+  },
+  {
+   "q": "ventriculus (hjertekammer)",
+   "a": "<b>Magesekk</b> (også hjertekammer)."
+  },
+  {
+   "q": "os / ossa · cranium (hodeskallen) · thorax · abdomen · cutis (huden)",
+   "a": "Bein · hodeskalle · brystkasse · buk · hud."
+  },
+  {
+   "q": "humerus (overarmsbeinet) / radius (spolebeinet) / ulna (albuebeinet)",
+   "a": "Overarmsbein (humerus) / spolebein (radius) / albuebein (ulna)."
+  },
+  {
+   "q": "femur (lårbeinet) / tibia (skinnebeinet) / fibula (leggbeinet)",
+   "a": "Lårbein (femur) / skinnebein (tibia) / leggbein (fibula)."
+  },
+  {
+   "q": "sternum (brystbeinet) / clavicula (kragebeinet) / columna vertebralis (ryggsøylen)",
+   "a": "Brystbein (sternum) / kragebein (clavicula) / ryggsøyle."
+  },
+  {
+   "q": "Peristaltikk",
+   "a": "<b>Rytmisk sammentrekning av glatt muskulatur.</b>"
+  },
+  {
+   "q": "pankreas (bukspyttkjertelen)",
+   "a": "<b>Bukspyttkjertelen.</b>"
+  }
+ ],
+ "deep": [
+  {
+   "title": "Forkortelser",
+   "body": "<table><tr><th>Forkortelse</th><th>Latin</th><th>Norsk</th><th>Eksempel</th></tr><tr><td><b>a.</b> (aa.)</td><td>arteria</td><td>pulsåre</td><td>a. carotis communis</td></tr><tr><td><b>v.</b> (vv.)</td><td>vena</td><td>blodåre (vene)</td><td>v. cava superior</td></tr><tr><td><b>n.</b> (nn.)</td><td>nervus</td><td>nerve</td><td>n. phrenicus</td></tr><tr><td><b>m.</b> (mm.)</td><td>musculus</td><td>muskel</td><td>m. deltoideus</td></tr></table>"
+  },
+  {
+   "title": "Vanlige latinske ord",
+   "body": "<table><tr><th>Latin</th><th>Norsk</th><th>Latin</th><th>Norsk</th></tr><tr><td>cor</td><td>hjerte</td><td>pulmo</td><td>lunge</td></tr><tr><td>hepar</td><td>lever</td><td>ren</td><td>nyre</td></tr><tr><td>ventriculus</td><td>magesekk (også hjertekammer)</td><td>pankreas</td><td>bukspyttkjertel</td></tr><tr><td>os / ossa</td><td>bein / knokler</td><td>columna vertebralis</td><td>ryggsøylen</td></tr><tr><td>cranium</td><td>hodeskalle</td><td>thorax</td><td>brystkasse</td></tr><tr><td>abdomen</td><td>buk</td><td>cutis</td><td>hud</td></tr><tr><td>humerus / radius / ulna</td><td>overarm / spolebein / albuebein</td><td>femur / tibia / fibula</td><td>lårbein / skinnebein / leggbein</td></tr><tr><td>sternum</td><td>brystbein</td><td>clavicula</td><td>kragebein</td></tr></table><p class='tip'>Eksamensoppgavene bruker latinske og norske navn om hverandre. Lag deg en egen ordliste etter hvert.</p>"
+  }
+ ],
+ "quiz": [
+  {
+   "q": "Hvilket utsagn om muskler er riktig?",
+   "options": [
+    "M. deltoideus er plassert i skulder/overarmsområdet",
+    "M. pectoralis major er en ryggmuskel",
+    "M. rectus abdominis er plassert på dorsalsiden",
+    "M. gluteus maximus er plassert på ventralsiden"
+   ],
+   "correct": 0,
+   "expl": "Pectoralis major er en brystmuskel, rectus abdominis er ventral, gluteus maximus er dorsal.",
+   "src": "NOKUT apr. 2026, oppg. 29"
+  },
+  {
+   "q": "Hvilket av disse ordparene hører sammen?",
+   "options": [
+    "Vasokonstriksjon – blodåreutvidelse",
+    "Baroreseptor – reseptor som reagerer på kjemiske substanser",
+    "Peristaltikk – rytmisk sammentrekning av glatt muskulatur",
+    "Nevrotransmitter – nerveutløper"
+   ],
+   "correct": 2,
+   "expl": "Vasokonstriksjon = innsnevring, baroreseptor = trykk, nevrotransmitter = signalstoff.",
+   "src": "NOKUT aug. 2017, oppg. 5.20"
+  }
+ ],
+ "match": [
+  {
+   "q": "Koble forkortelsen til betydningen.",
+   "src": "Øvingsoppgave",
+   "pairs": [
+    [
+     "a.",
+     "arteria (pulsåre)"
+    ],
+    [
+     "v.",
+     "vena (vene)"
+    ],
+    [
+     "n.",
+     "nervus (nerve)"
+    ],
+    [
+     "m.",
+     "musculus (muskel)"
+    ]
+   ]
+  }
+ ]
+}

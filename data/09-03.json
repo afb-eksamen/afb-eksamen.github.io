@@ -1,0 +1,84 @@
+{
+ "title": "Thorax og pleura",
+ "flash": [
+  {
+   "q": "Hva avgrenser thorax?",
+   "a": "<b>Ribbeina, ryggsøylen, brystbeinet (sternum) og diafragma (mellomgulvet).</b>"
+  },
+  {
+   "q": "Mediastinum (midtre brystrom)",
+   "a": "Rommet <b>midt i brystkassen mellom lungene</b>: hjertet, store blodårer, luftrøret (trachea), spiserøret (oesophagus)."
+  },
+  {
+   "q": "Pleura (pleura): ytre og indre lag",
+   "a": "<b>Ytre</b> (parietalis): festet til brystveggen og diafragma (mellomgulvet). <b>Indre</b> (visceralis): festet til lungene."
+  },
+  {
+   "q": "Pleurahulen",
+   "a": "Rommet mellom lagene med et <b>tynt væskesjikt</b>."
+  },
+  {
+   "q": "Pleuras funksjon ved pusting",
+   "a": "<b>Adhesjonskrefter</b> gjør at lungene følger med når brystkassen utvides, og væsken gir <b>friksjonsfri glidning</b>."
+  },
+  {
+   "q": "Pneumothorax",
+   "a": "Luft i pleurahulen → adhesjonen slipper → lungen klapper sammen."
+  },
+  {
+   "q": "Diafragma (mellomgulvet) på norsk",
+   "a": "<b>Mellomgulvet (diafragma).</b>"
+  }
+ ],
+ "deep": [
+  {
+   "title": "Pleura: to glassplater med vann",
+   "fig": "pleura",
+   "body": "<p>Det ytre laget sitter fast i brystveggen, det indre på lungen. Væsken mellom dem holder lagene sammen (adhesjon) men lar dem gli. Når brystkassen utvides, drar den lungen med seg.</p>"
+  }
+ ],
+ "quiz": [
+  {
+   "q": "Hvilket utsagn om pleura er riktig?",
+   "options": [
+    "Pleura bidrar til at lungene utvides ved inspirasjon",
+    "Pleura omgir utsiden av thorax",
+    "Hulen mellom pleurahinnene er fylt med luft",
+    "Pleura gir kort diffusjonsavstand"
+   ],
+   "correct": 0,
+   "expl": "",
+   "src": "NOKUT apr. 2026, oppg. 8; aug. 2021"
+  },
+  {
+   "q": "Hva er funksjonen til pleurahinnen?",
+   "options": [
+    "Hindre overstrekk",
+    "Holde lungene utspilt i brysthulen",
+    "Hindre luft i å sive ut",
+    "Øke friksjonen"
+   ],
+   "correct": 1,
+   "expl": "",
+   "src": "NOKUT aug. 2022, oppg. 4"
+  },
+  {
+   "q": "Velg ordparet med samme betydning.",
+   "options": [
+    "Thorax – brystbein",
+    "Diafragma – mellomgulvet",
+    "Sternum – ribbein",
+    "Cervikalvirvel – korsbein"
+   ],
+   "correct": 1,
+   "expl": "",
+   "src": "NOKUT aug. 2021, oppg. 52"
+  }
+ ],
+ "fill": [
+  {
+   "src": "NOKUT des. 2020, oppg. 3",
+   "text": "Når diafragma trekker seg sammen, [øker|minsker] volumet i brysthulen, og trykket i luftveiene blir [lavere|høyere]. Dette kalles [inspirasjon|ekspirasjon]. Luftvolumet som passerer i hvile per syklus kalles [tidevolum|dødvolum|vitalkapasitet]. Pleuras indre lag er festet til [lungeoverflaten|alveoleflaten|bronkialtreet], det ytre til [brystveggen og diafragma|lungeoverflaten|bronkialtreet]. Når brysthulen [utvides|trekkes sammen], følger indre lag med på grunn av [adhesjonskrefter|reduksjonskrefter|kompresjonskrefter]."
+  }
+ ]
+}

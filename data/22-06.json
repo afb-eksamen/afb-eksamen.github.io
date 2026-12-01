@@ -1,0 +1,201 @@
+{
+ "title": "Befruktning, morkake og svangerskap",
+ "flash": [
+  {
+   "q": "Hvor skjer befruktningen?",
+   "a": "Vanligvis i <b>egglederen</b>. Resultatet er en <b>zygote</b> (46 kromosomer)."
+  },
+  {
+   "q": "Fra zygote til implantasjon",
+   "a": "Zygoten deler seg på vei til livmoren (uterus) → <b>blastocyst</b> → fester seg i <b>endometriet</b> ca. 6–7 dager etter befruktning."
+  },
+  {
+   "q": "hCG",
+   "a": "Fra den begynnende morkaken (placenta). Holder <b>det gule legemet</b> i live, så progesteron fortsetter. Graviditetstester måler hCG."
+  },
+  {
+   "q": "Hvorfor uteblir menstruasjonen ved graviditet?",
+   "a": "<b>hCG</b> holder det gule legemet i gang, progesteron og østrogen holdes oppe, og endometriet beholdes."
+  },
+  {
+   "q": "Morkakens (placenta) funksjoner",
+   "a": "<b>Gassutveksling</b>, <b>næring</b>, fjerne <b>avfall</b>, <b>hormoner</b> (hCG, østrogen, progesteron), overføre antistoffer (IgG)."
+  },
+  {
+   "q": "Trimestrene",
+   "a": "<b>1.:</b> organanlegg. <b>2.:</b> organsystemene ferdige. <b>3.:</b> vekst og modning."
+  },
+  {
+   "q": "Fosterutviklingens perioder",
+   "a": "<b>Celledelingsperioden</b> → <b>embryonalperioden</b> (uke 2–6) → <b>fosterperioden</b>."
+  },
+  {
+   "q": "Fødselens tre faser",
+   "a": "<b>Åpningstiden</b> (cervix åpnes), <b>utdrivningstiden</b> (barnet fødes), <b>etterbyrdstiden</b> (morkaken fødes)."
+  },
+  {
+   "q": "Prolaktin",
+   "a": "Fremmer <b>produksjon</b> av brystmelk."
+  },
+  {
+   "q": "Oksytocin",
+   "a": "<b>Utdriving</b> av melk og <b>sammentrekning av livmoren</b> (uterus). Hemmes av adrenalin (stress)."
+  }
+ ],
+ "deep": [
+  {
+   "title": "Fra befruktning til morkake",
+   "fig": "befruktning",
+   "body": "<p>Eggløsning → befruktning i egglederen → zygote → blastocyst → implantasjon i endometriet. Morkaken lager <b>hCG</b>, som holder det gule legemet i gang til morkaken overtar.</p><p class='trap'>Implantasjonen skjer i <b>endometriet</b>, ikke i myometriet. Zygoten har <b>46</b> kromosomer.</p>"
+  },
+  {
+   "title": "Fødsel og amming",
+   "body": "<p><b>Fødsel:</b> åpningstid, utdrivningstid, etterbyrdstid. Oksytocin og prostaglandiner gir rier.</p><p><b>Amming:</b> prolaktin lager melken, oksytocin driver den ut (utdrivningsrefleksen).</p>"
+  }
+ ],
+ "quiz": [
+  {
+   "q": "Hvilket utsagn er riktig?",
+   "options": [
+    "Fosteranlegget implanteres i myometriet",
+    "Placenta står for gassutveksling og næringsopptak",
+    "Zygoten dannes i livmoren",
+    "Zygoten har 23 kromosomer"
+   ],
+   "correct": 1,
+   "expl": "",
+   "src": "NOKUT apr. 2021, oppg. 58"
+  },
+  {
+   "q": "Hva kalles den andre perioden i fosterutviklingen?",
+   "options": [
+    "Proliferasjonsperioden",
+    "Embryonalperioden",
+    "Fosterperioden",
+    "Celledelingsperioden"
+   ],
+   "correct": 1,
+   "expl": "",
+   "src": "NOKUT apr. 2024, oppg. 36"
+  },
+  {
+   "q": "Hvilket utsagn er riktig?",
+   "options": [
+    "Prolaktin fremmer produksjon av brystmelk",
+    "Oksytocin lages i melkekjertlene",
+    "Oksytocin hemmer melkeproduksjon",
+    "Prolaktin driver melk ut"
+   ],
+   "correct": 0,
+   "expl": "",
+   "src": "NOKUT apr. 2021; apr. 2022"
+  },
+  {
+   "q": "Hvilket hormon gir økt produksjon av brystmelk?",
+   "options": [
+    "Prolaktin",
+    "Oksytocin",
+    "LH",
+    "FSH"
+   ],
+   "correct": 0,
+   "expl": "",
+   "src": "NOKUT apr. 2017; apr. 2018"
+  },
+  {
+   "q": "Hvilket utsagn er riktig?",
+   "options": [
+    "FSH øker kortisol",
+    "LH gir mer østrogen og progesteron",
+    "Prolaktin gir utdriving av melk",
+    "Oksytocin gir sammentrekning av livmoren under fødsel"
+   ],
+   "correct": 3,
+   "expl": "Fasiten er lest ut fra faget.",
+   "src": "NOKUT des. 2020"
+  }
+ ],
+ "match": [
+  {
+   "q": "Trimester og hva som skjer.",
+   "src": "NOKUT apr. 2021, oppg. 15",
+   "pairs": [
+    [
+     "Første trimester",
+     "Organanleggene utvikles"
+    ],
+    [
+     "Andre trimester",
+     "Organsystemene ferdigutvikles"
+    ],
+    [
+     "Tredje trimester",
+     "Vekst og modning"
+    ]
+   ]
+  },
+  {
+   "q": "Struktur og beskrivelse.",
+   "src": "NOKUT aug. 2020, oppg. 4d",
+   "pairs": [
+    [
+     "Eggstokker",
+     "Eggceller, østrogen og progesteron"
+    ],
+    [
+     "Livmor",
+     "Her skjer implantasjonen"
+    ],
+    [
+     "Morkake",
+     "Her produseres hCG"
+    ],
+    [
+     "Eggledere",
+     "Her smelter sædcelle og eggcelle sammen"
+    ]
+   ]
+  }
+ ],
+ "tf": [
+  {
+   "q": "Oksytocin",
+   "src": "NOKUT aug. 2021, oppg. 1",
+   "items": [
+    [
+     "Stimulerer produksjon av brystmelk",
+     false
+    ],
+    [
+     "Hemmer sammentrekning av uterus",
+     false
+    ],
+    [
+     "Hemmer produksjon av brystmelk",
+     false
+    ],
+    [
+     "Stimulerer utdriving av melk",
+     true
+    ]
+   ]
+  }
+ ],
+ "open": [
+  {
+   "q": "Beskriv to av morkakens funksjoner.",
+   "a": "<b>Gassutveksling</b>, <b>næringsstoffer</b> til fosteret, fjerne <b>avfall</b>, <b>hormoner</b> (hCG, østrogen, progesteron), antistoffer.",
+   "src": "NOKUT aug. 2018; apr. 2022; apr. 2024"
+  },
+  {
+   "q": "Beskriv det som skjer i fødselens tre faser.",
+   "a": "<b>Åpningstiden:</b> rier åpner livmorhalsen. <b>Utdrivningstiden:</b> barnet fødes med rier og trykking. <b>Etterbyrdstiden:</b> morkaken fødes, livmoren trekker seg sammen.",
+   "src": "NOKUT des. 2024; aug. 2020"
+  },
+  {
+   "q": "Beskriv funksjonene til oksytocin.",
+   "a": "Sammentrekning av <b>livmoren</b> under fødsel (1 p) og <b>utdriving av brystmelk</b> (1 p).",
+   "src": "NOKUT apr. 2026, oppg. 20"
+  }
+ ]
+}

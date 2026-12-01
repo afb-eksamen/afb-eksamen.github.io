@@ -1,0 +1,121 @@
+{
+ "title": "Tynntarmen og absorpsjon",
+ "flash": [
+  {
+   "q": "Hvor skjer det meste av absorpsjonen?",
+   "a": "I <b>tynntarmen</b>."
+  },
+  {
+   "q": "Hva gir tynntarmen stor overflate?",
+   "a": "<b>Folder</b> → <b>tarmtotter</b> (villi) → <b>mikrovilli</b>. Over 100 m²."
+  },
+  {
+   "q": "Hva er i hver tarmtott?",
+   "a": "<b>Blodkapillærer</b> (vannløselig → portvenen) og et <b>lymfekar</b> (fett som kylomikroner)."
+  },
+  {
+   "q": "Hvordan tas vannet opp?",
+   "a": "Ved <b>osmose</b>, sammen med næringsstoffene."
+  },
+  {
+   "q": "Jern",
+   "a": "Absorberes i tynntarmen (mest <b>duodenum</b>), fraktes bundet til protein, lagres i leveren."
+  },
+  {
+   "q": "Vitamin B12",
+   "a": "Absorberes i <b>siste del av ileum</b> (krummtarmen) med <b>intrinsisk faktor</b>."
+  },
+  {
+   "q": "Fettløselige vitaminer",
+   "a": "<b>A, D, E, K</b> tas opp sammen med fett."
+  },
+  {
+   "q": "Duodenum (tolvfingertarmen)",
+   "a": "Første 20–30 cm, retroperitonealt. Mottar galle og bukspytt. Lager <b>sekretin og CCK</b>."
+  },
+  {
+   "q": "Tynntarm vs. tykktarm: slimhinne",
+   "a": "Tynntarmen har <b>villi og mikrovilli</b>. Tykktarmen mangler dem, men har mange <b>slimceller</b>."
+  },
+  {
+   "q": "Pernisiøs anemi",
+   "a": "Mangler intrinsisk faktor → B12 tas ikke opp → anemi."
+  }
+ ],
+ "deep": [
+  {
+   "title": "Tarmtotten",
+   "fig": "villus",
+   "body": "<p>Folder, villi og mikrovilli øker flaten enormt. Vannløselige stoffer går til <b>blodkapillærene</b> og videre med portvenen til leveren. Fett går som kylomikroner til <b>lymfekaret</b>.</p><table><tr><th>Del</th><th>Spesielt</th></tr><tr><td>Duodenum</td><td>galle, bukspytt, jern, sekretin, CCK</td></tr><tr><td>Jejunum</td><td>hovedsted for absorpsjon</td></tr><tr><td>Ileum</td><td>B12 og gallesalter</td></tr></table>"
+  }
+ ],
+ "quiz": [
+  {
+   "q": "Hvor foregår det meste av absorpsjonen av næringsstoffer?",
+   "options": [
+    "I magesekken",
+    "I tynntarmen",
+    "I tykktarmen",
+    "I endetarmen"
+   ],
+   "correct": 1,
+   "expl": "",
+   "src": "NOKUT des. 2021; aug. 2021; aug. 2017; des. 2023"
+  },
+  {
+   "q": "Hvilket utsagn er riktig?",
+   "options": [
+    "Absorpsjon av næringsstoffer skjer hovedsakelig i tynntarmen",
+    "Sekresjon av næringsstoffer skjer i tykktarmen",
+    "Filtrasjon av vann skjer i tynntarmen",
+    "Sekresjon av vann skjer i tykktarmen"
+   ],
+   "correct": 0,
+   "expl": "",
+   "src": "NOKUT apr. 2021, oppg. 69"
+  }
+ ],
+ "match": [
+  {
+   "q": "Sett sammen funksjon og del av fordøyelsessystemet.",
+   "src": "NOKUT aug. 2021, oppg. 9",
+   "pairs": [
+    [
+     "Inneholder pepsin",
+     "Ventrikkel"
+    ],
+    [
+     "Absorberer B12 med intrinsisk faktor",
+     "Ileum"
+    ],
+    [
+     "Mesteparten av K-vitaminsyntesen",
+     "Colon"
+    ],
+    [
+     "Mottar gallesalter som emulgerer fett",
+     "Duodenum"
+    ],
+    [
+     "Absorberer Na⁺ og vann for passelig konsistens",
+     "Colon "
+    ],
+    [
+     "Parietalceller skiller ut HCl",
+     "Ventrikkel "
+    ],
+    [
+     "Skiller ut kolecystokinin",
+     "Duodenum "
+    ]
+   ]
+  }
+ ],
+ "open": [
+  {
+   "q": "Beskriv forskjeller i slimhinnen i tynntarmen og tykktarmen.",
+   "a": "Tynntarmen har <b>tarmtotter og mikrovilli</b>. Tykktarmen mangler disse, men har <b>mange slimproduserende celler</b>.",
+   "src": "NOKUT des. 2021, oppg. 33"
+  }
+ ]
+}

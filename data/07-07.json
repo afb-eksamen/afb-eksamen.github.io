@@ -1,0 +1,51 @@
+{
+ "title": "Pupillrefleks, tårevæske, øyemuskler og balanse",
+ "flash": [
+  {
+   "q": "Lys i ett øye: hva skjer?",
+   "a": "<b>Begge</b> pupillene blir mindre. Inn via n. opticus (II), ut via parasympatiske fibrer i n. oculomotorius (III)."
+  },
+  {
+   "q": "Stor vs. liten pupill",
+   "a": "Mye lys/parasympatisk: <b>liten</b>. Lite lys/sympatisk (redsel): <b>stor</b>."
+  },
+  {
+   "q": "Hvor lages og hvor dreneres tårevæsken?",
+   "a": "Lages i <b>tårekjertelen</b> øverst og ytterst. Dreneres via tårepunkter → tårekanaler → tåresekken → <b>nesehulen</b>."
+  },
+  {
+   "q": "Tårevæskens funksjon",
+   "a": "<b>Renser og fukter hornhinnen</b>, inneholder lysozym."
+  },
+  {
+   "q": "Øyemusklene",
+   "a": "Seks små <b>skjelettmuskler</b> utenpå hvert øye som beveger øyet."
+  },
+  {
+   "q": "Hvilke sanser trengs for balanse?",
+   "a": "<b>Leddsans/muskelspoler</b>, <b>likevektssansen</b> og <b>synet</b>, koordinert av <b>lillehjernen</b> (cerebellum)."
+  }
+ ],
+ "deep": [],
+ "quiz": [
+  {
+   "q": "Hva skjer dersom du lyser på pupillen i det høyre øyet med en lykt?",
+   "options": [
+    "Begge pupillene blir mindre",
+    "Høyre blir mindre, venstre uendret",
+    "Høyre blir større, venstre uendret",
+    "Begge blir større"
+   ],
+   "correct": 0,
+   "expl": "Direkte og konsensuell lysrefleks.",
+   "src": "NOKUT apr. 2021; apr. 2023; apr. 2024"
+  }
+ ],
+ "open": [
+  {
+   "q": "Hvilke sanser og hvilken del av hjernen samarbeider for å holde balansen?",
+   "a": "Leddsans (og muskelspoler), likevektssansen og synet. <b>Lillehjernen</b> koordinerer.",
+   "src": "Øvingsoppgave"
+  }
+ ]
+}

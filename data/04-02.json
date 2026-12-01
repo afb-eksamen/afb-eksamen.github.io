@@ -1,0 +1,13 @@
+{"title":"Kromosomer, diploid og haploid","flash":[
+{"q":"Hva er et kromosom?","a":"Ett langt, kveilet <b>DNA-molekyl</b> med mange gener, i cellekjernen."},
+{"q":"Hvor mange kromosomer har mennesket?","a":"<b>46 = 23 par</b>: 22 par autosomer + 1 par kjønnskromosomer."},
+{"q":"Kjønnskromosomene","a":"<b>XX</b> = jente, <b>XY</b> = gutt. Gener på Y styrer utviklingen av testikler."},
+{"q":"Hva er homologe kromosomer?","a":"Et <b>kromosompar</b>: ett fra mor og ett fra far, med samme gener på samme sted (men kanskje ulike alleler)."},
+{"q":"Diploid","a":"<b>46</b> kromosomer (2n). Alle vanlige kroppsceller."},
+{"q":"Haploid","a":"<b>23</b> kromosomer (n). Sædceller og eggceller."},
+{"q":"Zygote","a":"Befruktet eggcelle: sædcelle (23) + eggcelle (23) = <b>46</b> kromosomer, diploid."},
+{"q":"Hvem avgjør det biologiske kjønnet?","a":"<b>Sædcellen</b> (X eller Y). Eggcellen har alltid X."}],
+"deep":[{"title":"Fra 46 til 23 og tilbake","fig":"zygote","body":"<p>Kroppscellene er <b>diploide</b> (46). Meiose gir <b>haploide</b> kjønnsceller (23). Ved befruktningen smelter de sammen til en <b>zygote</b> med 46 igjen.</p>"}],
+"quiz":[{"q":"Hva er en zygote?","options":["En befruktet diploid celle med 46 kromosomer","En befruktet haploid celle med 23 kromosomer","En befruktet diploid celle med 23 kromosomer","En befruktet haploid celle med 46 kromosomer"],"correct":0,"expl":"","src":"NOKUT aug. 2017; aug. 2022"},
+{"q":"Hvilket utsagn er FEIL?","options":["En sædcelle inneholder 46 kromosomer","DNA inneholder oppskrifter på proteiner","Ved mitose dannes to identiske datterceller med 46 kromosomer","Gen er det området av DNA som koder for et bestemt protein"],"correct":0,"expl":"Sædceller er haploide (23).","src":"NOKUT des. 2017, oppg. 7.4"},
+{"q":"Hvilket utsagn er riktig?","options":["En moden eggcelle har 46 kromosomer","En zygote har 46 kromosomer","En moden sædcelle er et resultat av mitose","En zygote deler seg ved meiose"],"correct":1,"expl":"Zygoten deler seg ved mitose.","src":"NOKUT des. 2022, oppg. 42"}]}

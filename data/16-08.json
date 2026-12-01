@@ -1,0 +1,135 @@
+{
+ "title": "Nedbrytning av karbohydrater, proteiner og fett",
+ "flash": [
+  {
+   "q": "Minste byggesteiner",
+   "a": "Karbohydrater → <b>monosakkarider</b>. Proteiner → <b>aminosyrer</b>. Fett → <b>monoglyserid og fettsyrer</b>."
+  },
+  {
+   "q": "Hvor starter fordøyelsen av karbohydrater, proteiner og fett?",
+   "a": "Karbohydrater: <b>munnen</b>. Proteiner: <b>magesekken</b>. Fett: <b>duodenum</b> (tolvfingertarmen)."
+  },
+  {
+   "q": "Karbohydrater steg for steg",
+   "a": "Spyttamylase (munn) → pankreasamylase (tynntarm) → epitelenzymer → <b>monosakkarider</b> → aktiv transport → blod → portvenen (v. portae)."
+  },
+  {
+   "q": "Proteiner steg for steg",
+   "a": "HCl og <b>pepsin</b> (magesekk) → <b>proteaser/trypsin</b> fra pankreas (bukspyttkjertelen) → epitelenzymer → <b>aminosyrer</b> → aktiv transport → portvenen (v. portae)."
+  },
+  {
+   "q": "Fett steg for steg",
+   "a": "<b>Gallesalter emulgerer</b> → <b>lipase</b> spalter → miceller → diffusjon inn i cellene → triglyserid igjen → <b>kylomikroner</b> → <b>lymfekaret</b>."
+  },
+  {
+   "q": "Hvorfor går fett i lymfen?",
+   "a": "Triglyserider er ikke vannløselige. Kylomikroner er for store for kapillærene og går i <b>lymfekaret</b> (lakteal)."
+  },
+  {
+   "q": "Hvordan går kylomikronene ut av tarmcellen?",
+   "a": "Ved <b>eksocytose</b> til lymfeårene."
+  },
+  {
+   "q": "Hva spalter amylase?",
+   "a": "<b>Karbohydrater</b> (stivelse, ikke fiber)."
+  },
+  {
+   "q": "Kostfiber",
+   "a": "Karbohydrat som <b>ikke</b> spaltes av amylase og går ufordøyd gjennom."
+  }
+ ],
+ "deep": [
+  {
+   "title": "Tre næringsstoffer",
+   "fig": "nedbrytning",
+   "body": "<table><tr><th></th><th>Starter</th><th>Enzym</th><th>Sluttprodukt</th><th>Til</th></tr><tr><td>Karbohydrat</td><td>munnen</td><td>amylase</td><td>monosakkarider</td><td>blod → portvenen</td></tr><tr><td>Protein</td><td>magesekken</td><td>pepsin, trypsin</td><td>aminosyrer</td><td>blod → portvenen</td></tr><tr><td>Fett</td><td>duodenum</td><td>lipase + galle</td><td>monoglyserid + fettsyrer</td><td>lymfen (kylomikroner)</td></tr></table><p class='tip'>Fett 6 p: ta med CCK (galle og enzymer, bremser magetømming) og parasympatikus.</p>"
+  }
+ ],
+ "quiz": [
+  {
+   "q": "Hva spaltes av amylase?",
+   "options": [
+    "Lipider",
+    "Karbohydrater",
+    "Proteiner",
+    "Nukleinsyrer"
+   ],
+   "correct": 1,
+   "expl": "",
+   "src": "NOKUT aug. 2017, oppg. 5.11"
+  }
+ ],
+ "match": [
+  {
+   "q": "Hva påvirker stoffet/enzymet?",
+   "src": "NOKUT des. 2020, oppg. 29",
+   "pairs": [
+    [
+     "Amylase",
+     "Karbohydrater"
+    ],
+    [
+     "Pepsin",
+     "Proteiner"
+    ],
+    [
+     "Lipase",
+     "Fett"
+    ],
+    [
+     "Trypsin",
+     "Proteiner "
+    ],
+    [
+     "HCO₃⁻",
+     "pH"
+    ],
+    [
+     "HCl",
+     "pH "
+    ]
+   ]
+  },
+  {
+   "q": "Hvilket enzym trengs?",
+   "src": "NOKUT apr. 2022, oppg. 21",
+   "pairs": [
+    [
+     "Triglyserider",
+     "Lipase"
+    ],
+    [
+     "Proteiner",
+     "Pepsin"
+    ],
+    [
+     "Polysakkarider",
+     "Amylase"
+    ]
+   ]
+  }
+ ],
+ "fill": [
+  {
+   "src": "NOKUT apr. 2021, oppg. 17",
+   "text": "Nedbrytningen av fett starter i [tynntarmen|munnhulen|ventrikkelen]. Gallesalter gjør fettdråpene [mindre|større], slik at de får en [større|mindre] overflate. Fett brytes ned til [monoglyserider|kolesterol|glykogen] og [fettsyrer|aminosyrer|karbonsyrer] av [lipase|amylase|laktase], som lages i [bukspyttkjertelen|leveren|galleblæren]. Miceller frakter fettet [til tarmveggen|i cellene|i kapillærene]. I tarmcellene dannes [kylomikroner|triglyserider|fettsyrer], som går over til [lymfeårene|kapillærene] ved [eksocytose|endocytose|diffusjon]."
+  }
+ ],
+ "open": [
+  {
+   "q": "Beskriv hvor og hvordan karbohydrater brytes ned og tas opp til blodbanen.",
+   "a": "<b>Munnen:</b> spyttamylase (1 p). <b>Tynntarmen:</b> pankreasamylase (1 p). <b>Epitelenzymer</b> gir monosakkarider (1 p). Opptak ved <b>sekundær aktiv transport</b> med Na⁺, så kapillærer og <b>portvenen</b> til leveren.",
+   "src": "NOKUT des. 2025; aug. 2018; apr. 2022; des. 2022; apr. 2024"
+  },
+  {
+   "q": "Beskriv hvor og hvordan proteiner brytes ned (med saltsyre og enzymer).",
+   "a": "<b>Magesekken:</b> HCl denaturerer og gjør pepsinogen til <b>pepsin</b>, som gir peptider (1 p). <b>Tynntarmen:</b> proteaser (trypsin) fra pankreas (1 p). <b>Epitelenzymer</b> gir aminosyrer (1 p), som tas opp aktivt og går til portvenen.",
+   "src": "NOKUT des. 2024; des. 2018; aug. 2019; aug. 2022; apr. 2023"
+  },
+  {
+   "q": "Forklar hvor og hvordan fett brytes ned, tas opp og transporteres videre.",
+   "a": "I <b>duodenum</b>: <b>galle</b> emulgerer, <b>lipase</b> spalter til monoglyserid og fettsyrer, som danner <b>miceller</b> og <b>diffunderer</b> inn i epitelet. Der blir de triglyserider igjen, pakkes i <b>kylomikroner</b> og går til <b>lymfekaret</b> og via ductus thoracicus til blodet.",
+   "src": "NOKUT apr. 2017, oppg. 3e (6 p)"
+  }
+ ]
+}

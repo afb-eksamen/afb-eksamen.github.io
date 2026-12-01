@@ -1,0 +1,50 @@
+{
+ "title": "Kneleddet og ankelen",
+ "flash": [
+  {
+   "q": "Kneleddet (articulatio genus)",
+   "a": "Hengselledd mellom <b>femur</b> (lårbeinet) og <b>tibia</b> (skinnebeinet), med <b>patella</b> (kneskjellet) foran."
+  },
+  {
+   "q": "Meniskene",
+   "a": "Mediale og laterale: halvmåneformede bruskskiver <b>mellom femur (lårbeinet) og tibia</b> (skinnebeinet). Bedre passform og støtdemping."
+  },
+  {
+   "q": "Korsbåndene",
+   "a": "Fremre og bakre, i kryss <b>inne i</b> leddet. Hindrer at tibia (skinnebeinet) glir fram eller bak."
+  },
+  {
+   "q": "Sidebåndene",
+   "a": "Medialt og lateralt. Hindrer <b>sideveis</b> bevegelse."
+  },
+  {
+   "q": "Ankelleddet",
+   "a": "Mellom <b>tibia (skinnebeinet), fibula (leggbeinet) og talus</b> (ankelbeinet). Laterale sidebånd skades oftest ved overtråkk."
+  },
+  {
+   "q": "Felle: Ligger patella (kneskjellet) på baksiden av kneet?",
+   "a": "Nei, <b>foran</b>."
+  }
+ ],
+ "deep": [
+  {
+   "title": "Kneleddet forfra",
+   "fig": "kne",
+   "body": "<p>Femur over, tibia (innerst) og fibula (ytterst) under. <b>Meniskene</b> mellom femur og tibia, <b>korsbåndene</b> i kryss midt i leddet, <b>sidebåndene</b> på hver side.</p>"
+  }
+ ],
+ "quiz": [
+  {
+   "q": "Hvilket utsagn om kneleddet er riktig?",
+   "options": [
+    "Meniskene ligger mellom femur og tibia",
+    "Kneleddet er mellom humerus og ulna",
+    "Korsbåndene er det samme som sideligamentene",
+    "Patella er på baksiden av kneet"
+   ],
+   "correct": 0,
+   "expl": "",
+   "src": "NOKUT aug. 2021; apr. 2018"
+  }
+ ]
+}

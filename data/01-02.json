@@ -1,0 +1,118 @@
+{
+ "title": "Bevegelser",
+ "flash": [
+  {
+   "q": "Fleksjon",
+   "a": "<b>Bøying</b>: vinkelen i leddet blir mindre. F.eks. bøye albuen (biceps brachii)."
+  },
+  {
+   "q": "Ekstensjon",
+   "a": "<b>Strekking</b>: vinkelen i leddet blir større. F.eks. strekke albuen (triceps brachii) eller kneet (quadriceps femoris)."
+  },
+  {
+   "q": "Abduksjon",
+   "a": "Bevegelse <b>bort fra</b> midtlinjen. F.eks. løfte armen ut til siden (deltoideus). Huskeregel: <b>a</b>vstand."
+  },
+  {
+   "q": "Adduksjon",
+   "a": "Bevegelse <b>mot</b> midtlinjen. Huskeregel: <b>ad</b>dere, legge til kroppen."
+  },
+  {
+   "q": "M. triceps brachii (den trehodete overarmsmuskelen) gir … i albueleddet",
+   "a": "<b>Ekstensjon.</b>"
+  },
+  {
+   "q": "M. rectus abdominis (den rette bukmuskelen) gir … i columna (ryggsøylen)",
+   "a": "<b>Fleksjon</b> (ryggen bøyes fram)."
+  },
+  {
+   "q": "M. quadriceps femoris (den firehodete lårmuskelen)",
+   "a": "<b>Ekstensjon i kneleddet.</b>"
+  },
+  {
+   "q": "M. deltoideus (deltamuskelen)",
+   "a": "<b>Abduksjon i skulderleddet.</b>"
+  },
+  {
+   "q": "M. triceps surae (leggmuskelen)",
+   "a": "<b>(Plantar)fleksjon i ankelleddet.</b>"
+  }
+ ],
+ "deep": [
+  {
+   "title": "Fire bevegelser",
+   "fig": "bevegelser",
+   "body": "<table><tr><th>Bevegelse</th><th>Betyr</th><th>Eksempel</th></tr><tr><td><b>Fleksjon</b></td><td>bøying: vinkelen i leddet blir mindre</td><td>Bøye albuen (m. biceps brachii). Bøye ryggen fram (m. rectus abdominis).</td></tr><tr><td><b>Ekstensjon</b></td><td>strekking: vinkelen i leddet blir større</td><td>Strekke albuen (m. triceps brachii). Strekke kneet (m. quadriceps femoris).</td></tr><tr><td><b>Abduksjon</b></td><td>bevegelse <i>bort fra</i> midtlinjen</td><td>Løfte armen ut til siden (m. deltoideus).</td></tr><tr><td><b>Adduksjon</b></td><td>bevegelse <i>mot</i> midtlinjen</td><td>Føre armen inn mot kroppen.</td></tr></table><p class='tip'>Huskeregel: <b>ab</b>duksjon = <b>a</b>vstand fra kroppen. <b>Ad</b>duksjon = <b>ad</b>dere, legge til kroppen.</p>"
+  }
+ ],
+ "quiz": [
+  {
+   "q": "Hva menes med abduksjon?",
+   "options": [
+    "Bevegelse vekk fra midtlinjen",
+    "Bøying i et ledd",
+    "Strekking i et ledd",
+    "Rotasjon i et ledd"
+   ],
+   "correct": 0,
+   "expl": "Ab = bort fra.",
+   "src": "NOKUT des. 2016, oppg. 5.16"
+  }
+ ],
+ "match": [
+  {
+   "q": "Koble musklene til riktig bevegelsesutslag.",
+   "src": "NOKUT des. 2021, oppg. 31",
+   "pairs": [
+    [
+     "M. quadriceps femoris",
+     "Ekstensjon i kneleddet"
+    ],
+    [
+     "M. deltoideus",
+     "Abduksjon i skulderleddet"
+    ],
+    [
+     "M. triceps surae",
+     "Fleksjon i ankelleddet"
+    ],
+    [
+     "M. triceps brachii",
+     "Ekstensjon i skulderleddet og albueledd"
+    ]
+   ]
+  },
+  {
+   "q": "Velg riktig norsk beskrivelse.",
+   "src": "NOKUT apr. 2024, oppg. 44",
+   "pairs": [
+    [
+     "Adduksjon",
+     "Innoverføring, mot midtlinjen"
+    ],
+    [
+     "Abduksjon",
+     "Utoverføring, vekk fra midtlinjen"
+    ],
+    [
+     "Ekstensjon",
+     "Strekking"
+    ],
+    [
+     "Fleksjon",
+     "Bøying"
+    ]
+   ]
+  }
+ ],
+ "fill": [
+  {
+   "src": "NOKUT des. 2020",
+   "text": "M. triceps brachii skaper [ekstensjon|fleksjon|adduksjon|rotasjon] i albueleddet."
+  },
+  {
+   "src": "NOKUT des. 2020; apr. 2022, oppg. 47",
+   "text": "M. rectus abdominis skaper [fleksjon|ekstensjon|adduksjon|abduksjon] i columna."
+  }
+ ]
+}

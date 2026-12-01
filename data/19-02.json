@@ -1,0 +1,78 @@
+{
+ "title": "Barrierefunksjon og beskyttelse",
+ "flash": [
+  {
+   "q": "Hudens fem barrierefunksjoner",
+   "a": "<b>Hornlaget</b> (slitesterkt, vannavstøtende), epidermis (overhuden) <b>stenger ute</b> stoffer og mikrober, <b>talg</b>, <b>lav pH</b> (ca. 5,5), <b>normalflora</b>."
+  },
+  {
+   "q": "Talg",
+   "a": "Gjør huden myk og vannavstøtende, <b>forsterker barrieren</b>."
+  },
+  {
+   "q": "Hudens pH",
+   "a": "<b>Lav</b> (ca. 5,5), beskytter mot mikrober."
+  },
+  {
+   "q": "Normalfloraen",
+   "a": "<b>Utkonkurrerer</b> patogene mikroorganismer."
+  },
+  {
+   "q": "Hvorfor er store brannskader farlige?",
+   "a": "Barrieren forsvinner: stort <b>væsketap</b> og <b>infeksjoner</b>."
+  },
+  {
+   "q": "Subcutis (underhuden) beskytter",
+   "a": "Fettlaget <b>tar av for støt</b>, beskytter mot <b>trykk</b> og <b>isolerer</b>."
+  },
+  {
+   "q": "Hudens funksjoner (seks)",
+   "a": "Beskyttelse, hindrer væsketap, temperaturregulering, sansing, vitamin D, utskillelse (svette), immunforsvar."
+  }
+ ],
+ "deep": [
+  {
+   "title": "Barrieren",
+   "fig": "barriere",
+   "body": "<p><b>Mekanisk:</b> hornlag og tette celler. <b>Kjemisk:</b> lav pH og talg. <b>Biologisk:</b> normalflora. I tillegg hindres væsketap, og melanin beskytter mot UV.</p><p class='trap'>Huden har <b>lav</b> pH, og talg <b>styrker</b> barrieren.</p>"
+  }
+ ],
+ "quiz": [
+  {
+   "q": "Velg riktig påstand om hudens barrierefunksjon.",
+   "options": [
+    "Hudoverflaten har høy pH",
+    "Barrieren forsterkes av talgproduksjonen",
+    "Patogener forsterker normalfloraen",
+    "Enlaget plateepitel danner et slitesterkt lag"
+   ],
+   "correct": 1,
+   "expl": "",
+   "src": "NOKUT des. 2025, oppg. 47"
+  },
+  {
+   "q": "Hvilket utsagn om hudens barrierefunksjon er riktig?",
+   "options": [
+    "Høy pH beskytter mot patogener",
+    "Subcutis består av enlaget sylinderepitel",
+    "Normalfloraen utkonkurrerer patogene mikroorganismer",
+    "Talgproduksjonen svekker barrieren"
+   ],
+   "correct": 2,
+   "expl": "",
+   "src": "NOKUT des. 2024; aug. 2022"
+  }
+ ],
+ "open": [
+  {
+   "q": "Beskriv fem av hudens barrierefunksjoner.",
+   "a": "<b>Hornlaget</b> slitesterkt og vannavstøtende; epidermis <b>stenger ute</b> stoffer og mikrober; <b>talg</b>; <b>lav pH</b>; <b>normalfloraen</b>. (1 p hver)",
+   "src": "NOKUT des. 2021, oppg. 27; des. 2022"
+  },
+  {
+   "q": "Nevn seks av hudens funksjoner.",
+   "a": "Beskyttelse (mikrober, mekanisk, UV), hindrer væsketap, temperaturregulering, sansing, vitamin D, utskillelse, immunforsvar.",
+   "src": "NOKUT apr. 2017, oppg. 4d"
+  }
+ ]
+}

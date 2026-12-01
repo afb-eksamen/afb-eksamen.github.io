@@ -1,0 +1,14 @@
+{"title":"Inndeling av nervesystemet","flash":[
+{"q":"CNS består av …","a":"<b>Hjernen og ryggmargen.</b>"},
+{"q":"PNS består av …","a":"Alle nerver utenfor CNS: <b>12 par hjernenerver</b> og <b>31 par spinalnerver</b>."},
+{"q":"Afferent og efferent","a":"<b>Afferent</b> = tilførende, mot CNS. <b>Efferent</b> = fraførende, ut fra CNS."},
+{"q":"Det sensoriske nervesystemet","a":"Leder impulser <b>fra sansereseptorer til CNS</b> (afferent)."},
+{"q":"Det somatisk-motoriske nervesystemet","a":"Fra CNS til <b>skjelettmuskulatur</b>. Viljestyrt."},
+{"q":"Det autonome nervesystemet","a":"Fra CNS til <b>indre organer, glatt muskulatur, hjertet og kjertler</b>. Ikke viljestyrt. Sympatisk, parasympatisk og enterisk."},
+{"q":"Hvilken del regulerer tarmperistaltikken?","a":"Det <b>enteriske</b> nervesystemet."},
+{"q":"Nerve vs. nervecelle","a":"<b>Nervecelle</b> = én celle. <b>Nerve</b> = bunt av mange aksoner, kan ha sensoriske, motoriske og autonome fibrer samtidig."},
+{"q":"Nervesystemet vs. hormonsystemet","a":"Nerver: elektrisk + nevrotransmittere, <b>millisekunder</b>, presist. Hormoner: med blodet, <b>minutter–dager</b>, virker lenger. Samordnes i <b>hypotalamus</b>."},
+{"q":"Reflekser ved skade i CNS vs. PNS","a":"CNS: ofte <b>unormalt sterke</b>. PNS: <b>svake eller borte</b>."}],
+"deep":[{"title":"Anatomisk og funksjonell inndeling","fig":"ns-inndeling","body":"<p><b>Anatomisk:</b> CNS (hjerne, ryggmarg) og PNS (hjernenerver, spinalnerver).</p><p><b>Funksjonelt:</b> sensorisk (inn), somatisk-motorisk (ut til skjelettmuskler) og autonomt (ut til organer): sympatisk, parasympatisk, enterisk.</p>"}],
+"match":[{"q":"Hvilken del av nervesystemet leder impulsene?","src":"NOKUT des. 2025, oppg. 14","pairs":[["Fra CNS til skjelettmuskulatur","Somatisk-motoriske"],["Fra CNS til indre organer og glatt muskulatur","Autonome"],["Fra sansereseptor til CNS","Sensoriske"]]}],
+"quiz":[{"q":"Hvilken del av nervesystemet bidrar i reguleringen av tarmperistaltikken?","options":["Det peristaltiske nervesystemet","Det somatisk-motoriske nervesystemet","Det enteriske nervesystemet","Det viljestyrte nervesystemet"],"correct":2,"expl":"Tarmens eget nervesystem.","src":"NOKUT apr. 2021, oppg. 107"}]}

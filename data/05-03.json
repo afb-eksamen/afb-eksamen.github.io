@@ -1,0 +1,145 @@
+{
+ "title": "Støttevev",
+ "flash": [
+  {
+   "q": "Hvilke vev er støttevev?",
+   "a": "<b>Bindevev, bruskvev, beinvev og fettvev.</b>"
+  },
+  {
+   "q": "Kollagen og elastin",
+   "a": "<b>Kollagen</b> gir styrke, <b>elastin</b> gir elastisitet."
+  },
+  {
+   "q": "Løst vs. fast bindevev",
+   "a": "<b>Løst:</b> liten styrke, under slimhinner. <b>Fast:</b> mye kollagen, stor styrke, <b>sener og leddbånd</b>."
+  },
+  {
+   "q": "Bruskvev",
+   "a": "Slitesterkt, elastisk, stor styrke. <b>Ingen blodårer</b>, får næring ved diffusjon og gror dårlig."
+  },
+  {
+   "q": "Beinvev",
+   "a": "Hardt fordi kollagenet er mineralisert med <b>Ca²⁺ og PO₄³⁻</b>. <b>Har blodårer.</b>"
+  },
+  {
+   "q": "Fettvev",
+   "a": "<b>Adipocytter</b>. Energilager, støtdemping, isolasjon."
+  },
+  {
+   "q": "Hyalin brusk",
+   "a": "Leddbrusk, ribbebrusk, luftrøret (trachea), <b>epifyseskivene</b>."
+  },
+  {
+   "q": "Elastisk brusk",
+   "a": "Ørebrusk, ytre øregang, epiglottis (strupelokket)."
+  },
+  {
+   "q": "Fiberbrusk",
+   "a": "Tåler store belastninger: <b>mellomvirvelskiver</b>, menisker, symfysen. Ikke perikondrium."
+  },
+  {
+   "q": "Osteoblaster",
+   "a": "<b>Bygger</b> beinvev."
+  },
+  {
+   "q": "Osteoklaster",
+   "a": "<b>Bryter ned</b> beinvev («k for knuser»)."
+  },
+  {
+   "q": "Osteocytter",
+   "a": "<b>Vedlikeholder</b> beinsubstansen."
+  },
+  {
+   "q": "Felle: Hvilket vev mangler blodårer, brusk eller bein?",
+   "a": "<b>Brusk.</b> Beinvev har blodårer."
+  }
+ ],
+ "deep": [
+  {
+   "title": "Fire typer støttevev",
+   "fig": "stottevev",
+   "body": "<table><tr><th>Vev</th><th>Kjennetegn</th><th>Hvor</th></tr><tr><td>Løst bindevev</td><td>liten styrke</td><td>under slimhinner</td></tr><tr><td>Fast bindevev</td><td>mye kollagen</td><td>sener, leddbånd</td></tr><tr><td><b>Brusk</b></td><td><b>ingen blodårer</b></td><td>ledd, øre, luftrør, mellomvirvelskiver</td></tr><tr><td><b>Bein</b></td><td>mineralisert, <b>blodårer</b></td><td>skjelettet</td></tr><tr><td>Fett</td><td>adipocytter</td><td>underhud, rundt organer</td></tr></table>"
+  },
+  {
+   "title": "Beinet bygges om hele tiden",
+   "fig": "remodellering",
+   "body": "<p><b>Osteoblaster</b> bygger, <b>osteoklaster</b> bryter ned, <b>osteocytter</b> vedlikeholder. Balansen mellom dem bestemmer om beinmassen øker eller minker.</p>"
+  }
+ ],
+ "quiz": [
+  {
+   "q": "Hvilket utsagn om bruskvev er riktig?",
+   "options": [
+    "Består hovedsakelig av kalsium- og fosfationer",
+    "Er slitesterkt, elastisk og har stor mekanisk styrke",
+    "Inneholder blodårer",
+    "Osteoblaster bidrar til nydanning av bruskvev"
+   ],
+   "correct": 1,
+   "expl": "",
+   "src": "NOKUT apr. 2021, oppg. 61"
+  },
+  {
+   "q": "Hvilket utsagn om vev er riktig?",
+   "options": [
+    "Bruskvev inneholder rikelig med blodårer",
+    "Løst bindevev gir mekanisk styrke til sener og leddbånd",
+    "Bruskvev er slitesterkt og har stor mekanisk styrke",
+    "Fettvev består av fast bindevev"
+   ],
+   "correct": 2,
+   "expl": "Sener og leddbånd er fast bindevev.",
+   "src": "NOKUT des. 2016; aug. 2020"
+  }
+ ],
+ "fill": [
+  {
+   "src": "NOKUT apr. 2021, oppg. 34–35",
+   "text": "Osteoblaster [bygger|bevarer|bryter ned] beinvev. Osteoklaster [bryter ned|bygger|bevarer] beinvev."
+  }
+ ],
+ "tf": [
+  {
+   "q": "Påstander om ulike typer vev",
+   "src": "NOKUT des. 2025, oppg. 46",
+   "items": [
+    [
+     "I støttevev bidrar kollagen til å gi vevet styrke",
+     true
+    ],
+    [
+     "Beinvev inneholder ikke blodårer",
+     false
+    ],
+    [
+     "Enlaget plateepitel har stor mekanisk styrke",
+     false
+    ],
+    [
+     "Glatt muskelvev påvirkes av det motoriske nervesystemet",
+     false
+    ]
+   ]
+  }
+ ],
+ "match": [
+  {
+   "q": "Koble vevstypene til riktig beskrivelse.",
+   "src": "NOKUT apr. 2026, oppg. 48",
+   "pairs": [
+    [
+     "Bruskvev",
+     "Inneholder ikke blodårer"
+    ],
+    [
+     "Glatt muskelvev",
+     "Påvirkes av det autonome nervesystemet"
+    ],
+    [
+     "Fettvev",
+     "Inneholder adipocytter"
+    ]
+   ]
+  }
+ ]
+}

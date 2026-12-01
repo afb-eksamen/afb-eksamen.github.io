@@ -1,0 +1,172 @@
+{
+ "title": "Mannens kjønnsorganer",
+ "flash": [
+  {
+   "q": "Testiklene",
+   "a": "I pungen. Lager <b>sædceller</b> (i sædkanalene) og <b>testosteron</b> (Leydigceller)."
+  },
+  {
+   "q": "Pungen (skrotum)",
+   "a": "<b>Regulerer temperaturen</b> i testiklene (2–3 °C kaldere enn kroppen)."
+  },
+  {
+   "q": "Bitestiklene (epididymis)",
+   "a": "Bak på testiklene. <b>Modning og lagring</b> av sædceller."
+  },
+  {
+   "q": "Sædlederne (ductus deferens)",
+   "a": "<b>Frakter</b> sædceller fra bitestikkelen gjennom lyskekanalen til urinrøret."
+  },
+  {
+   "q": "Sædblærene",
+   "a": "Bak urinblæren. Sekret med <b>næring (fruktose)</b>, ca. 60 % av sædvolumet, prostaglandiner."
+  },
+  {
+   "q": "Prostata (blærehalskjertelen)",
+   "a": "Under urinblæren, rundt urinrøret. Sekret som gjør sædcellene <b>bevegelige</b> og <b>nøytraliserer</b> den sure skjeden."
+  },
+  {
+   "q": "Bulbouretralkjertlene",
+   "a": "Sekret <b>før</b> ejakulasjon som smører urinrøret."
+  },
+  {
+   "q": "Penis",
+   "a": "Ereksjonsvev. Urinrøret går gjennom (samme rør for sæd og urin). <b>Fører sæd inn i skjeden.</b>"
+  },
+  {
+   "q": "FSH og LH hos menn",
+   "a": "<b>FSH:</b> spermieutvikling. <b>LH:</b> testosteronproduksjon."
+  },
+  {
+   "q": "Sædcelleproduksjon",
+   "a": "<b>Spermatogonier</b> (mitose) → <b>meiose</b> → haploide celler (23 kromosomer) → sædceller (hode, midtstykke, hale), ca. 2–3 mnd. Modnes i bitestiklene."
+  },
+  {
+   "q": "Sædcellens deler",
+   "a": "<b>Hode</b> (kjerne med DNA), <b>midtstykke</b> (mitokondrier), <b>hale</b> (bevegelse)."
+  },
+  {
+   "q": "Testosteronets virkninger",
+   "a": "Kjønnsorganer, <b>skjegg og kroppshår</b>, <b>dyp stemme</b>, <b>muskel- og beinmasse</b>, lengdevekst, sexlyst, sædproduksjon."
+  }
+ ],
+ "deep": [
+  {
+   "title": "Mannens kjønnsorganer",
+   "fig": "mann",
+   "body": "<table><tr><th>Struktur</th><th>Funksjon</th></tr><tr><td>Testikler</td><td>sædceller og testosteron</td></tr><tr><td>Skrotum</td><td>temperatur</td></tr><tr><td>Bitestikler</td><td>modning og lagring</td></tr><tr><td>Sædledere</td><td>transport</td></tr><tr><td>Sædblærer</td><td>næring (fruktose)</td></tr><tr><td>Prostata</td><td>bevegelighet, nøytraliserer</td></tr><tr><td>Penis</td><td>fører sæd til skjeden</td></tr></table>"
+  },
+  {
+   "title": "Spermatogenesen",
+   "fig": "spermie",
+   "body": "<p>Spermatogonier (46) deler seg ved mitose, noen går gjennom meiose og blir haploide (23). Ferdige sædceller modnes i bitestiklene.</p><p class='trap'>En moden sædcelle har <b>23</b> kromosomer, ikke 46.</p>"
+  }
+ ],
+ "quiz": [
+  {
+   "q": "Hvilket utsagn er riktig?",
+   "options": [
+    "Pungen er viktig for temperaturreguleringen av testiklene",
+    "Bitestiklene er under testiklene",
+    "Sædblærene er i pungen",
+    "Sæd og urin går i ulike rør i penis"
+   ],
+   "correct": 0,
+   "expl": "",
+   "src": "NOKUT apr. 2021; aug. 2022"
+  },
+  {
+   "q": "Hvor produseres sædcellene?",
+   "options": [
+    "I testiklenes sædkanaler",
+    "I bitestiklene",
+    "I prostata",
+    "I sædblærene"
+   ],
+   "correct": 0,
+   "expl": "",
+   "src": "NOKUT apr. 2017; aug. 2017; des. 2017; aug. 2019"
+  },
+  {
+   "q": "Hvor modnes og lagres sædcellene?",
+   "options": [
+    "I testiklenes sædkanaler",
+    "I bitestiklene",
+    "I prostata",
+    "I sædblærene"
+   ],
+   "correct": 1,
+   "expl": "",
+   "src": "NOKUT apr. 2017; aug. 2017; des. 2017; aug. 2019"
+  },
+  {
+   "q": "Hvilket utsagn om spermatogonier og sædceller er riktig?",
+   "options": [
+    "En moden sædcelle har 46 kromosomer",
+    "Spermatogonier lager sædceller bare ved mitose",
+    "En moden sædcelle har hode med kjerne og hale",
+    "Spermatogonier har 23 kromosomer"
+   ],
+   "correct": 2,
+   "expl": "",
+   "src": "NOKUT apr. 2023, oppg. 48"
+  }
+ ],
+ "match": [
+  {
+   "q": "Struktur og funksjon.",
+   "src": "NOKUT apr. 2021, oppg. 12",
+   "pairs": [
+    [
+     "Produksjon av sædceller",
+     "Testikler"
+    ],
+    [
+     "Modning og lagring av sædceller",
+     "Bitestikler"
+    ],
+    [
+     "Sekret som nøytraliserer skjedens pH",
+     "Prostata"
+    ],
+    [
+     "Sekret med næring til sædcellene",
+     "Sædblærer"
+    ]
+   ]
+  },
+  {
+   "q": "Struktur og funksjon.",
+   "src": "NOKUT des. 2024; apr. 2022; apr. 2023",
+   "pairs": [
+    [
+     "Produserer spermier og testosteron",
+     "Testes"
+    ],
+    [
+     "Transport av sædceller til vagina",
+     "Penis"
+    ],
+    [
+     "Sekret som stimulerer halebevegelsene",
+     "Prostata"
+    ],
+    [
+     "Temperaturregulering av testes",
+     "Skrotum"
+    ],
+    [
+     "Transport ved sæduttømming",
+     "Sædledere"
+    ]
+   ]
+  }
+ ],
+ "open": [
+  {
+   "q": "Nevn testiklenes funksjoner og fire virkninger av testosteron.",
+   "a": "Testiklene lager <b>sædceller</b> og <b>testosteron</b>. Testosteron: kjønnsorganer, skjegg og kroppshår, dyp stemme, muskel- og beinmasse, lengdevekst, sexlyst, sædproduksjon.",
+   "src": "NOKUT des. 2016; aug. 2018"
+  }
+ ]
+}

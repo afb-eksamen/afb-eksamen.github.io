@@ -1,0 +1,275 @@
+{
+ "title": "Plan og retninger",
+ "flash": [
+  {
+   "q": "Hva er anatomisk grunnstilling?",
+   "a": "Oppreist, ansiktet fram, armene langs siden og <b>håndflatene vendt fram</b>. Høyre og venstre er alltid <i>pasientens</i>."
+  },
+  {
+   "q": "Sagittalplan",
+   "a": "Deler kroppen i <b>høyre og venstre</b> del. Som en pil skutt inn forfra."
+  },
+  {
+   "q": "Frontalplan (koronalplan)",
+   "a": "Deler kroppen i <b>fremre og bakre</b> del. Parallelt med pannen."
+  },
+  {
+   "q": "Transversalplan (horisontalplan)",
+   "a": "Deler kroppen i <b>øvre og nedre</b> del. Tverrsnitt, som på CT."
+  },
+  {
+   "q": "Medial / lateral",
+   "a": "<b>Nærmere / lenger fra midtlinjen.</b> Brystbeinet ligger medialt for kragebeinet."
+  },
+  {
+   "q": "Anterior / posterior",
+   "a": "<b>Foran / bak.</b> Brystbeinet ligger anteriort for hjertet."
+  },
+  {
+   "q": "Ventral / dorsal",
+   "a": "<b>Buksiden / ryggsiden.</b> Hos mennesker det samme som anterior / posterior."
+  },
+  {
+   "q": "Superior / inferior (kranial / kaudal)",
+   "a": "<b>Over / under</b> (mot hodet / mot halen)."
+  },
+  {
+   "q": "Proksimal / distal",
+   "a": "<b>Nærmere / lenger fra festet</b> til kroppen. Brukes mest om armer og bein."
+  },
+  {
+   "q": "Dexter / sinister",
+   "a": "<b>Høyre / venstre.</b>"
+  },
+  {
+   "q": "Humerus (overarmsbeinet) ligger … for radius (spolebeinet)",
+   "a": "<b>Proksimalt.</b> Overarmsbeinet (humerus) er nærmere skulderen."
+  },
+  {
+   "q": "Clavicula (kragebeinet) ligger … for columna (ryggsøylen)",
+   "a": "<b>Ventralt.</b> Kragebeinet (clavicula) ligger foran ryggsøylen."
+  },
+  {
+   "q": "M. trapezius (kappemuskelen) ligger … for m. pectoralis major (den store brystmuskelen)",
+   "a": "<b>Dorsalt.</b> Trapezius er en ryggmuskel."
+  },
+  {
+   "q": "A. radialis (spolebeinsarterien) ligger … for a. brachialis (overarmsarterien)",
+   "a": "<b>Distalt.</b>"
+  },
+  {
+   "q": "Hjertet ligger … for sternum (brystbeinet)",
+   "a": "<b>Posteriort.</b>"
+  },
+  {
+   "q": "Midtsagittalplanet",
+   "a": "Sagittalplanet som deler kroppen i to <b>like</b> halvdeler."
+  },
+  {
+   "q": "Eksempel: medial",
+   "a": "Brystbeinet (sternum) ligger <b>medialt</b> for kragebeinet (clavicula)."
+  },
+  {
+   "q": "Eksempel: anterior",
+   "a": "Brystbeinet (sternum) ligger <b>anteriort</b> for hjertet."
+  },
+  {
+   "q": "Eksempel: superior",
+   "a": "Hjertet ligger <b>superiort</b> for mellomgulvet (diafragma)."
+  },
+  {
+   "q": "Eksempel: distal",
+   "a": "Albuen er <b>distal</b> for skulderen."
+  }
+ ],
+ "deep": [
+  {
+   "title": "Anatomisk grunnstilling",
+   "body": "<p>Alle retninger beskrives ut fra <b>anatomisk grunnstilling</b>: personen står oppreist med ansiktet fram, armene langs siden og <b>håndflatene vendt fram</b>.</p><p class='trap'>«Høyre» og «venstre» er alltid <b>pasientens</b> høyre og venstre, ikke ditt.</p>"
+  },
+  {
+   "title": "Tre plan",
+   "fig": "plan",
+   "body": "<table><tr><th>Plan</th><th>Deler kroppen i</th><th>Huskeregel</th></tr><tr><td><b>Sagittalplan</b></td><td>høyre og venstre del</td><td>som en pil (<i>sagitta</i>) skutt rett inn forfra. <b>Midtsagittalplanet</b> deler kroppen i to like halvdeler.</td></tr><tr><td><b>Frontalplan</b> (koronalplan)</td><td>fremre og bakre del</td><td>parallelt med pannen</td></tr><tr><td><b>Transversalplan</b> (horisontalplan)</td><td>øvre og nedre del</td><td>et tverrsnitt, som på CT-bilder</td></tr></table>"
+  },
+  {
+   "title": "Retninger i par",
+   "fig": "retninger",
+   "body": "<table><tr><th>Begrep</th><th>Betyr</th><th>Eksempel</th></tr><tr><td><b>medial / lateral</b></td><td>nærmere / lenger fra midtlinjen</td><td>Brystbeinet ligger medialt for kragebeinet.</td></tr><tr><td><b>anterior / posterior</b></td><td>foran / bak</td><td>Brystbeinet ligger anteriort for hjertet.</td></tr><tr><td><b>ventral / dorsal</b></td><td>mot buksiden / mot ryggsiden (hos mennesker = anterior / posterior)</td><td>Kragebeinet ligger ventralt for ryggsøylen.</td></tr><tr><td><b>superior / inferior</b></td><td>over / under (også <i>kranial / kaudal</i>: mot hodet / mot halen)</td><td>Hjertet ligger superiort for mellomgulvet.</td></tr><tr><td><b>proksimal / distal</b></td><td>nærmere / lenger fra festet til kroppen (armer og bein)</td><td>Albuen er distal for skulderen. Humerus ligger proksimalt for radius.</td></tr><tr><td><b>dexter / sinister</b></td><td>høyre / venstre</td><td>Arteria carotis communis sinistra</td></tr></table><p class='trap'>«Proksimal» betyr ikke «nær midtlinjen». Det er <b>medial</b>. Proksimal er nær festet til kroppen.</p>"
+  }
+ ],
+ "quiz": [
+  {
+   "q": "Hvilken av disse anatomiske strukturene er riktig plassert?",
+   "options": [
+    "Galleblæra ligger på høyre side i abdomen",
+    "Tonsillene ligger nederst i thorax",
+    "Binyrene ligger over sternum",
+    "Pankreas ligger i pelvis"
+   ],
+   "correct": 0,
+   "expl": "",
+   "src": "NOKUT apr. 2017, oppg. 5.20"
+  },
+  {
+   "q": "Hvilken av disse anatomiske strukturene er riktig plassert?",
+   "options": [
+    "Hypofysen ligger over hypotalamus",
+    "Skjoldkjertelen ligger i bukhulen",
+    "Binyrene ligger over nyrene",
+    "Bukspyttkjertelen ligger på halsen"
+   ],
+   "correct": 2,
+   "expl": "",
+   "src": "NOKUT aug. 2017, oppg. 5.19"
+  },
+  {
+   "q": "Hvilket utsagn er riktig?",
+   "options": [
+    "Ryggsøylen ligger lateralt for ribbeina",
+    "Albuen ligger distalt for håndleddet",
+    "Kragebeinet ligger medialt for brystbeinet",
+    "Kneleddet ligger proksimalt for ankelleddet"
+   ],
+   "correct": 3,
+   "expl": "",
+   "src": "NOKUT des. 2017, oppg. 7.1"
+  },
+  {
+   "q": "Hvilket av disse ordparene er FEIL?",
+   "options": [
+    "Medialt – mot kroppens midtlinje",
+    "Lateralt – ut mot siden av kroppen",
+    "Proksimalt – nærmere kroppens midtlinje",
+    "Ventralt – på kroppens ryggside"
+   ],
+   "correct": 3,
+   "expl": "Ventralt betyr på buksiden.",
+   "src": "NOKUT apr. 2018, oppg. 7.1"
+  },
+  {
+   "q": "Hvilket utsagn om plassering er riktig?",
+   "options": [
+    "Ryggsøylen ligger lateralt for ribbeina",
+    "Albuen ligger distalt for håndleddet",
+    "Kragebeinet ligger medialt for brystbeinet",
+    "Kneleddet ligger proksimalt for ankelleddet"
+   ],
+   "correct": 3,
+   "expl": "",
+   "src": "NOKUT aug. 2020, oppg. 7.6"
+  }
+ ],
+ "tf": [
+  {
+   "q": "Retninger i kroppen",
+   "src": "NOKUT aug. 2021, oppg. 5; des. 2023, oppg. 51",
+   "items": [
+    [
+     "Ryggsøylen ligger lateralt for ribbeina",
+     false
+    ],
+    [
+     "Albuen ligger distalt for skulderen",
+     true
+    ],
+    [
+     "Brystbeinet ligger medialt for kragebeinet",
+     true
+    ],
+    [
+     "Kneleddet ligger proksimalt for hofteleddet",
+     false
+    ]
+   ]
+  },
+  {
+   "q": "Plassering",
+   "src": "NOKUT aug. 2022, oppg. 42",
+   "items": [
+    [
+     "Medialt betyr plassering mot midtlinjen",
+     true
+    ],
+    [
+     "Leveren er plassert lateralt for columna",
+     true
+    ],
+    [
+     "M. quadriceps femoris er på ventralsiden",
+     true
+    ],
+    [
+     "Proksimale del av humerus er rett ved albueleddet",
+     false
+    ]
+   ]
+  },
+  {
+   "q": "Plassering",
+   "src": "NOKUT des. 2022, oppg. 30",
+   "items": [
+    [
+     "Sternum ligger medialt i thorax",
+     true
+    ],
+    [
+     "Proksimale del av femur er rett over kneleddet",
+     false
+    ],
+    [
+     "M. gluteus maximus er på ventralsiden",
+     false
+    ],
+    [
+     "Frontalplanet ligger parallelt med ventral- og dorsalsiden",
+     true
+    ]
+   ]
+  },
+  {
+   "q": "Plassering",
+   "src": "NOKUT apr. 2023, oppg. 49",
+   "items": [
+    [
+     "Proksimale tubulus er rett før nyrebekkenet",
+     false
+    ],
+    [
+     "Lateralt betyr vekk fra midtlinjen, mot siden",
+     true
+    ],
+    [
+     "Colon transversum er superiort for uterus",
+     true
+    ],
+    [
+     "Lumbalvirvlene er ventralt for urinblæren",
+     false
+    ]
+   ]
+  }
+ ],
+ "fill": [
+  {
+   "src": "NOKUT des. 2020",
+   "text": "Humerus ligger [proksimalt|lateralt|distalt|sagittalt] for radius."
+  },
+  {
+   "src": "NOKUT des. 2020",
+   "text": "Clavicula ligger [ventralt|medialt|dorsalt|koronalt] for columna."
+  },
+  {
+   "src": "NOKUT des. 2020",
+   "text": "M. trapezius ligger [dorsalt|lateralt|kaudalt|medialt] for m. pectoralis major."
+  },
+  {
+   "src": "NOKUT apr. 2022, oppg. 46",
+   "text": "Os humerus ligger [proksimalt|sagittalt|lateralt|distalt] for os radius."
+  },
+  {
+   "src": "NOKUT apr. 2024, oppg. 12",
+   "text": "A. radialis ligger [distalt|medialt|proksimalt] for a. brachialis. Hjertet ligger [posteriort|kranialt|anteriort] for os sternum."
+  }
+ ]
+}

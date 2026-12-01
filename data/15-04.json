@@ -1,0 +1,18 @@
+{"title":"Syrer, baser, pH og buffere","flash":[
+{"q":"Syre","a":"Stoff som kan <b>avgi H⁺</b>."},
+{"q":"Base","a":"Stoff som kan <b>ta imot H⁺</b>."},
+{"q":"Buffer","a":"Motvirker pH-endringer: <b>tar imot H⁺</b> når det er for mye, <b>avgir H⁺</b> når det er for lite."},
+{"q":"pH","a":"Uttrykk for H⁺-konsentrasjonen. <b>Mer H⁺ = lavere pH</b> (surere). pH 7 er nøytralt."},
+{"q":"Normal pH i blodet","a":"<b>7,35–7,45</b> (svakt basisk)."},
+{"q":"Hvorfor må pH holdes stabil?","a":"Proteiner (enzymer) endrer form og virker dårligere."},
+{"q":"Hydrogenkarbonatbufferen","a":"<b>CO₂ + H₂O ⇌ H₂CO₃ ⇌ H⁺ + HCO₃⁻</b>"},
+{"q":"Mer CO₂ gir…","a":"Mer H⁺ og <b>lavere pH</b>. Mindre CO₂ (økt ventilasjon) gir <b>høyere pH</b>."},
+{"q":"Hvem styrer hva i bufferen?","a":"<b>Lungene</b> styrer CO₂, <b>nyrene</b> styrer H⁺ og HCO₃⁻."},
+{"q":"pH 5,5 er…","a":"<b>Surt.</b>"},
+{"q":"Syrer fra stoffskiftet","a":"CO₂ (karbonsyre), melkesyre, ketonlegemer."}],
+"deep":[{"title":"pH-skala og buffer","fig":"phskala","body":"<p>Lav pH = mye H⁺ = surt. Høy pH = lite H⁺ = basisk. Blodet: 7,35–7,45.</p><p><b>CO₂ + H₂O ⇌ H₂CO₃ ⇌ H⁺ + HCO₃⁻</b>: venstre side styres av lungene, høyre av nyrene.</p><p class='trap'>Redusert pCO₂ <b>øker</b> pH.</p>"}],
+"quiz":[{"q":"Hvilken betegnelse er riktig for pH 5,5?","options":["Basisk","Nøytral","Sur","Alkalisk"],"correct":2,"expl":"","src":"NOKUT aug. 2021, oppg. 114"},
+{"q":"Hvilket utsagn om syrer og baser er riktig?","options":["Ved alkalose er pH lavere enn normalt","Ved acidose er pH over 8","En base kan avgi H⁺","En syre kan avgi H⁺"],"correct":3,"expl":"","src":"NOKUT des. 2016, oppg. 5.14"}],
+"tf":[{"q":"Riktig eller galt?","src":"NOKUT des. 2024; apr. 2023; apr. 2024; aug. 2022","items":[["7,35–7,45 er normal pH i blodplasma",true],["Redusert pCO₂ reduserer pH",false],["Ved lav pH kan nyrene sekrere H⁺",true],["Lav pH tyder på overskudd av H⁺",true],["Høy pH betyr at væsken er sur",false],["Buffere binder overskudd av H⁺",true],["En base kan ta imot H⁺",true],["For mye syre i plasma kalles acidose",true]]}],
+"fill":[{"src":"NOKUT des. 2022, oppg. 35","text":"[CO₂|O₂|HCO₃⁻] + H₂O ⇌ H₂CO₃ ⇌ [H⁺|OH⁻|Na⁺] + HCO₃⁻"},
+{"src":"NOKUT apr. 2022, oppg. 18","text":"Nedre normalverdi for pH i blodet er [7,35|7,55|6,45], og øvre er [7,45|7,0|8,55]."}]}

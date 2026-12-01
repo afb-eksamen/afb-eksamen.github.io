@@ -1,0 +1,86 @@
+{
+ "title": "Ryggsøylen",
+ "flash": [
+  {
+   "q": "Lordose og kyfose",
+   "a": "<b>Lordose</b> (bue fram): nakke og korsrygg. <b>Kyfose</b> (bue bak): brystrygg og korsbein (sacrum). Gir fjæring og balanse."
+  },
+  {
+   "q": "Skoliose",
+   "a": "Sideveis krumning av ryggsøylen."
+  },
+  {
+   "q": "Ryggvirvelens deler",
+   "a": "<b>Virvellegeme</b> (bærer vekt), <b>virvelbue</b>, <b>virvelhull</b>, <b>ryggtagg</b> (bak), <b>tverrtagger</b> (sider), <b>leddtagger</b>."
+  },
+  {
+   "q": "Virvelkanalen",
+   "a": "Virvelhullene oppå hverandre. Her ligger <b>ryggmargen</b>."
+  },
+  {
+   "q": "Hvor kommer spinalnervene ut?",
+   "a": "Gjennom <b>mellomvirvelhullene</b>."
+  },
+  {
+   "q": "Mellomvirvelskiven",
+   "a": "Ytre <b>bruskring av fiberbrusk</b> (anulus fibrosus) og <b>bløt kjerne</b> (nucleus pulposus)."
+  },
+  {
+   "q": "Mellomvirvelskivens funksjoner",
+   "a": "<b>Bevegelighet</b>, <b>begrenser</b> bevegelse (beskytter nerver), <b>fjæring og støtdemping</b>."
+  },
+  {
+   "q": "Prolaps",
+   "a": "Bruskringen sprekker, kjernen presses ut og kan trykke på en nerverot (isjias)."
+  }
+ ],
+ "deep": [
+  {
+   "title": "Ryggvirvelen",
+   "fig": "virvel",
+   "body": "<p>Virvellegemet foran bærer vekten. Bak ligger <b>virvelhullet</b> med ryggmargen, omgitt av virvelbuen med ryggtagg og tverrtagger. Mellom legemene ligger <b>mellomvirvelskiven</b>.</p>"
+  }
+ ],
+ "quiz": [
+  {
+   "q": "Hvilket utsagn om mellomvirvelskivene er riktig?",
+   "options": [
+    "Ryggsøylen har 12 skiver",
+    "Gir stor bevegelse mellom virvlene",
+    "Tåler lite belastning",
+    "Består av fiberbrusk og en myk kjerne"
+   ],
+   "correct": 3,
+   "expl": "",
+   "src": "NOKUT aug. 2021, oppg. 58"
+  }
+ ],
+ "tf": [
+  {
+   "q": "Mellomvirvelskivene",
+   "src": "NOKUT aug. 2021, oppg. 6; des. 2023, oppg. 50",
+   "items": [
+    [
+     "Står for lengdevekst",
+     false
+    ],
+    [
+     "Smører og ernærer leddene",
+     false
+    ],
+    [
+     "Gir fjæring og støtdemping",
+     true
+    ],
+    [
+     "Består mest av osteoklaster",
+     false
+    ],
+    [
+     "Består av solid bindevev og bløt kjerne",
+     true
+    ]
+   ]
+  }
+ ]
+}

@@ -1,0 +1,84 @@
+{
+ "title": "Nyrer og urinveier: anatomi",
+ "flash": [
+  {
+   "q": "Urinveiene i rekkefølge",
+   "a": "<b>Nyrene</b> → <b>nyrebekkenet</b> (pelvis renalis) → <b>urinlederne</b> (ureteres) → <b>urinblæren</b> (vesica urinaria) → <b>urinrøret</b> (urethra)."
+  },
+  {
+   "q": "Øvre og nedre urinveier",
+   "a": "<b>Øvre:</b> nyrebekken og urinledere. <b>Nedre:</b> urinblære og urinrør."
+  },
+  {
+   "q": "Hvor ligger nyrene?",
+   "a": "<b>Retroperitonealt</b> på bakre bukvegg, på hver side av ryggsøylen, ved 12. ribbein. Høyre litt lavere (leveren). Ca. 11 cm."
+  },
+  {
+   "q": "Nyrens lag utenfra og inn",
+   "a": "<b>Kapsel</b> → <b>bark</b> (cortex, glomeruli) → <b>marg</b> (medulla, pyramider) → <b>nyrebekkenet</b>."
+  },
+  {
+   "q": "Nyrens blodforsyning",
+   "a": "Aorta (hovedpulsåren) → <b>a. renalis</b> (nyrearterien) → afferent arteriol → glomerulus (kapillærnøste) → efferent arteriol → peritubulære kapillærer → <b>v. renalis</b> (nyrevenen) → v. cava inferior (nedre hulvene)."
+  },
+  {
+   "q": "Hvor mye av minuttvolumet får nyrene?",
+   "a": "Ca. <b>20–25 %</b>, for å rense blodet."
+  },
+  {
+   "q": "Urinblærens vegg",
+   "a": "<b>Urotel</b> (tåler strekk), <b>glatt muskulatur</b> (detrusor), bindevev. Rommer ca. 200–500 ml før trang."
+  },
+  {
+   "q": "Lukkemusklene",
+   "a": "<b>Indre:</b> glatt, ikke viljestyrt. <b>Ytre:</b> tverrstripet, viljestyrt, i bekkenbunnen."
+  },
+  {
+   "q": "Hvorfor får kvinner oftere urinveisinfeksjon?",
+   "a": "<b>Kortere urinrør</b> nær endetarmsåpningen."
+  }
+ ],
+ "deep": [
+  {
+   "title": "Urinveiene",
+   "fig": "urinveier",
+   "body": "<table><tr><th>Norsk</th><th>Latin</th></tr><tr><td>Nyre</td><td>ren</td></tr><tr><td>Nyrebekken</td><td>pelvis renalis</td></tr><tr><td>Urinleder</td><td>ureter</td></tr><tr><td>Urinblære</td><td>vesica urinaria</td></tr><tr><td>Urinrør</td><td>urethra</td></tr></table>"
+  },
+  {
+   "title": "Snitt av nyren",
+   "fig": "nyresnitt",
+   "body": "<p><b>Kapsel</b>, <b>bark</b> (glomeruli), <b>marg</b> med pyramider (Henles sløyfer, samlerør), <b>nyrekalker</b> og <b>nyrebekken</b>. I hilus går a. renalis inn og v. renalis og ureter ut.</p>"
+  }
+ ],
+ "match": [
+  {
+   "q": "Koble norsk og latin.",
+   "src": "NOKUT apr. 2023, oppg. 33",
+   "pairs": [
+    [
+     "Urinblære",
+     "Vesica urinaria"
+    ],
+    [
+     "Nyrebekken",
+     "Pelvis renalis"
+    ],
+    [
+     "Urinleder",
+     "Ureter"
+    ],
+    [
+     "Urinrør",
+     "Urethra"
+    ]
+   ]
+  }
+ ],
+ "open": [
+  {
+   "q": "Beskriv nyrens oppbygning fra utsiden og inn.",
+   "a": "Kapsel → bark (glomeruli) → marg med pyramider → nyrekalker → nyrebekken → urinleder.",
+   "src": "Øvingsoppgave; NOKUT apr. 2017; apr. 2024"
+  }
+ ]
+}

@@ -1,0 +1,119 @@
+{
+ "title": "Hinner, cerebrospinalvæske og blod-hjerne-barrieren",
+ "flash": [
+  {
+   "q": "Hjernehinnene fra utsiden og inn",
+   "a": "<b>Dura mater</b> (den harde hjernehinnen) → <b>araknoidea</b> (spindelvevshinnen) → <b>pia mater</b> («DAP»)."
+  },
+  {
+   "q": "Hva er den innerste hinnen?",
+   "a": "<b>Pia mater</b> (den bløte hjernehinnen)."
+  },
+  {
+   "q": "Epiduralrommet",
+   "a": "Mellom <b>knokkelen (kraniet/virvlene) og dura mater</b> (den harde hjernehinnen). Her settes epiduralbedøvelse."
+  },
+  {
+   "q": "Subduralrommet",
+   "a": "Mellom <b>dura og araknoidea</b> (spindelvevshinnen)."
+  },
+  {
+   "q": "Hvor er cerebrospinalvæsken?",
+   "a": "I ventriklene, sentralkanalen og <b>subaraknoidalrommet</b> (mellom araknoidea og pia mater)."
+  },
+  {
+   "q": "Hvor dannes cerebrospinalvæsken?",
+   "a": "I <b>plexus choroideus</b> (årefletningen) i ventriklene, ca. 0,5 L i døgnet. Gjenopptas til venene i dura."
+  },
+  {
+   "q": "Cerebrospinalvæskens funksjoner",
+   "a": "<b>Støtdemping</b> (hjernen flyter), <b>ernæring</b> og <b>volumbuffer</b>."
+  },
+  {
+   "q": "Blod-hjerne-barrierens oppbygning",
+   "a": "<b>Tight junctions</b> mellom endotelcellene i hjernekapillærene + <b>astrocyttenes endeføtter</b>."
+  },
+  {
+   "q": "Hva slipper gjennom blod-hjerne-barrieren?",
+   "a": "<b>O₂, CO₂ og fettløselige stoffer</b> (alkohol, narkosemidler) diffunderer. <b>Vannløselige</b> (glukose) trenger transportproteiner."
+  },
+  {
+   "q": "Blod-hjerne-barrierens funksjon",
+   "a": "<b>Beskytter hjernen</b>: hindrer uønskede stoffer, mikrober og store molekyler i å komme inn."
+  }
+ ],
+ "deep": [
+  {
+   "title": "Hinnene og rommene",
+   "fig": "hinner",
+   "body": "<table><tr><th>Lag</th><th></th></tr><tr><td>Knokkel</td><td></td></tr><tr><td><i>Epiduralrom</i></td><td>epiduralbedøvelse</td></tr><tr><td><b>Dura mater</b></td><td>hard, ytterst</td></tr><tr><td><i>Subduralrom</i></td><td>potensielt rom</td></tr><tr><td><b>Araknoidea</b></td><td>spindelvevshinnen</td></tr><tr><td><i>Subaraknoidalrom</i></td><td><b>cerebrospinalvæske</b></td></tr><tr><td><b>Pia mater</b></td><td>tynn, innerst</td></tr></table>"
+  },
+  {
+   "title": "Blod-hjerne-barrieren",
+   "fig": "bhb",
+   "body": "<ul><li><b>Tight junctions</b> mellom endotelcellene.</li><li><b>Astrocytter</b> rundt kapillærene.</li><li>Fettløselige stoffer, O₂ og CO₂ passerer. Glukose og aminosyrer trenger transportproteiner.</li></ul><p class='tip'>Eksamen (3 p): hindrer uønskede stoffer, vannløselige kan ikke diffundere, fettløselige kan diffundere.</p>"
+  }
+ ],
+ "quiz": [
+  {
+   "q": "Hvor er det cerebrospinalvæske?",
+   "options": [
+    "Mellom pia mater og araknoidea",
+    "Mellom dura mater og kraniet",
+    "Mellom dura mater og araknoidea",
+    "Mellom pia mater og cerebrum"
+   ],
+   "correct": 0,
+   "expl": "Subaraknoidalrommet.",
+   "src": "NOKUT des. 2025, oppg. 21"
+  },
+  {
+   "q": "Hva kalles den innerste hinnen rundt hjernen og ryggmargen?",
+   "options": [
+    "Dura mater",
+    "Pia mater",
+    "Subcutis",
+    "Araknoidea"
+   ],
+   "correct": 1,
+   "expl": "",
+   "src": "NOKUT apr. 2021, oppg. 97"
+  },
+  {
+   "q": "Hvilket utsagn om plasseringen av hinnene er riktig?",
+   "options": [
+    "Subaraknoidalrommet er under pia mater",
+    "Subduralrommet er over dura mater",
+    "Epiduralrommet er mellom kraniet og dura mater",
+    "Subduralrommet er utenfor kraniet"
+   ],
+   "correct": 2,
+   "expl": "",
+   "src": "NOKUT apr. 2022, oppg. 37"
+  },
+  {
+   "q": "Hvilket utsagn om blod-hjerne-barrieren er riktig?",
+   "options": [
+    "Fettløselige stoffer kan ikke diffundere over",
+    "Dannes av gliaceller rundt arterieveggene",
+    "Vannløselige stoffer diffunderer fritt",
+    "Den hindrer uønskede stoffer i å komme inn i hjernevevet"
+   ],
+   "correct": 3,
+   "expl": "",
+   "src": "NOKUT apr. 2022, oppg. 39"
+  }
+ ],
+ "open": [
+  {
+   "q": "Beskriv blod-hjerne-barrierens oppbygning og funksjon.",
+   "a": "<b>Oppbygning:</b> tight junctions mellom endotelcellene i hjernekapillærene, omgitt av astrocyttenes endeføtter. <b>Funksjon:</b> beskytter hjernen. O₂, CO₂ og fettløselige stoffer diffunderer lett; glukose og aminosyrer fraktes med transportproteiner; mange vannløselige stoffer, toksiner og mikrober holdes ute.",
+   "src": "NOKUT apr. 2023; des. 2021; aug. 2017"
+  },
+  {
+   "q": "Nevn to funksjoner til cerebrospinalvæsken.",
+   "a": "<b>Støtdemping</b>, oppdrift (hjernen flyter), <b>næring</b> og avfallstransport, volumbuffer.",
+   "src": "NOKUT aug. 2022, oppg. 35; aug. 2018"
+  }
+ ]
+}

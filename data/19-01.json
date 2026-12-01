@@ -1,0 +1,131 @@
+{
+ "title": "Hudens oppbygning",
+ "flash": [
+  {
+   "q": "Hudens tre lag utenfra",
+   "a": "<b>Epidermis</b> (overhud) → <b>dermis</b> (lærhud) → <b>subcutis</b> (underhud)."
+  },
+  {
+   "q": "Epidermis (overhuden)",
+   "a": "<b>Flerlaget plateepitel</b> av <b>keratinocytter</b>, <b>melanocytter</b>, <b>hornlag</b> med keratin. <b>Ingen blodårer.</b>"
+  },
+  {
+   "q": "Dermis (lærhuden)",
+   "a": "<b>Bindevev</b> med kollagene og elastiske fibre, blodårer, lymfe, nerver, <b>sansereseptorer</b>, <b>hårsekker</b>, <b>talg- og svettekjertler</b>."
+  },
+  {
+   "q": "Subcutis (underhuden)",
+   "a": "<b>Fettvev</b> og løst bindevev."
+  },
+  {
+   "q": "Hvordan fornyes overhuden (epidermis)?",
+   "a": "Nye celler lages nederst (basallaget), skyves opp, fylles med keratin, dør og flasser av."
+  }
+ ],
+ "deep": [
+  {
+   "title": "Hudens lag",
+   "fig": "hud",
+   "body": "<table><tr><th>Lag</th><th>Innhold</th></tr><tr><td>Epidermis</td><td>keratinocytter, melanocytter, hornlag, ingen blodårer</td></tr><tr><td>Dermis</td><td>bindevev, blodårer, nerver, reseptorer, hårsekker, talg- og svettekjertler</td></tr><tr><td>Subcutis</td><td>fettvev, løst bindevev</td></tr></table>"
+  }
+ ],
+ "quiz": [
+  {
+   "q": "Hvilken type vev finnes i subcutis?",
+   "options": [
+    "Bruskvev",
+    "Fast fibret bindevev",
+    "Flerlaget plateepitel",
+    "Fettvev"
+   ],
+   "correct": 3,
+   "expl": "",
+   "src": "NOKUT aug. 2021, oppg. 96"
+  },
+  {
+   "q": "Hvilket utsagn om epidermis er riktig?",
+   "options": [
+    "Består av enlaget plateepitel",
+    "Inneholder talgkjertler",
+    "Mangler blodårer",
+    "Ligger mellom dermis og subcutis"
+   ],
+   "correct": 2,
+   "expl": "",
+   "src": "NOKUT aug. 2017, oppg. 5.5"
+  },
+  {
+   "q": "Hvilket utsagn om dermis er riktig?",
+   "options": [
+    "Består av plateepitel",
+    "Har både svette- og talgkjertler",
+    "Er det øverste laget",
+    "Produserer melatonin"
+   ],
+   "correct": 1,
+   "expl": "",
+   "src": "NOKUT aug. 2017, oppg. 5.6"
+  }
+ ],
+ "match": [
+  {
+   "q": "Koble struktur og hudlag.",
+   "src": "NOKUT des. 2021; des. 2020; apr. 2023; apr. 2024; des. 2023",
+   "pairs": [
+    [
+     "Keratinocytter",
+     "Epidermis"
+    ],
+    [
+     "Melanocytter",
+     "Epidermis "
+    ],
+    [
+     "Hornlag",
+     "Epidermis  "
+    ],
+    [
+     "Sansereseptorer",
+     "Dermis"
+    ],
+    [
+     "Talg- og svettekjertler",
+     "Dermis "
+    ],
+    [
+     "Kollagene og elastiske fibre",
+     "Dermis  "
+    ],
+    [
+     "Fettvev",
+     "Subcutis"
+    ]
+   ]
+  },
+  {
+   "q": "Plasser hudlagene fra ytterst til innerst.",
+   "src": "NOKUT apr. 2022, oppg. 13",
+   "pairs": [
+    [
+     "Steg 1 (ytterst)",
+     "Epidermis"
+    ],
+    [
+     "Steg 2",
+     "Dermis"
+    ],
+    [
+     "Steg 3 (innerst)",
+     "Subcutis"
+    ]
+   ]
+  }
+ ],
+ "open": [
+  {
+   "q": "Beskriv hudens anatomiske oppbygning.",
+   "a": "<b>Epidermis:</b> flerlaget forhornet plateepitel uten blodårer, nye celler fra basallaget, melanocytter. <b>Dermis:</b> bindevev med kollagene og elastiske fibre, blodårer, nerver, reseptorer, hårsekker, talg- og svettekjertler. <b>Subcutis:</b> løst bindevev og fett.",
+   "src": "NOKUT des. 2017, oppg. 3a (5 p)"
+  }
+ ]
+}

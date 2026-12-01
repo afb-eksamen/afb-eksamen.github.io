@@ -1,0 +1,110 @@
+{
+ "title": "Ventilasjon",
+ "flash": [
+  {
+   "q": "Ventilasjon vs. respirasjon",
+   "a": "<b>Ventilasjon:</b> luft inn og ut av lungene. <b>Respirasjon:</b> alle trinn i gassutvekslingen fra luft til celler."
+  },
+  {
+   "q": "Inspirasjon i hvile: aktiv eller passiv?",
+   "a": "<b>Aktiv</b>: diafragma (mellomgulvet) og ytre interkostalmuskler kontraherer."
+  },
+  {
+   "q": "Inspirasjon steg for steg",
+   "a": "Diafragma (mellomgulvet) senkes og ribbeina løftes → <b>thoraxvolumet øker</b> → lungene følger med (adhesjon) → <b>undertrykk</b> i alveolene → luft strømmer inn."
+  },
+  {
+   "q": "Ekspirasjon i hvile",
+   "a": "<b>Passiv</b>: musklene slapper av, <b>elastiske krefter</b> trekker lungene sammen → overtrykk → luft ut."
+  },
+  {
+   "q": "Forsert ekspirasjon",
+   "a": "Ved anstrengelse er ekspirasjonen <b>aktiv</b>: interkostal- og <b>bukmuskler</b> presser."
+  },
+  {
+   "q": "Hvordan øker ventilasjonen ved fysisk aktivitet?",
+   "a": "Både <b>frekvens</b> og <b>tidevolum</b> øker. Kan øke mer enn 20 ganger."
+  },
+  {
+   "q": "Hypoventilering",
+   "a": "For lav alveolær ventilasjon: <b>CO₂ hoper seg opp</b> og pO₂ faller."
+  },
+  {
+   "q": "Huskeregel for inspirasjon",
+   "a": "«<b>Inn = ned</b>»: diafragma (mellomgulvet) ned, volum opp, trykk ned, luft inn."
+  }
+ ],
+ "deep": [
+  {
+   "title": "Inn og ut",
+   "fig": "ventilasjon",
+   "body": "<table><tr><th></th><th>Inspirasjon (aktiv)</th><th>Ekspirasjon (passiv i hvile)</th></tr><tr><td>Muskler</td><td>diafragma og ytre interkostal kontraherer</td><td>slapper av</td></tr><tr><td>Volum</td><td>øker</td><td>minker (elastisitet)</td></tr><tr><td>Trykk i alveolene</td><td>under atmosfæretrykket</td><td>over atmosfæretrykket</td></tr><tr><td>Luft</td><td>inn</td><td>ut</td></tr></table><p class='tip'>Eksamen (5 p): kontraksjon, diafragma ned, volum opp, adhesjon i pleura, undertrykk suger luft inn.</p>"
+  }
+ ],
+ "match": [
+  {
+   "q": "Inspirasjon eller ekspirasjon i hvile?",
+   "src": "NOKUT des. 2021, oppg. 1; apr. 2021, oppg. 4",
+   "pairs": [
+    [
+     "Diafragma slapper av",
+     "Ekspirasjon"
+    ],
+    [
+     "Krever muskelbruk",
+     "Inspirasjon"
+    ],
+    [
+     "Er en passiv prosess",
+     "Ekspirasjon "
+    ],
+    [
+     "Det dannes undertrykk i alveolene",
+     "Inspirasjon "
+    ]
+   ]
+  }
+ ],
+ "tf": [
+  {
+   "q": "Ekspirasjon i rolig pust",
+   "src": "NOKUT des. 2020, oppg. 4",
+   "items": [
+    [
+     "Alveoletrykket er lavere enn atmosfæretrykket",
+     false
+    ],
+    [
+     "Ekspirasjonen krever ikke aktiv muskelbruk",
+     true
+    ],
+    [
+     "Elastiske krefter trekker brystkassen og lungene sammen",
+     true
+    ],
+    [
+     "Diafragma trekker seg sammen og beveger seg nedover",
+     false
+    ]
+   ]
+  }
+ ],
+ "fill": [
+  {
+   "src": "NOKUT apr. 2021, oppg. 5",
+   "text": "Under ekspirasjon [minker|øker] volumet i brysthulen, som gir [høyere|lavere] trykk i alveolene. Luft strømmer fra [alveolene|omgivelsene] til [omgivelsene|alveolene]. Ved fysisk anstrengelse er ekspirasjonen [aktiv|passiv] og kalles [forsert ekspirasjon|FEV1|alveolventilasjon]."
+  }
+ ],
+ "open": [
+  {
+   "q": "Forklar inspirasjon i hvile.",
+   "a": "Diafragma og interkostalmuskler <b>kontraherer</b>. Diafragma senkes og brystveggen heves. <b>Thoraxvolumet øker</b>. Indre pleura følger med (<b>adhesjon</b>), og lungevolumet øker. <b>Undertrykket</b> suger luft inn til trykket er utjevnet.",
+   "src": "NOKUT des. 2025; des. 2021; des. 2018; des. 2023"
+  },
+  {
+   "q": "Forklar ekspirasjon i hvile.",
+   "a": "Inspirasjonsmusklene <b>slapper av</b>. <b>Elastiske krefter</b> trekker lungene sammen, volumet minker, trykket i alveolene blir <b>høyere</b> enn atmosfæretrykket, og luft strømmer ut.",
+   "src": "NOKUT des. 2024; aug. 2020; des. 2022"
+  }
+ ]
+}

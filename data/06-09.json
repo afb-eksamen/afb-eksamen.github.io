@@ -1,0 +1,25 @@
+{
+ "title": "Limbiske strukturer og hukommelse",
+ "flash": [
+  {
+   "q": "Det limbiske systemet",
+   "a": "Strukturer dypt i hjernen, viktige for <b>følelser</b>, motivasjon og atferd. Nær kontakt med hypotalamus."
+  },
+  {
+   "q": "Hippocampus (sjøhesten)",
+   "a": "På innsiden av temporallappen. Flytter kunnskap fra <b>korttids- til langtidshukommelsen</b>."
+  },
+  {
+   "q": "Hva skjer ved skade på hippocampus (f.eks. Alzheimer)?",
+   "a": "Vanskelig å lagre <b>nye</b> minner, mens gamle ofte er bevart."
+  }
+ ],
+ "deep": [],
+ "open": [
+  {
+   "q": "Beskriv hippocampus' betydning for hukommelsen.",
+   "a": "Hippocampus ligger i temporallappen og er viktig for læring, fordi den <b>flytter kunnskap fra korttids- til langtidshukommelsen</b>.",
+   "src": "Øvingsoppgave"
+  }
+ ]
+}

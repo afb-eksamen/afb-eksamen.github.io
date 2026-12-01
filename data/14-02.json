@@ -1,0 +1,116 @@
+{
+ "title": "Nefronet",
+ "flash": [
+  {
+   "q": "Hvor mange nefroner har hver nyre?",
+   "a": "Ca. <b>1 million</b>. Nefronet er nyrens funksjonelle enhet."
+  },
+  {
+   "q": "Blodets vei i nefronet",
+   "a": "<b>Afferent arteriol</b> → <b>glomerulus</b> (kapillærnøste) → <b>efferent arteriol</b> → kapillærer rundt tubulus (nyrekanal)."
+  },
+  {
+   "q": "Hva er glomeruli?",
+   "a": "<b>Kapillærnøster.</b>"
+  },
+  {
+   "q": "Glomerulus (kapillærnøste) → Bowmans rom",
+   "a": "<b>Filtrasjon</b> av nesten proteinfritt plasma (primærurin). Filter: endotel, basalmembran, <b>podocytter</b>."
+  },
+  {
+   "q": "Proksimale tubulus (nyrekanal)",
+   "a": "<b>Mesteparten av reabsorpsjonen</b>: ca. 70 % vann og salter, <b>all glukose og aminosyrer</b>, mest HCO₃⁻."
+  },
+  {
+   "q": "Henles sløyfe",
+   "a": "Lager <b>høy osmolaritet i margen</b>. Nedadgående slipper ut vann, oppadgående er vanntett og pumper ut NaCl."
+  },
+  {
+   "q": "Distale tubulus (nyrekanal)",
+   "a": "<b>Finjustering</b>: aldosteron gir Na⁺ inn og K⁺ ut. Sekresjon av H⁺."
+  },
+  {
+   "q": "Samlerør",
+   "a": "<b>ADH</b> setter inn vannkanaler (akvaporiner) → vann reabsorberes → konsentrert urin."
+  },
+  {
+   "q": "Nyrenes autoregulering",
+   "a": "Holder trykket i glomerulus (kapillærnøste) nesten <b>konstant</b> ved å regulere afferente og efferente arterioler."
+  }
+ ],
+ "deep": [
+  {
+   "title": "Nefronet: hva skjer hvor",
+   "fig": "nefron",
+   "body": "<table><tr><th>Del</th><th>Prosess</th></tr><tr><td>Glomerulus</td><td>filtrasjon</td></tr><tr><td>Proksimale tubulus</td><td>mesteparten av reabsorpsjonen</td></tr><tr><td>Henles sløyfe</td><td>osmotisk gradient i margen</td></tr><tr><td>Distale tubulus</td><td>hormonstyrt finjustering (aldosteron), sekresjon</td></tr><tr><td>Samlerør</td><td>vann med ADH</td></tr></table>"
+  }
+ ],
+ "quiz": [
+  {
+   "q": "Hvilken del er ansvarlig for mesteparten av reabsorpsjonen av vann?",
+   "options": [
+    "Proksimale tubuli",
+    "Henles sløyfe",
+    "Distale tubuli",
+    "Samlerør"
+   ],
+   "correct": 0,
+   "expl": "",
+   "src": "NOKUT des. 2020"
+  },
+  {
+   "q": "Hva er glomeruli?",
+   "options": [
+    "Urinleder",
+    "Urinrør",
+    "Kapillærnøster",
+    "Urinblære"
+   ],
+   "correct": 2,
+   "expl": "",
+   "src": "NOKUT des. 2016, oppg. 5.11"
+  }
+ ],
+ "match": [
+  {
+   "q": "Sett sammen funksjon og del av nefronet.",
+   "src": "NOKUT aug. 2021, oppg. 15",
+   "pairs": [
+    [
+     "Filtrerer nesten proteinfritt plasma",
+     "Glomerulus"
+    ],
+    [
+     "Mesteparten av nyttestoffer og vann reabsorberes",
+     "Proksimale tubulus"
+    ],
+    [
+     "Na⁺ reabsorberes og K⁺ sekreres (aldosteron)",
+     "Distale tubulus"
+    ],
+    [
+     "Høy osmolaritet dannes i margen",
+     "Henles sløyfe"
+    ]
+   ]
+  },
+  {
+   "q": "Hvor skjer det?",
+   "src": "NOKUT apr. 2023; des. 2023",
+   "pairs": [
+    [
+     "Mesteparten av reabsorpsjonen",
+     "Proksimale tubulus"
+    ],
+    [
+     "Finregulert, hormonkontrollert reabsorpsjon",
+     "Distale tubulus"
+    ],
+    [
+     "Filtrasjon fra blodet",
+     "Glomerulus"
+    ]
+   ]
+  }
+ ]
+}

@@ -1,0 +1,125 @@
+{
+ "title": "Skjelettets funksjoner og deler",
+ "flash": [
+  {
+   "q": "Skjelettets funksjoner",
+   "a": "<b>Reisverk</b>, <b>beskytter</b> organer, <b>bevegelse</b>, <b>lager blodceller</b> (rød beinmarg), <b>minerallager</b> (Ca²⁺, fosfat)."
+  },
+  {
+   "q": "Ryggsøylen",
+   "a": "<b>7 halsvirvler</b> (C1 atlas, C2 axis), <b>12 brystvirvler</b>, <b>5 lendevirvler</b>, korsbeinet (os sacrum), halebeinet (os coccygis)."
+  },
+  {
+   "q": "Femur (lårbeinet), humerus (overarmsbeinet), clavicula (kragebeinet), scapula (skulderbladet)",
+   "a": "Lårbeinet (femur), overarmsbeinet (humerus), kragebeinet (clavicula), skulderbladet (scapula)."
+  },
+  {
+   "q": "Radius (spolebeinet) og ulna (albuebeinet)",
+   "a": "<b>Radius</b> (spolebeinet) på tommelsiden, <b>ulna</b> (albubeinet) på lillefingersiden."
+  },
+  {
+   "q": "Tibia (skinnebeinet) og fibula (leggbeinet)",
+   "a": "<b>Tibia</b> (skinnebeinet) innerst, <b>fibula</b> (leggbeinet) ytterst."
+  },
+  {
+   "q": "Sternum (brystbeinet), costae (ribbeina), cranium (hodeskallen), mandibula (underkjeven), maxilla (overkjeven)",
+   "a": "Brystbeinet (sternum), ribbeina, hodeskallen (cranium), underkjeven, overkjeven."
+  },
+  {
+   "q": "Os coxae (hoftebeinet)",
+   "a": "Hoftebeinet: <b>os ilium</b> (tarmbeinet), <b>os ischii</b> (sittebeinet), <b>os pubis</b> (skambeinet). Møtes i symfysen."
+  },
+  {
+   "q": "Patella (kneskjellet), talus (ankelbeinet), calcaneus (hælbeinet)",
+   "a": "Kneskjellet (patella), vristbeinet, hælbeinet (calcaneus)."
+  },
+  {
+   "q": "Karpalknokler",
+   "a": "8 håndrotsknokler. Karpaltunnelen med n. medianus (midtnerven) på håndflatesiden."
+  },
+  {
+   "q": "Collum og caput femoris (lårbeinshodet)",
+   "a": "Lårhalsen og lårbeinshodet. Lårhalsen ligger <b>lateralt</b> for hodet."
+  },
+  {
+   "q": "Rørknokler mellom hofte–kne, kne–ankel, håndledd–albue, albue–skulder",
+   "a": "<b>Femur</b> (lårbeinet); <b>tibia (skinnebeinet) og fibula</b> (leggbeinet); <b>radius (spolebeinet) og ulna</b> (albuebeinet); <b>humerus</b> (overarmsbeinet)."
+  },
+  {
+   "q": "Retning: radius (spolebeinet) vs. humerus (overarmsbeinet), clavicula (kragebeinet) vs. sternum (brystbeinet)",
+   "a": "Radius (spolebeinet) ligger <b>distalt</b> for humerus (overarmsbeinet). Clavicula (kragebeinet) ligger <b>superiort</b> for sternum (brystbeinet) og <b>ventralt</b> for columna (ryggsøylen)."
+  }
+ ],
+ "deep": [
+  {
+   "title": "Skjelettet forfra",
+   "fig": "skjelett",
+   "body": "<table><tr><th>Område</th><th>Knokler</th></tr><tr><td>Hode</td><td>cranium, maxilla, mandibula</td></tr><tr><td>Bryst</td><td>sternum, costae</td></tr><tr><td>Skulder</td><td>clavicula, scapula</td></tr><tr><td>Arm</td><td>humerus, radius, ulna, karpaler, metakarper, falanger</td></tr><tr><td>Bekken</td><td>os coxae, os sacrum, os coccygis</td></tr><tr><td>Bein</td><td>femur, patella, tibia, fibula, talus, calcaneus</td></tr></table>"
+  }
+ ],
+ "match": [
+  {
+   "q": "Norsk navn til latin.",
+   "src": "NOKUT apr. 2024, oppg. 42",
+   "pairs": [
+    [
+     "Femur",
+     "Lårbein"
+    ],
+    [
+     "Humerus",
+     "Overarmsbein"
+    ],
+    [
+     "Clavicula",
+     "Kragebein"
+    ],
+    [
+     "Radius",
+     "Spolebein"
+    ],
+    [
+     "Os sacrum",
+     "Korsbein"
+    ],
+    [
+     "Maxilla",
+     "Overkjeve"
+    ]
+   ]
+  }
+ ],
+ "tf": [
+  {
+   "q": "Riktig eller galt?",
+   "src": "NOKUT des. 2024, oppg. 43",
+   "items": [
+    [
+     "M. rectus abdominis ligger ventralt",
+     true
+    ],
+    [
+     "Proksimale del av radius ligger ved håndleddet",
+     false
+    ],
+    [
+     "Adduksjon er å føre en ekstremitet bort fra midtlinjen",
+     false
+    ]
+   ]
+  }
+ ],
+ "fill": [
+  {
+   "src": "NOKUT apr. 2021; des. 2020",
+   "text": "Radius ligger [distalt|proksimalt|kranialt] for humerus. Lårhalsen ligger [lateralt|medialt|superiort] for lårbeinshodet. Humerus ligger [proksimalt|distalt|lateralt] for radius. Clavicula ligger [ventralt|dorsalt|medialt] for columna og [superiort|inferiort|caudalt] for sternum."
+  }
+ ],
+ "open": [
+  {
+   "q": "Nevn fire av skjelettets funksjoner.",
+   "a": "<b>Reisverk</b>, <b>beskyttelse</b>, <b>bevegelse</b>, <b>bloddannelse</b>, <b>minerallager</b>.",
+   "src": "NOKUT des. 2017; des. 2023"
+  }
+ ]
+}

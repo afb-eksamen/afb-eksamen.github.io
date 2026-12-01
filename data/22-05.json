@@ -1,0 +1,134 @@
+{
+ "title": "Menstruasjonssyklusen",
+ "flash": [
+  {
+   "q": "Syklusens lengde og dag 1",
+   "a": "Ca. <b>28 dager</b>. Dag 1 = første blødningsdag."
+  },
+  {
+   "q": "Eggstokken (ovarium) gjennom syklusen",
+   "a": "<b>Follikkelfase</b> (dag 1–14) → <b>eggløsning</b> (ca. dag 14) → <b>lutealfase</b> (dag 15–28, gule legeme)."
+  },
+  {
+   "q": "Livmoren (uterus) gjennom syklusen",
+   "a": "<b>Menstruasjon</b> (1–5) → <b>proliferasjonsfase</b> (østrogen bygger opp) → <b>sekresjonsfase</b> (progesteron klargjør)."
+  },
+  {
+   "q": "Hva utløser eggløsningen?",
+   "a": "Mye østrogen gir en kraftig <b>LH-topp</b>."
+  },
+  {
+   "q": "Når er progesteron høyest?",
+   "a": "I <b>lutealfasen</b> (fra det gule legemet)."
+  },
+  {
+   "q": "Når øker østrogen?",
+   "a": "<b>Fram mot eggløsningen.</b>"
+  },
+  {
+   "q": "Hvorfor kommer menstruasjonen?",
+   "a": "Uten befruktning dør det gule legemet, <b>progesteron og østrogen faller</b>, og endometriet støtes av."
+  },
+  {
+   "q": "Felle: Avstøtes myometriet ved menstruasjon?",
+   "a": "Nei, <b>endometriet</b>."
+  }
+ ],
+ "deep": [
+  {
+   "title": "Syklusen på én tidslinje",
+   "fig": "syklus",
+   "body": "<table><tr><th>Dag</th><th>Eggstokk</th><th>Livmor</th><th>Hormoner</th></tr><tr><td>1–5</td><td>follikkelfase</td><td>menstruasjon</td><td>lavt østrogen og progesteron</td></tr><tr><td>6–14</td><td>follikkelfase</td><td>proliferasjon</td><td>FSH → østrogen ↑</td></tr><tr><td>14</td><td>eggløsning</td><td></td><td>LH-topp</td></tr><tr><td>15–28</td><td>lutealfase</td><td>sekresjon</td><td>progesteron ↑</td></tr></table>"
+  }
+ ],
+ "quiz": [
+  {
+   "q": "Hvilket utsagn om kvinnelige kjønnshormoner er riktig?",
+   "options": [
+    "Østrogen øker fram mot eggløsningen",
+    "Østrogen er størst under blødningen",
+    "Progesteron stanser etter eggløsningen",
+    "Progesteron er størst under blødningen"
+   ],
+   "correct": 0,
+   "expl": "",
+   "src": "NOKUT des. 2020"
+  },
+  {
+   "q": "Når er progesteronproduksjonen høyest?",
+   "options": [
+    "Under menstruasjonen",
+    "I follikkelfasen",
+    "Ved eggløsningen",
+    "I lutealfasen"
+   ],
+   "correct": 3,
+   "expl": "",
+   "src": "NOKUT aug. 2017, oppg. 5.15"
+  },
+  {
+   "q": "Hvilket utsagn om menstruasjonssyklusen er riktig?",
+   "options": [
+    "Progesteron gjør cervixslimet tynnere",
+    "Østrogen bryter ned endometriet",
+    "Myometriet avstøtes",
+    "FSH stimulerer modning av eggceller"
+   ],
+   "correct": 3,
+   "expl": "",
+   "src": "NOKUT apr. 2022, oppg. 27"
+  }
+ ],
+ "tf": [
+  {
+   "q": "Menstruasjonssyklusen",
+   "src": "NOKUT aug. 2021; des. 2021; des. 2018; aug. 2019",
+   "items": [
+    [
+     "Østrogen er størst under blødningen",
+     false
+    ],
+    [
+     "Progesteron stanser rett etter eggløsningen",
+     false
+    ],
+    [
+     "Østrogen øker fram mot eggløsningen",
+     true
+    ],
+    [
+     "Progesteron stiger fra dag 10 til dag 22",
+     true
+    ],
+    [
+     "FSH er stabilt lavt dag 1–14",
+     false
+    ],
+    [
+     "LH er lavest rett før eggløsning",
+     false
+    ],
+    [
+     "LH er høyest rett før eggløsning",
+     true
+    ],
+    [
+     "Progesteron er lavt dag 1–10",
+     true
+    ],
+    [
+     "Kraftig økning av LH gir eggløsning",
+     true
+    ],
+    [
+     "FSH stimulerer modning av follikler",
+     true
+    ],
+    [
+     "Corpus luteum lager lite progesteron",
+     false
+    ]
+   ]
+  }
+ ]
+}

@@ -1,0 +1,131 @@
+{
+ "title": "Regulering av ventilasjonen",
+ "flash": [
+  {
+   "q": "Hvor ligger respirasjonssenteret?",
+   "a": "I <b>den forlengede marg (medulla oblongata)</b> i hjernestammen."
+  },
+  {
+   "q": "Perifere kjemoreseptorer",
+   "a": "I <b>aortabuen og a. carotis</b> (halspulsåren): pO₂, pCO₂ og H⁺ i arterieblodet."
+  },
+  {
+   "q": "Sentrale kjemoreseptorer",
+   "a": "I <b>hjernestammen</b>: H⁺ i hjernens ekstracellulærvæske, som endres med <b>pCO₂</b>."
+  },
+  {
+   "q": "Viktigste stimulus for pusten normalt",
+   "a": "<b>pCO₂</b> (høy CO₂ i plasma)."
+  },
+  {
+   "q": "Hvilke nerver går til pustemusklene?",
+   "a": "<b>Somatisk-motoriske</b>: n. phrenicus (diafragma) og interkostalnervene."
+  },
+  {
+   "q": "Hvilke endringer gir økt ventilasjon?",
+   "a": "<b>Økt pCO₂</b>, <b>økt H⁺</b> (lav pH) og <b>kraftig redusert pO₂</b>."
+  },
+  {
+   "q": "Ved acidose: hva skjer med pusten?",
+   "a": "Frekvensen <b>øker</b>, så mer CO₂ fjernes."
+  },
+  {
+   "q": "Huskeregel for reguleringen",
+   "a": "«<b>Måler → sjef → muskel</b>»: kjemoreseptorer, respirasjonssenteret, pustemuskler."
+  }
+ ],
+ "deep": [
+  {
+   "title": "Måler, sjef og muskel",
+   "fig": "respregulering",
+   "body": "<ol><li><b>Kjemoreseptorer</b> (perifere og sentrale) måler pCO₂, H⁺ og pO₂.</li><li><b>Respirasjonssenteret</b> i medulla oblongata analyserer.</li><li><b>Somatisk-motoriske</b> nerver (n. phrenicus, interkostalnervene) til pustemusklene.</li><li>Ventilasjonen økes, CO₂ luftes ut, pH normaliseres: <b>negativ tilbakekobling</b>.</li></ol>"
+  }
+ ],
+ "quiz": [
+  {
+   "q": "Hvilken endring i arterielt blod fører til økt ventilasjon?",
+   "options": [
+    "Redusert H⁺",
+    "Redusert pCO₂",
+    "Økt pO₂",
+    "Økt H⁺"
+   ],
+   "correct": 3,
+   "expl": "",
+   "src": "NOKUT des. 2021, oppg. 3"
+  },
+  {
+   "q": "Hvor i CNS er respirasjonssenteret plassert?",
+   "options": [
+    "Basalgangliene",
+    "Hypotalamus",
+    "Medulla oblongata",
+    "Talamus"
+   ],
+   "correct": 2,
+   "expl": "",
+   "src": "NOKUT aug. 2021; apr. 2017; apr. 2018; aug. 2022"
+  },
+  {
+   "q": "Hvilken påstand om acidose er riktig?",
+   "options": [
+    "Frekvensen reduseres, mer CO₂ fjernes",
+    "Frekvensen økes, mer CO₂ fjernes",
+    "Frekvensen økes, mindre CO₂ fjernes",
+    "Frekvensen reduseres, mindre CO₂ akkumuleres"
+   ],
+   "correct": 1,
+   "expl": "",
+   "src": "NOKUT des. 2020"
+  },
+  {
+   "q": "Hvilket utsagn om regulering av ventilasjonen er riktig?",
+   "options": [
+    "Kjemoreseptorer måler O₂ og CO₂ i alveoleluften",
+    "Respirasjonssenteret ligger i medulla oblongata",
+    "Respirasjonssenteret sender impulser til alveolene",
+    "Sympatikus stimulerer respirasjonsmusklene"
+   ],
+   "correct": 1,
+   "expl": "",
+   "src": "NOKUT des. 2018, oppg. 7.7"
+  },
+  {
+   "q": "Hva skjer med respirasjonsfrekvensen ved økt pCO₂?",
+   "options": [
+    "Øker",
+    "Endres ikke",
+    "Stanser",
+    "Reduseres"
+   ],
+   "correct": 0,
+   "expl": "",
+   "src": "NOKUT aug. 2022, oppg. 3"
+  },
+  {
+   "q": "Hva er normalt den viktigste stimulusen for økt ventilasjon?",
+   "options": [
+    "Høy CO₂ i alveolluften",
+    "Lav O₂ i plasma",
+    "Lav O₂ i alveolluften",
+    "Høy CO₂ i plasma"
+   ],
+   "correct": 3,
+   "expl": "",
+   "src": "NOKUT des. 2023, oppg. 6"
+  }
+ ],
+ "fill": [
+  {
+   "src": "NOKUT apr. 2023, oppg. 13; des. 2024, oppg. 3",
+   "text": "Respirasjonssenteret ligger i [medulla oblongata|frontallappen|mediastinum]. Perifere kjemoreseptorer i [aortabuen|perifere tubuli|hjernestammen] registrerer pCO₂, H⁺ og pO₂. Sentrale kjemoreseptorer i [hjernestammen|hypotalamus|a. carotis] registrerer H⁺ som endres med [pCO₂|pO₂|HCO₃⁻]. Impulsene går i [somatisk-motoriske nerveceller|sensoriske nerveceller|sympatiske nerveceller]. Normalt er [pCO₂|HCO₃⁻|pO₂] viktigst."
+  }
+ ],
+ "open": [
+  {
+   "q": "Gjør rede for hvordan ventilasjonen reguleres.",
+   "a": "<b>Kjemoreseptorer</b> (2 p): perifere (aortabuen, a. carotis) og sentrale (hjernestammen) registrerer O₂, CO₂ og pH. <b>Respirasjonssenteret</b> (2 p) i medulla oblongata analyserer. <b>Nerveimpulser</b> (2 p) via somatisk-motoriske nerver (n. phrenicus, interkostalnervene) til pustemusklene, så ventilasjonen økes eller reduseres.",
+   "src": "NOKUT des. 2016; aug. 2018; apr. 2022"
+  }
+ ]
+}

@@ -1,0 +1,11 @@
+{"title":"Homeostase","flash":[
+{"q":"Hva er homeostase?","a":"Kroppens evne til å holde det <b>indre miljøet stabilt</b> innenfor smale grenser."},
+{"q":"Negativ tilbakekobling: tre ledd","a":"<b>Reseptor</b> (registrerer) → <b>kontrollsenter</b> (sammenlikner med settpunkt) → <b>effektor</b> (retter opp)."},
+{"q":"Hva er negativ tilbakekobling?","a":"En endring utløser en respons som <b>motvirker</b> endringen. Kroppens viktigste reguleringsprinsipp."},
+{"q":"Eksempler på positiv tilbakekobling","a":"<b>Rier under fødsel</b> (oksytocin) og <b>blodkoagulasjon</b>."},
+{"q":"Hvordan øker nervesystemet blodtrykket etter et fall?","a":"<b>Baroreseptorer</b> → sirkulasjonssenteret → økt <b>sympatisk</b> aktivitet: høyere puls og kraft, og innsnevrede arterioler."},
+{"q":"Hvordan reguleres blodglukose?","a":"Betaceller (høy glukose) → <b>insulin</b>. Alfaceller (lav) → <b>glukagon</b>."},
+{"q":"Hvordan reguleres osmolaritet?","a":"Osmoreseptorer i hypotalamus → <b>ADH og tørst</b> ved høy osmolaritet."}],
+"deep":[{"title":"Negativ tilbakekobling","fig":"tilbakekobling","body":"<table><tr><th>Regulerer</th><th>Reseptor</th><th>Respons</th></tr><tr><td>Temperatur</td><td>termoreseptorer → hypotalamus</td><td>kaldt: skjelving, innsnevring. Varmt: svette, utvidelse</td></tr><tr><td>Blodtrykk</td><td>baroreseptorer</td><td>fall: sympatikus, puls opp, arterioler snevres</td></tr><tr><td>Blodglukose</td><td>alfa- og betaceller</td><td>insulin / glukagon</td></tr><tr><td>Osmolaritet</td><td>osmoreseptorer</td><td>ADH og tørst</td></tr><tr><td>pH, blodgasser</td><td>kjemoreseptorer</td><td>ventilasjon, H⁺ i urinen</td></tr></table>"}],
+"quiz":[{"q":"Hva betyr homeostase?","options":["Ustabilt indre miljø i kroppen","Opprettholdelse av stabilt indre miljø i kroppen","Opphopning av blod","Blodstansing i et kapillær"],"correct":1,"expl":"","src":"NOKUT apr. 2017; des. 2017; aug. 2019"}],
+"fill":[{"src":"NOKUT apr. 2026, oppg. 22; aug. 2021","text":"Et eksempel på negativ feedback er at økt mengde [T3 og T4|TRH og ADH|TRH og PTH] i plasma vil [hemme|fremme] utskillelsen av TSH fra [hypofysen|hypotalamus|tyreoidea] og det tilhørende «releasing-hormonet» fra [hypotalamus|tyreoidea|hypofysen]. Dette fører til at konsentrasjonen av [T3 og T4|TRH og PTH|TRH og ADH] i plasma [synker|øker]."}]}

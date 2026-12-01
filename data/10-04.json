@@ -1,0 +1,90 @@
+{
+ "title": "Hjertesyklus",
+ "flash": [
+  {
+   "q": "Systole og diastole",
+   "a": "<b>Systole:</b> ventriklene trekker seg sammen. <b>Diastole:</b> ventriklene slapper av og fylles."
+  },
+  {
+   "q": "Klaffene i diastolen (fylling)",
+   "a": "<b>AV-klaffene åpne</b>, aorta- og pulmonalklaffen lukket."
+  },
+  {
+   "q": "Klaffene i systolen (utpumping)",
+   "a": "AV-klaffene lukket, <b>aorta- og pulmonalklaffen åpne</b>."
+  },
+  {
+   "q": "Når åpnes aortaklaffen?",
+   "a": "Når trykket i <b>venstre ventrikkel blir høyere enn i aorta</b> (hovedpulsåren)."
+  },
+  {
+   "q": "Hva styrer klaffene?",
+   "a": "<b>Trykkforskjeller</b>. De åpnes passivt i blodets retning."
+  },
+  {
+   "q": "Atriekontraksjonen",
+   "a": "Mot slutten av diastolen fyller atriene på den siste delen av blodet."
+  },
+  {
+   "q": "Når strømmer blodet ut av ventriklene?",
+   "a": "Når <b>pulmonalklaffen (og aortaklaffen) er åpen</b>."
+  }
+ ],
+ "deep": [
+  {
+   "title": "Hjertesyklusen trinn for trinn",
+   "fig": "hjertesyklus",
+   "body": "<ol><li><b>Diastole:</b> blod fra venene → atriene → ventriklene. AV-klaffene åpne.</li><li><b>Atriekontraksjon</b> fyller på det siste.</li><li><b>Systole starter:</b> ventrikkeltrykket stiger, AV-klaffene lukkes (1. hjertelyd).</li><li><b>Utpumping:</b> ventrikkeltrykk > arterietrykk, aorta- og pulmonalklaffen åpnes.</li><li><b>Diastole starter:</b> trykket faller, arterieklaffene lukkes (2. hjertelyd), AV-klaffene åpnes.</li></ol>"
+  }
+ ],
+ "quiz": [
+  {
+   "q": "I hvilken situasjon strømmer blodet ut av ventriklene?",
+   "options": [
+    "Når trikuspidalklaffen er åpen",
+    "Når pulmonalklaffen er åpen",
+    "Når aortaklaffen er lukket",
+    "Når mitralklaffen er åpen"
+   ],
+   "correct": 1,
+   "expl": "",
+   "src": "NOKUT aug. 2021, oppg. 81"
+  },
+  {
+   "q": "Hvilket utsagn om hjertesyklusen er riktig?",
+   "options": [
+    "I diastolen pumpes blodet ut",
+    "I systolen er aortaklaffen lukket",
+    "I systolen pumpes blodet ut fra ventriklene",
+    "I diastolen er mitralklaffen lukket"
+   ],
+   "correct": 2,
+   "expl": "",
+   "src": "NOKUT des. 2018, oppg. 7.6"
+  },
+  {
+   "q": "Hvilke klaffer er åpne når ventriklene pumper blod ut?",
+   "options": [
+    "Aorta og trikuspidal",
+    "Aorta og bikuspidal",
+    "Pulmonal og aorta",
+    "Pulmonal og trikuspidal"
+   ],
+   "correct": 2,
+   "expl": "",
+   "src": "NOKUT apr. 2024; des. 2024"
+  },
+  {
+   "q": "Når starter åpningen av aortaklaffen (trykkurve-figuren)?",
+   "options": [
+    "Når trykket i venstre atrium er høyest",
+    "Når trykket i venstre ventrikkel blir høyere enn i aorta",
+    "Når trykket i aorta er høyest",
+    "Når ventrikkeltrykket faller under atrietrykket"
+   ],
+   "correct": 1,
+   "expl": "I figuren er dette punkt 2.",
+   "src": "NOKUT des. 2024; aug. 2022; apr. 2021"
+  }
+ ]
+}

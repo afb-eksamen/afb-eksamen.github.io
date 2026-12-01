@@ -1,0 +1,8 @@
+{"title":"Basalmetabolisme og energibalanse","flash":[
+{"q":"Basalmetabolisme","a":"Energien kroppen bruker i <b>fullstendig hvile</b> (våken, fastende, behagelig temperatur) for å holde seg i live. Ca. 6–8 MJ per døgn."},
+{"q":"Hva påvirker basalmetabolismen?","a":"<b>Alder</b> (synker), <b>kjønn</b> (høyere hos menn), <b>kroppsvekt</b>, <b>kroppssammensetning</b> (muskler bruker mer enn fett), <b>tyreoideahormoner</b> (øker)."},
+{"q":"Energibalanse","a":"<b>Energi inn = muskelaktivitet + varme + lagret energi.</b>"},
+{"q":"Tyroksin og basalmetabolisme","a":"Tyroksin <b>stimulerer basalmetabolismen</b> i de fleste vev."}],
+"deep":[{"title":"Energibalansen","fig":"energibalanse","body":"<p>Spiser vi mer enn vi bruker, lagres overskuddet (mest som fett). Spiser vi mindre, hentes energi fra lagrene.</p><table><tr><th>Faktor</th><th>Basalmetabolisme</th></tr><tr><td>Høy alder</td><td>↓</td></tr><tr><td>Mann</td><td>↑</td></tr><tr><td>Mye muskler</td><td>↑</td></tr><tr><td>T3/T4</td><td>↑</td></tr></table>"}],
+"quiz":[{"q":"Hvilket utsagn er riktig?","options":["TSH hemmer utskillelsen av T3/T4","Tyroksin senker nerveledningshastigheten","Tyroksin øker parasympatisk virkning","Tyroksin stimulerer basalmetabolismen i de fleste vev"],"correct":3,"expl":"","src":"NOKUT apr. 2021, oppg. 78; des. 2020"}],
+"open":[{"q":"Hva er basalmetabolisme, og nevn tre faktorer som påvirker den.","a":"Energiforbruket i fullstendig hvile for livsviktige funksjoner. Påvirkes av alder, kjønn, kroppsvekt, kroppssammensetning og tyreoideahormoner.","src":"Øvingsoppgave"}]}

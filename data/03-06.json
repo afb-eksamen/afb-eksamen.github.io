@@ -1,0 +1,14 @@
+{"title":"Proteinsyntese","flash":[
+{"q":"Hva er transkripsjon, og hvor skjer det?","a":"I <b>cellekjernen</b>: det lages en <b>mRNA-kopi</b> av genet, som går ut til ribosomene."},
+{"q":"Hva er translasjon, og hvor skjer det?","a":"På <b>ribosomene</b>: mRNA leses tre baser (ett <b>kodon</b>) om gangen, og aminosyrene hektes sammen."},
+{"q":"Hva gjør tRNA?","a":"Frakter <b>aminosyrer</b> til ribosomet. Antikodonet parer seg med kodonet på mRNA."},
+{"q":"Gen","a":"Oppskriften på <b>ett</b> protein."},
+{"q":"DNA","a":"Oppskriften på <b>alle</b> proteinene."},
+{"q":"mRNA","a":"<b>Kopi</b> av koden for ett protein, fra kjernen til ribosomet."},
+{"q":"Ribosom","a":"<b>Setter sammen aminosyrer</b> til protein."},
+{"q":"Hvor i cellen produseres proteiner?","a":"<b>På ribosomene.</b>"}],
+"deep":[{"title":"Fra gen til protein","fig":"proteinsyntese","body":"<ol><li><b>Transkripsjon</b> i kjernen: genet kopieres til mRNA.</li><li><b>Translasjon</b> på ribosomet: hvert kodon (3 baser) = én aminosyre. tRNA bringer aminosyrene.</li><li>Kjeden <b>folder seg</b> til et ferdig protein.</li></ol>"}],
+"quiz":[{"q":"Hvor i cellen produseres proteiner?","options":["På ribosomene","I mitokondriene","I lysosomene","I golgiapparatet"],"correct":0,"expl":"","src":"NOKUT des. 2021; aug. 2018; aug. 2022; des. 2023"},
+{"q":"Hva er et gen?","options":["Et område av DNA som koder for et protein","Hele DNA-molekylet","Det samme som et kromosom","Et arvestoff som koder for et karbohydrat"],"correct":0,"expl":"","src":"NOKUT apr. 2017; aug. 2020; des. 2022"},
+{"q":"Hvor i cellen dannes mRNA?","options":["I cellekjernen","På ribosomene","I golgiapparatet","I lysosomene"],"correct":0,"expl":"Transkripsjonen skjer i kjernen. mRNA avleses på ribosomene.","src":"NOKUT aug. 2021, oppg. 98–101"}],
+"match":[{"q":"Koble funksjon i cellens proteinproduksjon til riktig molekyl/struktur.","src":"NOKUT apr. 2026, oppg. 47","pairs":[["Gen","Oppskrift på ett protein"],["DNA","Oppskrift på alle proteiner"],["mRNA","Kopi av genetisk kode for ett protein"],["Ribosom","Setter sammen aminosyrer til proteiner"]]}]}

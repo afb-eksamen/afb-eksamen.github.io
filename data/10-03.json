@@ -1,0 +1,190 @@
+{
+ "title": "Ledningssystemet og EKG",
+ "flash": [
+  {
+   "q": "Pacemakerceller",
+   "a": "Celler som <b>depolariseres spontant</b> uten signal fra nervesystemet."
+  },
+  {
+   "q": "Hvorfor er sinusknuten pacemakeren?",
+   "a": "Den <b>depolariseres raskest</b> (60–100/min). AV-knuten kan ta over (40–60), ventriklene (20–40)."
+  },
+  {
+   "q": "Ledningssystemet i rekkefølge",
+   "a": "<b>Sinusknuten</b> → atriene → <b>AV-knuten</b> → <b>His-bunten</b> → <b>høyre og venstre ledningsgren</b> → <b>Purkinjefibrene</b> → ventrikkelmuskulaturen."
+  },
+  {
+   "q": "Hvor ligger sinusknuten?",
+   "a": "I veggen av <b>høyre atrium</b> (forkammer), ved øvre hulvene."
+  },
+  {
+   "q": "Hvorfor forsinkes signalet i AV-knuten?",
+   "a": "(0,1–0,2 s) så <b>atriene rekker å fylle ventriklene</b> før de kontraherer."
+  },
+  {
+   "q": "His-bunten",
+   "a": "Leder signalet gjennom anulus fibrosus (fibrøs ring): <b>den eneste elektriske forbindelsen</b> mellom atrier og ventrikler."
+  },
+  {
+   "q": "Purkinjefibrene",
+   "a": "Sprer signalet raskt til alle ventrikkelcellene → koordinert sammentrekning nedenfra og opp."
+  },
+  {
+   "q": "P-takken",
+   "a": "Depolarisering av <b>atriene</b>."
+  },
+  {
+   "q": "QRS-komplekset",
+   "a": "Depolarisering av <b>ventriklene</b>."
+  },
+  {
+   "q": "T-takken",
+   "a": "Repolarisering av <b>ventriklene</b>."
+  },
+  {
+   "q": "Hvilken del av EKG svarer til AV-knuten?",
+   "a": "<b>Fra P til Q.</b>"
+  },
+  {
+   "q": "Hva registrerer et EKG?",
+   "a": "Hjertets <b>elektriske aktivitet</b>, med elektroder på huden."
+  }
+ ],
+ "deep": [
+  {
+   "title": "Ledningssystemet",
+   "fig": "ledning",
+   "body": "<ol><li><b>Sinusknuten</b> (høyre atrium) sender en impuls.</li><li>Den sprer seg i <b>atriene</b> via åpne celleforbindelser, og atriene kontraherer.</li><li><b>AV-knuten</b> forsinker 0,1–0,2 s.</li><li><b>His-bunten</b> gjennom anulus fibrosus.</li><li><b>Ledningsgrenene</b> i septum.</li><li><b>Purkinjefibrene</b> til ventrikkelcellene.</li><li>Koordinert kontraksjon.</li></ol>"
+  },
+  {
+   "title": "EKG",
+   "fig": "ekg",
+   "body": "<table><tr><th>Del</th><th>Viser</th></tr><tr><td>P</td><td>depolarisering av atriene</td></tr><tr><td>P–Q</td><td>ledning gjennom AV-knuten</td></tr><tr><td>QRS</td><td>depolarisering av ventriklene</td></tr><tr><td>T</td><td>repolarisering av ventriklene</td></tr></table>"
+  }
+ ],
+ "quiz": [
+  {
+   "q": "Hva er hensikten med forsinkelsen i AV-knuten?",
+   "options": [
+    "Atriene skal fullføre fyllingen av ventriklene",
+    "Atriene skal starte kontraksjonen",
+    "Ventriklene skal repolariseres",
+    "Ventriklene skal tømmes"
+   ],
+   "correct": 0,
+   "expl": "",
+   "src": "NOKUT aug. 2021, oppg. 80"
+  },
+  {
+   "q": "Hvilken del av EKG svarer til impulsoverføringen i AV-knuten?",
+   "options": [
+    "P til Q",
+    "Q til S",
+    "S til T",
+    "T til P"
+   ],
+   "correct": 0,
+   "expl": "",
+   "src": "NOKUT des. 2020"
+  },
+  {
+   "q": "Hvilken del av EKG viser depolariseringen av ventriklene?",
+   "options": [
+    "T-bølgen",
+    "P-bølgen",
+    "QRS-komplekset",
+    "PQ-tiden"
+   ],
+   "correct": 2,
+   "expl": "",
+   "src": "NOKUT apr. 2021; des. 2023, oppg. 13"
+  }
+ ],
+ "tf": [
+  {
+   "q": "Påstander om ledningssystemet",
+   "src": "NOKUT des. 2025, oppg. 4 (se merknad i notatene om His-bunten)",
+   "items": [
+    [
+     "AV-knuten er normalt pacemakeren til hjertet",
+     false
+    ],
+    [
+     "Sinusknuten leder impulser direkte til ventrikkelcellene",
+     false
+    ],
+    [
+     "His-bunten er den eneste elektriske forbindelsen mellom atriene og ventriklene",
+     true
+    ],
+    [
+     "Purkinjefibrene forsinker impulsene så atriene fullfører kontraksjonen",
+     false
+    ]
+   ]
+  }
+ ],
+ "match": [
+  {
+   "q": "Koble EKG-delen til hva den uttrykker.",
+   "src": "NOKUT des. 2024, oppg. 10",
+   "pairs": [
+    [
+     "T-takken",
+     "Repolarisering av ventriklene"
+    ],
+    [
+     "QRS-komplekset",
+     "Depolarisering av ventriklene"
+    ],
+    [
+     "P-takken",
+     "Depolarisering av atriene"
+    ]
+   ]
+  },
+  {
+   "q": "Sett spredningen av impulsen i riktig rekkefølge.",
+   "src": "NOKUT des. 2020",
+   "pairs": [
+    [
+     "Steg 1",
+     "Depolarisering i sinusknuten"
+    ],
+    [
+     "Steg 2",
+     "Brer seg fra celle til celle i forkamrene"
+    ],
+    [
+     "Steg 3",
+     "Overføres gjennom bindevevsringen"
+    ],
+    [
+     "Steg 4",
+     "Spesialiserte muskelfibre i septum"
+    ],
+    [
+     "Steg 5",
+     "Purkinjefibrene"
+    ],
+    [
+     "Steg 6",
+     "Myokardcellene i ventriklene"
+    ]
+   ]
+  }
+ ],
+ "fill": [
+  {
+   "src": "NOKUT apr. 2021, oppg. 1",
+   "text": "Sammentrekningen styres ved at celler i [sinusknuten|AV-knuten] [depolariseres|repolariseres]. Signalet brer seg fra celle til celle i [atriene|ventriklene] gjennom [åpne celleforbindelser|transmittere]. Det forsinkes i [AV-knuten|Purkinjefibrene|His-bunt] slik at [atriene|ventriklene] kontraherer først. Gjennom anulus fibrosus ledes det i [His-bunt|AV-knuten|Purkinjefibrene]. I ventriklene ledes det videre i [Purkinjefibrene|AV-knuten|His-bunt], som gir [kontraksjon|dilatasjon|relaksasjon]."
+  }
+ ],
+ "open": [
+  {
+   "q": "Forklar hvor de elektriske impulsene oppstår, hvordan de sprer seg og hvilken effekt de har.",
+   "a": "<b>Sinusknuten</b> i høyre atrium (1 p). Sprer seg mellom atriecellene, atriene kontraherer (1 p). <b>AV-knuten</b> forsinker 0,1–0,2 s (1 p). <b>His-bunten</b> → <b>ledningsgrenene</b> i septum → <b>Purkinjefibrene</b> (1 p). Koordinert kontraksjon av ventriklene (0,5 p).",
+   "src": "NOKUT des. 2024, oppg. 9; apr. 2018"
+  }
+ ]
+}

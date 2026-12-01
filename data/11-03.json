@@ -1,0 +1,103 @@
+{
+ "title": "Viktige arterier og vener",
+ "flash": [
+  {
+   "q": "Aortas tre deler",
+   "a": "<b>Aortabuen</b> → <b>aorta descendens</b> (brystet) → <b>aorta abdominalis</b> (buken)."
+  },
+  {
+   "q": "A. carotis communis (felles halspulsåre)",
+   "a": "På <b>halsen</b>. Deler seg i <b>interna</b> (hjernen) og <b>eksterna</b> (ansiktet)."
+  },
+  {
+   "q": "A. brachialis (overarmsarterien)",
+   "a": "<b>Overarmen</b>, kjennes i albuebøyen."
+  },
+  {
+   "q": "A. radialis (spolebeinsarterien)",
+   "a": "<b>Underarmen</b>, tommelsiden av håndleddet."
+  },
+  {
+   "q": "A. renalis (nyrearterien)",
+   "a": "Til <b>nyrene</b>, i buken."
+  },
+  {
+   "q": "A. iliaca communis (felles hoftearterie)",
+   "a": "Aorta (hovedpulsåren) deler seg i bekkenet, én til hvert bein."
+  },
+  {
+   "q": "A. femoralis (lårarterien)",
+   "a": "<b>Låret</b>, kjennes i lysken."
+  },
+  {
+   "q": "A. poplitea (knehasearterien)",
+   "a": "I <b>knehasen</b>."
+  },
+  {
+   "q": "A. tibialis posterior (bakre leggarterie)",
+   "a": "<b>Leggen</b>, bak indre ankelknoke."
+  },
+  {
+   "q": "A. dorsalis pedis (fotryggarterien)",
+   "a": "På <b>fotryggen</b> (a. dorsalis pedis)."
+  },
+  {
+   "q": "V. portae (portvenen)",
+   "a": "Fra tarmen og milten <b>til leveren</b>, med næringsstoffer."
+  },
+  {
+   "q": "V. hepatica",
+   "a": "Fra leveren til v. cava inferior (nedre hulvene)."
+  },
+  {
+   "q": "V. jugularis interna (indre halsvene) og v. subclavia (kragebeinsvenen)",
+   "a": "<b>Jugularis:</b> på halsen fra hjernen. <b>Subclavia:</b> under kragebeinet (clavicula); her munner lymfen ut."
+  }
+ ],
+ "deep": [
+  {
+   "title": "Arteriekart",
+   "fig": "arterier",
+   "body": "<table><tr><th>Arterie</th><th>Hvor</th></tr><tr><td>carotis communis</td><td>halsen</td></tr><tr><td>vertebralis</td><td>halsvirvlene → bakre hjerne</td></tr><tr><td>brachialis</td><td>overarm</td></tr><tr><td>radialis</td><td>underarm, håndledd</td></tr><tr><td>pulmonalis</td><td>thorax</td></tr><tr><td>hepatica / renalis</td><td>lever / nyrer</td></tr><tr><td>iliaca communis</td><td>bekkenet</td></tr><tr><td>femoralis</td><td>låret, lysken</td></tr><tr><td>poplitea</td><td>knehasen</td></tr><tr><td>tibialis posterior / dorsalis pedis</td><td>legg / fotrygg</td></tr></table>"
+  }
+ ],
+ "match": [
+  {
+   "q": "Plasser arteriene på riktig sted.",
+   "src": "NOKUT aug. 2021, oppg. 14",
+   "pairs": [
+    [
+     "A. tibialis posterior",
+     "I leggen"
+    ],
+    [
+     "A. renalis",
+     "I buken"
+    ],
+    [
+     "A. cerebri media",
+     "I hjernen"
+    ],
+    [
+     "A. carotis communis",
+     "På halsen"
+    ],
+    [
+     "A. radialis",
+     "I underarmen"
+    ],
+    [
+     "A. pulmonalis",
+     "I thorax"
+    ]
+   ]
+  }
+ ],
+ "open": [
+  {
+   "q": "Navngi på latin to arterier på armen og to på beinet, og beskriv plasseringen.",
+   "a": "Arm: <b>a. brachialis</b> (overarm, albuebøyen), <b>a. radialis</b> (tommelsiden av håndleddet). Bein: <b>a. femoralis</b> (lysken, låret), <b>a. poplitea</b> (knehasen). Også a. tibialis posterior og a. dorsalis pedis.",
+   "src": "NOKUT apr. 2017, oppg. 1e"
+  }
+ ]
+}

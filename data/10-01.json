@@ -1,0 +1,82 @@
+{
+ "title": "Plassering, perikard og oppbygning",
+ "flash": [
+  {
+   "q": "Hvor ligger hjertet?",
+   "a": "I <b>mediastinum</b> (midtre brystrom), bak brystbeinet (sternum), mellom lungene, på diafragma (mellomgulvet). Ca. 2/3 til venstre. <b>Apex</b> (hjertespissen) peker ned, fram og til venstre."
+  },
+  {
+   "q": "Perikard (hjerteposen)",
+   "a": "Hjerteposen: <b>fast bindevevslag</b> (beskytter, forankrer, hindrer overfylling) + tynn hinne i to lag med <b>perikardhulen</b> imellom."
+  },
+  {
+   "q": "Perikardhulen",
+   "a": "Tynt væskesjikt som gir <b>friksjonsfri bevegelse</b>."
+  },
+  {
+   "q": "Hjerteveggens tre lag",
+   "a": "<b>Epikard</b> (ytterst), <b>myokard</b> (muskel), <b>endokard</b> (innerst)."
+  },
+  {
+   "q": "Hvilket lag kler innsiden av hjertet?",
+   "a": "<b>Endokard (hjertets innerste lag).</b>"
+  },
+  {
+   "q": "Hvor er myokard (hjertemuskelen) tykkest?",
+   "a": "I <b>venstre ventrikkel</b>, som pumper blod til hele kroppen."
+  },
+  {
+   "q": "Septum (skilleveggen)",
+   "a": "Hjerteskilleveggen mellom høyre og venstre side."
+  },
+  {
+   "q": "Anulus fibrosus (fibrøs ring)",
+   "a": "Bindevevsring mellom atrier og ventrikler: klaffene er festet her, og den <b>isolerer elektrisk</b>."
+  },
+  {
+   "q": "Papillemuskler og chordae tendineae (senetråder)",
+   "a": "Holder AV-klaffene <b>lukket når ventriklene kontraherer</b>, så de ikke slår opp i atriene."
+  }
+ ],
+ "deep": [
+  {
+   "title": "Hjertets kamre og vegg",
+   "fig": "hjertet",
+   "body": "<p><b>Høyre side:</b> oksygenfattig blod fra kroppen til lungene. <b>Venstre side:</b> oksygenrikt blod fra lungene til kroppen.</p><p><b>Vegg:</b> epikard – myokard – endokard. <b>Perikard</b> rundt med væskefylt perikardhule.</p>",
+   "figNote": "Eksamen har ofte en nummerert hjertefigur (6–10 strukturer). Notatene har figurene."
+  }
+ ],
+ "quiz": [
+  {
+   "q": "Hvilken funksjon har papillemusklene?",
+   "options": [
+    "Holder klaffene åpne i systolen",
+    "Holder klaffene lukket når ventriklene kontraherer",
+    "Holder klaffene lukket når atriene kontraherer",
+    "Holder klaffene lukket når ventriklene relakserer"
+   ],
+   "correct": 1,
+   "expl": "",
+   "src": "NOKUT aug. 2021, oppg. 72"
+  },
+  {
+   "q": "Hvilket lag kler innsiden av hjertet?",
+   "options": [
+    "Perikard",
+    "Epikard",
+    "Endotel",
+    "Endokard"
+   ],
+   "correct": 3,
+   "expl": "",
+   "src": "NOKUT aug. 2021, oppg. 73"
+  }
+ ],
+ "open": [
+  {
+   "q": "Beskriv hjertets oppbygning: kamre, klaffer, lagene i veggen, septum, anulus fibrosus, papillemuskler og chordae tendineae.",
+   "a": "<b>Fire kamre</b>: to atrier øverst, to ventrikler nederst. <b>Klaffer</b>: trikuspidal, mitral, pulmonal, aorta. <b>Vegg</b>: endokard, myokard, epikard. <b>Septum</b> skiller sidene. <b>Anulus fibrosus</b>: bindevevsring der klaffene sitter, isolerer elektrisk. <b>Papillemuskler</b> med <b>chordae tendineae</b> hindrer at AV-klaffene slår tilbake.",
+   "src": "NOKUT aug. 2020, oppg. 2a; apr. 2022, oppg. 6"
+  }
+ ]
+}

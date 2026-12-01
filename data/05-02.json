@@ -1,0 +1,114 @@
+{
+ "title": "Epitelvev og kjertler",
+ "flash": [
+  {
+   "q": "Hva er epitelvev?",
+   "a": "Celler som ligger <b>tett inntil hverandre</b> og <b>kler overflater</b>: hud, hulorganer, blodårer."
+  },
+  {
+   "q": "Enlaget plateepitel",
+   "a": "Ett lag flate celler. God for <b>diffusjon</b>, men <b>liten mekanisk styrke</b>. Alveoler, kapillærer. I blodårene heter det <b>endotel</b>."
+  },
+  {
+   "q": "Flerlaget plateepitel",
+   "a": "Mange lag, <b>stor mekanisk styrke</b>. Huden (epidermis), munnhulen, spiserøret (oesophagus)."
+  },
+  {
+   "q": "Sylinderepitel",
+   "a": "Høye celler som <b>skiller ut og absorberer</b>. Tarmen, luftveiene, kjertler."
+  },
+  {
+   "q": "Sylinderepitel i tarmen",
+   "a": "Har <b>mikrovilli</b> som gir stor overflate for absorpsjon."
+  },
+  {
+   "q": "Respiratorisk epitel",
+   "a": "<b>Slimceller</b> fanger partikler, <b>cilier</b> børster dem opp mot svelget (pharynx)."
+  },
+  {
+   "q": "Eksokrine kjertler",
+   "a": "Har <b>utførselsgang</b> til en overflate. Svette-, spytt- og talgkjertler, bukspyttets enzymdel."
+  },
+  {
+   "q": "Endokrine kjertler",
+   "a": "<b>Ingen utførselsgang</b>. Skiller ut <b>hormoner</b> rett i blodet. Skjoldkjertelen, binyrene, langerhanske øyer."
+  },
+  {
+   "q": "Felle: Hva består epidermis (overhuden) av?",
+   "a": "<b>Flerlaget plateepitel</b>, ikke enlaget."
+  }
+ ],
+ "deep": [
+  {
+   "title": "Tre typer epitel",
+   "fig": "epitel",
+   "body": "<table><tr><th>Type</th><th>Egenskap</th><th>Hvor</th></tr><tr><td><b>Enlaget plateepitel</b></td><td>diffusjon, liten styrke</td><td>alveoler, kapillærer (endotel)</td></tr><tr><td><b>Flerlaget plateepitel</b></td><td>stor styrke</td><td>hud, munn, spiserør</td></tr><tr><td><b>Sylinderepitel</b></td><td>sekresjon og absorpsjon</td><td>tarm (mikrovilli), luftveier (cilier, slim)</td></tr></table>"
+  },
+  {
+   "title": "Eksokrine og endokrine kjertler",
+   "body": "<p><b>Eksokrine</b> har utførselsgang ut på en overflate (svette, spytt, talg, bukspytt). <b>Endokrine</b> har ingen gang og skiller ut hormoner rett i blodet.</p><p class='tip'>Huskeregel: <b>ekso</b> = ut, <b>endo</b> = inn (i blodet).</p>"
+  }
+ ],
+ "quiz": [
+  {
+   "q": "Hvilket utsagn om respiratorisk epitel er riktig?",
+   "options": [
+    "Har slimproduserende celler og cilier som transporterer partikler ut av luftveiene",
+    "Har slimproduserende celler og mikrovilli som øker diffusjonsoverflaten",
+    "Har slimproduserende celler som fukter alveolveggen",
+    "Har slimproduserende celler som opprettholder adhesjonskrefter"
+   ],
+   "correct": 0,
+   "expl": "Mikrovilli finnes i tarmen.",
+   "src": "NOKUT apr. 2021, oppg. 62"
+  },
+  {
+   "q": "Hvilket utsagn om kjertler er riktig?",
+   "options": [
+    "Eksokrine kjertler skiller ut hormoner til blodbanen",
+    "Endokrine kjertler skiller ut slim til en overflate",
+    "Svettekjertler er eksokrine kjertler",
+    "Talgkjertler er endokrine kjertler"
+   ],
+   "correct": 2,
+   "expl": "",
+   "src": "NOKUT apr. 2021; apr. 2017; des. 2017"
+  },
+  {
+   "q": "Velg riktig påstand om hudens barrierefunksjon.",
+   "options": [
+    "Hudoverflaten har høy pH",
+    "Barrierefunksjonen forsterkes av talgproduksjonen",
+    "Patogene mikroorganismer forsterker normalfloraen",
+    "Enlaget plateepitel danner et slitesterkt ytre lag"
+   ],
+   "correct": 1,
+   "expl": "Huden har lav pH og flerlaget plateepitel.",
+   "src": "NOKUT des. 2025, oppg. 47"
+  },
+  {
+   "q": "Hvilket utsagn om epitel er riktig?",
+   "options": [
+    "Tarmslimhinnen består av flerlaget plateepitel",
+    "Endotel er det samme som flerlaget plateepitel",
+    "Epidermis består av enlaget sylinderepitel",
+    "Epidermis består av flerlaget plateepitel"
+   ],
+   "correct": 3,
+   "expl": "",
+   "src": "NOKUT des. 2016, oppg. 5.4"
+  },
+  {
+   "q": "Hva kalles en gruppe epitelceller med utførselsgang til en kroppsoverflate?",
+   "options": [
+    "Eksokrin kjertel",
+    "Enlaget plateepitel",
+    "Flerlaget plateepitel",
+    "Endokrin kjertel"
+   ],
+   "correct": 0,
+   "expl": "",
+   "src": "NOKUT apr. 2023, oppg. 52"
+  }
+ ]
+}

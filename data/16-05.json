@@ -1,0 +1,161 @@
+{
+ "title": "Bukspytt, galle og leveren",
+ "flash": [
+  {
+   "q": "Pankreas (bukspyttkjertelen): eksokrin og endokrin",
+   "a": "<b>Eksokrin (98 %):</b> bukspytt til duodenum via pankreasgangen. <b>Endokrin (2 %):</b> insulin og glukagon til blodet."
+  },
+  {
+   "q": "Bukspyttets innhold",
+   "a": "<b>Amylase</b> (karbohydrater), <b>proteaser</b>/trypsin (proteiner), <b>lipase</b> (fett), <b>HCO₃⁻</b> (nøytraliserer syre)."
+  },
+  {
+   "q": "Hvorfor fordøyer ikke pankreas (bukspyttkjertelen) seg selv?",
+   "a": "Proteasene skilles ut som <b>inaktive forstadier</b> (f.eks. trypsinogen)."
+  },
+  {
+   "q": "Leverens blodforsyning",
+   "a": "<b>A. hepatica</b> (O₂-rikt) og <b>v. portae</b> (næringsstoffer fra tarmen)."
+  },
+  {
+   "q": "Leverens funksjoner",
+   "a": "<b>Plasmaproteiner</b>, <b>avgifting</b>, <b>konjugering</b> (bilirubin), <b>kolesterol</b>, <b>galle</b>, <b>glykogenlager</b>, ketonlegemer, glukoneogenese, ammoniakk → <b>urea</b>, lagrer A, D, B12 og jern."
+  },
+  {
+   "q": "Galleblæren",
+   "a": "Under leveren. <b>Lagrer og konsentrerer galle</b>. Trekker seg sammen ved <b>CCK</b> (fettrike måltider)."
+  },
+  {
+   "q": "Hvor tømmes galle og bukspytt?",
+   "a": "I <b>duodenum</b> (papilla Vateri)."
+  },
+  {
+   "q": "Gallesaltenes funksjon",
+   "a": "<b>Emulgerer fett</b> (små dråper) så lipase får større flate. Bryter ikke ned fett selv."
+  },
+  {
+   "q": "Enterohepatisk sirkulasjon",
+   "a": "Ca. 95 % av gallesaltene tas opp i siste del av <b>ileum</b> (krummtarmen) og går tilbake til leveren."
+  },
+  {
+   "q": "Gallestein i gallegangen",
+   "a": "Smerter, infeksjon, <b>gulsott</b> (mørk urin, lys avføring), evt. pankreatitt."
+  }
+ ],
+ "deep": [
+  {
+   "title": "Lever, galleblære og pankreas",
+   "fig": "lever-galle",
+   "body": "<p>Gallegangene: ductus hepaticus + ductus cysticus → <b>ductus choledochus</b>, som møter pankreasgangen i <b>papilla Vateri</b> i duodenum.</p><table><tr><th>Bukspytt</th><th>Virkning</th></tr><tr><td>Amylase</td><td>karbohydrater</td></tr><tr><td>Proteaser</td><td>proteiner</td></tr><tr><td>Lipase</td><td>fett</td></tr><tr><td>HCO₃⁻</td><td>nøytraliserer syre</td></tr></table>"
+  }
+ ],
+ "quiz": [
+  {
+   "q": "Hvor i fordøyelseskanalen tilføres galle og bukspytt?",
+   "options": [
+    "I ventrikkelen",
+    "I duodenum",
+    "I jejunum",
+    "I ileum"
+   ],
+   "correct": 1,
+   "expl": "",
+   "src": "NOKUT des. 2021; aug. 2021"
+  },
+  {
+   "q": "Hvilket utsagn om fordøyelsesenzymer er riktig?",
+   "options": [
+    "Lipase og amylase lages i leveren",
+    "Pepsin lages i leveren",
+    "Lipase, amylase og proteaser lages i pankreas",
+    "Pepsin lages i pankreas"
+   ],
+   "correct": 2,
+   "expl": "",
+   "src": "NOKUT des. 2016; aug. 2017"
+  },
+  {
+   "q": "Hvilket utsagn om leveren er riktig?",
+   "options": [
+    "Mottar blod med næringsstoffer fra tarmen via portvenen",
+    "Gjør vannløselige stoffer fettløselige",
+    "Ligger bak milten på venstre side",
+    "Mottar galle fra pankreas"
+   ],
+   "correct": 0,
+   "expl": "",
+   "src": "NOKUT des. 2016, oppg. 5.10"
+  }
+ ],
+ "match": [
+  {
+   "q": "Funksjoner av stoffene i bukspyttet.",
+   "src": "NOKUT des. 2021, oppg. 36",
+   "pairs": [
+    [
+     "Spalter fett",
+     "Lipase"
+    ],
+    [
+     "Spalter karbohydrater",
+     "Amylase"
+    ],
+    [
+     "Spalter proteiner",
+     "Proteaser"
+    ],
+    [
+     "Nøytraliserer syre",
+     "Hydrogenkarbonat"
+    ]
+   ]
+  },
+  {
+   "q": "Sett sammen funksjon og struktur.",
+   "src": "NOKUT aug. 2021, oppg. 10; apr. 2023, oppg. 36",
+   "pairs": [
+    [
+     "Skiller ut trypsinogen",
+     "Bukspyttkjertel"
+    ],
+    [
+     "Lagrer avføring",
+     "Tykktarm"
+    ],
+    [
+     "Lagrer galle som tømmes ved fettrike måltider",
+     "Galleblære"
+    ],
+    [
+     "Produserer galle som emulgerer fett",
+     "Lever"
+    ],
+    [
+     "Lagrer glykogen og fettstoffer",
+     "Lever "
+    ],
+    [
+     "Mesteparten av K-vitaminsyntesen",
+     "Tykktarm "
+    ]
+   ]
+  }
+ ],
+ "open": [
+  {
+   "q": "Nevn tre enzymer i bukspytt og deres funksjoner.",
+   "a": "<b>Amylase</b>: karbohydrater. <b>Proteaser</b> (trypsin): proteiner. <b>Lipase</b>: triglyserider.",
+   "src": "NOKUT apr. 2026, oppg. 39; apr. 2017; des. 2017"
+  },
+  {
+   "q": "Beskriv to (eller fire) av leverens funksjoner.",
+   "a": "Lager <b>galle</b>; lagrer <b>glykogen</b>; lager <b>plasmaproteiner</b>; <b>urea</b> fra ammoniakk; <b>avgifter</b> legemidler og hormoner; <b>konjugerer bilirubin</b>; lager kolesterol; lagrer vitaminer og jern.",
+   "src": "NOKUT apr. 2026; apr. 2017; aug. 2018"
+  },
+  {
+   "q": "Nevn galleblærens funksjoner og beskriv gallens funksjoner.",
+   "a": "Galleblæren <b>lagrer og konsentrerer</b> galle og tømmer den ved CCK. Gallen <b>emulgerer fett</b>, hjelper absorpsjon av fett og A, D, E, K, og <b>skiller ut</b> bilirubin, kolesterol og legemidler.",
+   "src": "NOKUT apr. 2018, oppg. 6c–d"
+  }
+ ]
+}

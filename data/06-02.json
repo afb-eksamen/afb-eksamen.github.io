@@ -1,0 +1,18 @@
+{"title":"Nervecellen og nerveimpulsen","flash":[
+{"q":"Dendritter","a":"Korte utløpere som <b>mottar</b> stimulerende eller hemmende signaler."},
+{"q":"Akson","a":"Lang utløper som <b>leder aksjonspotensialet bort fra cellekroppen</b>."},
+{"q":"Hilus (aksonhaugen)","a":"Der signalene <b>summeres</b> og det avgjøres om et aksjonspotensial sendes."},
+{"q":"Hvilemembranpotensial og terskel","a":"Hvile ca. <b>−70 mV</b>. Terskel ca. <b>−55 mV</b>."},
+{"q":"Depolarisering","a":"Spenningsstyrte <b>Na⁺-kanaler</b> åpnes, Na⁺ strømmer inn, innsiden blir positiv (ca. +30 mV)."},
+{"q":"Repolarisering","a":"Trege <b>K⁺-kanaler</b> åpnes, K⁺ strømmer ut, innsiden blir negativ igjen."},
+{"q":"Refraktærperioden","a":"Kort hyperpolarisering der nytt aksjonspotensial ikke kan utløses. Hindrer at impulsen går baklengs."},
+{"q":"«Alt eller intet»","a":"Aksjonspotensialet er alltid like stort. Sterkere stimulus gir <b>høyere frekvens</b>, ikke større impuls."},
+{"q":"Myelinets funksjon","a":"<b>Isolerer aksonet</b>, impulsen hopper mellom <b>Ranviers innsnøringer</b> (saltatorisk ledning): raskere (opptil 100 m/s) og sparer energi."},
+{"q":"Hvem lager myelin i PNS og CNS?","a":"<b>Schwanns celler</b> (PNS) og <b>oligodendrocytter</b> (CNS)."},
+{"q":"Hvorfor kjenner man berøring før smerte når man slår tåen?","a":"Mange smertefibrer er <b>umyeliniserte</b> og leder saktere."},
+{"q":"Multippel sklerose (MS)","a":"Myelinet i CNS angripes → dårligere nerveledning."}],
+"deep":[{"title":"Aksjonspotensialet steg for steg","fig":"aksjonspotensial","body":"<ol><li><b>Hvile</b> −70 mV: Na⁺/K⁺-pumpen og K⁺-lekkasje.</li><li><b>Terskel</b> −55 mV nås ved hilus (summen av stimulerende og hemmende synapser).</li><li><b>Depolarisering:</b> Na⁺-kanaler åpnes, Na⁺ inn.</li><li><b>Repolarisering:</b> K⁺-kanaler åpnes, K⁺ ut.</li><li><b>Hyperpolarisering</b> og refraktærperiode.</li><li>Tilbake til hvile.</li></ol>"},
+{"title":"Med og uten myelin","fig":"myelin","body":"<table><tr><th></th><th>Umyelinisert</th><th>Myelinisert</th></tr><tr><td>Na⁺ inn</td><td>langs hele aksonet</td><td>bare ved Ranviers innsnøringer</td></tr><tr><td>Ledning</td><td>sammenhengende bølge</td><td>hopper (saltatorisk)</td></tr><tr><td>Fart</td><td>ca. 2 m/s</td><td>opptil ca. 100 m/s</td></tr></table>"}],
+"quiz":[{"q":"Hva kan utløse et aksjonspotensial i nevronets cellemembran?","options":["Lukking av K⁺-kanaler","Lukking av Na⁺-kanaler","Åpning av Na⁺-kanaler","Åpning av K⁺-kanaler"],"correct":2,"expl":"","src":"NOKUT aug. 2021, oppg. 69"}],
+"match":[{"q":"Koble struktur og funksjon.","src":"NOKUT des. 2025, oppg. 16; apr. 2026, oppg. 12","pairs":[["Akson","Leder aksjonspotensial fra cellekroppen"],["Dendritt","Mottar stimulerende eller hemmende stimuli"],["Myelin","Gjør at nerveimpulsen går raskere"]]}],
+"open":[{"q":"Beskriv myelins innvirkning på nerveledning i myeliniserte nervefibrer.","a":"Myelin <b>isolerer aksonet</b>, slik at impulsen hopper mellom Ranviers innsnøringer. Det gir <b>raskere nerveledning</b>.","src":"NOKUT des. 2025, oppg. 17; apr. 2021"}]}

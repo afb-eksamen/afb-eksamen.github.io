@@ -1,0 +1,77 @@
+{
+ "title": "Hukommelse og vaksiner",
+ "notion": "4173e1e711e981929f45e3f7ae380552",
+ "flash": [
+  {
+   "q": "Hva er primærrespons?",
+   "a": "Første møte med et antigen. Tar <b>1–2 uker</b>, fordi riktig lymfocytt først må finnes og klones. Etterpå blir det igjen <b>hukommelsesceller</b>."
+  },
+  {
+   "q": "Hva er sekundærrespons?",
+   "a": "Nytt møte med samme antigen: hukommelsescellene deler seg raskt, og reaksjonen blir <b>raskere og kraftigere</b>, ofte før vi blir syke."
+  },
+  {
+   "q": "Hva er immunisering?",
+   "a": "At kroppen blir beskyttet ved at det er dannet <b>hukommelsesceller</b> mot et antigen."
+  },
+  {
+   "q": "Hva inneholder en vaksine?",
+   "a": "<b>Antigen</b> fra en mikrobe: drepte eller svekkede mikrober, eller deler av overflaten. Kan ikke formere seg og gir ikke sykdom."
+  },
+  {
+   "q": "Hva ønsker man å oppnå med vaksinering?",
+   "a": "En <b>spesifikk immunreaksjon</b> som danner <b>hukommelsesceller</b>, som <b>reagerer raskt</b> ved senere smitte og <b>forhindrer eller begrenser</b> sykdom."
+  },
+  {
+   "q": "Aktiv immunitet",
+   "a": "Kroppen lager <b>selv</b> antistoffer og hukommelsesceller (infeksjon eller vaksine). Tar tid, men varer lenge."
+  },
+  {
+   "q": "Passiv immunitet",
+   "a": "<b>Ferdige antistoffer</b> fra noen andre. Virker straks, men er midlertidig. F.eks. IgG fra mor via morkaken (placenta), IgA via morsmelken."
+  },
+  {
+   "q": "Hva er effekten av hukommelsesceller?",
+   "a": "<b>Rask bekjempelse av infeksjon</b>. (De hindrer ikke selve smitten.)"
+  }
+ ],
+ "deep": [
+  {
+   "title": "Primær og sekundær respons",
+   "fig": "primar-sekundar",
+   "body": "<p>Første møte tar 1–2 uker, og IgM kommer først. Ved neste møte gir hukommelsescellene mye mer antistoff (særlig IgG), og mye raskere. Det er dette vaksiner utnytter.</p><p class='tip'>Vaksinen gir en primærrespons <i>på forhånd</i>, så det ekte møtet blir en sekundærrespons.</p>"
+  }
+ ],
+ "quiz": [
+  {
+   "q": "Hva er effekten av hukommelsesceller?",
+   "options": [
+    "Gir rask bekjempelse av infeksjon",
+    "Unngår smitte",
+    "Forsterker barriereforsvaret",
+    "Fører til feberstigning"
+   ],
+   "correct": 0,
+   "expl": "Du kan fortsatt bli smittet, men infeksjonen bekjempes raskt.",
+   "src": "NOKUT apr. 2023, oppg. 42"
+  },
+  {
+   "q": "Et nyfødt barn er beskyttet mot enkelte infeksjoner de første månedene fordi det har fått IgG fra mor gjennom morkaken. Hva slags immunitet er dette?",
+   "options": [
+    "Aktiv immunitet",
+    "Passiv immunitet",
+    "Medfødt barriereforsvar",
+    "Sekundærrespons"
+   ],
+   "correct": 1,
+   "expl": "Ferdige antistoffer fra en annen gir passiv, midlertidig immunitet uten hukommelsesceller.",
+   "src": "Øvingsoppgave"
+  }
+ ],
+ "fill": [
+  {
+   "src": "NOKUT aug. 2021, oppg. 34, og apr. 2022, oppg. 10",
+   "text": "En vaksine gjør at immunforsvaret eksponeres for [antigen|antistoff] fra patogene mikrober. Hensikten er at immunsystemet ved senere eksponering raskt vil hindre [sykdom|smitte] hos den vaksinerte. Den forsterkede responsen kommer fordi det ble dannet [hukommelsesceller|histamin]. Disse reagerer raskt på mikrobens [antigen|antistoff] ved ny smitte. Responsen skyldes aktivering av det [spesifikke|uspesifikke] immunforsvaret, ved at det raskt mobiliseres [antistoff|antigen] som virker [ekstracellulært|intracellulært], og [T-lymfocytter|B-lymfocytter] som angriper infiserte celler ved intracellulære infeksjoner."
+  }
+ ]
+}

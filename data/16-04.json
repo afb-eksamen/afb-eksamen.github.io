@@ -1,0 +1,144 @@
+{
+ "title": "Magesekken",
+ "flash": [
+  {
+   "q": "Magesekkens viktigste funksjon",
+   "a": "<b>Midlertidig lager</b>, slik at tarmen får maten porsjonsvis. Elter og blander med magesaft."
+  },
+  {
+   "q": "Hovedceller",
+   "a": "Skiller ut <b>pepsinogen</b> → <b>pepsin</b>, som spalter proteiner."
+  },
+  {
+   "q": "Parietalceller",
+   "a": "Skiller ut <b>saltsyre</b> (pH 1–2) og <b>intrinsisk faktor</b>."
+  },
+  {
+   "q": "Saltsyrens funksjoner",
+   "a": "Denaturerer proteiner, <b>dreper mikrober</b>, aktiverer pepsinogen til pepsin."
+  },
+  {
+   "q": "Intrinsisk faktor",
+   "a": "Binder <b>vitamin B12</b>, nødvendig for opptak i ileum (krummtarmen)."
+  },
+  {
+   "q": "Hva beskytter slimhinnen mot syren?",
+   "a": "<b>Slim</b> og <b>HCO₃⁻</b>."
+  },
+  {
+   "q": "Gastrin",
+   "a": "Fra hormonceller ved fylling. Øker saltsyre og bevegelser."
+  },
+  {
+   "q": "Pylorus (nedre magemunn)",
+   "a": "Ringmuskel som slipper litt og litt over i duodenum (tolvfingertarmen)."
+  },
+  {
+   "q": "Hva bremser magetømmingen?",
+   "a": "<b>CCK og sekretin</b> fra duodenum (tolvfingertarmen) når fett og syre kommer dit."
+  },
+  {
+   "q": "Magesekkens fire deler",
+   "a": "<b>Cardia</b> (øvre magemunn), <b>fundus</b> (magesekkens kuppel), <b>corpus</b>, <b>antrum</b> (nedre del av magesekken) → pylorus (nedre magemunn)."
+  },
+  {
+   "q": "Felle: Lager magesekken lipase?",
+   "a": "Nei, lipase kommer fra <b>pankreas</b> (bukspyttkjertelen)."
+  },
+  {
+   "q": "Felle: Starter proteinnedbrytningen i munnen?",
+   "a": "Nei, i <b>magesekken</b> (pepsin)."
+  }
+ ],
+ "deep": [
+  {
+   "title": "Magesekkens celler",
+   "fig": "magesekk",
+   "body": "<table><tr><th>Celle</th><th>Skiller ut</th><th>Virkning</th></tr><tr><td>Hovedceller</td><td>pepsinogen</td><td>pepsin spalter protein</td></tr><tr><td>Parietalceller</td><td>HCl, intrinsisk faktor</td><td>pH 1–2, B12-opptak</td></tr><tr><td>Slimceller</td><td>slim</td><td>beskytter slimhinnen</td></tr><tr><td>Hormonceller</td><td>gastrin</td><td>HCl ↑, bevegelser ↑</td></tr></table>"
+  }
+ ],
+ "quiz": [
+  {
+   "q": "Hvilket utsagn om fordøyelse er riktig?",
+   "options": [
+    "Parietalceller skiller ut pepsinogen",
+    "Intrinsisk faktor er viktig for opptak av B12 i tynntarmen",
+    "Gastrin skilles ut fra tykktarmen",
+    "Proteinnedbrytningen starter i munnhulen"
+   ],
+   "correct": 1,
+   "expl": "",
+   "src": "NOKUT apr. 2026; des. 2021; apr. 2021; des. 2023"
+  },
+  {
+   "q": "Hvilket utsagn om sekresjon i ventrikkelen er riktig?",
+   "options": [
+    "Parietalcellene skiller ut saltsyre som gir lav pH",
+    "Parietalcellene skiller ut mucin",
+    "Hovedcellene skiller ut lipase",
+    "Hovedcellene skiller ut HCO₃⁻"
+   ],
+   "correct": 0,
+   "expl": "",
+   "src": "NOKUT des. 2016; aug. 2017"
+  }
+ ],
+ "match": [
+  {
+   "q": "Koble funksjon og struktur.",
+   "src": "NOKUT apr. 2026, oppg. 40",
+   "pairs": [
+    [
+     "Bryter ned og absorberer næringsstoffer",
+     "Tynntarm"
+    ],
+    [
+     "Skiller ut HCO₃⁻ som nøytraliserer saltsyre",
+     "Bukspyttkjertel"
+    ],
+    [
+     "Lagrer glykogen og fettstoffer",
+     "Lever"
+    ],
+    [
+     "Produserer intrinsisk faktor",
+     "Magesekk"
+    ]
+   ]
+  },
+  {
+   "q": "Koble funksjon og struktur.",
+   "src": "NOKUT des. 2025, oppg. 42",
+   "pairs": [
+    [
+     "Plasmaproteiner og kolesterol",
+     "Hepar"
+    ],
+    [
+     "Amylase, lipase, protease og HCO₃⁻",
+     "Pankreas"
+    ],
+    [
+     "Saltsyre, pepsinogen og intrinsisk faktor",
+     "Ventrikkel"
+    ],
+    [
+     "Absorpsjon av vitamin B12",
+     "Ileum"
+    ]
+   ]
+  }
+ ],
+ "open": [
+  {
+   "q": "Beskriv tre av ventrikkelens funksjoner.",
+   "a": "<b>Lager</b> maten, <b>elter</b> til kymus, <b>proteinfordøyelse</b> (pepsin), <b>dreper mikrober</b> (HCl), lager <b>intrinsisk faktor</b>, porsjonsvis tømming.",
+   "src": "NOKUT apr. 2017; aug. 2018"
+  },
+  {
+   "q": "Nevn funksjonen til intrinsisk faktor.",
+   "a": "Binder <b>vitamin B12</b> og trengs for opptak i ileum.",
+   "src": "NOKUT des. 2018, oppg. 5e"
+  }
+ ]
+}

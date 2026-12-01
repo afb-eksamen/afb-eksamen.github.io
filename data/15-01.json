@@ -1,0 +1,17 @@
+{"title":"Væskerommene og vannbalansen","flash":[
+{"q":"Hvor mye av kroppsvekten er vann?","a":"Ca. <b>60 %</b> (ca. 42 L hos 70 kg). Mindre hos eldre og ved mye fett, mer hos småbarn."},
+{"q":"Intracellulærvæske","a":"Ca. <b>2/3</b> (ca. 28 L). Viktigste ion: <b>K⁺</b>."},
+{"q":"Ekstracellulærvæske","a":"Ca. <b>1/3</b> (ca. 14 L): vevsvæske, plasma (ca. 3 L) og lymfe. Viktigste ion: <b>Na⁺</b>."},
+{"q":"Osmose","a":"<b>Passiv transport av vann</b> mot stedet med <b>høyest konsentrasjon av løste stoffer</b>."},
+{"q":"Vann inn per døgn","a":"Drikke (ca. 1,5 L), mat (ca. 0,7 L), metabolsk vann (ca. 0,3 L). Totalt ca. 2,5 L."},
+{"q":"Vann ut per døgn","a":"<b>Urin</b> (ca. 1,5 L), svette og fordampning fra huden, utåndingsluft, avføring."},
+{"q":"Hvor kan kroppen regulere vanntapet nøyaktig?","a":"I <b>nyrene</b> (ADH og aldosteron)."},
+{"q":"Drikker rent vann: osmolariteten?","a":"<b>Synker</b> i plasma og vevsvæske."}],
+"deep":[{"title":"Væskerommene","fig":"vaeskerom","body":"<table><tr><th>Rom</th><th>Andel</th><th>Ion</th></tr><tr><td>Intracellulært</td><td>2/3 (28 L)</td><td>K⁺</td></tr><tr><td>Ekstracellulært</td><td>1/3 (14 L): vevsvæske, plasma, lymfe</td><td>Na⁺</td></tr></table><p class='trap'>Vevsvæske, plasma og lymfe er <b>ekstra</b>cellulære.</p>"},
+{"title":"Vannbalansen","fig":"vannbalanse","body":"<p>Ca. 2,5 L inn og ut per døgn. Inn: drikke, mat, metabolsk vann. Ut: urin, hud, luftveier, avføring.</p>"}],
+"quiz":[{"q":"Hvilken beskrivelse av osmose er riktig?","options":["Transport av salter","Drivkraften for diffusjon av gasser","Passiv transport av vann","Transport som krever ATP"],"correct":2,"expl":"","src":"NOKUT des. 2025, oppg. 36"},
+{"q":"Hvordan vandrer vann ved osmose?","options":["Fra stedet med høyest konsentrasjon av løste stoffer","Til stedet med høyest konsentrasjon av løste stoffer","Til stedet med lavest konsentrasjon av løste stoffer","Fra stedet med lavest konsentrasjon av vann"],"correct":1,"expl":"","src":"NOKUT apr. 2021, oppg. 114"},
+{"q":"Hvilket ion dominerer i ekstracellulærvæsken?","options":["Na⁺","Fe²⁺","K⁺","Cl⁻"],"correct":0,"expl":"","src":"NOKUT des. 2020"},
+{"q":"Hvilket ion dominerer i intracellulærvæsken?","options":["Na⁺","Fe²⁺","K⁺","Cl⁻"],"correct":2,"expl":"","src":"NOKUT apr. 2021, oppg. 112"},
+{"q":"Hvilket utsagn er riktig?","options":["Høyere Na⁺ intracellulært","Vevsvæske, plasma og lymfe er intracellulærvæske","Lavere K⁺ intracellulært","Det meste av væsken i kroppen er intracellulært"],"correct":3,"expl":"","src":"NOKUT des. 2017, oppg. 7.9"}],
+"open":[{"q":"Beskriv fire måter kroppen taper vann på.","a":"<b>Urin</b>, <b>svette</b>, <b>fordampning gjennom huden</b>, <b>utåndingsluft</b>, <b>avføring</b>. Tilførsel: drikke, mat, metabolsk vann.","src":"NOKUT aug. 2019; apr. 2022; des. 2023"}]}

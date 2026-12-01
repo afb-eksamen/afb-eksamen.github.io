@@ -1,0 +1,118 @@
+{
+ "title": "Skjoldkjertelen",
+ "flash": [
+  {
+   "q": "Hvor ligger skjoldkjertelen, og hva lager den?",
+   "a": "<b>Foran på halsen</b>, under strupehodet (larynx). Lager <b>T4 (tyroksin)</b> og <b>T3</b>. Trenger <b>jod</b>."
+  },
+  {
+   "q": "Virkninger av T3 og T4",
+   "a": "<b>Øker basalmetabolismen</b> (ikke hjerne, gonader, milt), lengdevekst, utvikling av nervesystemet, <b>øker nerveledningshastigheten</b>, forsterker sympatikus, øker leverens opptak av LDL."
+  },
+  {
+   "q": "Hvilket organ virker TSH på?",
+   "a": "<b>Skjoldkjertelen.</b>"
+  },
+  {
+   "q": "Hypertyreose",
+   "a": "For mye T3/T4: <b>høy puls, varme, svette, uro, vekttap</b>. Lav TSH."
+  },
+  {
+   "q": "Hypotyreose",
+   "a": "For lite: <b>lav puls, fryser, trøtthet, vektoppgang</b>, høyt kolesterol. Høy TSH."
+  },
+  {
+   "q": "Hvordan virker T3 i cellen?",
+   "a": "Fettløselig: går inn, binder seg til <b>reseptorer i kjernen</b> og endrer genavlesningen. Virker langsomt."
+  },
+  {
+   "q": "Struma",
+   "a": "Forstørret skjoldkjertel."
+  },
+  {
+   "q": "Felle: Hemmer eller fremmer T3/T4 TSH?",
+   "a": "<b>Hemmer</b> (negativ feedback)."
+  }
+ ],
+ "deep": [
+  {
+   "title": "Gasspedalen for cellene",
+   "body": "<p>T3/T4 bestemmer hvor intenst cellene jobber: stoffskifte, varme, puls, nerveledning. Reguleres av TRH → TSH → T3/T4 med negativ feedback.</p><p class='trap'>T3/T4 styrer ikke kalsium (PTH), salt (aldosteron) eller blodglukose (insulin/glukagon).</p>"
+  }
+ ],
+ "quiz": [
+  {
+   "q": "Hvilken funksjon har tyreoideahormonene (T3 og T4)?",
+   "options": [
+    "Reduserer nerveledningshastigheten",
+    "Stimulerer basalmetabolismen i de fleste vev",
+    "Stimulerer utskillelsen av TSH",
+    "Reduserer virkningen av sympatikus"
+   ],
+   "correct": 1,
+   "expl": "",
+   "src": "NOKUT des. 2024, oppg. 47; apr. 2021, oppg. 78"
+  },
+  {
+   "q": "Hvilket organ virker TSH på?",
+   "options": [
+    "Thymus",
+    "Binyrebarken",
+    "Binyremargen",
+    "Skjoldkjertelen"
+   ],
+   "correct": 3,
+   "expl": "",
+   "src": "NOKUT aug. 2021, oppg. 88"
+  },
+  {
+   "q": "Hvilket utsagn om T3 og T4 er riktig?",
+   "options": [
+    "De skilles ut fra hypofysen",
+    "De produseres i binyrene",
+    "De stimulerer den basale energiomsetningen",
+    "De hemmer modning av eggceller"
+   ],
+   "correct": 2,
+   "expl": "",
+   "src": "NOKUT apr. 2017, oppg. 5.13–5.14"
+  }
+ ],
+ "tf": [
+  {
+   "q": "Utsagn om tyreoideahormonene",
+   "src": "NOKUT des. 2021, oppg. 14",
+   "items": [
+    [
+     "Tyreoideahormonene stimulerer basalmetabolismen",
+     true
+    ],
+    [
+     "T4 og T3 øker nerveledningshastigheten",
+     true
+    ],
+    [
+     "T4 og T3 stimulerer økt utskillelse av TSH",
+     false
+    ],
+    [
+     "TSH øker utskillelse av T4 og T3",
+     true
+    ]
+   ]
+  }
+ ],
+ "fill": [
+  {
+   "src": "NOKUT apr. 2024, oppg. 26; des. 2023, oppg. 33",
+   "text": "Økt mengde tyreoideahormoner i blodet gir [redusert|økt] utskilling av TSH fra hypofysen og TRH fra [hypotalamus|skjoldkjertelen]. Dette gir [redusert|økt] utskilling av T4 og T3. Dette er et eksempel på [negativ|positiv] feedback."
+  }
+ ],
+ "open": [
+  {
+   "q": "Forklar negativ feedback med utgangspunkt i regulering av tyreoideahormonene.",
+   "a": "Hypotalamus: <b>TRH</b> → forlappen: <b>TSH</b> → skjoldkjertelen: <b>T3/T4</b>. Når T3/T4 stiger, <b>hemmer</b> de TRH og TSH, så produksjonen avtar. Synker T3/T4, minsker hemmingen. Resultatet er et stabilt nivå.",
+   "src": "NOKUT aug. 2022; apr. 2022"
+  }
+ ]
+}

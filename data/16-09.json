@@ -1,0 +1,100 @@
+{
+ "title": "Absorpsjon av væske, salter, vitaminer og sporstoffer",
+ "flash": [
+  {
+   "q": "Hvor mye væske kommer inn i tarmen per døgn?",
+   "a": "Ca. 9 L: mat og drikke (2), spytt (1,5), magesaft (2), galle og bukspytt (2), tarmsekret (2)."
+  },
+  {
+   "q": "Hvor og hvordan tas vannet opp?",
+   "a": "Mest i <b>tynntarmen</b> (ca. 8,5 L) ved <b>osmose</b>. Tykktarmen ca. 0,4 L. Bare 1–2 dL i avføringen."
+  },
+  {
+   "q": "Sekundæraktiv transport i tarmen",
+   "a": "Na⁺/K⁺-pumpen holder Na⁺ lavt i cellen, og Na⁺ drar med seg <b>glukose eller aminosyrer</b> inn."
+  },
+  {
+   "q": "Krever ioneabsorpsjon energi?",
+   "a": "<b>Ja, alltid</b>, direkte eller indirekte."
+  },
+  {
+   "q": "Fettløselige vitaminer",
+   "a": "<b>A, D, E, K</b> («Alle Damer Er Kvinner»). A syn, D kalsium, E antioksidant, K koagulasjon."
+  },
+  {
+   "q": "Vannløselige vitaminer",
+   "a": "B1, folsyre, C tas opp i duodenum (tolvfingertarmen). <b>B12</b> i siste del av ileum (krummtarmen) med intrinsisk faktor."
+  },
+  {
+   "q": "Folsyre og B12",
+   "a": "Trengs til <b>DNA/RNA</b> og <b>erytrocytter</b>."
+  },
+  {
+   "q": "Vitamin C",
+   "a": "Trengs til <b>kollagen</b>. Mangel gir skjørbuk."
+  },
+  {
+   "q": "Jern: opptak, transport, lager",
+   "a": "Opptak i <b>duodenum (tolvfingertarmen)/jejunum</b> (tomtarmen). Transport med <b>transferrin</b>. Lagres som <b>ferritin</b> i leveren."
+  },
+  {
+   "q": "Hva påvirker jernopptaket?",
+   "a": "Øker med <b>C-vitamin</b> og små lagre. Hemmes av te, kaffe og melk."
+  },
+  {
+   "q": "Jod",
+   "a": "Trengs til <b>T3 og T4</b>. Mangel gir struma."
+  },
+  {
+   "q": "Første funn ved jernmangel",
+   "a": "<b>Lav ferritin.</b>"
+  }
+ ],
+ "deep": [
+  {
+   "title": "Vitaminer og jern",
+   "fig": "jern",
+   "body": "<table><tr><th>Stoff</th><th>Opptak</th></tr><tr><td>A, D, E, K</td><td>med fett</td></tr><tr><td>B1, folsyre, C</td><td>duodenum</td></tr><tr><td>B12</td><td>siste del av ileum, intrinsisk faktor</td></tr><tr><td>Jern</td><td>duodenum/jejunum → transferrin → ferritin i leveren</td></tr></table>"
+  }
+ ],
+ "tf": [
+  {
+   "q": "Riktig eller galt?",
+   "src": "MedEasy",
+   "items": [
+    [
+     "Vann tas kun opp i tykktarmen ved diffusjon",
+     false
+    ],
+    [
+     "Vi taper ca. 2 L vann i avføringen daglig",
+     false
+    ],
+    [
+     "Et sporstoff finnes i liten mengde i kroppen",
+     true
+    ],
+    [
+     "Vitaminer kan ikke lages av kroppen selv",
+     true
+    ],
+    [
+     "Vitamin K trengs for normal koagulasjon",
+     true
+    ],
+    [
+     "Ioneabsorpsjon krever alltid energi",
+     true
+    ],
+    [
+     "Jern lagres som ferritin i leveren",
+     true
+    ],
+    [
+     "A, D, E og K er vannløselige",
+     false
+    ]
+   ]
+  }
+ ]
+}

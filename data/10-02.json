@@ -1,0 +1,117 @@
+{
+ "title": "Klaffer, blodårer og blodforsyning",
+ "flash": [
+  {
+   "q": "Tricuspidalklaffen",
+   "a": "Mellom <b>høyre atrium (forkammer) og høyre ventrikkel</b> (AV-klaff)."
+  },
+  {
+   "q": "Mitralklaffen (bicuspidal)",
+   "a": "Mellom <b>venstre atrium (forkammer) og venstre ventrikkel</b> (AV-klaff)."
+  },
+  {
+   "q": "Pulmonalklaffen",
+   "a": "Mellom <b>høyre ventrikkel og truncus pulmonalis</b> (lungearteriestammen)."
+  },
+  {
+   "q": "Aortaklaffen",
+   "a": "Mellom <b>venstre ventrikkel og aorta</b> (hovedpulsåren)."
+  },
+  {
+   "q": "1. hjertelyd",
+   "a": "<b>AV-klaffene lukkes</b> (start av systole)."
+  },
+  {
+   "q": "2. hjertelyd",
+   "a": "<b>Aorta- og pulmonalklaffen lukkes</b> (start av diastole)."
+  },
+  {
+   "q": "Hvilke klaffer er åpne når ventriklene pumper ut blod?",
+   "a": "<b>Pulmonalklaffen og aortaklaffen.</b>"
+  },
+  {
+   "q": "Hvor kommer blodet til høyre atrium fra?",
+   "a": "<b>V. cava superior (øvre hulvene) og inferior.</b>"
+  },
+  {
+   "q": "Lungevenene",
+   "a": "Fire stykker, fra lungene til <b>venstre atrium</b> (forkammer), oksygenrikt blod."
+  },
+  {
+   "q": "Hvilke blodårer forsyner hjertemuskelen?",
+   "a": "<b>Høyre og venstre koronararterie</b>, fra aortaroten rett over aortaklaffen."
+  },
+  {
+   "q": "Når får ventrikkelmyokard blod?",
+   "a": "Hovedsakelig i <b>diastolen</b>. I systolen klemmes årene sammen."
+  },
+  {
+   "q": "Hvilken klaff er åpen i diastolen?",
+   "a": "AV-klaffene, f.eks. <b>bikuspidalklaffen</b>."
+  }
+ ],
+ "deep": [
+  {
+   "title": "Klaffene og blodets vei",
+   "fig": "klaffer",
+   "body": "<p>Kroppen → v. cava → <b>høyre atrium</b> → <b>tricuspidal</b> → høyre ventrikkel → <b>pulmonal</b> → lungene → lungevener → <b>venstre atrium</b> → <b>mitral</b> → venstre ventrikkel → <b>aorta</b>klaffen → kroppen.</p><p class='tip'>1. hjertelyd: AV-klaffer lukkes. 2. hjertelyd: arterieklaffer lukkes.</p>"
+  }
+ ],
+ "quiz": [
+  {
+   "q": "Hvor kommer blodstrømmen til høyre atrium fra?",
+   "options": [
+    "Venae pulmonales",
+    "Vena coronaria",
+    "Arteria pulmonalis",
+    "Vena cava inferior og superior"
+   ],
+   "correct": 3,
+   "expl": "",
+   "src": "NOKUT des. 2025, oppg. 5"
+  },
+  {
+   "q": "Når oppstår første hjertelyd?",
+   "options": [
+    "Ved åpning av AV-klaffene",
+    "Ved lukking av klaffene mellom atrier og ventrikler",
+    "Ved lukking av klaffene mot arteriene",
+    "Ved åpning av klaffene mot arteriene"
+   ],
+   "correct": 1,
+   "expl": "",
+   "src": "NOKUT des. 2025, oppg. 6"
+  },
+  {
+   "q": "Hva kalles blodårene som forsyner hjertemuskelen?",
+   "options": [
+    "Venstre og høyre koronararterie",
+    "V. cava superior og inferior",
+    "A. carotis interna og eksterna",
+    "Aorta ascendens og descendens"
+   ],
+   "correct": 0,
+   "expl": "",
+   "src": "NOKUT aug. 2021, oppg. 74"
+  },
+  {
+   "q": "Hvilket utsagn om hjerteklaffene i diastolen er riktig?",
+   "options": [
+    "Aortaklaffen er åpen",
+    "Bikuspidalklaffen er åpen",
+    "Pulmonalklaffen er åpen",
+    "Trikuspidalklaffen er lukket"
+   ],
+   "correct": 1,
+   "expl": "I diastolen fylles ventriklene, så AV-klaffene er åpne.",
+   "src": "NOKUT aug. 2021, oppg. 75"
+  }
+ ],
+ "open": [
+  {
+   "q": "Beskriv hensikten med at trikuspidalklaffen lukker seg i systolen.",
+   "a": "Den hindrer at blodet strømmer <b>tilbake fra høyre ventrikkel til høyre atrium</b>, slik at blodet presses ut i lungearterien.",
+   "src": "NOKUT des. 2023, oppg. 12"
+  }
+ ]
+}

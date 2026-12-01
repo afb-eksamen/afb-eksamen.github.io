@@ -1,0 +1,133 @@
+{
+ "title": "Oppgaver, regulering og tarmveggen",
+ "flash": [
+  {
+   "q": "Fordøyelsens hovedoppgaver",
+   "a": "<b>Bryte ned</b> næringsstoffer med enzymer, <b>absorbere</b> byggesteiner, vitaminer, mineraler og vann, og <b>skille ut og ta opp</b> væske og elektrolytter."
+  },
+  {
+   "q": "Hva regulerer fordøyelsen?",
+   "a": "Det <b>autonome</b> nervesystemet (parasympatikus øker, sympatikus hemmer), det <b>enteriske</b> nervesystemet og <b>hormoner</b>."
+  },
+  {
+   "q": "Tarmveggens fire lag innenfra",
+   "a": "<b>Mukosa</b> → <b>submukosa</b> → <b>muscularis</b> (glatt muskel: indre ring, ytre langs) → <b>serosa</b>."
+  },
+  {
+   "q": "Peristaltikk og segmentering",
+   "a": "<b>Peristaltikk:</b> skyver fram. <b>Segmentering:</b> blander."
+  },
+  {
+   "q": "Gastrin",
+   "a": "Fra magesekken ved strekk og mat → mer <b>saltsyre</b> og bevegelser."
+  },
+  {
+   "q": "Sekretin",
+   "a": "Fra duodenum (tolvfingertarmen) ved surt innhold → bukspytt med mye <b>HCO₃⁻</b>."
+  },
+  {
+   "q": "Kolecystokinin (CCK)",
+   "a": "Fra duodenum (tolvfingertarmen) ved fett og protein → <b>galleblæren</b> trekker seg sammen, pankreas (bukspyttkjertelen) skiller ut enzymer, magetømmingen bremses."
+  },
+  {
+   "q": "Hvor skjer over 90 % av absorpsjonen?",
+   "a": "I <b>tynntarmen</b>."
+  },
+  {
+   "q": "Hvilket nervesystem regulerer magetømmingen?",
+   "a": "Det <b>autonome</b>."
+  },
+  {
+   "q": "Hvilket nervesystem bidrar til peristaltikken?",
+   "a": "Det <b>enteriske</b>."
+  }
+ ],
+ "deep": [
+  {
+   "title": "Tarmveggen",
+   "fig": "tarmvegg",
+   "body": "<table><tr><th>Lag</th><th>Innhold</th></tr><tr><td>Mukosa</td><td>epitel, kjertler</td></tr><tr><td>Submukosa</td><td>bindevev, blodårer, nerver</td></tr><tr><td>Muscularis</td><td>glatt muskel: ring + langs</td></tr><tr><td>Serosa</td><td>bukhinne</td></tr></table>"
+  },
+  {
+   "title": "Fordøyelseshormonene",
+   "body": "<table><tr><th>Hormon</th><th>Fra</th><th>Virkning</th></tr><tr><td>Gastrin</td><td>magesekken</td><td>HCl ↑</td></tr><tr><td>Sekretin</td><td>duodenum</td><td>HCO₃⁻ fra pankreas</td></tr><tr><td>CCK</td><td>duodenum</td><td>galle, enzymer, bremser magetømming</td></tr></table>"
+  }
+ ],
+ "quiz": [
+  {
+   "q": "Hva kalles tynntarmens innerste lag mot lumen?",
+   "options": [
+    "Serosa",
+    "Muscularis",
+    "Mukosa",
+    "Submukosa"
+   ],
+   "correct": 2,
+   "expl": "",
+   "src": "NOKUT apr. 2021, oppg. 106"
+  },
+  {
+   "q": "Hvilken del av nervesystemet regulerer tømmingen av ventrikkelen?",
+   "options": [
+    "Det sentrale",
+    "Det somatisk-motoriske",
+    "Det somatiske",
+    "Det autonome"
+   ],
+   "correct": 3,
+   "expl": "",
+   "src": "NOKUT apr. 2026; des. 2020; des. 2023"
+  },
+  {
+   "q": "Hvilken del av nervesystemet bidrar til tarmperistaltikken?",
+   "options": [
+    "Det peristaltiske",
+    "Det somatisk-motoriske",
+    "Det enteriske",
+    "Det viljestyrte"
+   ],
+   "correct": 2,
+   "expl": "",
+   "src": "NOKUT apr. 2021, oppg. 107"
+  }
+ ],
+ "match": [
+  {
+   "q": "Koble funksjon og struktur.",
+   "src": "NOKUT apr. 2022, oppg. 22; des. 2022, oppg. 44",
+   "pairs": [
+    [
+     "Fett emulgeres med gallesalter",
+     "Tynntarm"
+    ],
+    [
+     "Skiller ut HCO₃⁻ som nøytraliserer saltsyre",
+     "Bukspyttkjertel"
+    ],
+    [
+     "Mesteparten av K-vitaminsyntesen",
+     "Tykktarm"
+    ],
+    [
+     "Skiller ut lipase",
+     "Bukspyttkjertel "
+    ],
+    [
+     "B12 absorberes med intrinsisk faktor",
+     "Tynntarm "
+    ],
+    [
+     "Pepsinogen skilles ut",
+     "Magesekk"
+    ]
+   ]
+  }
+ ],
+ "open": [
+  {
+   "q": "Beskriv oppbygningen av tynntarmens vegg/slimhinne.",
+   "a": "<b>Mukosa</b> med sirkulære folder, <b>villi</b> (kapillærer + lakteal) og krypter, kledd med <b>enlaget sylinderepitel</b> med <b>mikrovilli</b> og begerceller. Så <b>submukosa</b>, <b>muscularis</b> (ring + langs) og <b>serosa</b>. Folder, villi og mikrovilli gir stor overflate.",
+   "src": "NOKUT aug. 2018; des. 2023"
+  }
+ ]
+}

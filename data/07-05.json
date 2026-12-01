@@ -1,0 +1,122 @@
+{
+ "title": "Hørsel og likevekt",
+ "flash": [
+  {
+   "q": "Ytre øre",
+   "a": "<b>Øremuslingen</b> og <b>ytre øregang</b>, ender ved trommehinnen."
+  },
+  {
+   "q": "Mellomøret",
+   "a": "Luftfylt. <b>Hammer, ambolt, stigbøyle</b>. <b>Øretrompeten</b> utjevner trykket mot svelget (pharynx)."
+  },
+  {
+   "q": "Det indre øret",
+   "a": "Væskefylt. <b>Sneglehuset (cochlea)</b> og <b>likevektsorganet</b>. Det ovale vinduet er åpningen fra mellomøret."
+  },
+  {
+   "q": "Fra lydbølge til nerveimpuls",
+   "a": "Trommehinnen vibrerer → øreknoklene → <b>stigbøylen trykker på det ovale vinduet</b> → væsken i cochlea (sneglehuset) → basilarmembranen svinger → <b>hårcellene</b> lager impulser."
+  },
+  {
+   "q": "Hvor går hørselsimpulsene?",
+   "a": "<b>N. vestibulocochlearis (VIII)</b> → hjernestammen → talamus → <b>hørselsbarken i temporallappen</b>."
+  },
+  {
+   "q": "Gjennom hvilket medium går lydbølgene i det indre øret?",
+   "a": "<b>Væske.</b>"
+  },
+  {
+   "q": "Hårcellene på basilarmembranen",
+   "a": "<b>Registrerer lydbølger</b> og omdanner dem til nerveimpulser. Høye toner nær ovale vindu, dype lenger inne."
+  },
+  {
+   "q": "Buegangene",
+   "a": "Registrerer <b>dreiebevegelser</b> av hodet."
+  },
+  {
+   "q": "Otolittorganene",
+   "a": "Registrerer <b>hodets stilling</b> i forhold til tyngdekraften og lineær bevegelse."
+  },
+  {
+   "q": "Hvor ligger likevektsorganet?",
+   "a": "I <b>det indre øret</b>. Signalene går i n. VIII."
+  }
+ ],
+ "deep": [
+  {
+   "title": "Lydens vei gjennom øret",
+   "fig": "oret",
+   "body": "<ol><li>Øremusling → ytre øregang → <b>trommehinnen</b> vibrerer.</li><li><b>Hammer, ambolt, stigbøyle</b> forsterker.</li><li>Stigbøylen trykker på <b>det ovale vinduet</b>.</li><li>Væsken i <b>sneglehuset</b> beveger seg, basilarmembranen svinger.</li><li><b>Hårcellene</b> lager nerveimpulser.</li><li><b>N. VIII</b> → hjernestammen → talamus → <b>hørselsbarken</b>.</li></ol>",
+   "figNote": "Eksamen har ofte en nummerert ørefigur (6 strukturer). Notatene har figurene."
+  }
+ ],
+ "quiz": [
+  {
+   "q": "Hvilket utsagn er riktig?",
+   "options": [
+    "Mellomøreknoklene demper trykk og øker amplituden",
+    "Sneglehuset inneholder en membran som er ansvarlig for likevektssansen",
+    "Stigbøylens fotplate sender vibrasjoner til sneglehuset ved å trykke mot det ovale vinduet",
+    "Øretrompeten samler og leder vibrasjoner til trommehinnen"
+   ],
+   "correct": 2,
+   "expl": "",
+   "src": "NOKUT apr. 2021, oppg. 111; des. 2020"
+  },
+  {
+   "q": "Gjennom hvilket medium transporteres lydbølger i det indre øret?",
+   "options": [
+    "Nervevev",
+    "Væske",
+    "Luft",
+    "Bein"
+   ],
+   "correct": 1,
+   "expl": "",
+   "src": "NOKUT apr. 2021, oppg. 100"
+  },
+  {
+   "q": "Hvilket utsagn om hårcellene på basilarmembranen er riktig?",
+   "options": [
+    "De registrerer lydbølger",
+    "De lager signaler i motoriske nervefibrer",
+    "De regulerer lydnivået",
+    "De omformer lydbølger til signaler i væsken"
+   ],
+   "correct": 0,
+   "expl": "",
+   "src": "NOKUT aug. 2021, oppg. 93"
+  },
+  {
+   "q": "Hvilket utsagn om hørselssansen er riktig?",
+   "options": [
+    "Det ovale vinduet er overgangen ytre øre–mellomøre",
+    "Hørselsbarken ligger i bakhodelappen",
+    "Mellomøret ligger utenfor trommehinnen",
+    "Hårcellene er plassert i sneglehuset"
+   ],
+   "correct": 3,
+   "expl": "",
+   "src": "NOKUT des. 2017, oppg. 7.8"
+  },
+  {
+   "q": "Hvilket utsagn om likevektsorganet er riktig?",
+   "options": [
+    "Det gir informasjon om hodets stilling og bevegelser",
+    "Sansecellene ligger i sneglehuset",
+    "Det er plassert i hypotalamus",
+    "Signalene går i n. facialis"
+   ],
+   "correct": 0,
+   "expl": "",
+   "src": "NOKUT des. 2018, oppg. 7.2"
+  }
+ ],
+ "open": [
+  {
+   "q": "Forklar hvordan lydbølger ledes fra omgivelsene og omformes til nerveimpulser som ledes inn til hjernen.",
+   "a": "Øremuslingen samler lyden → øregangen → <b>trommehinnen</b> svinger → <b>øreknoklene</b> overfører og forsterker → <b>det ovale vinduet</b> → bølger i væsken i <b>sneglehuset</b> → basilarmembranen svinger → <b>hårcellene</b> lager nerveimpulser → <b>n. vestibulocochlearis</b> → <b>hørselsbarken</b> i temporallappen.",
+   "src": "NOKUT des. 2022; apr. 2022; aug. 2017; apr. 2018"
+  }
+ ]
+}

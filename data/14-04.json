@@ -1,0 +1,196 @@
+{
+ "title": "Urinproduksjon: filtrasjon, reabsorpsjon og sekresjon",
+ "flash": [
+  {
+   "q": "Formelen for urin",
+   "a": "<b>Ekskresjon = filtrasjon − reabsorpsjon + sekresjon</b>."
+  },
+  {
+   "q": "Filtrasjon",
+   "a": "Høyere <b>hydrostatisk trykk</b> i glomerulus (kapillærnøste) enn i Bowmans rom presser væske ut."
+  },
+  {
+   "q": "Råurin / preurin",
+   "a": "<b>170–180 L/døgn</b>, uten blodceller, svært lite protein, med både nyttestoffer og avfallsstoffer."
+  },
+  {
+   "q": "Reabsorpsjon",
+   "a": "Fra tubulus (nyrekanal) tilbake til blodet. Ca. <b>99 % av vannet</b>. Glukose og aminosyrer tas <b>aktivt</b> tilbake i proksimale tubulus."
+  },
+  {
+   "q": "Sekresjon",
+   "a": "Fra blodet til tubulus (nyrekanal): <b>H⁺</b>, <b>K⁺</b> og legemidler."
+  },
+  {
+   "q": "Aldosteron i nyren",
+   "a": "Mer <b>Na⁺ reabsorberes</b> (og K⁺ skilles ut), vann følger med."
+  },
+  {
+   "q": "ADH i nyren",
+   "a": "Samlerørene blir <b>gjennomtrengelige for vann</b>, mer vann reabsorberes → lite, konsentrert urin."
+  },
+  {
+   "q": "Hvor mye filtreres og reabsorberes per døgn?",
+   "a": "Ca. <b>170 L</b> filtreres, ca. <b>168,5 L</b> reabsorberes, ca. 1,5 L urin."
+  },
+  {
+   "q": "Netto filtrasjonstrykk",
+   "a": "55 (kapillær) − 15 (Bowmans rom) − 30 (proteinosmotisk) = ca. <b>10 mmHg</b>."
+  },
+  {
+   "q": "Skal normalt IKKE være i urin",
+   "a": "<b>Glukose, albumin, erytrocytter, leukocytter</b> (også nitritt, ketoner, bilirubin)."
+  },
+  {
+   "q": "Finnes normalt i urin",
+   "a": "Vann, Na⁺, K⁺, Cl⁻, <b>H⁺</b>, <b>urea</b>, <b>kreatinin</b>."
+  },
+  {
+   "q": "Glukose i nefronet",
+   "a": "<b>Filtreres</b> og <b>reabsorberes</b> helt. Sekreres <b>ikke</b>."
+  },
+  {
+   "q": "Alkohol og urin",
+   "a": "Alkohol <b>hemmer ADH</b> → mye, tynn urin."
+  }
+ ],
+ "deep": [
+  {
+   "title": "Tre prosesser",
+   "fig": "urinprosesser",
+   "body": "<table><tr><th>Prosess</th><th>Retning</th><th>Hvor</th></tr><tr><td>Filtrasjon</td><td>blod → tubulus</td><td>glomerulus → Bowmans rom</td></tr><tr><td>Reabsorpsjon</td><td>tubulus → blod</td><td>mest proksimalt, finjustering distalt og i samlerør</td></tr><tr><td>Sekresjon</td><td>blod → tubulus</td><td>mest distalt</td></tr></table><p class='trap'>Sekresjon er ikke transport fra samlerør til nyrebekken.</p>"
+  }
+ ],
+ "quiz": [
+  {
+   "q": "Hvilket utsagn om nyrene er riktig?",
+   "options": [
+    "Filtrasjon skjer i distale tubuli",
+    "Råurin inneholder erytrocytter og store proteiner",
+    "Reabsorpsjon foregår i tubuli og samlerør",
+    "Sekresjon er transport fra samlerør til nyrebekken"
+   ],
+   "correct": 2,
+   "expl": "",
+   "src": "NOKUT des. 2016, oppg. 5.12"
+  },
+  {
+   "q": "Hva filtreres fra glomerulus til Bowmans rom?",
+   "options": [
+    "Små avfallsstoffer og nyttestoffer",
+    "Erytrocytter, trombocytter og leukocytter",
+    "Blodceller og plasmaproteiner",
+    "Mesteparten av albuminet"
+   ],
+   "correct": 0,
+   "expl": "",
+   "src": "NOKUT apr. 2022, oppg. 23"
+  },
+  {
+   "q": "Hva er riktig om nefronets behandling av glukose?",
+   "options": [
+    "En tredjedel skilles ut i urinen",
+    "All glukose reabsorberes normalt",
+    "Glukose sekreres i distale tubuli",
+    "Glukose filtreres i liten grad"
+   ],
+   "correct": 1,
+   "expl": "",
+   "src": "NOKUT des. 2022, oppg. 33"
+  }
+ ],
+ "tf": [
+  {
+   "q": "Skal dette normalt finnes i urinen?",
+   "src": "NOKUT des. 2021; des. 2020; des. 2017; apr. 2018; apr. 2026; des. 2023",
+   "items": [
+    [
+     "Leukocytter",
+     false
+    ],
+    [
+     "Kreatinin",
+     true
+    ],
+    [
+     "Na⁺",
+     true
+    ],
+    [
+     "Urea",
+     true
+    ],
+    [
+     "Glukose",
+     false
+    ],
+    [
+     "Erytrocytter",
+     false
+    ],
+    [
+     "H⁺",
+     true
+    ],
+    [
+     "Albumin",
+     false
+    ]
+   ]
+  },
+  {
+   "q": "Glukose i nefronet",
+   "src": "NOKUT des. 2024, oppg. 31",
+   "items": [
+    [
+     "Glukose filtreres",
+     true
+    ],
+    [
+     "Glukose reabsorberes",
+     true
+    ],
+    [
+     "Glukose kan sekreres",
+     false
+    ]
+   ]
+  }
+ ],
+ "fill": [
+  {
+   "src": "NOKUT apr. 2021, oppg. 31–32",
+   "text": "Hvert døgn filtreres ca. [170|1,5|24] liter gjennom glomeruli, og ca. [168,5|1,5|22,5] liter vann reabsorberes."
+  },
+  {
+   "src": "NOKUT aug. 2021, oppg. 16",
+   "text": "Blod kommer via tilførende arteriol til [glomerulus|tubulus]. Høyt hydrostatisk trykk gir [filtrasjon|absorpsjon|reabsorpsjon] over til Bowmans rom. Filtratet kalles [råurin|diurese] og inneholder svært [lite|mye] proteiner. I tubulus foregår [reabsorpsjon|sekresjon|videre filtrasjon] av [nyttestoffer|avfallsstoffer]. Innholdet av [salter og vann|avfallsstoffer og vann|glukose og vann] finreguleres i [distale|proksimale] tubulus og i [samlerør|nyrepapiller]."
+  },
+  {
+   "src": "NOKUT apr. 2021, oppg. 9",
+   "text": "Blodet kommer til glomeruli fra [arterioler|vener|kapillærer]. Vann, salter og [glukose|røde blodceller|store proteiner] filtreres. Filtrasjon krever høyere hydrostatisk trykk i [glomeruluskapillærene|Bowmans rom]. Ved reabsorpsjon fraktes [glukose|avfallsstoffer|vitamin B12] tilbake til blodet. Nyrebekkenet fører urin til [urinblæren|samlerør|nyrebarken]."
+  }
+ ],
+ "open": [
+  {
+   "q": "Gjør rede for filtrasjon, reabsorpsjon og sekresjon, og hvordan ADH og aldosteron påvirker urinproduksjonen.",
+   "a": "<b>Filtrasjon:</b> høyt hydrostatisk trykk i glomerulus presser væske til Bowmans rom (uten blodceller og store proteiner). <b>Reabsorpsjon:</b> det meste av vann og nyttestoffer tas tilbake; <b>aldosteron</b> øker Na⁺-reabsorpsjonen, vann følger; <b>ADH</b> gjør samlerørene gjennomtrengelige for vann. <b>Sekresjon:</b> H⁺ og K⁺ skilles ut til tubulus.",
+   "src": "NOKUT des. 2021, oppg. 25 (8 p); apr. 2017; aug. 2018"
+  },
+  {
+   "q": "Gjør rede for reabsorpsjonen i nyrene.",
+   "a": "Skjer i proksimale tubuli, Henles sløyfe, distale tubuli og samlerør (1 p). Mesteparten av vann og nyttestoffer tas tilbake, avfallet blir igjen (1 p). Glukose og aminosyrer tas <b>aktivt</b> tilbake proksimalt (1 p). Na⁺, K⁺ og vann finjusteres distalt av <b>aldosteron og ADH</b> (1 p).",
+   "src": "NOKUT des. 2025, oppg. 34; apr. 2024"
+  },
+  {
+   "q": "Beskriv hva preurin/råurin er.",
+   "a": "Væsken som filtreres fra glomerulus til Bowmans kapsel, ca. <b>180 L/døgn</b> (1 p). Inneholder <b>avfall, nyttestoffer og vann</b>, men ikke blodceller og store proteiner (1 p).",
+   "src": "NOKUT des. 2025, oppg. 35"
+  },
+  {
+   "q": "Gjør rede for filtrasjonen i glomeruli.",
+   "a": "Hydrostatisk trykk presser plasma gjennom filtrasjonsmembranen (endotel, basalmembran, podocytter) til <b>Bowmans rom</b>. Proteinosmotisk trykk og trykket i Bowmans rom motvirker. Vann og små molekyler filtreres; <b>blodceller og store proteiner holdes tilbake</b>. Ca. 180 L/døgn.",
+   "src": "NOKUT des. 2018; aug. 2019; aug. 2022"
+  }
+ ]
+}

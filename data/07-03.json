@@ -1,0 +1,101 @@
+{
+ "title": "Smerte",
+ "flash": [
+  {
+   "q": "Smertebanen (6 ledd)",
+   "a": "<b>Nociseptorer</b> → smertefibrer via bakre rot → <b>synapse i bakhornet</b> → <b>krysser</b> → <b>synapse i talamus</b> → <b>sensorisk bark</b>."
+  },
+  {
+   "q": "Raske og langsomme smertefibrer",
+   "a": "Raske: <b>skarp, stikkende</b> smerte. Langsomme: <b>murrende, verkende</b>."
+  },
+  {
+   "q": "Portceller",
+   "a": "Internevroner i ryggmargen som <b>hemmer</b> den første synapsen i smertebanen. Aktiveres av berøring og endorfiner."
+  },
+  {
+   "q": "Nociseptiv smerte",
+   "a": "Nociseptorene stimuleres av <b>vevsskade</b> eller betennelse. F.eks. brudd, kutt."
+  },
+  {
+   "q": "Nevropatisk/nevrogen smerte",
+   "a": "Skade i <b>selve nervesystemet</b>: impulser utløses et annet sted enn i nociseptorene. F.eks. fantomsmerter, <b>isjias</b> (n. ischiadicus)."
+  },
+  {
+   "q": "Overført smerte",
+   "a": "Smerte fra et <b>indre organ</b> kjennes i et <b>hudområde</b>, fordi fibrene går inn i samme ryggmargssegment."
+  },
+  {
+   "q": "Eksempler på overført smerte",
+   "a": "Hjerteinfarkt → <b>venstre arm</b>, kjeve. Galleblære → <b>høyre skulder</b>."
+  },
+  {
+   "q": "Tre hovedtyper stimuli for nociseptorer",
+   "a": "<b>Mekaniske, termiske og kjemiske.</b>"
+  }
+ ],
+ "deep": [
+  {
+   "title": "Smertebanen og portene",
+   "fig": "smertebane",
+   "body": "<ol><li>Nociseptorer registrerer vevsskade.</li><li>Smertefibrer inn via bakre rot.</li><li>Synapse i bakhornet. Her kan <b>portceller</b> hemme signalet.</li><li>Krysser og går opp.</li><li>Synapse i talamus.</li><li>Sensorisk bark: bevisst smerte.</li></ol><p class='tip'>Opplevelsen av smerte er hjernens tolkning.</p>"
+  }
+ ],
+ "quiz": [
+  {
+   "q": "Hva menes med nevrogen smerte?",
+   "options": [
+    "Smerte fra indre organer som oppfattes i et hudområde",
+    "Smerte fra nerveimpulser som utløses andre steder i smertebanene enn i nociseptorene",
+    "Smerte som oppfattes sterkere enn stimuleringen tilsier",
+    "Smerte utløst av stimuli som aktiverer nociseptorer"
+   ],
+   "correct": 1,
+   "expl": "Alternativ 1 er overført smerte, 4 er nociseptiv.",
+   "src": "NOKUT apr. 2021, oppg. 104"
+  },
+  {
+   "q": "Hvilken effekt har økt aktivitet i portceller i ryggmargen?",
+   "options": [
+    "Øker hastigheten på signalene",
+    "Forsterker aksjonspotensialet",
+    "Senker terskelverdien",
+    "Hemmer den første synapsen i smertebanen"
+   ],
+   "correct": 3,
+   "expl": "",
+   "src": "NOKUT apr. 2023, oppg. 25"
+  }
+ ],
+ "tf": [
+  {
+   "q": "Utsagn om smerte",
+   "src": "NOKUT des. 2020, oppg. 32",
+   "items": [
+    [
+     "Smertesansen utløses kun ved mekanisk påvirkning",
+     false
+    ],
+    [
+     "Hodepine er et eksempel på overførte smerter",
+     false
+    ],
+    [
+     "Fantomsmerter er en type nevrogen smerte",
+     true
+    ],
+    [
+     "Isjias er en type nociseptiv smerte",
+     false
+    ]
+   ]
+  }
+ ],
+ "open": [
+  {
+   "q": "Forklar hvorfor en pasient med hjerteinfarkt kan få smerter i venstre arm.",
+   "a": "Det er <b>overført smerte</b>. Fibrer fra hjertet og huden på venstre arm går inn i <b>samme ryggmargssegment</b> og deler nervebane, så hjernen tolker smerten som om den kommer fra armen.",
+   "src": "Øvingsoppgave"
+  }
+ ]
+}

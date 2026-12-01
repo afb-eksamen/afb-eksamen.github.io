@@ -1,0 +1,193 @@
+{
+ "title": "Synet",
+ "flash": [
+  {
+   "q": "Hornhinnen (cornea)",
+   "a": "Klar «vindusrute» foran. <b>Bryter lyset mest</b>."
+  },
+  {
+   "q": "Senehinnen (sklera)",
+   "a": "Det ytre, hvite og sterke laget."
+  },
+  {
+   "q": "Årehinnen (choroidea)",
+   "a": "Midterste lag med blodårer og pigment. Næring til netthinnen."
+  },
+  {
+   "q": "Regnbuehinnen (iris)",
+   "a": "Gir øyet farge. <b>Pigment og glatt muskulatur</b> som regulerer pupillen og lysmengden."
+  },
+  {
+   "q": "Ciliarlegemet",
+   "a": "Har ciliarmuskelen (endrer linsens form) og lager kammervæske."
+  },
+  {
+   "q": "Linsen",
+   "a": "Fleksibel, <b>finjusterer lysbrytningen</b> (akkommodasjon)."
+  },
+  {
+   "q": "Hvor skjer lysbrytningen i øyet?",
+   "a": "I <b>hornhinnen og linsen</b>."
+  },
+  {
+   "q": "Den gule flekken",
+   "a": "Bare <b>tapper</b> tett i tett: <b>skarpest syn</b>."
+  },
+  {
+   "q": "Den blinde flekken",
+   "a": "Der synsnerven (n. opticus) går ut. <b>Ingen sanseceller.</b>"
+  },
+  {
+   "q": "Akkommodasjon: se nært vs. langt",
+   "a": "<b>Nært:</b> ciliarmuskelen trekker seg sammen, linsen blir rundere. <b>Langt:</b> ciliarmuskelen <b>slapper av</b>, linsen blir flatere."
+  },
+  {
+   "q": "Staver",
+   "a": "<b>Svart-hvitt</b>, svært lysfølsomme (<b>mørkesyn</b>). Mest i periferien."
+  },
+  {
+   "q": "Tapper",
+   "a": "<b>Fargesyn og skarpsyn</b>, trenger mye lys. Tettest i gule flekk."
+  },
+  {
+   "q": "Hvorfor ser vi ikke farger i mørket?",
+   "a": "<b>Tappene stimuleres ikke nok.</b>"
+  },
+  {
+   "q": "Lysets vei fra cornea (hornhinnen) til synsbarken",
+   "a": "Cornea (hornhinnen) → fremre øyekammer → pupillen → linsen → glasslegemet → retina (netthinnen) → n. opticus → synsnervekrysningen → (talamus) → synsbarken."
+  },
+  {
+   "q": "Hvilken synsbark får inntrykk fra høyre halvdel av synsfeltet?",
+   "a": "<b>Venstre.</b>"
+  }
+ ],
+ "deep": [
+  {
+   "title": "Øyets lag og deler",
+   "fig": "oye",
+   "body": "<table><tr><th>Struktur</th><th>Funksjon</th></tr><tr><td>Hornhinnen</td><td>bryter lyset mest</td></tr><tr><td>Iris</td><td>farge, regulerer pupillen</td></tr><tr><td>Linsen</td><td>finjusterer (akkommodasjon)</td></tr><tr><td>Glasslegemet</td><td>gelé bak linsen</td></tr><tr><td>Netthinnen</td><td>staver og tapper</td></tr><tr><td>Gule flekk</td><td>skarpest syn</td></tr><tr><td>Blinde flekk</td><td>ingen sanseceller</td></tr></table>",
+   "figNote": "Eksamen har ofte en nummerert øyefigur. Notatene har figurene."
+  },
+  {
+   "title": "Staver og tapper",
+   "body": "<table><tr><th></th><th>Staver</th><th>Tapper</th></tr><tr><td>Funksjon</td><td>svart-hvitt, mørkesyn</td><td>farge, skarpsyn</td></tr><tr><td>Plassering</td><td>periferien</td><td>gule flekk</td></tr></table>"
+  }
+ ],
+ "quiz": [
+  {
+   "q": "Hvor skjer lysbrytningen i øyet?",
+   "options": [
+    "Kun i hornhinnen",
+    "I hornhinnen og linsen",
+    "I linsen og glasslegemet",
+    "Kun i linsen"
+   ],
+   "correct": 1,
+   "expl": "",
+   "src": "NOKUT apr. 2021, oppg. 102; des. 2018"
+  },
+  {
+   "q": "Hvilken hinne i øyet inneholder pigmenter og glatte muskelceller?",
+   "options": [
+    "Choroidea",
+    "Retina",
+    "Sclera",
+    "Iris"
+   ],
+   "correct": 3,
+   "expl": "",
+   "src": "NOKUT apr. 2021, oppg. 101"
+  },
+  {
+   "q": "Hvilket utsagn om akkommodasjon er riktig?",
+   "options": [
+    "Nære objekter: linsen må strekkes",
+    "Nære objekter: linsestyrken må reduseres",
+    "Fjerne objekter: fibrene til linsen må slakkes",
+    "Fjerne objekter: ciliarmuskelen må være avslappet"
+   ],
+   "correct": 3,
+   "expl": "",
+   "src": "NOKUT des. 2020"
+  },
+  {
+   "q": "Hvorfor kan man ikke se farger i mørket?",
+   "options": [
+    "Tappene stimuleres ikke nok i mørket",
+    "Stavene er ikke aktive i mørket",
+    "Stavene er mindre lysfølsomme enn tappene",
+    "Fordi man mangler vitamin A"
+   ],
+   "correct": 0,
+   "expl": "",
+   "src": "NOKUT des. 2020"
+  }
+ ],
+ "match": [
+  {
+   "q": "Velg riktig struktur i øyet til beskrivelsen.",
+   "src": "NOKUT des. 2024, oppg. 21",
+   "pairs": [
+    [
+     "Gir svart-hvitt-syn og er svært lysfølsomme",
+     "Staver"
+    ],
+    [
+     "Har sanseceller med fotoreseptorer",
+     "Netthinnen"
+    ],
+    [
+     "Der synsnerven går ut av øyet",
+     "Den blinde flekken"
+    ],
+    [
+     "Der lysstrålene brytes først",
+     "Hornhinnen"
+    ],
+    [
+     "Gir farge og regulerer lysmengden",
+     "Regnbuehinnen"
+    ],
+    [
+     "Fleksibel og viktig for lysbrytning",
+     "Linsen"
+    ]
+   ]
+  },
+  {
+   "q": "Sett strukturene i riktig rekkefølge fra cornea (1) til synsbarken (9).",
+   "src": "NOKUT apr. 2021, oppg. 21",
+   "pairs": [
+    [
+     "Steg 2",
+     "Fremre øyekammer"
+    ],
+    [
+     "Steg 3",
+     "Pupillen"
+    ],
+    [
+     "Steg 4",
+     "Linsen"
+    ],
+    [
+     "Steg 5",
+     "Glasslegemet"
+    ],
+    [
+     "Steg 6",
+     "Retina"
+    ],
+    [
+     "Steg 7",
+     "Nervus opticus"
+    ],
+    [
+     "Steg 8",
+     "Synsnervekrysningen"
+    ]
+   ]
+  }
+ ]
+}

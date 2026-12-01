@@ -1,0 +1,106 @@
+{
+ "title": "Kretsløpene",
+ "flash": [
+  {
+   "q": "Det store kretsløpet",
+   "a": "Venstre ventrikkel → <b>aortaklaffen</b> → aorta (hovedpulsåren) → arterier → arterioler → <b>vevskapillærer</b> → venoler → vener → v. cava (hulvenen) → høyre atrium (forkammer) → <b>trikuspidal</b> → høyre ventrikkel."
+  },
+  {
+   "q": "Lungekretsløpet",
+   "a": "Høyre ventrikkel → <b>pulmonalklaffen</b> → lungearterier (a. pulmonalis) → <b>lungekapillærer</b> → lungevener → venstre atrium (forkammer) → <b>mitral</b> → venstre ventrikkel."
+  },
+  {
+   "q": "Hvor er blodet oksygenrikt?",
+   "a": "Fra lungekapillærene → <b>lungevenene</b> → venstre hjerte → <b>aorta (hovedpulsåren), arterier, arterioler</b> → til vevskapillærene."
+  },
+  {
+   "q": "Hvor er blodet oksygenfattig?",
+   "a": "Fra vevskapillærene → venoler, vener → <b>v. cava</b> (hulvenen) → høyre hjerte → <b>lungearteriene</b> (a. pulmonalis)."
+  },
+  {
+   "q": "Arterier og vener: definisjon",
+   "a": "Arterier går <b>fra</b> hjertet, vener <b>til</b> hjertet, uansett oksygeninnhold."
+  },
+  {
+   "q": "Oksygenrikt eller fattig: a. pulmonalis (lungearterien), aorta (hovedpulsåren), a. cerebri media, v. cava (hulvenen)",
+   "a": "Rikt: <b>aorta (hovedpulsåren), a. cerebri media</b>. Fattig: <b>a. pulmonalis (lungearterien), v. cava</b> (hulvenen)."
+  }
+ ],
+ "deep": [
+  {
+   "title": "To kretsløp i serie",
+   "fig": "kretslop",
+   "body": "<p><b>Stort kretsløp:</b> venstre hjerte → aorta → vev → v. cava → høyre hjerte.</p><p><b>Lille kretsløp:</b> høyre hjerte → lungearterier → lunger → lungevener → venstre hjerte.</p><p class='trap'>Lungearteriene har oksygen<b>fattig</b> blod, lungevenene oksygen<b>rikt</b>.</p>"
+  }
+ ],
+ "match": [
+  {
+   "q": "Rekkefølge fra venstre ventrikkel (1) til venstre atrium (8).",
+   "src": "NOKUT aug. 2021, oppg. 25",
+   "pairs": [
+    [
+     "Steg 2",
+     "Aorta"
+    ],
+    [
+     "Steg 3",
+     "Vevskapillærer"
+    ],
+    [
+     "Steg 4",
+     "Vena cava"
+    ],
+    [
+     "Steg 5",
+     "Høyre ventrikkel"
+    ],
+    [
+     "Steg 6",
+     "Lungearterier"
+    ],
+    [
+     "Steg 7",
+     "Lungevener"
+    ]
+   ]
+  },
+  {
+   "q": "Oksygenrikt eller oksygenfattig blod?",
+   "src": "NOKUT des. 2020, oppg. 5",
+   "pairs": [
+    [
+     "Arteria pulmonalis",
+     "Oksygenfattig"
+    ],
+    [
+     "Arteria cerebri media",
+     "Oksygenrikt"
+    ],
+    [
+     "Aorta",
+     "Oksygenrikt "
+    ],
+    [
+     "Vena cava inferior",
+     "Oksygenfattig "
+    ],
+    [
+     "Vena cava superior",
+     "Oksygenfattig  "
+    ]
+   ]
+  }
+ ],
+ "open": [
+  {
+   "q": "Beskriv en rød blodcelles vei fra venstre ventrikkel til den er tilbake samme sted.",
+   "a": "Venstre ventrikkel → <b>aortaklaffen</b> → aorta → arterier → arterioler → <b>kapillærer</b> → venoler → vener → hulvenene → <b>høyre atrium</b> → <b>trikuspidal</b> → høyre ventrikkel → <b>pulmonal</b> → lungearterien → <b>lungekapillærer</b> → <b>lungevenene</b> → venstre atrium → <b>mitral</b> → venstre ventrikkel.",
+   "src": "NOKUT aug. 2017; aug. 2018; aug. 2019; des. 2023"
+  },
+  {
+   "q": "Beskriv hvor i de to kretsløpene blodet er oksygenrikt.",
+   "a": "Lungekretsløpet: fra lungekapillærene via <b>venae pulmonales</b> til venstre atrium (1 p). Systemkretsløpet: fra venstre ventrikkel via <b>aorta, arterier og arterioler</b> til vevskapillærene (1 p).",
+   "src": "NOKUT des. 2025, oppg. 2"
+  }
+ ]
+}

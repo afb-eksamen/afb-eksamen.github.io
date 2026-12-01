@@ -1,0 +1,122 @@
+{
+ "title": "Blodtrykk og puls",
+ "flash": [
+  {
+   "q": "Hva er blodtrykk?",
+   "a": "Trykket blodet utøver mot blodårenes vegger, som <b>driver blodet fremover</b>. Normalt ca. <b>120/80 mmHg</b>."
+  },
+  {
+   "q": "BT = ?",
+   "a": "<b>BT = MV × TPM</b> (minuttvolum × total perifer motstand)."
+  },
+  {
+   "q": "Systolisk og diastolisk blodtrykk",
+   "a": "<b>Systolisk:</b> høyeste trykk når ventriklene pumper (ca. 120). <b>Diastolisk:</b> laveste trykk når hjertet hviler (ca. 80)."
+  },
+  {
+   "q": "Total perifer motstand (TPM)",
+   "a": "Motstanden blodet møter, mest i <b>arteriolene</b>."
+  },
+  {
+   "q": "Vasokonstriksjon i arteriolene",
+   "a": "Mindre diameter → <b>TPM øker</b> → <b>blodtrykket stiger</b>. Vevet får mindre blod."
+  },
+  {
+   "q": "Vasodilatasjon i arteriolene",
+   "a": "Større diameter → <b>TPM synker</b> → <b>blodtrykket synker</b>. Vevet får mer blod."
+  },
+  {
+   "q": "Hva bidrar mest til motstanden i arteriolene?",
+   "a": "<b>Blodårens diameter.</b>"
+  },
+  {
+   "q": "Lokal autoregulering av blodstrøm",
+   "a": "<b>Lav pO₂, høy pCO₂, lav pH</b> og varme gir <b>dilatasjon</b>, så aktivt vev får mer blod."
+  },
+  {
+   "q": "Hva er puls?",
+   "a": "<b>Trykkbølgen</b> i arteriene når hjertet pumper blod ut. Normalt <b>60–100</b>/min."
+  },
+  {
+   "q": "Hvor kan puls palperes?",
+   "a": "<b>A. radialis</b> (håndleddet), <b>a. carotis communis</b> (halsen), <b>a. femoralis</b> (lysken), <b>a. poplitea</b> (knehasen), a. brachialis (overarmsarterien), a. temporalis (tinningarterien), a. tibialis posterior (bakre leggarterie), a. dorsalis pedis (fotryggarterien)."
+  }
+ ],
+ "deep": [
+  {
+   "title": "Arteriolene styrer trykket",
+   "fig": "arteriole",
+   "body": "<p>Arteriolene er kroppens viktigste <b>motstandskar</b>. Glatt muskulatur endrer diameteren: konstriksjon øker TPM og blodtrykket, dilatasjon senker dem.</p><table><tr><th>Regulering</th><th>Hvordan</th></tr><tr><td>Sentral</td><td>sympatikus gir konstriksjon</td></tr><tr><td>Hormonell</td><td>adrenalin, angiotensin II, ADH gir konstriksjon</td></tr><tr><td>Lokal</td><td>lav O₂, høy CO₂, lav pH gir dilatasjon</td></tr></table><p class='tip'>Eksamen (3 p): diameter → TPM → BT, konstriksjon ↑, dilatasjon ↓, glatt muskulatur. Formelen alene gir ikke poeng.</p>"
+  }
+ ],
+ "quiz": [
+  {
+   "q": "Hva bidrar normalt mest til motstand mot blodstrøm gjennom arteriolene?",
+   "options": [
+    "Blodårens diameter",
+    "Blodets viskositet",
+    "Blodets volum",
+    "Blodårens lengde"
+   ],
+   "correct": 0,
+   "expl": "",
+   "src": "NOKUT aug. 2021, oppg. 77"
+  }
+ ],
+ "match": [
+  {
+   "q": "Hva skjer med blodtrykket?",
+   "src": "NOKUT apr. 2022, oppg. 4",
+   "pairs": [
+    [
+     "Hjertets frekvens og slagvolum reduseres",
+     "Blodtrykket reduseres"
+    ],
+    [
+     "Hjertets minuttvolum øker",
+     "Blodtrykket øker"
+    ],
+    [
+     "Total perifer motstand reduseres",
+     "Blodtrykket reduseres "
+    ]
+   ]
+  }
+ ],
+ "tf": [
+  {
+   "q": "Blodstrøm i vev",
+   "src": "NOKUT des. 2020 (fasit ut fra faget)",
+   "items": [
+    [
+     "Sympatisk aktivitet gir konstriksjon",
+     true
+    ],
+    [
+     "Lav pH og lav pO₂ gir dilatasjon",
+     true
+    ],
+    [
+     "Høy CO₂ gir konstriksjon",
+     false
+    ],
+    [
+     "Parasympatisk aktivitet gir konstriksjon",
+     false
+    ]
+   ]
+  }
+ ],
+ "open": [
+  {
+   "q": "Forklar arteriolenes betydning for regulering av det arterielle blodtrykket.",
+   "a": "Arteriolenes diameter påvirker <b>total perifer motstand</b> og dermed blodtrykket (1 p). <b>Konstriksjon øker</b>, <b>dilatasjon senker</b> blodtrykket (1 p). Det er <b>glatt muskulatur</b> i veggen som endrer diameteren (1 p).",
+   "src": "NOKUT des. 2025; des. 2024; apr. 2022; des. 2022; apr. 2023"
+  },
+  {
+   "q": "Nevn det latinske navnet på tre arterier der puls kan palperes, og hvor.",
+   "a": "<b>A. radialis</b> (håndleddet), <b>a. carotis communis</b> (halsen), <b>a. femoralis</b> (lysken). Også a. brachialis, a. poplitea, a. dorsalis pedis, a. tibialis posterior, a. temporalis.",
+   "src": "NOKUT apr. 2026; des. 2024; aug. 2022; des. 2023"
+  }
+ ]
+}

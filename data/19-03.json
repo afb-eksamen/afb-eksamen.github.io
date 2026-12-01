@@ -1,0 +1,62 @@
+{
+ "title": "Kjertler, pigment og vitamin D",
+ "flash": [
+  {
+   "q": "Talgkjertler",
+   "a": "Ved hårsekkene. Lager <b>talg</b>, som gjør hud og hår myke og vannavstøtende."
+  },
+  {
+   "q": "Svettekjertler",
+   "a": "<b>Eksokrine</b>. Svette fordamper og <b>kjøler</b>. Litt utskillelse av salt. Styres av <b>sympatikus</b>."
+  },
+  {
+   "q": "Melanocytter",
+   "a": "I epidermis (overhuden). Lager <b>melanin</b>, som <b>beskytter mot UV</b>."
+  },
+  {
+   "q": "Keratinocytter",
+   "a": "Lager <b>keratin</b>, som avleires i hornlaget og gjør det sterkt og vannavstøtende."
+  },
+  {
+   "q": "Vitamin D i huden",
+   "a": "Lages fra <b>kolesterol</b> når huden får <b>sollys (UV)</b>. Aktiveres i lever og nyrer."
+  },
+  {
+   "q": "Eksokrin og endokrin kjertel",
+   "a": "<b>Eksokrin:</b> sekret via gang til en overflate (svette, talg). <b>Endokrin:</b> hormoner direkte til blodet."
+  }
+ ],
+ "deep": [
+  {
+   "title": "Hudens kjertler og celler",
+   "fig": "kjertler",
+   "body": "<table><tr><th>Struktur</th><th>Lager</th><th>Funksjon</th></tr><tr><td>Talgkjertler</td><td>talg</td><td>myk, vannavstøtende hud</td></tr><tr><td>Svettekjertler</td><td>svette</td><td>avkjøling</td></tr><tr><td>Melanocytter</td><td>melanin</td><td>UV-beskyttelse</td></tr><tr><td>Keratinocytter</td><td>keratin</td><td>hornlaget</td></tr></table>"
+  }
+ ],
+ "quiz": [
+  {
+   "q": "Hvilket utsagn om kjertler er riktig?",
+   "options": [
+    "Eksokrine kjertler skiller ut hormoner til blodet",
+    "Endokrine kjertler skiller ut slim til en overflate",
+    "Svettekjertler er eksokrine kjertler",
+    "Talgkjertler er endokrine kjertler"
+   ],
+   "correct": 2,
+   "expl": "",
+   "src": "NOKUT apr. 2021, oppg. 118"
+  },
+  {
+   "q": "Hvilken funksjon har melanin i huden?",
+   "options": [
+    "Produserer vitamin D",
+    "Hindrer mikrober",
+    "Beskytter mot UV-stråler",
+    "Isolerer og demper støt"
+   ],
+   "correct": 2,
+   "expl": "",
+   "src": "NOKUT apr. 2022, oppg. 14"
+  }
+ ]
+}

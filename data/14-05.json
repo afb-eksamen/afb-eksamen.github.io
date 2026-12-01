@@ -1,0 +1,153 @@
+{
+ "title": "GFR, diurese, kreatinin og nyreterskel",
+ "flash": [
+  {
+   "q": "GFR",
+   "a": "Væskemengden som filtreres i nyrene <b>per minutt</b>, ca. <b>125 ml/min</b> (ca. 180 L/døgn)."
+  },
+  {
+   "q": "Diurese",
+   "a": "Mengden urin <b>per tidsenhet</b>. Normalt <b>1–2 L/døgn</b>, ca. 1 ml/kg/time."
+  },
+  {
+   "q": "Kreatinin",
+   "a": "Avfall fra musklene, filtreres men tas nesten ikke tilbake. <b>Høy kreatinin i plasma = dårlig filtrasjon</b>."
+  },
+  {
+   "q": "eGFR",
+   "a": "Estimert GFR fra kreatinin, alder og kjønn. Normalt over 90 ml/min. ↑ kreatinin → ↓ eGFR."
+  },
+  {
+   "q": "Nyreterskelen for glukose",
+   "a": "<b>Laveste plasmaglukose der glukose kommer i urinen</b> (ca. 10 mmol/L), fordi transporten er overbelastet."
+  },
+  {
+   "q": "Under nyreterskelen",
+   "a": "<b>All filtrert glukose reabsorberes.</b>"
+  },
+  {
+   "q": "Glukosuri",
+   "a": "Glukose i urinen, f.eks. ved dårlig regulert diabetes."
+  },
+  {
+   "q": "Oliguri, anuri, polyuri",
+   "a": "<b>Oliguri:</b> under ca. 400–500 ml/døgn. <b>Anuri:</b> under ca. 50–100 ml. <b>Polyuri:</b> over ca. 3 L."
+  },
+  {
+   "q": "Hvordan reabsorberes glukose?",
+   "a": "I <b>proksimale tubulus</b> (nyrekanal) ved <b>Na⁺-koblet (aktiv) transport</b>."
+  }
+ ],
+ "deep": [
+  {
+   "title": "Måle nyrefunksjonen",
+   "fig": "nyreterskel",
+   "body": "<table><tr><th>Begrep</th><th>Normalt</th></tr><tr><td>GFR (preurin)</td><td>125 ml/min, 180 L/døgn</td></tr><tr><td>Diurese (urin)</td><td>1–2 L/døgn, 1 ml/kg/t</td></tr><tr><td>eGFR</td><td>over 90 ml/min</td></tr><tr><td>Nyreterskel</td><td>ca. 10 mmol/L glukose</td></tr></table><p class='tip'>Nyreterskelen på eksamen: «laveste plasmakonsentrasjon der glukose kommer i urinen». Bare tallet gir 1 av 2 poeng.</p>"
+  }
+ ],
+ "quiz": [
+  {
+   "q": "Hvilken definisjon av diurese er riktig?",
+   "options": [
+    "Mengden preurin som filtreres",
+    "Mengden vann som reabsorberes per døgn",
+    "Mengden urin som gir vannlatingstrang",
+    "Mengden urin per tidsenhet"
+   ],
+   "correct": 3,
+   "expl": "",
+   "src": "NOKUT aug. 2022; des. 2023; apr. 2021; apr. 2026"
+  },
+  {
+   "q": "Hva skjer når blodglukosen er lavere enn nyreterskelen?",
+   "options": [
+    "All filtrert glukose reabsorberes",
+    "Reabsorpsjonskapasiteten overskrides",
+    "Filtreringen av glukose øker",
+    "Glukose sekreres til samlerør"
+   ],
+   "correct": 0,
+   "expl": "",
+   "src": "NOKUT apr. 2023, oppg. 30"
+  },
+  {
+   "q": "Hva kan kreatinin i plasma si noe om?",
+   "options": [
+    "Nyrefiltrasjonen",
+    "Ureasyklusen",
+    "Reabsorpsjonen",
+    "Sekresjonen"
+   ],
+   "correct": 0,
+   "expl": "",
+   "src": "NOKUT apr. 2023, oppg. 31"
+  },
+  {
+   "q": "Hvor mye preurin filtreres per døgn?",
+   "options": [
+    "180 liter",
+    "400 ml",
+    "1000 ml",
+    "1,5 liter"
+   ],
+   "correct": 0,
+   "expl": "",
+   "src": "NOKUT des. 2023, oppg. 19"
+  }
+ ],
+ "tf": [
+  {
+   "q": "Nyrenes behandling av glukose",
+   "src": "NOKUT des. 2020, oppg. 27; aug. 2021, oppg. 17",
+   "items": [
+    [
+     "Filtrert glukose reabsorberes i distale tubulus og samlerør",
+     false
+    ],
+    [
+     "Glukose skilles normalt ut i små mengder",
+     false
+    ],
+    [
+     "Nyreterskelen er den laveste plasmakonsentrasjonen der glukose kan påvises i urin",
+     true
+    ],
+    [
+     "Glukose reabsorberes ved Na⁺-koblet transport",
+     true
+    ]
+   ]
+  }
+ ],
+ "match": [
+  {
+   "q": "Urin eller preurin?",
+   "src": "NOKUT apr. 2023, oppg. 26",
+   "pairs": [
+    [
+     "1500 ml per døgn",
+     "Urin"
+    ],
+    [
+     "125 ml per minutt",
+     "Preurin"
+    ],
+    [
+     "1 ml per kg per time",
+     "Urin "
+    ],
+    [
+     "180 L per døgn",
+     "Preurin "
+    ]
+   ]
+  }
+ ],
+ "open": [
+  {
+   "q": "Definer filtrasjon, nyreterskelen for glukose, sekresjon og diurese.",
+   "a": "<b>Filtrasjon:</b> plasma presses fra glomerulus til Bowmans rom. <b>Nyreterskel:</b> blodglukosen (ca. 10 mmol/L) der reabsorpsjonen overbelastes og glukose kommer i urinen. <b>Sekresjon:</b> aktiv transport fra blodet til tubulus. <b>Diurese:</b> urinmengde per tidsenhet.",
+   "src": "NOKUT apr. 2024, oppg. 14; apr. 2026, oppg. 38"
+  }
+ ]
+}

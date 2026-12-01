@@ -1,0 +1,14 @@
+{"title":"Oksygen- og CO₂-transport","flash":[
+{"q":"Hvordan transporteres O₂ i blodet?","a":"<b>98,5 %</b> bundet til <b>hemoglobin</b>, <b>1,5 %</b> fritt løst i plasma."},
+{"q":"Hvor mange O₂ binder ett hemoglobinmolekyl?","a":"<b>Fire</b>, ett per <b>jernatom</b>."},
+{"q":"Oksygenmetning","a":"Hvor mange prosent av jernatomene i hemoglobinet som har bundet O₂."},
+{"q":"Hva bestemmer hvor mye O₂ som bindes?","a":"<b>pO₂</b>: høy i lungene (bindes), lav i vevet (slippes)."},
+{"q":"Blodets farge","a":"Mye O₂: <b>lys rød</b> (arterielt). Lite O₂: <b>mørkere rød</b> (venøst)."},
+{"q":"Hvordan transporteres CO₂?","a":"<b>70 % som HCO₃⁻</b> i plasma, 23 % bundet til hemoglobin, 7 % fritt løst."},
+{"q":"Reaksjonen for CO₂ i blodet","a":"<b>CO₂ + H₂O ⇌ H₂CO₃ ⇌ H⁺ + HCO₃⁻</b>. Går motsatt vei i lungene."}],
+"deep":[{"title":"Gasstransporten","fig":"gasstransport","body":"<p><b>O₂:</b> 98,5 % på hemoglobin (jern), 1,5 % løst.</p><p><b>CO₂:</b> 70 % HCO₃⁻, 23 % på hemoglobin, 7 % løst.</p><p class='trap'>Det er <b>jern</b>, ikke magnesium. Hver erytrocytt har <b>millioner</b> hemoglobinmolekyler, ikke fire.</p>"}],
+"quiz":[{"q":"Hvordan transporteres mesteparten av oksygenet?","options":["Løst i plasma","Bundet til hemoglobin","Festet til trombocytter","I leukocytter"],"correct":1,"expl":"","src":"NOKUT apr. 2021, oppg. 120"},
+{"q":"Hvilket utsagn om gasstransport er riktig?","options":["98,5 % av O₂ transporteres bundet til hemoglobin","CO₂ diffunderer fra alveolene til erytrocyttene","70 % av CO₂ transporteres bundet til hemoglobin","Magnesium i hemoglobin binder O₂"],"correct":0,"expl":"","src":"NOKUT aug. 2021, oppg. 41"}],
+"tf":[{"q":"Riktig eller galt?","src":"NOKUT apr. 2021, oppg. 7 (fasit ut fra faget)","items":[["Røde blodceller har fire hemoglobinmolekyler i hver celle",false],["Høy pO₂ gir mørkere rødt blod",false],["Hemoglobin kan binde både O₂ og CO₂",true],["O₂ og CO₂ er fettløselige",true]]}],
+"fill":[{"src":"NOKUT apr. 2026, oppg. 6","text":"I blodet reagerer det meste av CO₂ med [H₂O|HCO₃⁻|H⁺] og danner karbonsyre. CO₂ transporteres fritt løst i [plasma|lymfe|cytosol], bundet til [hemoglobin|albumin|lipoprotein] og som [HCO₃⁻|H₂O|H⁺]."}],
+"open":[{"q":"Beskriv hvordan oksygenet transporteres i blodet.","a":"Ca. <b>98 %</b> bundet til <b>hemoglobin</b> (fire jern, ett O₂ hver), reversibelt: bindes ved høy pO₂ (lungene), slippes ved lav pO₂ (vevet). Ca. 2 % løst i plasma.","src":"NOKUT aug. 2019; aug. 2020"}]}

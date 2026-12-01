@@ -1,0 +1,114 @@
+{
+ "title": "Muskelvev",
+ "flash": [
+  {
+   "q": "Hva er kontraktilt vev?",
+   "a": "Muskelvev som kan <b>trekke seg sammen</b> og utføre mekanisk arbeid."
+  },
+  {
+   "q": "Glatt muskelvev",
+   "a": "<b>Ikke tverrstripet, ikke viljestyrt.</b> Indre organer og blodårer. Styres av det <b>autonome</b> nervesystemet."
+  },
+  {
+   "q": "Skjelettmuskelvev",
+   "a": "<b>Tverrstripet, viljestyrt.</b> Bevegelsesapparatet. Styres av det <b>motoriske</b> nervesystemet. Mange cellekjerner per celle."
+  },
+  {
+   "q": "Hjertemuskelvev",
+   "a": "<b>Tverrstripet, ikke viljestyrt.</b> Bare i hjertet. Autonomt + egen pacemaker."
+  },
+  {
+   "q": "Nevn fire funksjoner muskelvev har",
+   "a": "Bevegelse, holdning, <b>varmeproduksjon</b> (skjelving), hjertets pumpe, peristaltikk, regulering av blodårenes diameter."
+  },
+  {
+   "q": "Hvor finner man glatt muskulatur? (myokard, diafragma, duodenum, caput femoris)",
+   "a": "<b>Duodenum</b> (tolvfingertarmen)."
+  },
+  {
+   "q": "Hvor finner vi i hovedsak tverrstripet muskulatur?",
+   "a": "I <b>bevegelsesapparatet</b>."
+  }
+ ],
+ "deep": [
+  {
+   "title": "Tre typer muskelvev",
+   "fig": "muskeltyper",
+   "body": "<table><tr><th></th><th>Glatt</th><th>Skjelett</th><th>Hjerte</th></tr><tr><td>Tverrstripet</td><td>nei</td><td><b>ja</b></td><td><b>ja</b></td></tr><tr><td>Viljestyrt</td><td>nei</td><td><b>ja</b></td><td>nei</td></tr><tr><td>Hvor</td><td>organer, blodårer</td><td>skjelettet</td><td>hjertet</td></tr><tr><td>Styres av</td><td>autonome</td><td>motoriske</td><td>autonome + pacemaker</td></tr></table>"
+  }
+ ],
+ "quiz": [
+  {
+   "q": "Hvilket utsagn om muskelvev er riktig?",
+   "options": [
+    "Hjertemuskelvev er glatt muskulatur",
+    "Skjelettmuskelvev er tverrstripet",
+    "Glatt muskelvev inneholder bare aktin, ikke myosin",
+    "En skjelettmuskelcelle har én cellekjerne"
+   ],
+   "correct": 1,
+   "expl": "Skjelettmuskelceller har mange kjerner.",
+   "src": "NOKUT des. 2025, oppg. 29"
+  },
+  {
+   "q": "Hvor finner man glatt muskulatur?",
+   "options": [
+    "I myokard",
+    "I diafragma",
+    "I duodenum",
+    "I caput femoris"
+   ],
+   "correct": 2,
+   "expl": "I veggen av indre organer.",
+   "src": "NOKUT apr. 2021, oppg. 81"
+  },
+  {
+   "q": "Hvor finner vi i hovedsak den tverrstripete muskulaturen?",
+   "options": [
+    "I luftveiene",
+    "I fordøyelseskanalen",
+    "I blodårene",
+    "I bevegelsesapparatet"
+   ],
+   "correct": 3,
+   "expl": "",
+   "src": "NOKUT apr. 2021; aug. 2017; aug. 2018"
+  },
+  {
+   "q": "Hvilket utsagn om glatt muskulatur er riktig?",
+   "options": [
+    "Den stimuleres av det autonome nervesystemet",
+    "Den er tverrstripet",
+    "Den stimuleres av sensoriske nervefibrer",
+    "Den er viljestyrt"
+   ],
+   "correct": 0,
+   "expl": "",
+   "src": "NOKUT des. 2016, oppg. 5.6"
+  },
+  {
+   "q": "Hvilken beskrivelse passer til hjertemuskelvev?",
+   "options": [
+    "Har et tverrstripet utseende",
+    "Inneholder ikke blodårer",
+    "Kan ikke depolariseres",
+    "Påvirkes av det somatisk-motoriske nervesystemet"
+   ],
+   "correct": 0,
+   "expl": "",
+   "src": "NOKUT apr. 2022, oppg. 15"
+  },
+  {
+   "q": "Hvilket utsagn om muskelvev er riktig?",
+   "options": [
+    "Skjelettmuskelvev finnes i indre organer",
+    "Hjertemuskelvev er viljestyrt",
+    "Skjelettmuskelvev er ikke viljestyrt",
+    "Glatt muskelvev er ikke viljestyrt og finnes i indre organer og blodårer"
+   ],
+   "correct": 3,
+   "expl": "",
+   "src": "NOKUT des. 2023, oppg. 54"
+  }
+ ]
+}

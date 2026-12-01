@@ -1,0 +1,149 @@
+{
+ "title": "Regulering av blodtrykket",
+ "flash": [
+  {
+   "q": "Hva kan kroppen «skru på» for å endre blodtrykket?",
+   "a": "<b>Hjertefrekvens</b>, <b>slagvolum</b>, <b>arteriolenes diameter</b> og på lang sikt <b>blodvolumet</b>."
+  },
+  {
+   "q": "Preload, kontraktilitet og afterload",
+   "a": "<b>Preload:</b> fylling (venøs retur). <b>Kontraktilitet:</b> muskelkraft. <b>Afterload:</b> trykket hjertet pumper mot."
+  },
+  {
+   "q": "Frank-Starling",
+   "a": "Mer blod inn (mer strekk) gir <b>kraftigere kontraksjon</b> og mer blod ut."
+  },
+  {
+   "q": "Blodtrykksrefleksen",
+   "a": "<b>Baroreseptorer</b> (aortabuen, a. carotis) → <b>sirkulasjonssenteret</b> i medulla oblongata (den forlengede marg) → autonome nervesystemet til hjertet, blodårene og binyremargen."
+  },
+  {
+   "q": "Ved blodtrykksfall: hva gjør sympatikus?",
+   "a": "Øker <b>HF og kontraktilitet</b>, <b>vasokonstriksjon</b> i arterioler og vener, <b>adrenalin</b> fra binyremargen, mer <b>renin</b>."
+  },
+  {
+   "q": "Felle: Utvider parasympatikus blodårene?",
+   "a": "Nei. Parasympatikus virker nesten bare på hjertet. Arteriolene utvides fordi <b>sympatikus avtar</b>."
+  },
+  {
+   "q": "RAAS steg for steg",
+   "a": "Lavt trykk → <b>renin</b> → angiotensinogen → angiotensin I → <b>ACE</b> → <b>angiotensin II</b> → vasokonstriksjon, aldosteron, ADH, tørst."
+  },
+  {
+   "q": "Hvilket organ er viktigst for den langsiktige blodtrykksreguleringen?",
+   "a": "<b>Nyrene</b> (blodvolumet)."
+  },
+  {
+   "q": "Hormoner som gir arteriolkonstriksjon",
+   "a": "<b>Angiotensin II</b>, <b>adrenalin/noradrenalin</b> og <b>ADH</b>."
+  },
+  {
+   "q": "Ved blodtrykksfall: parasympatisk, sympatisk og renin",
+   "a": "Parasympatisk <b>reduseres</b>, sympatisk <b>øker</b>, renin <b>øker</b>."
+  },
+  {
+   "q": "Hvilke organer prioriteres ved blodtrykksfall?",
+   "a": "<b>Hjernen, hjertet</b> og arbeidende muskler (autoregulering). Hud, tarm og nyrer får mindre."
+  },
+  {
+   "q": "Ortostatisk hypotensjon",
+   "a": "Blod samles i beina når vi reiser oss raskt. Refleksen retter opp, men tregere hos eldre → svimmelhet."
+  }
+ ],
+ "deep": [
+  {
+   "title": "Rask regulering: blodtrykksrefleksen",
+   "fig": "baroreflex",
+   "body": "<ol><li><b>Baroreseptorer</b> i aortabuen og carotis registrerer mindre strekk.</li><li>Sensoriske fibrer til <b>sirkulasjonssenteret</b> i medulla oblongata.</li><li>Mer <b>sympatisk</b>, mindre parasympatisk: HF ↑, kontraktilitet ↑, vasokonstriksjon (TPM ↑), adrenalin, renin.</li></ol><p class='tip'>Negativ tilbakekobling. Nervesystemet: sekunder. Nyrene: timer til døgn.</p>"
+  },
+  {
+   "title": "Hormoner og tidsperspektiv",
+   "fig": "raas",
+   "body": "<table><tr><th>Tid</th><th>System</th><th>Virker på</th></tr><tr><td>Sekunder</td><td>blodtrykksrefleksen</td><td>HF, kontraktilitet, diameter</td></tr><tr><td>Sek.–min.</td><td>adrenalin</td><td>HF, kontraktilitet, diameter</td></tr><tr><td>Min.–timer</td><td>angiotensin II, væske fra vev</td><td>diameter, blodvolum</td></tr><tr><td>Timer–døgn</td><td>aldosteron, ADH, tørst</td><td>blodvolum</td></tr></table>"
+  },
+  {
+   "title": "Etter stort væsketap",
+   "body": "<ol><li>Blodvolumet faller, slagvolum og BT faller.</li><li>Refleksen øker sympatikus.</li><li>Hydrostatisk trykk i kapillærene <b>faller</b>, så væske trekkes fra vevet inn i blodet.</li><li>RAAS og ADH holder på salt og vann, og tørst får oss til å drikke.</li></ol>"
+  }
+ ],
+ "quiz": [
+  {
+   "q": "Hvor finner vi baroreseptorene som registrerer arterielt blodtrykk?",
+   "options": [
+    "I a. carotis",
+    "I v. cava",
+    "I medulla oblongata",
+    "I lungearterien"
+   ],
+   "correct": 0,
+   "expl": "",
+   "src": "NOKUT aug. 2021, oppg. 76"
+  },
+  {
+   "q": "Hvilket organ er viktig for den langsiktige reguleringen av blodtrykket?",
+   "options": [
+    "Binyremargen",
+    "Hjertet",
+    "Leveren",
+    "Nyrene"
+   ],
+   "correct": 3,
+   "expl": "",
+   "src": "NOKUT aug. 2021, oppg. 82"
+  },
+  {
+   "q": "Hvilken mekanisme kan gjenopprette blodtrykket etter et fall?",
+   "options": [
+    "Sympatiske impulser reduserer TPM",
+    "Parasympatiske impulser reduserer HF",
+    "Sympatiske impulser til hjertet øker minuttvolumet",
+    "Parasympatiske impulser øker blodårenes diameter"
+   ],
+   "correct": 2,
+   "expl": "",
+   "src": "NOKUT des. 2018; aug. 2021"
+  }
+ ],
+ "match": [
+  {
+   "q": "Hvordan responderer systemene når blodtrykket blir for lavt?",
+   "src": "NOKUT des. 2020, oppg. 8",
+   "pairs": [
+    [
+     "Parasympatisk aktivitet",
+     "Reduseres"
+    ],
+    [
+     "Sympatisk aktivitet",
+     "Øker"
+    ],
+    [
+     "Renin i plasma",
+     "Øker "
+    ]
+   ]
+  }
+ ],
+ "fill": [
+  {
+   "src": "NOKUT apr. 2026, oppg. 4; aug. 2021, oppg. 27",
+   "text": "Et stort væsketap gjør at slagvolumet [reduseres|øker] og blodtrykket [faller|øker]. Etter væsketapet [faller|øker] det hydrostatiske trykket i blodet. Vevsvæske går inn i kapillærblodet, så blodvolumet [øker|minker]. Det øker venetrykket, og slagvolumet [øker|reduseres]. Sammen med [økt|redusert] sympatisk aktivitet justeres blodtrykket mot normalt."
+  },
+  {
+   "src": "NOKUT apr. 2021, oppg. 3",
+   "text": "Blodtrykksfall registreres av [baroreseptorer|fotoreseptorer|osmoreseptorer]. Informasjonen går til sirkulasjonssenteret i [hjernestammen|lillehjernen|hypotalamus] via det [autonome|somatiske] nervesystemet. Den [sympatiske|parasympatiske] aktiviteten økes, minuttvolumet [økes|reduseres], arteriolene [kontraheres|dilateres], og TPM blir [økt|redusert]. [Binyremargen|Binyrebarken] stimuleres til [adrenalin|acetylkolin|angiotensinogen]."
+  }
+ ],
+ "open": [
+  {
+   "q": "Forklar hvordan nervesystemet bidrar til å øke blodtrykket etter et blodtrykksfall.",
+   "a": "<b>Baroreseptorer</b> i aortabuen og a. carotis registrerer mindre strekk → <b>sirkulasjonssenteret</b> i forlengede marg → <b>økt sympatisk aktivitet</b>: høyere HF og kontraktilitet (MV ↑) og <b>vasokonstriksjon</b> (TPM ↑). Også adrenalin fra binyremargen og renin.",
+   "src": "NOKUT apr. 2026; apr. 2017; aug. 2017; des. 2017; aug. 2019; aug. 2020; apr. 2024"
+  },
+  {
+   "q": "Nevn to hormoner som gir arteriolkonstriksjon, og hvordan det påvirker blodtrykket.",
+   "a": "<b>Angiotensin II</b>, <b>adrenalin/noradrenalin</b>, <b>ADH</b>. Redusert diameter gir <b>økt TPM</b>, så blodtrykket <b>øker</b>.",
+   "src": "NOKUT des. 2023, oppg. 9–10"
+  }
+ ]
+}

@@ -1,0 +1,202 @@
+{
+ "title": "Viktige skjelettmuskler",
+ "flash": [
+  {
+   "q": "M. deltoideus (deltamuskelen)",
+   "a": "Skulderen. <b>Abduksjon</b> i skulderen."
+  },
+  {
+   "q": "M. trapezius (kappemuskelen)",
+   "a": "Øvre rygg og nakke. Løfter og trekker skulderbladene (scapula) bakover. Ligger <b>dorsalt</b> for pectoralis major."
+  },
+  {
+   "q": "M. latissimus dorsi (den brede ryggmuskelen)",
+   "a": "Nedre og midtre rygg. Trekker armen <b>ned og bakover</b>."
+  },
+  {
+   "q": "M. pectoralis major (den store brystmuskelen)",
+   "a": "Brystet. Trekker armen <b>fram og inn</b>."
+  },
+  {
+   "q": "M. biceps brachii (den tohodete overarmsmuskelen)",
+   "a": "Forsiden av overarmen. <b>Fleksjon</b> i albuen (og supinasjon)."
+  },
+  {
+   "q": "M. triceps brachii (den trehodete overarmsmuskelen)",
+   "a": "Baksiden av overarmen. <b>Ekstensjon</b> i albuen."
+  },
+  {
+   "q": "M. rectus abdominis (den rette bukmuskelen)",
+   "a": "Foran på buken (ventralt). <b>Fleksjon</b> av columna (ryggsøylen)."
+  },
+  {
+   "q": "M. gluteus maximus (den store setemuskelen)",
+   "a": "Setet. <b>Ekstensjon</b> i hoften."
+  },
+  {
+   "q": "M. gluteus medius (den mellomste setemuskelen) og minimus",
+   "a": "Utsiden av hoften. <b>Abduksjon</b> i hoften, stabiliserer bekkenet."
+  },
+  {
+   "q": "M. quadriceps femoris (den firehodete lårmuskelen)",
+   "a": "Forsiden av låret. <b>Ekstensjon</b> i kneet."
+  },
+  {
+   "q": "Hamstringsmusklene",
+   "a": "Baksiden av låret. <b>Fleksjon</b> i kneet, ekstensjon i hoften."
+  },
+  {
+   "q": "Adduktorene",
+   "a": "Innsiden av låret. <b>Adduksjon</b>."
+  },
+  {
+   "q": "M. triceps surae (leggmuskelen)",
+   "a": "Leggen, akillessenen. <b>Plantarfleksjon</b> (stå på tå)."
+  },
+  {
+   "q": "Antagonister",
+   "a": "Muskler med motsatt virkning, f.eks. <b>biceps og triceps brachii</b>."
+  }
+ ],
+ "deep": [
+  {
+   "title": "Muskelkart",
+   "fig": "muskler",
+   "body": "<table><tr><th>Muskel</th><th>Hvor</th><th>Funksjon</th></tr><tr><td>Deltoideus</td><td>skulder</td><td>abduksjon</td></tr><tr><td>Pectoralis major</td><td>bryst</td><td>arm fram og inn</td></tr><tr><td>Biceps / triceps brachii</td><td>overarm foran / bak</td><td>fleksjon / ekstensjon albue</td></tr><tr><td>Rectus abdominis</td><td>buk</td><td>fleksjon columna</td></tr><tr><td>Quadriceps femoris</td><td>lår foran</td><td>ekstensjon kne</td></tr><tr><td>Hamstrings</td><td>lår bak</td><td>fleksjon kne</td></tr><tr><td>Gluteus maximus</td><td>sete</td><td>ekstensjon hofte</td></tr><tr><td>Triceps surae</td><td>legg</td><td>plantarfleksjon</td></tr></table>"
+  }
+ ],
+ "quiz": [
+  {
+   "q": "Hvilket utsagn om muskler er riktig?",
+   "options": [
+    "M. deltoideus er i skulder/overarmsområdet",
+    "M. pectoralis major er en ryggmuskel",
+    "M. rectus abdominis er dorsalt",
+    "M. gluteus maximus er ventralt"
+   ],
+   "correct": 0,
+   "expl": "",
+   "src": "NOKUT apr. 2026, oppg. 29"
+  },
+  {
+   "q": "Hovedfunksjonen til m. gluteus maximus?",
+   "options": [
+    "Ekstensjon i hofteleddet",
+    "Fleksjon i kneleddet",
+    "Adduksjon i skulderen",
+    "Ekstensjon i albuen"
+   ],
+   "correct": 0,
+   "expl": "",
+   "src": "NOKUT des. 2016, oppg. 5.17"
+  },
+  {
+   "q": "Hvilken muskel strekker kneleddet?",
+   "options": [
+    "M. quadriceps femoris",
+    "Hamstringsmusklene",
+    "M. latissimus dorsi",
+    "M. gluteus maximus"
+   ],
+   "correct": 0,
+   "expl": "",
+   "src": "NOKUT des. 2022; aug. 2017; apr. 2021"
+  },
+  {
+   "q": "Hvor er m. deltoideus?",
+   "options": [
+    "Øvre del av setet",
+    "Baksiden av låret",
+    "Nedre del av magen",
+    "Yttersiden av skulderleddet"
+   ],
+   "correct": 3,
+   "expl": "",
+   "src": "NOKUT apr. 2023; aug. 2019"
+  },
+  {
+   "q": "Hvilken bevegelse gir m. gluteus medius?",
+   "options": [
+    "Abduksjon i hoften",
+    "Abduksjon i skulderen",
+    "Ekstensjon i kneet",
+    "Fleksjon i albuen"
+   ],
+   "correct": 0,
+   "expl": "",
+   "src": "NOKUT apr. 2023, oppg. 19"
+  },
+  {
+   "q": "Hvilket par er antagonister?",
+   "options": [
+    "Gluteus medius og minimus",
+    "Biceps brachii og triceps brachii",
+    "Deltoideus og triceps surae",
+    "Quadriceps og trapezius"
+   ],
+   "correct": 1,
+   "expl": "",
+   "src": "NOKUT aug. 2022, oppg. 41"
+  }
+ ],
+ "match": [
+  {
+   "q": "Muskel og bevegelse.",
+   "src": "NOKUT des. 2021, oppg. 31",
+   "pairs": [
+    [
+     "M. quadriceps femoris",
+     "Ekstensjon i kneleddet"
+    ],
+    [
+     "M. deltoideus",
+     "Abduksjon i skulderleddet"
+    ],
+    [
+     "M. triceps surae",
+     "Fleksjon i ankelleddet"
+    ],
+    [
+     "M. triceps brachii",
+     "Ekstensjon i albueleddet"
+    ]
+   ]
+  },
+  {
+   "q": "Muskel og plassering.",
+   "src": "NOKUT aug. 2018, oppg. 6f; des. 2024",
+   "pairs": [
+    [
+     "M. deltoideus",
+     "På skulderen"
+    ],
+    [
+     "M. latissimus dorsi",
+     "På ryggen"
+    ],
+    [
+     "M. pectoralis major",
+     "På brystkassen"
+    ],
+    [
+     "M. triceps brachii",
+     "På overarmen"
+    ],
+    [
+     "M. gluteus medius",
+     "På setet"
+    ],
+    [
+     "M. quadriceps femoris",
+     "På låret"
+    ]
+   ]
+  }
+ ],
+ "fill": [
+  {
+   "src": "NOKUT des. 2020; apr. 2021; apr. 2022",
+   "text": "M. triceps brachii gir [ekstensjon|fleksjon|adduksjon] i albuen. M. trapezius ligger [dorsalt|lateralt|kaudalt] for m. pectoralis major. M. rectus abdominis gir [fleksjon|ekstensjon|abduksjon] i columna. M. quadriceps femoris gir [ekstensjon|fleksjon|rotasjon] i kneet."
+  }
+ ]
+}

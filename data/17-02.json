@@ -1,0 +1,16 @@
+{"title":"Anabolisme, katabolisme og lagring","flash":[
+{"q":"Anabolisme","a":"<b>Oppbygging</b> av store molekyler. <b>Krever</b> energi. F.eks. glukose → glykogen."},
+{"q":"Katabolisme","a":"<b>Nedbrytning</b> til små molekyler. <b>Frigjør</b> energi. F.eks. glykogen → glukose."},
+{"q":"Etter et måltid","a":"<b>Insulin</b> dominerer: glukose → <b>glykogen</b> i lever og muskler. Fulle lagre → <b>fett</b> (lipogenese)."},
+{"q":"Ved faste","a":"<b>Glukagon</b>: glykogenolyse, <b>glukoneogenese</b>, fettnedbrytning (ketonlegemer ved lang faste)."},
+{"q":"Hva kan leveren lage glukose av?","a":"<b>Aminosyrer, glyserol, laktat</b>. Ikke fettsyrer."},
+{"q":"Hvilket glykogen holder blodsukkeret oppe?","a":"<b>Leverens.</b> Muskelglykogen brukes bare av muskelen."},
+{"q":"Absorpsjonsfasen vs. post-absorpsjonsfasen","a":"<b>Absorpsjon:</b> anabol, insulin. <b>Post-absorpsjon:</b> katabol, glukagon, kortisol, adrenalin."},
+{"q":"Glykogenolyse","a":"Glykogen → glukose (katabol)."},
+{"q":"Lipolyse og betaoksidasjon","a":"<b>Lipolyse:</b> triglyserider → fettsyrer. <b>Betaoksidasjon:</b> fettsyrer brytes ned og gir mye ATP."},
+{"q":"Ketogenese","a":"Leveren lager <b>ketonlegemer</b> av fettsyrer. Hjernen kan bruke dem."},
+{"q":"Du glemmer å spise på eksamen. Hvilket hormon?","a":"<b>Glukagon.</b>"}],
+"deep":[{"title":"Mett og fastende","fig":"mett-faste","body":"<table><tr><th></th><th>Mett (absorpsjon)</th><th>Faste</th></tr><tr><td>Type</td><td>anabol</td><td>katabol</td></tr><tr><td>Hormon</td><td>insulin</td><td>glukagon, kortisol, adrenalin</td></tr><tr><td>Glukose</td><td>→ glykogen → fett</td><td>glykogenolyse, glukoneogenese</td></tr><tr><td>Fett</td><td>lipogenese</td><td>lipolyse, ketonlegemer</td></tr></table>"}],
+"quiz":[{"q":"Du glemmer å spise under eksamen. Hvilket hormon skilles ut?","options":["Glykogen","Kalsitonin","Insulin","Glukagon"],"correct":3,"expl":"","src":"NOKUT des. 2020"}],
+"tf":[{"q":"Kan omdannes til glukose i leveren?","src":"NOKUT des. 2020, oppg. 36","items":[["Aminosyrer",true],["Fettsyrer",false],["Glyserol",true],["Laktat",true]]}],
+"open":[{"q":"Hva skjer med glukoseoverskuddet etter et stort måltid?","a":"Insulin gjør at glukose lagres som <b>glykogen</b> i lever og muskler. Fulle lagre → <b>fett</b> i lever og fettvev (lipogenese).","src":"Øvingsoppgave"}]}

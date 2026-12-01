@@ -1,0 +1,136 @@
+{
+ "title": "Luftveisveggen og alveolene",
+ "flash": [
+  {
+   "q": "Veggen i trachea (luftrøret) og bronkier",
+   "a": "<b>Slimhinne med respiratorisk epitel</b> (cilier, slimceller), <b>glatt muskulatur</b> og <b>brusk</b>."
+  },
+  {
+   "q": "Veggen i bronkiolene",
+   "a": "Respiratorisk epitel og <b>glatt muskulatur</b>, men <b>ikke brusk</b>."
+  },
+  {
+   "q": "Veggen i alveolene",
+   "a": "<b>Enlaget plateepitel</b>, surfaktantproduserende celler. Ingen muskel eller brusk."
+  },
+  {
+   "q": "Sympatikus/adrenalin på luftveiene",
+   "a": "Noradrenalin: glatt muskulatur <b>slapper av</b> → luftveiene <b>utvides</b>."
+  },
+  {
+   "q": "Parasympatikus på luftveiene",
+   "a": "Acetylkolin: muskulaturen <b>trekker seg sammen</b> → luftveiene snevres, mer slim."
+  },
+  {
+   "q": "Surfaktant",
+   "a": "<b>Senker overflatespenningen</b> i alveolene: lettere å utvide, og alveolene klapper ikke sammen."
+  },
+  {
+   "q": "Hvor mange alveoler?",
+   "a": "Ca. <b>300 millioner</b>, enorm overflate og kort diffusjonsavstand."
+  }
+ ],
+ "deep": [
+  {
+   "title": "Fra luftrør til alveole",
+   "fig": "luftveisvegg",
+   "body": "<table><tr><th>Lag</th><th>Trachea/bronkier</th><th>Bronkioler</th><th>Alveoler</th></tr><tr><td>Respiratorisk epitel</td><td>ja</td><td>ja</td><td>nei (enlaget plateepitel)</td></tr><tr><td>Glatt muskulatur</td><td>ja</td><td>ja, mye</td><td>nei</td></tr><tr><td>Brusk</td><td>ja</td><td><b>nei</b></td><td>nei</td></tr></table>"
+  }
+ ],
+ "quiz": [
+  {
+   "q": "Hvilket utsagn om luftveiene er riktig?",
+   "options": [
+    "Bronkioler har celler som produserer surfaktant",
+    "Bronkioleveggene består av glatt muskulatur og epitel med flimmerhår og slimceller",
+    "Flimmerhårene i trachea børster mikrober nedover i lungene",
+    "Slimet på alveolene fanger mikrober"
+   ],
+   "correct": 1,
+   "expl": "Bronkiolene har ikke brusk.",
+   "src": "NOKUT aug. 2021, oppg. 50"
+  }
+ ],
+ "match": [
+  {
+   "q": "Plasser i bronkier eller alveoler.",
+   "src": "NOKUT des. 2020, oppg. 1",
+   "pairs": [
+    [
+     "Respiratorisk epitel",
+     "Bronkier"
+    ],
+    [
+     "Glatt muskulatur",
+     "Bronkier "
+    ],
+    [
+     "Slimproduserende celler",
+     "Bronkier  "
+    ],
+    [
+     "Enlaget plateepitel",
+     "Alveoler"
+    ],
+    [
+     "Surfaktant",
+     "Alveoler "
+    ],
+    [
+     "Brusk",
+     "Bronkier   "
+    ]
+   ]
+  },
+  {
+   "q": "Effekt på glatt muskulatur i luftveiene.",
+   "src": "NOKUT des. 2020, oppg. 2",
+   "pairs": [
+    [
+     "Acetylkolin",
+     "Kontraksjon"
+    ],
+    [
+     "Noradrenalin",
+     "Dilatasjon"
+    ]
+   ]
+  }
+ ],
+ "tf": [
+  {
+   "q": "Utsagn om alveolene",
+   "src": "NOKUT aug. 2021, oppg. 29",
+   "items": [
+    [
+     "Surfaktant holder alveolene utspilt ved å øke overflatespenningen",
+     false
+    ],
+    [
+     "Diffusjonsavstanden mellom alveoleluft og blod er lang",
+     false
+    ],
+    [
+     "CO₂ diffunderer fra alveolene til blodet",
+     false
+    ],
+    [
+     "Surfaktant senker overflatespenningen så lungene lett utvides",
+     true
+    ]
+   ]
+  }
+ ],
+ "open": [
+  {
+   "q": "Beskriv oppbygningen av veggen i bronkier.",
+   "a": "Innerst <b>slimhinne med respiratorisk epitel</b> med cilier og slimceller (1 p). Under: <b>glatt muskulatur</b> og <b>brusk</b> (0,5 + 0,5 p).",
+   "src": "NOKUT des. 2024; apr. 2017; apr. 2022"
+  },
+  {
+   "q": "Beskriv oppbygningen av alveolene.",
+   "a": "Små luftsekker med <b>tynt enlaget plateepitel</b>, celler som lager <b>surfaktant</b>, alveolemakrofager, og omgitt av et tett <b>kapillærnett</b>.",
+   "src": "NOKUT des. 2017; apr. 2018; aug. 2019"
+  }
+ ]
+}

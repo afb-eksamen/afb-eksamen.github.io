@@ -176,6 +176,14 @@ dialog.ed textarea:focus,dialog.ed select:focus{outline:2px solid var(--red);bor
 #toast{position:fixed;left:50%;bottom:24px;transform:translate(-50%,20px);background:var(--ink);color:var(--bg);padding:10px 18px;border-radius:999px;font-size:14px;opacity:0;pointer-events:none;transition:.25s;z-index:99}
 #toast.on{opacity:1;transform:translate(-50%,0)}
 
+.acctbtn{margin-left:auto;align-self:center;background:rgba(255,255,255,.14);color:#fff;border:1px solid rgba(255,255,255,.35);border-radius:999px;padding:7px 16px;font-weight:600;font-size:14px;cursor:pointer;margin-bottom:8px}
+.acctbtn:hover{background:rgba(255,255,255,.25)}
+dialog.ed input{width:100%;border:1px solid var(--line);border-radius:10px;padding:10px 12px;background:var(--bg);font:16px/1.4 Inter,sans-serif}
+dialog.ed input:focus{outline:2px solid var(--red);border-color:transparent}
+.ed .err{color:var(--bad);font-size:14px;min-height:1em;margin:0}
+.ed .gbtn{display:flex;align-items:center;justify-content:center;gap:8px;width:100%}
+.ed .or{display:flex;align-items:center;gap:10px;color:var(--mute);font-size:13px}.ed .or:before,.ed .or:after{content:"";flex:1;height:1px;background:var(--line)}
+.ed .switch{font-size:14px;color:var(--mute);margin:0}.ed .switch button{background:none;border:0;color:var(--red);font-weight:600;cursor:pointer;padding:0}
 /* Roligere oppsett */
 .ctrl.main{gap:10px;margin-top:14px}
 .ctrl.main .btn{min-width:56px;font-size:17px}
@@ -236,12 +244,13 @@ dialog.ed textarea:focus,dialog.ed select:focus{outline:2px solid var(--red);bor
 <body>
 <header class="top"><div class="in">
 <h1>Anatomi, fysiologi og biokjemi<small>Eksamensoppgaver, flashcards og skriveøving for nasjonal deleksamen AFB</small></h1>
-<nav id="nav"><a href="#flashcards">Flashcards</a><a href="#eksamen">Eksamen</a><a href="#skriv">Skriv svaret</a></nav>
+<nav id="nav"><a href="#flashcards">Flashcards</a><a href="#eksamen">Eksamen</a><a href="#skriv">Skriv svaret</a><button class="acctbtn" id="acctBtn" hidden>Logg inn</button></nav>
 
 </div></header>
 <main id="app"><p class="empty" id="loading">Laster kortene …</p></main>
 <footer>Laget fra notatene «Anatomi, fysiologi og biokjemi 2026» og NOKUTs eksamener.</footer>
 <script src="quizq.js"></script>
+<script src="firebase-config.js"></script>
 <script>
 {
 const $=s=>document.querySelector(s);
@@ -249,9 +258,13 @@ const app=$('#app');
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const store={get(k,d){try{const v=localStorage.getItem('afb.'+k);return v?JSON.parse(v):d}catch(e){return d}},set(k,v){try{localStorage.setItem('afb.'+k,JSON.stringify(v))}catch(e){}}};
 let D=null,FIG={};
-const S={ch:0,sec:-1,mode:'alle',exam:store.get('exam','2026-04'),i:0,flip:false,order:null};
+const LST=store.get('state',{});
+const S={ch:LST.ch||0,sec:LST.sec??-1,mode:LST.mode||'alle',exam:store.get('exam','2026-04'),i:LST.i||0,qi:LST.qi||0,flip:false,order:null};
+if(!location.hash&&LST.view&&LST.view!='flashcards')history.replaceState(null,'','#'+LST.view);
 const known=new Set(store.get('known',[])),stars=new Set(store.get('stars',[]));
-const save=()=>{store.set('known',[...known]);store.set('stars',[...stars]);store.set('ch',S.ch);store.set('sec',S.sec);store.set('mode',S.mode)};
+const save=()=>{store.set('known',[...known]);store.set('stars',[...stars]);persist(true)};
+let PERSIST_LAST='',TOUCHED=false;['pointerdown','keydown'].forEach(t=>document.addEventListener(t,e=>{if(!e.target.closest||!e.target.closest('dialog'))TOUCHED=true},true));
+function persist(force){const st={view:(typeof view=='function'?view():'flashcards'),ch:S.ch,sec:S.sec,mode:S.mode,i:S.i,qi:S.qi||0,exam:S.exam};const j=JSON.stringify(st);if(!force&&j==PERSIST_LAST)return;PERSIST_LAST=j;store.set('state',st);if(TOUCHED)store.set('stateT',Date.now());if(window.FB&&FB.user)FB.queue()}
 const shuffle=a=>{a=a.slice();for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a};
 
 function allCards(){const out=[];D.chapters.forEach(c=>(c.sections||[]).forEach((s,si)=>(s.flash||[]).forEach((f,fi)=>{const id=`${c.n}-${si}-${fi}`,e=MINE.get('e-'+id);out.push(e?{id,ch:c.n,si,sec:s.title,cht:c.title,q:md(e.q),a:md(e.a),edited:true,base:f}:{id,ch:c.n,si,sec:s.title,cht:c.title,q:f.q,a:f.a})})));
@@ -262,15 +275,16 @@ const md=t=>esc(t).replace(/\*\*([^*]+)\*\*/g,'<b>$1</b>').replace(/\n/g,'<br>')
 const unhtml=h=>{const d=document.createElement('div');d.innerHTML=String(h).replace(/<br\s*\/?>/gi,'\n').replace(/<\/?b>/gi,'**').replace(/<\/?strong>/gi,'**');return d.textContent};
 const saveLocal=()=>store.set('mine',[...MINE.values()]);
 async function putMine(id,obj){obj={...obj,_id:id};MINE.set(id,obj);
- if(CLOUD){try{const {_id,...body}=obj;await CDB.collection('data/users/'+UID).doc(id).set(body)}catch(e){toast('Klarte ikke å lagre på kontoen din. Prøv igjen.');throw e}}else saveLocal()}
-async function delMine(id){MINE.delete(id);if(CLOUD){try{await CDB.collection('data/users/'+UID).doc(id).delete()}catch(e){toast('Klarte ikke å slette. Prøv igjen.')}}else saveLocal()}
+ if(window.FB&&FB.user){try{const {_id,...body}=obj;await FB.putCard(id,body)}catch(e){toast('Klarte ikke å lagre på brukeren din. Prøv igjen.');throw e}}
+ else if(CLOUD){try{const {_id,...body}=obj;await CDB.collection('data/users/'+UID).doc(id).set(body)}catch(e){toast('Klarte ikke å lagre på kontoen din. Prøv igjen.');throw e}}else saveLocal()}
+async function delMine(id){MINE.delete(id);if(window.FB&&FB.user){try{await FB.delCard(id)}catch(e){toast('Klarte ikke å slette. Prøv igjen.')}}else if(CLOUD){try{await CDB.collection('data/users/'+UID).doc(id).delete()}catch(e){toast('Klarte ikke å slette. Prøv igjen.')}}else saveLocal()}
 function toast(m){let t=$('#toast');if(!t){t=document.createElement('div');t.id='toast';document.body.appendChild(t)}t.textContent=m;t.classList.add('on');clearTimeout(t._h);t._h=setTimeout(()=>t.classList.remove('on'),3200)}
-function acctLine(){return CLOUD?`<span class="acct">Innlogget${UNAME?' som <b>'+esc(UNAME)+'</b>':''} · egne kort lagres på kontoen din</span>`:`<span class="acct">Egne kort lagres i denne nettleseren${CDB===false?'':' · logg inn på Claude for å lagre dem på kontoen din'}</span>`}
+function acctLine(){if(window.FB&&FB.user)return `<span class="acct">Innlogget som <b>${esc(FB.user.displayName||FB.user.email||'')}</b> · alt lagres på brukeren din</span>`;if(window.FB)return `<span class="acct">Ikke innlogget · <button class="tl" onclick="FB.open()">Logg inn eller lag bruker</button> for å lagre på tvers av enheter</span>`;return CLOUD?`<span class="acct">Innlogget${UNAME?' som <b>'+esc(UNAME)+'</b>':''} · egne kort lagres på kontoen din</span>`:`<span class="acct">Egne kort lagres i denne nettleseren${CDB===false?'':' · logg inn på Claude for å lagre dem på kontoen din'}</span>`}
 (async()=>{try{if(!window.claude||!claude.use)return;const u=await claude.use('user');if(!u)return;UID=await u.id();if(!UID)return;
  try{const me=await u.me();UNAME=(me&&me.name)||''}catch(e){}
  CDB=await claude.use('db');if(!CDB)return;
  const local=[...MINE.values()];let first=true;
- CDB.collection('data/users/'+UID).onSnapshot(snap=>{CLOUD=true;MINE.clear();snap.docs.forEach(d=>{const x=d.data();if(x)MINE.set(d.id,{...x,_id:d.id})});
+ CDB.collection('data/users/'+UID).onSnapshot(snap=>{if(window.FB&&FB.user)return;CLOUD=true;MINE.clear();snap.docs.forEach(d=>{const x=d.data();if(x)MINE.set(d.id,{...x,_id:d.id})});
   if(first&&!snap.metadata.fromCache){first=false;const miss=local.filter(x=>!MINE.has(x._id));miss.forEach(x=>putMine(x._id,x).catch(()=>{}));if(miss.length){store.set('mine',[]);toast(`${miss.length} kort fra nettleseren ble flyttet til kontoen din.`)}}
   if(D&&view()=='flashcards'&&!$('#edDlg[open]'))vFlash()},e=>{CLOUD=false});
 }catch(e){}})();
@@ -324,6 +338,7 @@ function vFlash(){
  $('#newc').onclick=()=>openEditor(null);
  if(!c)return;
  $('#edit').onclick=()=>openEditor(c);
+ persist();
  const flip=()=>{S.flip=!S.flip;$('#card').classList.toggle('flip',S.flip)};
  $('#card').onclick=flip;$('#flipB').onclick=flip;
  $('#prev').onclick=()=>go(-1);$('#next').onclick=()=>go(1);
@@ -406,7 +421,7 @@ function vQuiz(){
  <div class="score"><b id="sc">0 av ${total}</b><span class="small">riktige</span>${one?`<span class="qpos" id="qpos"></span>`:''}</div>${one?`<div class="prog qprog"><i id="qbar"></i></div>`:''}
  <div id="qlist" class="${one?'one':''}">${html||'<div class="empty">Ingen oppgaver her ennå.</div>'}</div>
  ${one?`<div class="ctrl main qnav"><button class="btn" id="qprev">← Forrige</button><button class="btn pri" id="qnext">Neste oppgave →</button></div>`:''}`;
- if(one){const qs=[...app.querySelectorAll('#qlist .qa')];const show=()=>{qs.forEach((el,i)=>el.classList.toggle('cur',i==S.qi));$('#qpos').textContent=`Oppgave ${S.qi+1} av ${qs.length}`;$('#qbar').style.width=((S.qi+1)/qs.length*100)+'%';$('#qprev').disabled=S.qi==0;$('#qnext').textContent=S.qi>=qs.length-1?'Ferdig':'Neste oppgave →'};
+ if(one){const qs=[...app.querySelectorAll('#qlist .qa')];const show=()=>{qs.forEach((el,i)=>el.classList.toggle('cur',i==S.qi));$('#qpos').textContent=`Oppgave ${S.qi+1} av ${qs.length}`;$('#qbar').style.width=((S.qi+1)/qs.length*100)+'%';persist();$('#qprev').disabled=S.qi==0;$('#qnext').textContent=S.qi>=qs.length-1?'Ferdig':'Neste oppgave →'};
   $('#qprev').onclick=()=>{if(S.qi>0){S.qi--;show();scrollTo({top:0,behavior:'smooth'})}};$('#qnext').onclick=()=>{if(S.qi<qs.length-1){S.qi++;show();scrollTo({top:0,behavior:'smooth'})}};show()}
  $('#qmode').onclick=()=>{S.qall=!S.qall;vQuiz()};
  bindSel(vQuiz);$('#exSel').onchange=e=>{S.exam=e.target.value;store.set('exam',S.exam);S.qshuf=false;S.qi=0;vQuiz()};
@@ -463,13 +478,25 @@ function zEnd(){const r=Z.res,ok=r.filter(x=>x.ok).length,by={};r.forEach(x=>{(b
  if(miss.length)$('#zmiss').onclick=()=>zBegin(zShuf(miss));$('#znew').onclick=()=>{Z.stage='start';vSkriv()}}
 addEventListener('keydown',e=>{if(view()!='skriv'||Z.stage!='wager'||e.target.matches('input,textarea'))return;if(/^[0-9]$/.test(e.key)){zSetW(e.key=='0'?10:+e.key)}});
 
+/* ---------- Firebase-kobling ---------- */
+window.AFBHOOK={
+ snapshot(){return {known:[...known],stars:[...stars],state:store.get('state',{}),stateT:store.get('stateT',0)}},
+ applyUser(d){if(!d)return;(d.known||[]).forEach(x=>known.add(x));(d.stars||[]).forEach(x=>stars.add(x));store.set('known',[...known]);store.set('stars',[...stars]);
+  if(d.state&&(d.stateT||0)>store.get('stateT',0)){const t=d.state;S.ch=t.ch||0;S.sec=t.sec??-1;S.mode=t.mode||'alle';S.i=t.i||0;S.qi=t.qi||0;if(t.exam)S.exam=t.exam;store.set('state',t);store.set('stateT',d.stateT);if(t.view&&t.view!=view()){location.hash=t.view;return}}
+  if(D)route()},
+ setCards(list){const local=[...MINE.values()];MINE.clear();list.forEach(x=>MINE.set(x._id,x));return local},
+ mineAll(){return [...MINE.values()]},
+ rerender(){if(D&&!document.querySelector('#edDlg[open]'))route()},
+ toast:m=>toast(m),esc:x=>esc(x)
+};
 /* ---------- Ruting ---------- */
 const views={eksamen:vQuiz,flashcards:vFlash,skriv:vSkriv};
 function view(){const h=location.hash.slice(1);return views[h]?h:'flashcards'}
-function route(){if(!D)return;const v=view();document.querySelectorAll('nav a').forEach(a=>{if(a.getAttribute('href')=='#'+(v=='quiz'?'eksamen':v))a.setAttribute('aria-current','page');else a.removeAttribute('aria-current')});S.flip=false;views[v]();if(v!='flashcards')window.scrollTo(0,0)}
+function route(){if(!D)return;const v=view();setTimeout(()=>persist(),0);document.querySelectorAll('nav a').forEach(a=>{if(a.getAttribute('href')=='#'+(v=='quiz'?'eksamen':v))a.setAttribute('aria-current','page');else a.removeAttribute('aria-current')});S.flip=false;views[v]();if(v!='flashcards')window.scrollTo(0,0)}
 addEventListener('hashchange',route);
 Promise.all([fetch('data.json').then(r=>r.json()),Promise.resolve({}),idb()]).then(([d,f])=>{D=d;FIG=f;if(S.ch&&!D.chapters.find(c=>c.n==S.ch&&(c.sections||[]).length))S.ch=0;route()}).catch(e=>{app.innerHTML='<div class="empty">Klarte ikke å laste kortene. Prøv å laste siden på nytt.</div>'});
 }
 </script>
+<script src="fb.js"></script>
 </body>
 </html>

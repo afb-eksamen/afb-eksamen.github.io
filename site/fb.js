@@ -1,0 +1,88 @@
+/* Brukerkontoer med Firebase: innlogging (e-post/passord eller Google) og lagring i Firestore.
+   Lagrer per bruker: hvilke kort man kan, stjerner, egne og redigerte kort, og hvor man slapp (fane, kapittel, kort, eksamen, oppgave). */
+(function(){
+const CFG=window.FIREBASE_CONFIG;
+if(!CFG||!CFG.apiKey)return;
+const V='10.12.2',BASE=`https://www.gstatic.com/firebasejs/${V}/`;
+const H=()=>window.AFBHOOK;
+const FB=window.FB={user:null,ready:false,open:()=>openAuth(),queue:()=>{},putCard:async()=>{},delCard:async()=>{}};
+const btn=document.getElementById('acctBtn');
+const ERR={'auth/invalid-email':'Ugyldig e-postadresse.','auth/missing-password':'Skriv inn et passord.','auth/weak-password':'Passordet må ha minst 6 tegn.',
+ 'auth/email-already-in-use':'Det finnes allerede en bruker med denne e-posten. Logg inn i stedet.','auth/invalid-credential':'Feil e-post eller passord.',
+ 'auth/wrong-password':'Feil e-post eller passord.','auth/user-not-found':'Fant ingen bruker med denne e-posten.','auth/too-many-requests':'For mange forsøk. Vent litt og prøv igjen.',
+ 'auth/popup-closed-by-user':'Innloggingen ble avbrutt.','auth/unauthorized-domain':'Denne nettadressen er ikke godkjent i Firebase (Authentication → Settings → Authorized domains).',
+ 'auth/network-request-failed':'Ingen nettverkstilkobling.'};
+const msg=e=>ERR[e&&e.code]||('Noe gikk galt'+(e&&e.code?` (${e.code})`:'')+'. Prøv igjen.');
+
+let A,F,auth,db,unsubCards=null,saveT=null,lastSaved='';
+(async()=>{try{
+ const [app,au,fs]=await Promise.all([import(BASE+'firebase-app.js'),import(BASE+'firebase-auth.js'),import(BASE+'firebase-firestore.js')]);
+ A=au;F=fs;const fbApp=app.initializeApp(CFG);auth=au.getAuth(fbApp);auth.languageCode='no';db=fs.getFirestore(fbApp);
+ FB.ready=true;if(btn){btn.hidden=false;btn.onclick=()=>FB.user?openAccount():openAuth()}
+ au.onAuthStateChanged(auth,u=>onUser(u));
+}catch(e){console.warn('Firebase kunne ikke lastes',e)}})();
+
+function userDoc(){return F.doc(db,'users',FB.user.uid)}
+function cardsCol(){return F.collection(db,'users',FB.user.uid,'cards')}
+
+FB.queue=()=>{if(!FB.user)return;clearTimeout(saveT);saveT=setTimeout(saveUser,1200)};
+async function saveUser(){if(!FB.user)return;const s=H().snapshot();const body={known:s.known,stars:s.stars,state:s.state,stateT:s.stateT||Date.now()};
+ const j=JSON.stringify(body);if(j==lastSaved)return;lastSaved=j;
+ try{await F.setDoc(userDoc(),{...body,updated:F.serverTimestamp()},{merge:true})}catch(e){lastSaved='';console.warn(e)}}
+FB.putCard=async(id,body)=>{await F.setDoc(F.doc(db,'users',FB.user.uid,'cards',id),body)};
+FB.delCard=async id=>{await F.deleteDoc(F.doc(db,'users',FB.user.uid,'cards',id))};
+
+async function onUser(u){
+ if(unsubCards){unsubCards();unsubCards=null}
+ FB.user=u||null;
+ if(btn)btn.textContent=u?(u.displayName||u.email||'Min bruker').split(' ')[0]:'Logg inn';
+ if(!u){try{H().setCards(JSON.parse(localStorage.getItem('afb.mine')||'[]'))}catch(e){}H().rerender();return}
+ try{
+  const snap=await F.getDoc(userDoc());const d=snap.exists()?snap.data():null;
+  H().applyUser(d);
+  let first=true;
+  unsubCards=F.onSnapshot(cardsCol(),qs=>{
+   const list=qs.docs.map(x=>({...x.data(),_id:x.id}));
+   const local=H().setCards(list);
+   if(first){first=false;const have=new Set(list.map(x=>x._id));const miss=local.filter(x=>!have.has(x._id));
+    miss.forEach(x=>{const {_id,...b}=x;FB.putCard(_id,b).catch(()=>{})});
+    if(miss.length){try{localStorage.setItem('afb.mine','[]')}catch(e){}H().toast(`${miss.length} kort fra denne nettleseren ble lagret på brukeren din.`)}}
+   H().rerender()},e=>console.warn(e));
+  saveUser();
+ }catch(e){console.warn(e);H().toast('Klarte ikke å hente data fra brukeren din.')}
+}
+
+function dlg(html){document.getElementById('authDlg')?.remove();const d=document.createElement('dialog');d.id='authDlg';d.className='ed';d.innerHTML=html;document.body.appendChild(d);d.addEventListener('close',()=>d.remove());d.showModal();return d}
+const esc=s=>H().esc(s);
+
+function openAuth(mode){mode=mode||'login';
+ const isNew=mode=='new';
+ const d=dlg(`<form><h2>${isNew?'Lag bruker':'Logg inn'}</h2>
+  <p class="small">${isNew?'Med en bruker lagres kortene du kan, stjernene, egne kort og hvor du slapp, og du kan fortsette på en annen enhet.':'Fortsett der du slapp, på hvilken som helst enhet.'}</p>
+  <button type="button" class="btn gbtn" data-g><svg width="18" height="18" viewBox="0 0 48 48" aria-hidden="true"><path fill="#FFC107" d="M43.6 20.5H42V20H24v8h11.3C33.7 32.7 29.2 36 24 36c-6.6 0-12-5.4-12-12s5.4-12 12-12c3.1 0 5.8 1.2 7.9 3.1l5.7-5.7C34 6.1 29.3 4 24 4 12.9 4 4 12.9 4 24s8.9 20 20 20 20-8.9 20-20c0-1.3-.1-2.4-.4-3.5z"/><path fill="#FF3D00" d="m6.3 14.7 6.6 4.8C14.7 15.1 19 12 24 12c3.1 0 5.8 1.2 7.9 3.1l5.7-5.7C34 6.1 29.3 4 24 4 16.3 4 9.7 8.3 6.3 14.7z"/><path fill="#4CAF50" d="M24 44c5.2 0 9.9-2 13.4-5.2l-6.2-5.2C29.2 35.1 26.7 36 24 36c-5.2 0-9.6-3.3-11.3-7.9l-6.5 5C9.5 39.6 16.2 44 24 44z"/><path fill="#1976D2" d="M43.6 20.5H42V20H24v8h11.3c-.8 2.2-2.2 4.2-4.1 5.6l6.2 5.2C37 39.2 44 34 44 24c0-1.3-.1-2.4-.4-3.5z"/></svg>Fortsett med Google</button>
+  <div class="or">eller med e-post</div>
+  ${isNew?'<label>Navn<input name="name" autocomplete="name" placeholder="F.eks. Josefine"></label>':''}
+  <label>E-post<input name="email" type="email" autocomplete="email" required></label>
+  <label>Passord<input name="pw" type="password" autocomplete="${isNew?'new-password':'current-password'}" minlength="6" required></label>
+  <p class="err" id="aErr"></p>
+  <div class="edrow"><button class="btn pri" type="submit">${isNew?'Lag bruker':'Logg inn'}</button><button class="btn" type="button" data-x>Avbryt</button><span style="flex:1"></span>${isNew?'':'<button class="tl" type="button" data-reset>Glemt passord?</button>'}</div>
+  <p class="switch">${isNew?'Har du allerede en bruker? <button type="button" data-sw="login">Logg inn</button>':'Ny her? <button type="button" data-sw="new">Lag bruker</button>'}</p></form>`);
+ const f=d.querySelector('form'),err=d.querySelector('#aErr');
+ d.querySelector('[data-x]').onclick=()=>d.close();
+ d.querySelector('[data-sw]').onclick=e=>{d.close();openAuth(e.target.dataset.sw)};
+ d.querySelector('[data-g]').onclick=async()=>{err.textContent='';try{await A.signInWithPopup(auth,new A.GoogleAuthProvider());d.close();H().toast('Du er logget inn.')}catch(e){err.textContent=msg(e)}};
+ const rs=d.querySelector('[data-reset]');if(rs)rs.onclick=async()=>{const em=f.email.value.trim();if(!em){err.textContent='Skriv e-posten din først.';return}try{await A.sendPasswordResetEmail(auth,em);err.style.color='var(--ok)';err.textContent='Vi har sendt deg en e-post for å lage nytt passord.'}catch(e){err.style.color='';err.textContent=msg(e)}};
+ f.onsubmit=async e=>{e.preventDefault();err.textContent='';const b=f.querySelector('[type=submit]');b.disabled=true;
+  try{const em=f.email.value.trim(),pw=f.pw.value;
+   if(isNew){const c=await A.createUserWithEmailAndPassword(auth,em,pw);const n=f.name.value.trim();if(n){await A.updateProfile(c.user,{displayName:n});if(btn)btn.textContent=n.split(' ')[0]}H().toast('Brukeren er laget. Velkommen!')}
+   else{await A.signInWithEmailAndPassword(auth,em,pw);H().toast('Du er logget inn.')}
+   d.close()}catch(e2){err.textContent=msg(e2)}finally{b.disabled=false}};
+ f.email.focus();
+}
+function openAccount(){const u=FB.user;
+ const d=dlg(`<form method="dialog"><h2>Min bruker</h2><p>${esc(u.displayName||'')}${u.displayName?'<br>':''}<span class="small">${esc(u.email||'')}</span></p>
+  <p class="small">Kortene du kan, stjerner, egne og redigerte kort og hvor du slapp, lagres på brukeren din. Egne bilder på kortene lagres bare i denne nettleseren.</p>
+  <div class="edrow"><button class="btn" value="ok">Lukk</button><span style="flex:1"></span><button class="btn danger" type="button" data-out>Logg ut</button></div></form>`);
+ d.querySelector('[data-out]').onclick=async()=>{await saveUser();await A.signOut(auth);d.close();H().toast('Du er logget ut.')};
+}
+})();

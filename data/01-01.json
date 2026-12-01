@@ -3,8 +3,7 @@
  "flash": [
   {
    "q": "Hva er anatomisk grunnstilling?",
-   "a": "Oppreist, ansiktet fram, armene langs siden og <b>håndflatene vendt fram</b>. Høyre og venstre er alltid <i>pasientens</i>.",
-   "img": "img/anterior_posterior.jpg"
+   "a": "Oppreist, ansiktet fram, armene langs siden og <b>håndflatene vendt fram</b>. Høyre og venstre er alltid <i>pasientens</i>."
   },
   {
    "q": "Sagittalplan",

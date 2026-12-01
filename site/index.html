@@ -48,7 +48,7 @@ main{max-width:1400px;margin:0 auto;padding:22px max(2.5vw,14px) 60px}
 .btn.star[aria-pressed=true]{color:#bd0100;border-color:#bd0100}
 .count{color:var(--mute);font-size:14px;margin-left:auto;white-space:nowrap}
 .card:has(.aimg:not([hidden])){min-height:min(68vh,540px);width:min(840px,100%)}
-.stage{display:grid;place-items:center;perspective:1600px}
+.stage{display:grid;place-items:center;perspective:1600px;margin-top:clamp(20px,3.5vw,48px)}
 .card{width:min(760px,100%);min-height:min(48vh,360px);position:relative;transform-style:preserve-3d;transition:transform .45s cubic-bezier(.2,.7,.3,1);cursor:pointer}
 .card.flip{transform:rotateY(180deg)}
 .face{position:absolute;inset:0;backface-visibility:hidden;border-radius:18px;padding:28px clamp(20px,4vw,44px);display:flex;flex-direction:column;justify-content:center;border:1px solid var(--line);background:var(--bg);box-shadow:0 1px 0 var(--line),0 12px 30px -18px rgba(0,0,0,.35);overflow:auto}

@@ -223,6 +223,33 @@ dialog.ed input:focus{outline:2px solid var(--red);border-color:transparent}
 body.exam-on nav a:not([aria-current]){pointer-events:none;opacity:.4}
 .qzcnt{margin-left:10px;color:#8fa400;font:600 .55em "Kaluk Sans",Inter,sans-serif;letter-spacing:0}
 .qz #zgo{background:#8fa400}.qz #zgo:hover{background:#7d9000}
+@media(max-width:700px){
+ .top{padding-top:22px}
+ .acctbtn{position:absolute;top:12px;right:max(2.5vw,14px);margin:0;padding:4px 12px;font-size:13px;border-width:2px;z-index:2}
+ .top h1{padding-right:0;margin-top:22px}
+ nav{gap:4px;margin-top:16px}nav a{padding:10px 12px;font-size:14px}
+ nav a[aria-current=page]{letter-spacing:.02em}
+ .bar{gap:8px}.bar select{flex:1 1 100%}
+ .bar .exbtn{flex:1 1 100%;justify-content:center;padding:11px 16px!important}
+ .bar>span[style*="flex:1"]{display:none}
+ .bar .tl{padding:6px 8px;font-size:13px}
+ .exbar{padding:14px 16px}
+ .exbar.exrun{gap:6px 10px;padding:8px 10px 8px 14px}
+ .exbar.exrun .exclock{font-size:17px}
+ .exbar.exrun .btn{padding:8px 12px;font-size:14px;min-height:0}
+ .exbar.exrun .sp{display:none}
+ .exbar.exrun .exw{flex:1;white-space:nowrap;font-size:12px}
+ .exres .big{font-size:30px}
+ .qa{padding:18px 16px}
+ .tf{grid-template-columns:minmax(0,1fr) auto;gap:8px}
+ .tf .seg button{min-width:0;padding:8px 10px}
+ .stage{margin-top:22px}
+ .card{min-height:min(52vh,380px)}
+ .qz{padding:20px 16px;border-radius:14px}
+ .qz .chip{padding:7px 12px;font-size:13px}
+ dialog.ed form{padding:18px 16px}
+ .tbar button{min-width:32px;height:32px;padding:0 8px;font-size:14px}
+}
 /* Roligere oppsett */
 .ctrl.main{gap:10px;margin-top:14px}
 .ctrl.main .btn{min-width:56px;font-size:17px}

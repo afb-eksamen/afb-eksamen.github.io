@@ -516,7 +516,7 @@ function vQuiz(){
  if(one){const qs=[...app.querySelectorAll('#qlist .qa')];const show=()=>{qs.forEach((el,i)=>el.classList.toggle('cur',i==S.qi));$('#qpos').textContent=`Oppgave ${S.qi+1} av ${qs.length}`;$('#qbar').style.width=((S.qi+1)/qs.length*100)+'%';persist();$('#qprev').disabled=S.qi==0;$('#qnext').textContent=S.qi>=qs.length-1?'Ferdig':'Neste oppgave →'};
   $('#qprev').onclick=()=>{if(S.qi>0){S.qi--;show();scrollTo({top:0,behavior:'smooth'})}};$('#qnext').onclick=()=>{if(S.qi<qs.length-1){S.qi++;show();scrollTo({top:0,behavior:'smooth'})}};show()}
  if($('#qmode'))$('#qmode').onclick=()=>{S.qall=!S.qall;vQuiz()};if($('#exOpen'))$('#exOpen').onclick=()=>{EXM={stage:'setup',exam:S.exam,dur:store.get('exdur',180)};exSave();vQuiz();scrollTo(0,0)};
- bindSel(vQuiz);$('#exSel').onchange=e=>{S.exam=e.target.value;store.set('exam',S.exam);S.qshuf=false;S.qi=0;vQuiz()};
+ bindSel(vQuiz);if($('#exSel'))$('#exSel').onchange=e=>{S.exam=e.target.value;store.set('exam',S.exam);S.qshuf=false;S.qi=0;vQuiz()};
  if($('#qsh')){$('#qsh').onclick=()=>{S.qshuf=!S.qshuf;S.qi=0;vQuiz()};$('#qre').onclick=()=>{S.qi=0;vQuiz()}}
  const upd=(ok)=>{QS.done++;if(ok)QS.right++;$('#sc').textContent=`${QS.right} av ${total}`};
  app.querySelectorAll('.qa[data-k=mc]').forEach(el=>{const c=+el.dataset.c;el.querySelectorAll('.opts button').forEach(b=>b.onclick=()=>{const ok=+b.dataset.i==c;el.querySelectorAll('.opts button').forEach(x=>{x.disabled=true;if(+x.dataset.i==c)x.classList.add('right')});if(!ok)b.classList.add('wrong');const ex=el.querySelector('.expl');ex.innerHTML=`<b class="${ok?'ok':'no'}">${ok?'Riktig.':'Ikke riktig.'}</b> `+ex.innerHTML;ex.hidden=false;upd(ok)})});

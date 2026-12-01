@@ -253,10 +253,10 @@ body.exam-on nav a:not([aria-current]){pointer-events:none;opacity:.4}
 /* Repetisjon og statistikk */
 .duen{display:inline-block;min-width:20px;padding:1px 6px;margin-left:4px;border-radius:999px;background:#c5db00;color:#1d1d22;font-size:12px;font-weight:700;line-height:18px}
 .raterow{text-align:center;margin-top:14px}.raterow .rq{margin:0 0 10px;font-size:14px;color:var(--mute)}
-.rbtns{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px;width:min(560px,100%);margin:0 auto}
-.rb{display:flex;flex-direction:column;align-items:center;gap:2px;padding:10px 6px;border-radius:12px;border:1.5px solid var(--line);background:var(--bg);cursor:pointer;color:var(--ink)}
-.rb b{font-size:15px}.rb small{font-size:12px;color:var(--mute)}
-.rb.r0{border-color:#d40000}.rb.r0 b{color:#d40000}.rb.r1{border-color:#e59a00}.rb.r1 b{color:#b77700}.rb.r2{border-color:#8fa400}.rb.r2 b{color:#6f7f00}.rb.r3{border-color:#13254a}.rb.r3 b{color:#13254a}
+.rbtns{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;width:min(480px,100%);margin:0 auto}
+.rb{display:flex;flex-direction:column;align-items:center;gap:2px;padding:13px 6px;border-radius:12px;border:1.5px solid var(--line);background:var(--bg);cursor:pointer;color:var(--ink)}
+.rb b{font-size:16px}.rb small{font-size:12px;color:var(--mute)}
+.rb.r0{border-color:#d40000}.rb.r0 b{color:#d40000}.rb.r1{border-color:#e59a00}.rb.r1 b{color:#b77700}.rb.r2{border-color:#8fa400;background:#8fa400}.rb.r2 b{color:#fff}.rb.r2:hover{background:#7d9000}.rb.r3{border-color:#13254a}.rb.r3 b{color:#13254a}
 .rb:hover{background:var(--soft)}
 .raterow .tl{margin-top:6px}
 .stwrap{max-width:980px;margin:clamp(12px,2vw,28px) auto 0}
@@ -506,8 +506,8 @@ function vFlash(){
  ${c?`<div class="stage"><div class="card ${S.flip?'flip':''} ${known.has(c.id)?'known':''}" id="card" tabindex="0" role="button" aria-label="Snu kortet"><div class="face front"><span class="lab">${c.ch?c.ch+". ":""}${esc(c.cht)} · ${esc(c.sec)}${c.edited?" · redigert av deg":""}</span><div class="q">${c.q}</div><span class="hint">Trykk for å snu</span></div><div class="face back"><span class="lab">Svar</span><div class="a">${c.a}</div><img class="aimg" id="aimg" alt="Eget bilde" hidden></div></div></div>
  <div class="prog"><i style="width:${(S.i+1)/d.length*100}%"></i></div><div class="count c2">${S.i+1} / ${d.length}</div>
  <div class="ctrl main" id="navrow" ${S.flip?'hidden':''}><button class="btn" id="prev" aria-label="Forrige kort">←</button><button class="btn pri" id="flipB">Snu</button><button class="btn" id="next" aria-label="Neste kort">→</button></div>
- <div class="raterow" id="raterow" ${S.flip?'':'hidden'}><p class="rq">Hvor godt kunne du den?</p><div class="rbtns">${[['Igjen','r0'],['Vanskelig','r1'],['Bra','r2'],['Lett','r3']].map(([l,cl],r)=>`<button class="rb ${cl}" data-rate="${r}"><b>${l}</b><small>${ivLabel(c.id,r)}</small></button>`).join('')}</div><button class="tl" id="flipBack">Snu tilbake</button></div>
- <div class="ctrl tools"><button class="tl kan" id="kan" aria-pressed="${known.has(c.id)}">${known.has(c.id)?'✓ Kan':'Kan'}</button><button class="tl star" id="star" aria-pressed="${stars.has(c.id)}" aria-label="Stjernemerk" title="Stjernemerk">${stars.has(c.id)?STARSVG:STARSVG0}</button><button class="tl" id="shuf">Stokk</button><button class="tl" id="edit">Rediger</button><button class="tl" id="newc">+ Nytt kort</button><label class="tl"><span id="imgLab">Legg til bilde</span><input type="file" accept="image/*" id="imgIn" hidden></label><button class="tl" id="imgUndo" hidden>↶ Forrige bilde</button><button class="tl" id="imgDel" hidden>Fjern bilde</button></div>`
+ <div class="raterow" id="raterow" ${S.flip?'':'hidden'}><div class="rbtns">${[['Kan ikke','r0',0],['Usikker','r1',1],['Kan','r2',2]].map(([l,cl,r])=>`<button class="rb ${cl}" data-rate="${r}" title="Kommer igjen om ${ivLabel(c.id,r)}"><b>${l}</b></button>`).join('')}</div><button class="tl" id="flipBack">Snu tilbake</button></div>
+ <div class="ctrl tools"><button class="tl star" id="star" aria-pressed="${stars.has(c.id)}" aria-label="Stjernemerk" title="Stjernemerk">${stars.has(c.id)?STARSVG:STARSVG0}</button><button class="tl" id="shuf">Stokk</button><button class="tl" id="edit">Rediger</button><button class="tl" id="newc">+ Nytt kort</button><label class="tl"><span id="imgLab">Legg til bilde</span><input type="file" accept="image/*" id="imgIn" hidden></label><button class="tl" id="imgUndo" hidden>↶ Forrige bilde</button><button class="tl" id="imgDel" hidden>Fjern bilde</button></div>`
  :`<div class="empty">${S.mode=='ikke'?'Du kan alle kortene i dette utvalget. Bra jobbet!':S.mode=='stjerne'?'Ingen stjernemerkede kort her ennå.':S.mode=='mine'?'Du har ikke laget eller redigert noen kort her ennå.':S.mode=='rep'?repEmpty():'Ingen kort her ennå.'}<p><button class="btn pri" id="newc">+ Lag et nytt kort</button></p></div>`}${S.mode=='mine'?`<p class="acctp">${acctLine()}</p>`:''}`;
  bindSel(vFlash);
  app.querySelectorAll('[data-m]').forEach(b=>b.onclick=()=>{S.mode=b.dataset.m;S.i=0;S.flip=false;save();vFlash()});
@@ -520,7 +520,7 @@ function vFlash(){
  app.querySelectorAll('[data-rate]').forEach(b=>b.onclick=()=>{rate(c.id,+b.dataset.rate);S.flip=false;if(S.mode=='rep'||(S.mode=='ikke'&&known.has(c.id)))vFlash();else go(1)});
  $('#card').onclick=flip;$('#flipB').onclick=flip;
  $('#prev').onclick=()=>go(-1);$('#next').onclick=()=>go(1);
- $('#kan').onclick=()=>{known.has(c.id)?known.delete(c.id):known.add(c.id);save();if(S.mode=='ikke'&&known.has(c.id)){S.flip=false;vFlash()}else vFlash()};
+ if($('#kan'))$('#kan').onclick=()=>{known.has(c.id)?known.delete(c.id):known.add(c.id);save();if(S.mode=='ikke'&&known.has(c.id)){S.flip=false;vFlash()}else vFlash()};
  $('#star').onclick=()=>{stars.has(c.id)?stars.delete(c.id):stars.add(c.id);save();vFlash()};
  $('#shuf').onclick=()=>{S.order=shuffle(deck().map(x=>x.id));S.i=0;S.flip=false;vFlash()};
  const key='f:'+c.id,img=$('#aimg'),lab=$('#imgLab'),del=$('#imgDel'),undo=$('#imgUndo'),inp=$('#imgIn'),stage=app.querySelector('.stage');
@@ -534,12 +534,12 @@ function vFlash(){
  FLASHPASTE=take;
  draw();
 }
-function repEmpty(){const all=allCards().filter(c=>SRS[c.id]&&(!S.ch||c.ch==S.ch));if(!all.length)return 'Ingen kort å repetere ennå. Snu et kort og vurder hvor godt du kunne det (Igjen, Vanskelig, Bra eller Lett). Da kommer kortet tilbake her når det er tid for å repetere.';
+function repEmpty(){const all=allCards().filter(c=>SRS[c.id]&&(!S.ch||c.ch==S.ch));if(!all.length)return 'Ingen kort å repetere ennå. Snu et kort og trykk Kan ikke, Usikker eller Kan. Da kommer kortet tilbake her når det er tid for å repetere.';
  const nx=Math.min(...all.map(c=>SRS[c.id].d));const m=nx-Date.now();const t=m<3600e3?Math.max(1,Math.round(m/60e3))+' minutter':m<DAY?Math.round(m/3600e3)+' timer':Math.round(m/DAY)+' dager';return `Ferdig for nå! Ingen kort å repetere i dette utvalget. Neste kort kommer om ${t}.`}
 let FLASHPASTE=null;
 document.addEventListener('paste',e=>{if(view()!='flashcards'||!FLASHPASTE)return;const fs=[...(e.clipboardData?.items||[])].filter(i=>i.type.startsWith('image/')).map(i=>i.getAsFile());if(fs.length){e.preventDefault();FLASHPASTE(fs)}});
 function go(n){const d=deck();if(!d.length)return;S.i=(S.i+n+d.length)%d.length;S.flip=false;vFlash()}
-document.addEventListener('keydown',e=>{if(view()!='flashcards'||/SELECT|INPUT/.test(e.target.tagName))return;if(e.key==' '){e.preventDefault();$('#card')?.click()}else if(e.key=='ArrowRight')go(1);else if(e.key=='ArrowLeft')go(-1);else if(e.key.toLowerCase()=='k')$('#kan')?.click();else if(S.flip&&/^[1-4]$/.test(e.key))app.querySelector(`[data-rate="${+e.key-1}"]`)?.click()});
+document.addEventListener('keydown',e=>{if(view()!='flashcards'||/SELECT|INPUT/.test(e.target.tagName))return;if(e.key==' '){e.preventDefault();$('#card')?.click()}else if(e.key=='ArrowRight')go(1);else if(e.key=='ArrowLeft')go(-1);else if(e.key.toLowerCase()=='k')$('#kan')?.click();else if(S.flip&&/^[1-3]$/.test(e.key))app.querySelector(`[data-rate="${+e.key-1}"]`)?.click()});
 
 /* ---------- Utdypende ---------- */
 let db=null;
@@ -745,7 +745,7 @@ function vStat(){const M=mastery(),rows=Object.values(M);const all=allCards();
  ${weak.length?`<h3 class="sth3">Øv mest på</h3><div class="stweak">${weak.map(r=>`<div class="stw"><div><b>${r.n}. ${esc(r.title)}</b><span style="color:${col(r.score)}">${r.score} % · ${lvl(r.score)}</span></div><div class="stwb"><button class="btn" data-cards="${r.n}">Repeter kort</button><button class="btn pri" data-zch="${r.n}">Skriv svaret</button></div></div>`).join('')}</div>`:''}
  <h3 class="sth3">Alle organsystemer</h3>
  <div class="strows">${rows.map(r=>`<div class="str"><span class="stn">${r.n}. ${esc(r.title)}</span><span class="stbar"><i style="width:${r.score||0}%;background:${col(r.score)}"></i></span><span class="stv" style="color:${r.score==null?'var(--mute)':col(r.score)}">${r.score==null?'–':r.score+' %'}</span><span class="std">${r.rated}/${r.cards} kort${r.zN?` · ${r.zOk}/${r.zN} skriv`:''}${r.eN?` · ${r.eOk}/${r.eN} eksamen`:''}</span></div>`).join('')}</div>
- ${!nRated&&!zN&&!eN?`<div class="empty">Ingen data ennå. Snu et flashcard og vurder det (Igjen, Vanskelig, Bra eller Lett), svar i Skriv svaret eller løs eksamensoppgaver, så fylles statistikken ut.</div>`:''}
+ ${!nRated&&!zN&&!eN?`<div class="empty">Ingen data ennå. Snu et flashcard og trykk Kan ikke, Usikker eller Kan, svar i Skriv svaret eller løs eksamensoppgaver, så fylles statistikken ut.</div>`:''}
  <p class="small" style="margin-top:22px">Statistikken lagres i nettleseren${window.FB&&FB.user?' og på brukeren din':''}.</p></div>`;
  app.querySelectorAll('[data-gorep]').forEach(b=>b.onclick=()=>{S.mode='rep';S.ch=0;S.sec=-1;S.i=0;S.order=null;save();location.hash='flashcards'});
  app.querySelectorAll('[data-cards]').forEach(b=>b.onclick=()=>{S.ch=+b.dataset.cards;S.sec=-1;S.mode=dueCount(allCards().filter(c=>c.ch==S.ch))?'rep':'ikke';S.i=0;S.order=null;save();location.hash='flashcards'});

@@ -199,6 +199,27 @@ dialog.ed input:focus{outline:2px solid var(--red);border-color:transparent}
 .face u{text-decoration-thickness:2px;text-underline-offset:3px}
 .sz-s{font-size:.8em}.sz-l{font-size:1.25em}.sz-xl{font-size:1.55em;line-height:1.2}
 .stari{display:block;margin:auto}.seg button .stari{margin:-2px auto}.tl.star{padding:6px 8px}
+/* Eksamensmodus */
+.exname{font:600 18px "Kaluk Head",sans-serif}
+.exbtn{padding:9px 16px!important;font-size:14px!important;min-height:0}
+.exbar{background:var(--bg);border:1px solid var(--line);border-radius:16px;padding:18px 22px;margin:0 0 18px;box-shadow:0 2px 10px rgba(0,0,0,.05)}
+.exbar p{margin:8px 0 14px;color:var(--mute);font-size:15px;line-height:1.5;max-width:70ch}
+.exbar .exh{display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 14px}.exbar .exh b{font:600 20px "Kaluk Head",sans-serif}.exbar .exh span{font-size:13px;color:var(--mute)}
+.extimes{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:16px}
+.extimes .chip{background:var(--bg);border:1px solid var(--line);border-radius:999px;padding:8px 16px;font-size:14px;cursor:pointer}
+.extimes .chip[aria-pressed=true]{background:var(--red);border-color:var(--red);color:#fff}
+.exrow{display:flex;flex-wrap:wrap;gap:8px}
+.exbar.exrun{position:sticky;top:8px;z-index:20;display:flex;align-items:center;flex-wrap:wrap;gap:10px 16px;padding:10px 14px 10px 18px}
+.exbar.exrun .sp{flex:1}
+.exclock{font-size:20px;font-weight:600;font-variant-numeric:tabular-nums}
+.exclock.low{color:var(--bad)}
+.exw{font-size:14px;color:var(--mute)}
+.exbar .btn.armed{background:var(--bad);border-color:var(--bad);color:#fff}
+.exbar.exdone{border-top:5px solid var(--red)}
+.exres{display:flex;align-items:baseline;gap:14px;margin-top:10px}.exres .big{font:600 clamp(28px,4vw,40px) "Kaluk Head",sans-serif;color:var(--red)}.exres span:last-child{color:var(--mute);font-size:18px}
+.opts button.sel{border-color:var(--ink);background:var(--soft);box-shadow:inset 0 0 0 1px var(--ink)}
+.exta{width:100%;border:1px solid var(--line);border-radius:10px;padding:10px 12px;background:var(--bg);font:16px/1.5 Inter,sans-serif;margin-bottom:10px;resize:vertical}
+body.exam-on nav a:not([aria-current]){pointer-events:none;opacity:.4}
 /* Roligere oppsett */
 .ctrl.main{gap:10px;margin-top:14px}
 .ctrl.main .btn{min-width:56px;font-size:17px}
@@ -303,7 +324,7 @@ function acctLine(){if(window.FB&&FB.user)return `<span class="acct">Innlogget s
   if(first&&!snap.metadata.fromCache){first=false;const miss=local.filter(x=>!MINE.has(x._id));miss.forEach(x=>putMine(x._id,x).catch(()=>{}));if(miss.length){store.set('mine',[]);toast(`${miss.length} kort fra nettleseren ble flyttet til kontoen din.`)}}
   if(D&&view()=='flashcards'&&!$('#edDlg[open]'))vFlash()},e=>{CLOUD=false});
 }catch(e){}})();
-const STARSVG='<svg class="stari" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M12 2.8l2.75 5.6 6.15.9-4.45 4.35 1.05 6.13L12 16.9l-5.5 2.88 1.05-6.13L3.1 9.3l6.15-.9z" fill="#ffd43b" stroke="#c90500" stroke-width="1.6" stroke-linejoin="round"/></svg>',STARSVG0='<svg class="stari" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M12 2.8l2.75 5.6 6.15.9-4.45 4.35 1.05 6.13L12 16.9l-5.5 2.88 1.05-6.13L3.1 9.3l6.15-.9z" fill="none" stroke="#c90500" stroke-width="1.6" stroke-linejoin="round"/></svg>';
+const STARSVG='<svg class="stari" viewBox="0 0 24 24" width="26" height="26" aria-hidden="true"><path d="M12 2.8l2.75 5.6 6.15.9-4.45 4.35 1.05 6.13L12 16.9l-5.5 2.88 1.05-6.13L3.1 9.3l6.15-.9z" fill="#ffd43b" stroke="#c90500" stroke-width="1.6" stroke-linejoin="round"/></svg>',STARSVG0='<svg class="stari" viewBox="0 0 24 24" width="26" height="26" aria-hidden="true"><path d="M12 2.8l2.75 5.6 6.15.9-4.45 4.35 1.05 6.13L12 16.9l-5.5 2.88 1.05-6.13L3.1 9.3l6.15-.9z" fill="none" stroke="#c90500" stroke-width="1.6" stroke-linejoin="round"/></svg>';
 /* Rik tekst: rensing og redigering */
 const SZ={1:'s',2:'s',4:'l',5:'l',6:'xl',7:'xl'};
 function cleanHTML(html){const t=document.createElement('template');t.innerHTML=String(html||'');
@@ -482,16 +503,18 @@ function vQuiz(){
   if(q.k=='open'){total++;return `<div class="qa" data-k="open">${head}<div class="qq">${esc(q.q)}</div><p class="small">Svar for deg selv eller skriv det ned, og sjekk så fasit.</p><div class="ctrl" style="justify-content:flex-start"><button class="btn pri" data-show>Vis fasit</button></div><div class="expl" hidden><div>${q.a}</div><div class="ctrl" style="justify-content:flex-start;margin-top:10px"><button class="btn" data-self="1">Jeg kunne det</button><button class="btn" data-self="0">Ikke helt ennå</button></div></div></div>`}
   if(q.k=='fill'){total++;let t=esc(q.text).replace(/\[([^\]]+)\]/g,(m,g)=>{const a=g.split('|');return `<select data-r="${a[0]}"><option value="">…</option>${shuffle(a).map(o=>`<option>${o}</option>`).join('')}</select>`});return `<div class="qa" data-k="fill">${head}<div class="qq">Fyll inn riktige ord.</div><div class="fill">${t}</div><div class="ctrl" style="justify-content:flex-start"><button class="btn pri" data-chk>Sjekk svar</button></div></div>`}
  }).join('');
- const one=!S.qall&&items.length>1;S.qi=Math.min(S.qi||0,Math.max(0,items.length-1));
- app.innerHTML=`<div class="bar">${examSel()}${S.exam?'':chapterSel(false)+secSel()}<span style="flex:1"></span><button class="tl" id="qmode">${one?'Vis alle på én side':'Én oppgave om gangen'}</button><button class="tl" id="qsh">${S.qshuf?'Vis i rekkefølge':'Stokk'}</button><button class="tl" id="qre">Start på nytt</button></div>
- <div class="score"><b id="sc">0 av ${total}</b><span class="small">riktige</span>${one?`<span class="qpos" id="qpos"></span>`:''}</div>${one?`<div class="prog qprog"><i id="qbar"></i></div>`:''}
+ if(EXM&&EXM.exam!==S.exam){EXM=null;exSave()}
+ if(EXM&&EXM.stage=='setup'){exSetupView(items.length,total);return}
+ const one=!S.qall&&items.length>1&&!(EXM);S.qi=Math.min(S.qi||0,Math.max(0,items.length-1));
+ app.innerHTML=`<div class="bar">${EXM&&EXM.stage=='run'?`<b class="exname">${esc(exName(S.exam))}</b>`:examSel()}${S.exam?'':chapterSel(false)+secSel()}<span style="flex:1"></span>${S.exam&&!EXM?`<button class="btn pri exbtn" id="exOpen">⏱ Eksamensmodus</button>`:''}${EXM?'':`<button class="tl" id="qmode">${one?'Vis alle på én side':'Én oppgave om gangen'}</button><button class="tl" id="qsh">${S.qshuf?'Vis i rekkefølge':'Stokk'}</button><button class="tl" id="qre">Start på nytt</button>`}</div>${EXM?exBar(items.length,total):''}
+ <div class="score"${EXM?' hidden':''}><b id="sc">0 av ${total}</b><span class="small">riktige</span>${one?`<span class="qpos" id="qpos"></span>`:''}</div>${one?`<div class="prog qprog"><i id="qbar"></i></div>`:''}
  <div id="qlist" class="${one?'one':''}">${html||'<div class="empty">Ingen oppgaver her ennå.</div>'}</div>
  ${one?`<div class="ctrl main qnav"><button class="btn" id="qprev">← Forrige</button><button class="btn pri" id="qnext">Neste oppgave →</button></div>`:''}`;
  if(one){const qs=[...app.querySelectorAll('#qlist .qa')];const show=()=>{qs.forEach((el,i)=>el.classList.toggle('cur',i==S.qi));$('#qpos').textContent=`Oppgave ${S.qi+1} av ${qs.length}`;$('#qbar').style.width=((S.qi+1)/qs.length*100)+'%';persist();$('#qprev').disabled=S.qi==0;$('#qnext').textContent=S.qi>=qs.length-1?'Ferdig':'Neste oppgave →'};
   $('#qprev').onclick=()=>{if(S.qi>0){S.qi--;show();scrollTo({top:0,behavior:'smooth'})}};$('#qnext').onclick=()=>{if(S.qi<qs.length-1){S.qi++;show();scrollTo({top:0,behavior:'smooth'})}};show()}
- $('#qmode').onclick=()=>{S.qall=!S.qall;vQuiz()};
+ if($('#qmode'))$('#qmode').onclick=()=>{S.qall=!S.qall;vQuiz()};if($('#exOpen'))$('#exOpen').onclick=()=>{EXM={stage:'setup',exam:S.exam,dur:store.get('exdur',180)};exSave();vQuiz();scrollTo(0,0)};
  bindSel(vQuiz);$('#exSel').onchange=e=>{S.exam=e.target.value;store.set('exam',S.exam);S.qshuf=false;S.qi=0;vQuiz()};
- $('#qsh').onclick=()=>{S.qshuf=!S.qshuf;S.qi=0;vQuiz()};$('#qre').onclick=()=>{S.qi=0;vQuiz()};
+ if($('#qsh')){$('#qsh').onclick=()=>{S.qshuf=!S.qshuf;S.qi=0;vQuiz()};$('#qre').onclick=()=>{S.qi=0;vQuiz()}}
  const upd=(ok)=>{QS.done++;if(ok)QS.right++;$('#sc').textContent=`${QS.right} av ${total}`};
  app.querySelectorAll('.qa[data-k=mc]').forEach(el=>{const c=+el.dataset.c;el.querySelectorAll('.opts button').forEach(b=>b.onclick=()=>{const ok=+b.dataset.i==c;el.querySelectorAll('.opts button').forEach(x=>{x.disabled=true;if(+x.dataset.i==c)x.classList.add('right')});if(!ok)b.classList.add('wrong');const ex=el.querySelector('.expl');ex.innerHTML=`<b class="${ok?'ok':'no'}">${ok?'Riktig.':'Ikke riktig.'}</b> `+ex.innerHTML;ex.hidden=false;upd(ok)})});
  app.querySelectorAll('.tf').forEach(el=>el.querySelectorAll('button').forEach(b=>b.onclick=()=>{if(el.dataset.done)return;el.dataset.done=1;const ok=b.dataset.a==el.dataset.v;b.setAttribute('aria-pressed','true');el.classList.add(ok?'right':'wrong');el.querySelector('span').insertAdjacentHTML('beforeend',` <b>${ok?'✓':'✗'} ${el.dataset.v=='true'?'Riktig':'Galt'}</b>`);upd(ok)}));
@@ -501,7 +524,62 @@ function vQuiz(){
   if(el.dataset.k=='match')el.querySelectorAll('.row').forEach(r=>{const v=r.querySelector('select').value,ok=v==r.dataset.r;r.classList.add(ok?'right':'wrong');if(!ok){all=false;r.insertAdjacentHTML('beforeend',`<span class="small" style="grid-column:1/-1">Riktig: ${esc(r.dataset.r)}</span>`)}});
   else el.querySelectorAll('select').forEach(s=>{const ok=s.value==s.dataset.r;s.classList.add(ok?'right':'wrong');if(!ok){all=false;s.insertAdjacentHTML('afterend',` <span class="small">(${esc(s.dataset.r)})</span>`)}});
   el.dataset.done=1;b.disabled=true;b.textContent=all?'Alt riktig':'Rettet';upd(all)});
+ if(EXM)exWire(total);
 }
+/* ---------- Eksamensmodus ---------- */
+let EXM=store.get('exm',null),exTick=null;if(EXM&&EXM.stage!='setup'){EXM=null}
+function exSave(){store.set('exm',EXM)}
+const exFmt=ms=>{ms=Math.max(0,Math.round(ms/1000));const h=Math.floor(ms/3600),m=Math.floor(ms%3600/60),x=ms%60;return (h?h+':'+String(m).padStart(2,'0'):String(m))+':'+String(x).padStart(2,'0')};
+function exStop(){clearInterval(exTick);exTick=null}
+function exSetupView(n,total){const opts=[[60,'1 time'],[120,'2 timer'],[180,'3 timer'],[240,'4 timer'],[0,'Uten tid']];
+ app.innerHTML=`<div class="bar">${examSel()}</div><div class="exbar exsetup"><div class="exh"><b>⏱ Eksamensmodus</b><span>${esc(exName(S.exam))} · ${n} oppgaver · ${total} poeng</span></div>
+ <p>Du får alle oppgavene som på eksamen, men ser ikke hva som er riktig før du leverer. Du kan endre svarene helt til du leverer. Når tiden er ute, leveres eksamen automatisk, og du får poengsum og fasit.</p>
+ <div class="extimes" role="group" aria-label="Velg tid">${opts.map(o=>`<button type="button" class="chip" data-dur="${o[0]}" aria-pressed="${EXM.dur===o[0]}">${o[1]}</button>`).join('')}</div>
+ <div class="exrow"><button class="btn pri" id="exGo">Start eksamen</button><button class="btn" id="exQuit">Avbryt</button></div></div>`;
+ $('#exSel').onchange=e=>{S.exam=e.target.value;store.set('exam',S.exam);EXM.exam=S.exam;exSave();vQuiz()};
+ app.querySelectorAll('[data-dur]').forEach(b=>b.onclick=()=>{EXM.dur=+b.dataset.dur;store.set('exdur',EXM.dur);exSave();exSetupView(n,total)});
+ $('#exGo').onclick=()=>{EXM.stage='run';EXM.start=Date.now();exSave();S.qshuf=false;vQuiz();scrollTo(0,0)};
+ $('#exQuit').onclick=exQuit}
+function exBar(n,total){
+ if(EXM.stage=='run')return `<div class="exbar exrun"><span class="exclock" id="exClock"></span><span class="exw" id="exCount"></span><span class="sp"></span><button class="btn pri" id="exSubmit">Lever</button><button class="btn" id="exQuit">Avbryt</button></div>`;
+ return `<div class="exbar exdone"><div class="exh"><b>${EXM.auto?'Tiden er ute, eksamen er levert':'Eksamen er levert'}</b><span>Brukt tid ${exFmt(EXM.end-EXM.start)}</span></div>
+  <div class="exres"><span class="big" id="exScore"></span><span id="exPct"></span></div>
+  <p>Gå gjennom oppgavene under. Riktige svar er grønne, feil er røde, og forklaringen står under hver oppgave. Åpne oppgaver vurderer du selv med knappene under fasiten.</p>
+  <div class="exrow"><button class="btn pri" id="exQuit">Avslutt eksamensmodus</button><button class="btn" id="exAgain">Ta eksamen på nytt</button></div></div>`}
+function exQuit(){exStop();EXM=null;exSave();document.body.classList.remove('exam-on');vQuiz();scrollTo(0,0)}
+function exConfirm(b,txt,fn){if(b.dataset.armed){fn();return}const o=b.textContent;b.dataset.armed=1;b.textContent=txt;b.classList.add('armed');setTimeout(()=>{if(b.isConnected){delete b.dataset.armed;b.textContent=o;b.classList.remove('armed')}},3500)}
+function exWire(total){
+ const qs=[...app.querySelectorAll('#qlist .qa')];
+ if(EXM.stage=='run'){document.body.classList.add('exam-on');
+  qs.forEach(el=>{
+   el.querySelectorAll('.opts button').forEach(b=>{b._grade=b.onclick;b.onclick=()=>{el.querySelectorAll('.opts button').forEach(x=>x.classList.remove('sel'));b.classList.add('sel');cnt()}});
+   el.querySelectorAll('.tf').forEach(t=>t.querySelectorAll('button').forEach(b=>{b._grade=b.onclick;b.onclick=()=>{t.querySelectorAll('button').forEach(x=>x.setAttribute('aria-pressed','false'));b.setAttribute('aria-pressed','true');cnt()}}));
+   el.querySelectorAll('[data-chk]').forEach(b=>b.hidden=true);
+   el.querySelectorAll('select').forEach(x=>x.addEventListener('change',cnt));
+   if(el.dataset.k=='open'){el.querySelector('[data-show]').hidden=true;el.querySelector('.small').hidden=true;el.querySelector('.qq').insertAdjacentHTML('afterend','<textarea class="exta" rows="5" placeholder="Skriv svaret ditt her …"></textarea>');el.querySelector('.exta').addEventListener('input',cnt)}
+  });
+  const done=el=>{const k=el.dataset.k;if(k=='mc')return !!el.querySelector('.opts .sel');if(k=='open')return !!el.querySelector('.exta').value.trim();
+   if(k=='match'||k=='fill')return [...el.querySelectorAll('select')].every(x=>x.value);const t=[...el.querySelectorAll('.tf')];return t.length&&t.every(x=>x.querySelector('[aria-pressed=true]'))};
+  function cnt(){const n=qs.filter(done).length;const c=$('#exCount');if(c)c.textContent=`Besvart ${n} av ${qs.length}`}
+  cnt();
+  const tick=()=>{const el=$('#exClock');if(!el){exStop();return}if(!EXM.dur){el.textContent='⏱ '+exFmt(Date.now()-EXM.start);return}
+   const left=EXM.start+EXM.dur*60000-Date.now();if(left<=0){submit(true);return}el.textContent='⏱ '+exFmt(left)+' igjen';el.classList.toggle('low',left<600000)};
+  function submit(auto){exStop();EXM.stage='done';EXM.end=EXM.dur?Math.min(Date.now(),EXM.start+EXM.dur*60000):Date.now();EXM.auto=!!auto;exSave();
+   document.body.classList.remove('exam-on');
+   qs.forEach(el=>{const k=el.dataset.k;
+    if(k=='mc'){const sel=el.querySelector('.opts .sel');if(sel)sel._grade();else{const c=+el.dataset.c;el.querySelectorAll('.opts button').forEach(x=>{x.disabled=true;if(+x.dataset.i==c)x.classList.add('right')});const ex=el.querySelector('.expl');ex.innerHTML='<b class="no">Ikke besvart.</b> '+ex.innerHTML;ex.hidden=false}}
+    else if(el.querySelector('.tf'))el.querySelectorAll('.tf').forEach(t=>{const b=t.querySelector('[aria-pressed=true]');if(b){b.setAttribute('aria-pressed','false');b._grade()}else{t.dataset.done=1;t.classList.add('wrong');t.querySelector('span').insertAdjacentHTML('beforeend',` <b>✗ ${t.dataset.v=='true'?'Riktig':'Galt'}</b>`)}});
+    else if(k=='match'||k=='fill'){const b=el.querySelector('[data-chk]');b.hidden=false;b.onclick();b.hidden=true;el.querySelectorAll('select').forEach(x=>x.disabled=true)}
+    else if(k=='open'){const ta=el.querySelector('.exta');ta.readOnly=true;el.querySelector('.expl').hidden=false}});
+   const bar=app.querySelector('.exbar');bar.outerHTML=exBar(qs.length,total);exDoneWire(total);scrollTo(0,0)}
+  $('#exSubmit').onclick=e=>exConfirm(e.currentTarget,'Trykk igjen for å levere',()=>submit(false));
+  $('#exQuit').onclick=e=>exConfirm(e.currentTarget,'Trykk igjen: svarene slettes',exQuit);
+  exStop();exTick=setInterval(tick,1000);tick();return}
+ exDoneWire(total)}
+function exDoneWire(total){const upd=()=>{const r=QS.right,p=total?Math.round(r/total*100):0;const sc=$('#exScore');if(sc){sc.textContent=`${r} av ${total} poeng`;$('#exPct').textContent=`${p} %`}};upd();
+ app.querySelectorAll('[data-self]').forEach(b=>b.addEventListener('click',()=>setTimeout(upd,0)));
+ $('#exQuit').onclick=exQuit;$('#exAgain').onclick=()=>{EXM={stage:'setup',exam:S.exam,dur:EXM.dur};exSave();vQuiz();scrollTo(0,0)}}
+addEventListener('beforeunload',e=>{if(EXM&&EXM.stage=='run'){e.preventDefault();e.returnValue=''}});
 
 /* ---------- Skriv svaret ---------- */
 const Z={sel:new Set(),n:20,list:[],i:0,score:0,res:[],w:0,stage:'start'};

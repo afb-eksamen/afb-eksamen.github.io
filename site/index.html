@@ -448,7 +448,7 @@ function vFlash(){
  ${c?`<div class="stage"><div class="card ${S.flip?'flip':''} ${known.has(c.id)?'known':''}" id="card" tabindex="0" role="button" aria-label="Snu kortet"><div class="face front"><span class="lab">${c.ch?c.ch+". ":""}${esc(c.cht)} · ${esc(c.sec)}${c.edited?" · redigert av deg":""}</span><div class="q">${c.q}</div><span class="hint">Trykk for å snu</span></div><div class="face back"><span class="lab">Svar</span><div class="a">${c.a}</div><img class="aimg" id="aimg" alt="Eget bilde" hidden></div></div></div>
  <div class="prog"><i style="width:${(S.i+1)/d.length*100}%"></i></div><div class="count c2">${S.i+1} / ${d.length}</div>
  <div class="ctrl main"><button class="btn" id="prev" aria-label="Forrige kort">←</button><button class="btn pri" id="flipB">Snu</button><button class="btn" id="next" aria-label="Neste kort">→</button></div>
- <div class="ctrl tools"><button class="tl kan" id="kan" aria-pressed="${known.has(c.id)}">${known.has(c.id)?'✓ Kan':'Kan'}</button><button class="tl star" id="star" aria-pressed="${stars.has(c.id)}" aria-label="Stjernemerk" title="Stjernemerk">${stars.has(c.id)?STARSVG:STARSVG0}</button><button class="tl" id="shuf">Stokk</button><button class="tl" id="edit">Rediger</button><button class="tl" id="newc">+ Nytt kort</button><label class="tl"><span id="imgLab">Legg til bilde</span><input type="file" accept="image/*" id="imgIn" hidden></label><button class="tl" id="imgDel" hidden>Fjern bilde</button></div>`
+ <div class="ctrl tools"><button class="tl kan" id="kan" aria-pressed="${known.has(c.id)}">${known.has(c.id)?'✓ Kan':'Kan'}</button><button class="tl star" id="star" aria-pressed="${stars.has(c.id)}" aria-label="Stjernemerk" title="Stjernemerk">${stars.has(c.id)?STARSVG:STARSVG0}</button><button class="tl" id="shuf">Stokk</button><button class="tl" id="edit">Rediger</button><button class="tl" id="newc">+ Nytt kort</button><label class="tl"><span id="imgLab">Legg til bilde</span><input type="file" accept="image/*" id="imgIn" hidden></label><button class="tl" id="imgUndo" hidden>↶ Forrige bilde</button><button class="tl" id="imgDel" hidden>Fjern bilde</button></div>`
  :`<div class="empty">${S.mode=='ikke'?'Du kan alle kortene i dette utvalget. Bra jobbet!':S.mode=='stjerne'?'Ingen stjernemerkede kort her ennå.':S.mode=='mine'?'Du har ikke laget eller redigert noen kort her ennå.':'Ingen kort her ennå.'}<p><button class="btn pri" id="newc">+ Lag et nytt kort</button></p></div>`}${S.mode=='mine'?`<p class="acctp">${acctLine()}</p>`:''}`;
  bindSel(vFlash);
  app.querySelectorAll('[data-m]').forEach(b=>b.onclick=()=>{S.mode=b.dataset.m;S.i=0;S.flip=false;save();vFlash()});
@@ -462,12 +462,13 @@ function vFlash(){
  $('#kan').onclick=()=>{known.has(c.id)?known.delete(c.id):known.add(c.id);save();if(S.mode=='ikke'&&known.has(c.id)){S.flip=false;vFlash()}else vFlash()};
  $('#star').onclick=()=>{stars.has(c.id)?stars.delete(c.id):stars.add(c.id);save();vFlash()};
  $('#shuf').onclick=()=>{S.order=shuffle(deck().map(x=>x.id));S.i=0;S.flip=false;vFlash()};
- const key='f:'+c.id,img=$('#aimg'),lab=$('#imgLab'),del=$('#imgDel'),inp=$('#imgIn'),stage=app.querySelector('.stage');
+ const key='f:'+c.id,img=$('#aimg'),lab=$('#imgLab'),del=$('#imgDel'),undo=$('#imgUndo'),inp=$('#imgIn'),stage=app.querySelector('.stage');
  const draw=async()=>{if(URLS[key]){URL.revokeObjectURL(URLS[key]);delete URLS[key]}const l=await imgsFor(key),x=l[l.length-1];if(!img.isConnected)return;
-  if(x){const u=URL.createObjectURL(x.blob);URLS[key]=u;img.src=u;img.hidden=false;lab.textContent='Bytt bilde';del.hidden=false}else{img.hidden=true;img.removeAttribute('src');lab.textContent='Legg til bilde';del.hidden=true}};
- const take=async files=>{const f=[...files].find(x=>x&&x.type&&x.type.startsWith('image/'));if(!f)return;await clearImgs(key);await addImg(key,f);await draw();if(!S.flip)flip()};
+  undo.hidden=l.length<2;if(x){const u=URL.createObjectURL(x.blob);URLS[key]=u;img.src=u;img.hidden=false;lab.textContent='Bytt bilde';del.hidden=false}else{img.hidden=true;img.removeAttribute('src');lab.textContent='Legg til bilde';del.hidden=true}};
+ const take=async files=>{const f=[...files].find(x=>x&&x.type&&x.type.startsWith('image/'));if(!f)return;const old=await imgsFor(key);for(const o of old.slice(0,Math.max(0,old.length-4)))await delImg(o.id);await addImg(key,f);await draw();if(!S.flip)flip()};
  inp.onchange=()=>{take(inp.files);inp.value=''};
  del.onclick=async()=>{await clearImgs(key);draw()};
+ undo.onclick=async()=>{const l=await imgsFor(key);if(l.length>1){await delImg(l[l.length-1].id);await draw();toast('Det forrige bildet er tilbake.')}};
  stage.ondragover=e=>{e.preventDefault();stage.classList.add('over')};stage.ondragleave=()=>stage.classList.remove('over');stage.ondrop=e=>{e.preventDefault();stage.classList.remove('over');take(e.dataTransfer.files)};
  FLASHPASTE=take;
  draw();

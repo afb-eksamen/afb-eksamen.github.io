@@ -275,6 +275,7 @@ body.exam-on nav a:not([aria-current]){pointer-events:none;opacity:.4}
 .stv{grid-area:v;text-align:right;font-weight:700;font-size:14px}.std{grid-area:d;font-size:12px;color:var(--mute);margin-top:3px}
 @media(max-width:700px){.stnums{grid-template-columns:repeat(2,minmax(0,1fr))}.str{grid-template-columns:minmax(0,1fr) 52px;grid-template-areas:"n v" "b b" "d d"}.stbar{margin-top:6px}.rb{padding:8px 2px}.rb b{font-size:13px}nav a{padding:9px 9px;font-size:13px}}
 @media(max-width:700px){nav{flex-wrap:nowrap;gap:3px}nav a{white-space:nowrap;padding:9px 8px!important;font-size:12.5px!important;border-radius:10px 10px 0 0}nav a[aria-current=page]{letter-spacing:.01em}}
+label.chk{display:flex!important;flex-direction:row;align-items:center;gap:8px;font:500 14px Inter,sans-serif}label.chk input{width:18px;height:18px;accent-color:var(--red)}
 /* Roligere oppsett */
 .ctrl.main{gap:10px;margin-top:14px}
 .ctrl.main .btn{min-width:56px;font-size:17px}
@@ -358,7 +359,7 @@ let PERSIST_LAST='',TOUCHED=false;['pointerdown','keydown'].forEach(t=>document.
 function persist(force){const st={view:(typeof view=='function'?view():'flashcards'),ch:S.ch,sec:S.sec,mode:S.mode,i:S.i,qi:S.qi||0,exam:S.exam};const j=JSON.stringify(st);if(!force&&j==PERSIST_LAST)return;PERSIST_LAST=j;store.set('state',st);if(TOUCHED)store.set('stateT',Date.now());if(window.FB&&FB.user)FB.queue()}
 const shuffle=a=>{a=a.slice();for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a};
 
-function allCards(){const out=[];D.chapters.forEach(c=>(c.sections||[]).forEach((s,si)=>(s.flash||[]).forEach((f,fi)=>{const id=`${c.n}-${si}-${fi}`,e=MINE.get('e-'+id);out.push(e?{id,ch:c.n,si,sec:s.title,cht:c.title,q:rich(e)(e.q),a:rich(e)(e.a),edited:true,base:f}:{id,ch:c.n,si,sec:s.title,cht:c.title,q:f.q,a:f.a})})));
+function allCards(){const out=[];D.chapters.forEach(c=>(c.sections||[]).forEach((s,si)=>(s.flash||[]).forEach((f,fi)=>{const id=`${c.n}-${si}-${fi}`,e=MINE.get('e-'+id);out.push(e?{id,ch:c.n,si,sec:s.title,cht:c.title,q:rich(e)(e.q),a:rich(e)(e.a),edited:true,base:f,img:f.img}:{id,ch:c.n,si,sec:s.title,cht:c.title,q:f.q,a:f.a,img:f.img})})));
  [...MINE.values()].filter(x=>x.kind=='own').sort((a,b)=>(a.t||0)-(b.t||0)).forEach(x=>{const ch=D.chapters.find(c=>c.n==x.ch);out.push({id:x._id,ch:ch?ch.n:0,si:-1,sec:'Mitt kort',cht:ch?ch.title:'Mine kort',q:rich(x)(x.q),a:rich(x)(x.a),own:true})});return out}
 /* ---------- Egne kort og redigering ---------- */
 const MINE=new Map(store.get('mine',[]).map(x=>[x._id,x]));let CDB=null,UID=null,UNAME='',CLOUD=false;
@@ -420,6 +421,7 @@ function openEditor(c){const own=c&&c.own,isNew=!c;const dlg=document.createElem
   <span class="sep"></span>
   <button type="button" data-cmd="removeFormat" title="Fjern formatering">Fjern formatering</button>
  </div>
+ ${c&&c.img?`<label class="chk"><input type="checkbox" name="defimg" ${HIDEIMG.has(c.id)?'':'checked'}> Vis standardbildet på baksiden</label>`:''}
  ${rte('q','Forside (spørsmål)',qH)}
  ${rte('a','Bakside (svar)',aH)}
  <p class="err" id="edErr"></p>
@@ -436,10 +438,10 @@ function openEditor(c){const own=c&&c.own,isNew=!c;const dlg=document.createElem
  const val=n=>cleanHTML(dlg.querySelector(`.rte[data-name=${n}]`).innerHTML);
  const plain=h=>{const d=document.createElement('div');d.innerHTML=h;return d.textContent.trim()};
  dlg.querySelector('[value=save]').addEventListener('click',e=>{if(!plain(val('q'))||!plain(val('a'))){e.preventDefault();dlg.querySelector('#edErr').textContent='Skriv noe på både forsiden og baksiden.'}});
- dlg.addEventListener('close',async()=>{const v=dlg.returnValue,f=dlg.querySelector('form');const Q=val('q'),A=val('a');dlg.remove();
+ dlg.addEventListener('close',async()=>{const v=dlg.returnValue,f=dlg.querySelector('form');const Q=val('q'),A=val('a');const di=f.defimg;if(v=='save'&&di){di.checked?HIDEIMG.delete(c.id):HIDEIMG.add(c.id);saveHide()}dlg.remove();
   try{if(v=='save'&&plain(Q)&&plain(A)){if(isNew){const id='c-'+Date.now().toString(36)+Math.random().toString(36).slice(2,6);await putMine(id,{kind:'own',fmt:'html',q:Q,a:A,ch:+f.ch.value,t:Date.now()});S.mode='mine';S.ch=+f.ch.value;S.sec=-1;S.order=null;save();S.i=Math.max(0,deck().findIndex(x=>x.id==id));toast('Kortet er lagret.')}
    else if(own){await putMine(c.id,{...MINE.get(c.id),fmt:'html',q:Q,a:A,ch:+f.ch.value});toast('Kortet er oppdatert.')}
-   else{await putMine('e-'+c.id,{kind:'edit',fmt:'html',card:c.id,q:Q,a:A,t:Date.now()});toast('Endringen er lagret.')}}
+   else if(!c.edited&&Q==cleanHTML(qH)&&A==cleanHTML(aH)){toast('Lagret.')}else{await putMine('e-'+c.id,{kind:'edit',fmt:'html',card:c.id,q:Q,a:A,t:Date.now()});toast('Endringen er lagret.')}}
   else if(v=='del'&&confirm('Slette dette kortet?')){await delMine(c.id);toast('Kortet er slettet.')}
   else if(v=='reset'){await delMine('e-'+c.id);toast('Kortet er tilbake til originalen.')}}catch(e){}
   S.flip=false;vFlash()});
@@ -466,6 +468,7 @@ function vOversikt(){
 
 
 /* ---------- Repetisjon (spaced repetition) og statistikk ---------- */
+const HIDEIMG=new Set(store.get('hideimg',[]));function saveHide(){store.set('hideimg',[...HIDEIMG]);if(window.FB&&FB.user)FB.queue()}
 const SRS=store.get('srs',{});           // kortId -> {d:due(ms), i:intervall(dager), e:ease, n:antall, r:siste vurdering 0-3, t:tid}
 const STAT=store.get('stat',{z:{},e:{}}); // z: Skriv svaret -> [antall, riktige, sist 0/1, tid], e: eksamen -> [kapittel, antall, riktige, sist 0/1, tid]
 STAT.z=STAT.z||{};STAT.e=STAT.e||{};
@@ -527,10 +530,10 @@ function vFlash(){
  $('#shuf').onclick=()=>{S.order=shuffle(deck().map(x=>x.id));S.i=0;S.flip=false;vFlash()};
  const key='f:'+c.id,img=$('#aimg'),lab=$('#imgLab'),del=$('#imgDel'),undo=$('#imgUndo'),inp=$('#imgIn'),stage=app.querySelector('.stage');
  const draw=async()=>{if(URLS[key]){URL.revokeObjectURL(URLS[key]);delete URLS[key]}const l=await imgsFor(key),x=l[l.length-1];if(!img.isConnected)return;
-  undo.hidden=l.length<2;if(x){const u=URL.createObjectURL(x.blob);URLS[key]=u;img.src=u;img.hidden=false;lab.textContent='Bytt bilde';del.hidden=false}else{img.hidden=true;img.removeAttribute('src');lab.textContent='Legg til bilde';del.hidden=true}};
+  undo.hidden=l.length<2;const def=c.img&&!HIDEIMG.has(c.id);if(x){const u=URL.createObjectURL(x.blob);URLS[key]=u;img.src=u;img.hidden=false;lab.textContent='Bytt bilde';del.hidden=false}else if(def){img.src=c.img;img.hidden=false;lab.textContent='Bytt bilde';del.hidden=false;if(HIDEIMG.size||1)undo.hidden=true}else{img.hidden=true;img.removeAttribute('src');lab.textContent='Legg til bilde';del.hidden=true}};
  const take=async files=>{const f=[...files].find(x=>x&&x.type&&x.type.startsWith('image/'));if(!f)return;const old=await imgsFor(key);for(const o of old.slice(0,Math.max(0,old.length-4)))await delImg(o.id);await addImg(key,f);await draw();if(!S.flip)flip()};
  inp.onchange=()=>{take(inp.files);inp.value=''};
- del.onclick=async()=>{await clearImgs(key);draw()};
+ del.onclick=async()=>{await clearImgs(key);if(c.img){HIDEIMG.add(c.id);saveHide();toast('Bildet er fjernet. Du kan hente det tilbake under Rediger.')}draw()};
  undo.onclick=async()=>{const l=await imgsFor(key);if(l.length>1){await delImg(l[l.length-1].id);await draw();toast('Det forrige bildet er tilbake.')}};
  stage.ondragover=e=>{e.preventDefault();stage.classList.add('over')};stage.ondragleave=()=>stage.classList.remove('over');stage.ondrop=e=>{e.preventDefault();stage.classList.remove('over');take(e.dataTransfer.files)};
  FLASHPASTE=take;
@@ -724,8 +727,8 @@ addEventListener('keydown',e=>{if(view()!='skriv'||Z.stage!='wager'||e.target.ma
 
 /* ---------- Firebase-kobling ---------- */
 window.AFBHOOK={
- snapshot(){return {known:[...known],stars:[...stars],state:store.get('state',{}),stateT:store.get('stateT',0),srs:SRS,stat:STAT}},
- applyUser(d){if(!d)return;if(d.srs)Object.entries(d.srs).forEach(([k,v])=>{if(!SRS[k]||(v.t||0)>(SRS[k].t||0))SRS[k]=v});store.set('srs',SRS);if(d.stat){['z','e'].forEach(g=>Object.entries(d.stat[g]||{}).forEach(([k,v])=>{const l=STAT[g][k],ti=g=='z'?3:4;if(!l||(v[ti]||0)>(l[ti]||0))STAT[g][k]=v}));store.set('stat',STAT)}(d.known||[]).forEach(x=>known.add(x));(d.stars||[]).forEach(x=>stars.add(x));store.set('known',[...known]);store.set('stars',[...stars]);
+ snapshot(){return {known:[...known],stars:[...stars],state:store.get('state',{}),stateT:store.get('stateT',0),srs:SRS,stat:STAT,hideimg:[...HIDEIMG]}},
+ applyUser(d){if(!d)return;if(d.hideimg){d.hideimg.forEach(x=>HIDEIMG.add(x));store.set('hideimg',[...HIDEIMG])}if(d.srs)Object.entries(d.srs).forEach(([k,v])=>{if(!SRS[k]||(v.t||0)>(SRS[k].t||0))SRS[k]=v});store.set('srs',SRS);if(d.stat){['z','e'].forEach(g=>Object.entries(d.stat[g]||{}).forEach(([k,v])=>{const l=STAT[g][k],ti=g=='z'?3:4;if(!l||(v[ti]||0)>(l[ti]||0))STAT[g][k]=v}));store.set('stat',STAT)}(d.known||[]).forEach(x=>known.add(x));(d.stars||[]).forEach(x=>stars.add(x));store.set('known',[...known]);store.set('stars',[...stars]);
   if(d.state&&(d.stateT||0)>store.get('stateT',0)){const t=d.state;S.ch=t.ch||0;S.sec=t.sec??-1;S.mode=t.mode||'alle';S.i=t.i||0;S.qi=t.qi||0;if(t.exam)S.exam=t.exam;store.set('state',t);store.set('stateT',d.stateT);if(t.view&&t.view!=view()){location.hash=t.view;return}}
   if(D)route()},
  setCards(list){const local=[...MINE.values()];MINE.clear();list.forEach(x=>MINE.set(x._id,x));return local},

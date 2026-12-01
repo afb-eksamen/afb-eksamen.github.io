@@ -31,7 +31,8 @@
   },
   {
    "q": "humerus (overarmsbeinet) / radius (spolebeinet) / ulna (albuebeinet)",
-   "a": "Overarmsbein (humerus) / spolebein (radius) / albuebein (ulna)."
+   "a": "Overarmsbein (humerus) / spolebein (radius) / albuebein (ulna).",
+   "img": "img/humerus_radius.jpg"
   },
   {
    "q": "femur (lårbeinet) / tibia (skinnebeinet) / fibula (leggbeinet)",

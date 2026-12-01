@@ -1,15 +1,9 @@
-/* Firebase-oppsett for brukerkontoer.
-   Lim inn konfigurasjonen fra Firebase-konsollen (Prosjektinnstillinger → Dine apper → Web-app → SDK-oppsett).
-   Disse verdiene er ikke hemmelige; tilgangen styres av sikkerhetsreglene i Firestore.
-   Står den som null, virker siden som før uten innlogging. */
-window.FIREBASE_CONFIG = null;
-/* Eksempel:
+/* Firebase-oppsett for brukerkontoer. Verdiene er ikke hemmelige; tilgangen styres av Firestore-reglene (firestore.rules). */
 window.FIREBASE_CONFIG = {
-  apiKey: "AIza...",
-  authDomain: "afb-eksamen.firebaseapp.com",
-  projectId: "afb-eksamen",
-  storageBucket: "afb-eksamen.appspot.com",
-  messagingSenderId: "1234567890",
-  appId: "1:1234567890:web:abc123"
+  apiKey: "AIzaSyB3AW3XtfNrv3SDRNIUkvLketAyCe2utSo",
+  authDomain: "anatomifysiologiogbiokjemi.firebaseapp.com",
+  projectId: "anatomifysiologiogbiokjemi",
+  storageBucket: "anatomifysiologiogbiokjemi.firebasestorage.app",
+  messagingSenderId: "855696403741",
+  appId: "1:855696403741:web:01e48a17b03aba81b445f4"
 };
-*/

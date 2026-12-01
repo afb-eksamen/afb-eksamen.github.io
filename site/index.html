@@ -250,6 +250,29 @@ body.exam-on nav a:not([aria-current]){pointer-events:none;opacity:.4}
  dialog.ed form{padding:18px 16px}
  .tbar button{min-width:32px;height:32px;padding:0 8px;font-size:14px}
 }
+/* Repetisjon og statistikk */
+.duen{display:inline-block;min-width:20px;padding:1px 6px;margin-left:4px;border-radius:999px;background:#c5db00;color:#1d1d22;font-size:12px;font-weight:700;line-height:18px}
+.raterow{text-align:center;margin-top:14px}.raterow .rq{margin:0 0 10px;font-size:14px;color:var(--mute)}
+.rbtns{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px;width:min(560px,100%);margin:0 auto}
+.rb{display:flex;flex-direction:column;align-items:center;gap:2px;padding:10px 6px;border-radius:12px;border:1.5px solid var(--line);background:var(--bg);cursor:pointer;color:var(--ink)}
+.rb b{font-size:15px}.rb small{font-size:12px;color:var(--mute)}
+.rb.r0{border-color:#d40000}.rb.r0 b{color:#d40000}.rb.r1{border-color:#e59a00}.rb.r1 b{color:#b77700}.rb.r2{border-color:#8fa400}.rb.r2 b{color:#6f7f00}.rb.r3{border-color:#13254a}.rb.r3 b{color:#13254a}
+.rb:hover{background:var(--soft)}
+.raterow .tl{margin-top:6px}
+.stwrap{max-width:980px;margin:clamp(12px,2vw,28px) auto 0}
+.sthead{display:flex;flex-wrap:wrap;gap:16px;align-items:flex-end;justify-content:space-between;margin-bottom:18px}.sthead h2{font-size:clamp(26px,3.4vw,36px)}.sthead p{max-width:60ch;margin:6px 0 0}
+.stbig{text-align:right}.stbig b{display:block;font:900 clamp(40px,6vw,64px)/1 "Kaluk Black","Kaluk Head",sans-serif;color:var(--red)}.stbig span{font-size:13px;color:var(--mute)}
+.stnums{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;margin-bottom:26px}
+.stnums>div{border:1px solid var(--line);border-radius:14px;padding:14px 16px;display:flex;flex-direction:column;gap:4px}.stnums b{font:600 26px "Kaluk Head",sans-serif}.stnums span{font-size:13px;color:var(--mute)}.stnums .btn{margin-top:6px;align-self:flex-start;padding:7px 14px;font-size:14px;min-height:0}
+.sth3{font-size:18px;margin:0 0 10px}
+.stweak{display:grid;gap:10px;margin-bottom:28px}
+.stw{display:flex;flex-wrap:wrap;gap:10px;align-items:center;justify-content:space-between;border:1px solid var(--line);border-left:5px solid var(--red);border-radius:12px;padding:12px 16px}
+.stw>div:first-child{display:flex;flex-direction:column;gap:2px}.stw span{font-size:13px;font-weight:600}.stwb{display:flex;gap:8px}.stwb .btn{padding:8px 14px;font-size:14px;min-height:0}
+.strows{display:grid;gap:2px}
+.str{display:grid;grid-template-columns:minmax(180px,1.4fr) 2fr 56px;grid-template-areas:"n b v" "n d d";column-gap:14px;align-items:center;padding:10px 4px;border-bottom:1px solid var(--line)}
+.stn{grid-area:n;font-weight:600;font-size:15px}.stbar{grid-area:b;height:10px;border-radius:9px;background:var(--soft);overflow:hidden}.stbar i{display:block;height:100%;border-radius:9px}
+.stv{grid-area:v;text-align:right;font-weight:700;font-size:14px}.std{grid-area:d;font-size:12px;color:var(--mute);margin-top:3px}
+@media(max-width:700px){.stnums{grid-template-columns:repeat(2,minmax(0,1fr))}.str{grid-template-columns:minmax(0,1fr) 52px;grid-template-areas:"n v" "b b" "d d"}.stbar{margin-top:6px}.rb{padding:8px 2px}.rb b{font-size:13px}nav a{padding:9px 9px;font-size:13px}}
 /* Roligere oppsett */
 .ctrl.main{gap:10px;margin-top:14px}
 .ctrl.main .btn{min-width:56px;font-size:17px}
@@ -310,7 +333,7 @@ body.exam-on nav a:not([aria-current]){pointer-events:none;opacity:.4}
 <body>
 <header class="top"><div class="in">
 <h1>Anatomi, fysiologi og biokjemi</h1>
-<nav id="nav"><a href="#flashcards">Flashcards</a><a href="#eksamen">Eksamen</a><a href="#skriv">Skriv svaret</a><button class="acctbtn" id="acctBtn" hidden>Logg inn</button></nav>
+<nav id="nav"><a href="#flashcards">Flashcards</a><a href="#eksamen">Eksamen</a><a href="#skriv">Skriv svaret</a><a href="#statistikk">Statistikk</a><button class="acctbtn" id="acctBtn" hidden>Logg inn</button></nav>
 
 </div></header>
 <main id="app"><p class="empty" id="loading">Laster kortene …</p></main>
@@ -439,24 +462,62 @@ function vOversikt(){
  app.querySelectorAll('[data-go]').forEach(b=>b.onclick=()=>{S.ch=+b.dataset.ch;S.sec=-1;S.i=0;S.order=null;save();if(b.dataset.go=='quiz'){S.exam='';store.set('exam','');location.hash='eksamen';return}location.hash=b.dataset.go});
 }
 
+
+/* ---------- Repetisjon (spaced repetition) og statistikk ---------- */
+const SRS=store.get('srs',{});           // kortId -> {d:due(ms), i:intervall(dager), e:ease, n:antall, r:siste vurdering 0-3, t:tid}
+const STAT=store.get('stat',{z:{},e:{}}); // z: Skriv svaret -> [antall, riktige, sist 0/1, tid], e: eksamen -> [kapittel, antall, riktige, sist 0/1, tid]
+STAT.z=STAT.z||{};STAT.e=STAT.e||{};
+const DAY=864e5;
+function saveSRS(){store.set('srs',SRS);if(window.FB&&FB.user)FB.queue()}
+function saveStat(){store.set('stat',STAT);if(window.FB&&FB.user)FB.queue()}
+const isDue=id=>SRS[id]&&SRS[id].d<=Date.now();
+function dueCount(list){return list.filter(c=>isDue(c.id)).length}
+function nextIv(x,r){const i=(x&&x.i)||0,e=(x&&x.e)||2.5;return r==0?0:r==1?Math.max(1,i*1.2):r==2?(i?Math.max(i+1,i*e):1):(i?Math.max(i+2,i*(e+.15)*1.3):4)}
+function rate(id,r){const x=SRS[id]||{i:0,e:2.5,n:0};let e=x.e||2.5;const i=nextIv(x,r);
+ e=r==0?Math.max(1.3,e-.2):r==1?Math.max(1.3,e-.15):r==3?e+.15:e;
+ const d=r==0?Date.now()+10*60e3:Date.now()+i*DAY;
+ SRS[id]={d:Math.round(d),i:Math.round(i*10)/10,e:Math.round(e*100)/100,n:(x.n||0)+1,r,t:Date.now()};
+ if(r>=2)known.add(id);else known.delete(id);store.set('known',[...known]);saveSRS()}
+function ivLabel(id,r){if(r==0)return '10 min';const d=Math.round(nextIv(SRS[id],r));return d<31?d+(d==1?' dag':' dager'):d<365?Math.round(d/30)+' mnd':(Math.round(d/36.5)/10)+' år'}
+const QZCH=q=>{const s=q.s||'',t=q.t;const m={"Grunnbegreper og genetikk":/Arv|DNA|Celledeling/.test(s)?4:1,"Cellebiologi":/Histologi|Vev/.test(s)?5:3,"Energiomsetning":17,"Nervesystemet":6,"Sanser":7,"Hormoner":8,
+ "Hjerte og sirkulasjon":/Blodtrykk|Kapill|Lymfe|Blodår|Kretsløp|Lungekrets/.test(s)?11:10,"Blod og immunologi":/mmun|Antistoff|T-cell|Betennelse|Komplement|Lymfoide|Fagocyt|Vaksin/.test(s)?13:12,
+ "Respirasjon":9,"Nyrer":14,"Væske og syre-base":15,"Fordøyelse":16,"Hud og temperatur":/Temperatur|Feber/.test(s)?18:19,"Muskel og skjelett":/Beinvev|Skjelett|Ledd|Kne|Rygg/.test(s)?20:21,"Forplantning":22};return m[t]||1};
+const qzKey=q=>q.t+'|'+q.q.slice(0,80);
+function statZ(q,ok){const k=qzKey(q),x=STAT.z[k]||[0,0,0,0];STAT.z[k]=[x[0]+1,x[1]+(ok?1:0),ok?1:0,Date.now()];saveStat()}
+function statE(key,ch,ok){const x=STAT.e[key]||[ch,0,0,0,0];STAT.e[key]=[ch,x[1]+1,x[2]+(ok?1:0),ok?1:0,Date.now()];saveStat()}
+/* Mestring per kapittel (0–100) fra flashcard-vurderinger, Skriv svaret og eksamensoppgaver */
+function mastery(){const out={};D.chapters.forEach(c=>out[c.n]={n:c.n,title:c.title,cards:0,rated:0,fsum:0,zN:0,zOk:0,eN:0,eOk:0});
+ const val=[0,.35,.8,1];
+ allCards().forEach(c=>{const o=out[c.ch];if(!o)return;o.cards++;const x=SRS[c.id];if(x){o.rated++;let v=val[x.r??2];if(x.i>=7&&x.r>=2)v=1;o.fsum+=v}else if(known.has(c.id)){o.rated++;o.fsum+=.8}});
+ QZ.forEach(q=>{const x=STAT.z[qzKey(q)];if(!x)return;const o=out[QZCH(q)];if(!o)return;o.zN++;o.zOk+=x[2]});
+ Object.values(STAT.e).forEach(x=>{const o=out[x[0]];if(!o)return;o.eN++;o.eOk+=x[3]});
+ Object.values(out).forEach(o=>{const parts=[];if(o.rated)parts.push([o.fsum/o.rated,Math.min(o.rated,30)]);if(o.zN)parts.push([o.zOk/o.zN,Math.min(o.zN*2,30)]);if(o.eN)parts.push([o.eOk/o.eN,Math.min(o.eN*2,30)]);
+  const w=parts.reduce((a,p)=>a+p[1],0);o.acc=w?parts.reduce((a,p)=>a+p[0]*p[1],0)/w:null;
+  const seen=o.rated+o.zN+o.eN;
+  o.score=o.acc==null?null:Math.round(100*o.acc*(.55+.45*Math.min(1,seen/25)))});
+ return out}
+
 /* ---------- Flashcards ---------- */
-function deck(){let c=allCards();if(S.ch)c=c.filter(x=>x.ch==S.ch);if(S.ch&&S.sec>=0)c=c.filter(x=>x.si==S.sec);if(S.mode=='ikke')c=c.filter(x=>!known.has(x.id));if(S.mode=='stjerne')c=c.filter(x=>stars.has(x.id));if(S.mode=='mine')c=c.filter(x=>x.own||x.edited);
+function deck(){let c=allCards();if(S.ch)c=c.filter(x=>x.ch==S.ch);if(S.ch&&S.sec>=0)c=c.filter(x=>x.si==S.sec);if(S.mode=='ikke')c=c.filter(x=>!known.has(x.id));if(S.mode=='stjerne')c=c.filter(x=>stars.has(x.id));if(S.mode=='mine')c=c.filter(x=>x.own||x.edited);if(S.mode=='rep'){c=c.filter(x=>isDue(x.id)).sort((a,b)=>SRS[a.id].d-SRS[b.id].d);return c}
  if(S.order){const m=new Map(c.map(x=>[x.id,x]));const o=S.order.filter(id=>m.has(id)).map(id=>m.get(id));if(o.length==c.length)return o}return c}
 function vFlash(){
- const d=deck();if(S.i>=d.length)S.i=Math.max(0,d.length-1);const c=d[S.i];
- app.innerHTML=`<div class="bar">${chapterSel(true)}${S.ch?secSel():''}<div class="seg" role="group" aria-label="Utvalg">${[['alle','Alle'],['ikke','Ikke lært'],['stjerne',STARSVG],['mine','Mine kort']].map(([v,l])=>`<button data-m="${v}" aria-pressed="${S.mode==v}"${v=='stjerne'?' aria-label="Stjernemerkede kort" title="Stjernemerkede kort"':''}>${l}</button>`).join('')}</div></div>
+ const d=deck();if(S.i>=d.length)S.i=Math.max(0,d.length-1);const c=d[S.i];const nDue=(()=>{let a=allCards();if(S.ch)a=a.filter(x=>x.ch==S.ch);if(S.ch&&S.sec>=0)a=a.filter(x=>x.si==S.sec);return dueCount(a)})();
+ app.innerHTML=`<div class="bar">${chapterSel(true)}${S.ch?secSel():''}<div class="seg" role="group" aria-label="Utvalg">${[['rep',`Repeter${nDue?` <span class="duen">${nDue}</span>`:''}`],['alle','Alle'],['ikke','Ikke lært'],['stjerne',STARSVG],['mine','Mine kort']].map(([v,l])=>`<button data-m="${v}" aria-pressed="${S.mode==v}"${v=='stjerne'?' aria-label="Stjernemerkede kort" title="Stjernemerkede kort"':''}>${l}</button>`).join('')}</div></div>
  ${c?`<div class="stage"><div class="card ${S.flip?'flip':''} ${known.has(c.id)?'known':''}" id="card" tabindex="0" role="button" aria-label="Snu kortet"><div class="face front"><span class="lab">${c.ch?c.ch+". ":""}${esc(c.cht)} · ${esc(c.sec)}${c.edited?" · redigert av deg":""}</span><div class="q">${c.q}</div><span class="hint">Trykk for å snu</span></div><div class="face back"><span class="lab">Svar</span><div class="a">${c.a}</div><img class="aimg" id="aimg" alt="Eget bilde" hidden></div></div></div>
  <div class="prog"><i style="width:${(S.i+1)/d.length*100}%"></i></div><div class="count c2">${S.i+1} / ${d.length}</div>
- <div class="ctrl main"><button class="btn" id="prev" aria-label="Forrige kort">←</button><button class="btn pri" id="flipB">Snu</button><button class="btn" id="next" aria-label="Neste kort">→</button></div>
+ <div class="ctrl main" id="navrow" ${S.flip?'hidden':''}><button class="btn" id="prev" aria-label="Forrige kort">←</button><button class="btn pri" id="flipB">Snu</button><button class="btn" id="next" aria-label="Neste kort">→</button></div>
+ <div class="raterow" id="raterow" ${S.flip?'':'hidden'}><p class="rq">Hvor godt kunne du den?</p><div class="rbtns">${[['Igjen','r0'],['Vanskelig','r1'],['Bra','r2'],['Lett','r3']].map(([l,cl],r)=>`<button class="rb ${cl}" data-rate="${r}"><b>${l}</b><small>${ivLabel(c.id,r)}</small></button>`).join('')}</div><button class="tl" id="flipBack">Snu tilbake</button></div>
  <div class="ctrl tools"><button class="tl kan" id="kan" aria-pressed="${known.has(c.id)}">${known.has(c.id)?'✓ Kan':'Kan'}</button><button class="tl star" id="star" aria-pressed="${stars.has(c.id)}" aria-label="Stjernemerk" title="Stjernemerk">${stars.has(c.id)?STARSVG:STARSVG0}</button><button class="tl" id="shuf">Stokk</button><button class="tl" id="edit">Rediger</button><button class="tl" id="newc">+ Nytt kort</button><label class="tl"><span id="imgLab">Legg til bilde</span><input type="file" accept="image/*" id="imgIn" hidden></label><button class="tl" id="imgUndo" hidden>↶ Forrige bilde</button><button class="tl" id="imgDel" hidden>Fjern bilde</button></div>`
- :`<div class="empty">${S.mode=='ikke'?'Du kan alle kortene i dette utvalget. Bra jobbet!':S.mode=='stjerne'?'Ingen stjernemerkede kort her ennå.':S.mode=='mine'?'Du har ikke laget eller redigert noen kort her ennå.':'Ingen kort her ennå.'}<p><button class="btn pri" id="newc">+ Lag et nytt kort</button></p></div>`}${S.mode=='mine'?`<p class="acctp">${acctLine()}</p>`:''}`;
+ :`<div class="empty">${S.mode=='ikke'?'Du kan alle kortene i dette utvalget. Bra jobbet!':S.mode=='stjerne'?'Ingen stjernemerkede kort her ennå.':S.mode=='mine'?'Du har ikke laget eller redigert noen kort her ennå.':S.mode=='rep'?repEmpty():'Ingen kort her ennå.'}<p><button class="btn pri" id="newc">+ Lag et nytt kort</button></p></div>`}${S.mode=='mine'?`<p class="acctp">${acctLine()}</p>`:''}`;
  bindSel(vFlash);
  app.querySelectorAll('[data-m]').forEach(b=>b.onclick=()=>{S.mode=b.dataset.m;S.i=0;S.flip=false;save();vFlash()});
  $('#newc').onclick=()=>openEditor(null);
  if(!c)return;
  $('#edit').onclick=()=>openEditor(c);
  persist();
- const flip=()=>{S.flip=!S.flip;$('#card').classList.toggle('flip',S.flip)};
+ const flip=()=>{S.flip=!S.flip;$('#card').classList.toggle('flip',S.flip);$('#navrow').hidden=S.flip;$('#raterow').hidden=!S.flip};
+ $('#flipBack').onclick=flip;
+ app.querySelectorAll('[data-rate]').forEach(b=>b.onclick=()=>{rate(c.id,+b.dataset.rate);S.flip=false;if(S.mode=='rep'||(S.mode=='ikke'&&known.has(c.id)))vFlash();else go(1)});
  $('#card').onclick=flip;$('#flipB').onclick=flip;
  $('#prev').onclick=()=>go(-1);$('#next').onclick=()=>go(1);
  $('#kan').onclick=()=>{known.has(c.id)?known.delete(c.id):known.add(c.id);save();if(S.mode=='ikke'&&known.has(c.id)){S.flip=false;vFlash()}else vFlash()};
@@ -473,10 +534,12 @@ function vFlash(){
  FLASHPASTE=take;
  draw();
 }
+function repEmpty(){const all=allCards().filter(c=>SRS[c.id]&&(!S.ch||c.ch==S.ch));if(!all.length)return 'Ingen kort å repetere ennå. Snu et kort og vurder hvor godt du kunne det (Igjen, Vanskelig, Bra eller Lett). Da kommer kortet tilbake her når det er tid for å repetere.';
+ const nx=Math.min(...all.map(c=>SRS[c.id].d));const m=nx-Date.now();const t=m<3600e3?Math.max(1,Math.round(m/60e3))+' minutter':m<DAY?Math.round(m/3600e3)+' timer':Math.round(m/DAY)+' dager';return `Ferdig for nå! Ingen kort å repetere i dette utvalget. Neste kort kommer om ${t}.`}
 let FLASHPASTE=null;
 document.addEventListener('paste',e=>{if(view()!='flashcards'||!FLASHPASTE)return;const fs=[...(e.clipboardData?.items||[])].filter(i=>i.type.startsWith('image/')).map(i=>i.getAsFile());if(fs.length){e.preventDefault();FLASHPASTE(fs)}});
 function go(n){const d=deck();if(!d.length)return;S.i=(S.i+n+d.length)%d.length;S.flip=false;vFlash()}
-document.addEventListener('keydown',e=>{if(view()!='flashcards'||/SELECT|INPUT/.test(e.target.tagName))return;if(e.key==' '){e.preventDefault();$('#card')?.click()}else if(e.key=='ArrowRight')go(1);else if(e.key=='ArrowLeft')go(-1);else if(e.key.toLowerCase()=='k')$('#kan')?.click()});
+document.addEventListener('keydown',e=>{if(view()!='flashcards'||/SELECT|INPUT/.test(e.target.tagName))return;if(e.key==' '){e.preventDefault();$('#card')?.click()}else if(e.key=='ArrowRight')go(1);else if(e.key=='ArrowLeft')go(-1);else if(e.key.toLowerCase()=='k')$('#kan')?.click();else if(S.flip&&/^[1-4]$/.test(e.key))app.querySelector(`[data-rate="${+e.key-1}"]`)?.click()});
 
 /* ---------- Utdypende ---------- */
 let db=null;
@@ -528,11 +591,11 @@ function vQuiz(){
  if(S.qshuf)items=shuffle(items);
  QS.right=0;QS.done=0;let total=0;
  const html=items.map((q,n)=>{const head=S.exam?`<div class="src"><b>${q.nr<999?'Oppgave '+q.nr:'Oppgave'}</b> · ${esc(q.s)}</div>`:`<div class="src">${esc(q.s)}</div>`;
-  if(q.k=='mc'){total++;const o=shuffle(q.options.map((t,i)=>({t,i})));return `<div class="qa" data-k="mc" data-c="${q.correct}">${head}<div class="qq">${esc(q.q)}</div><div class="opts">${o.map(x=>`<button data-i="${x.i}">${esc(x.t)}</button>`).join('')}</div><div class="expl" hidden>${esc(q.expl||'')}</div></div>`}
-  if(q.k=='tf'){total+=q.items.length;return `<div class="qa">${head}<div class="qq">${esc(q.q)}: riktig eller galt?</div>${q.items.map(([t,v])=>`<div class="tf" data-v="${v}"><span>${esc(t)}</span><div class="seg"><button data-a="true">Riktig</button><button data-a="false">Galt</button></div></div>`).join('')}</div>`}
-  if(q.k=='match'){total++;const opts=shuffle([...new Set(q.pairs.map(p=>p[1]))]);return `<div class="qa" data-k="match">${head}<div class="qq">${esc(q.q)}</div><div class="rows">${q.pairs.map(([l,r])=>`<div class="row" data-r="${esc(r)}"><span>${esc(l.trim())}</span><select><option value="">Velg …</option>${opts.map(o=>`<option>${esc(o)}</option>`).join('')}</select></div>`).join('')}</div><div class="ctrl" style="justify-content:flex-start"><button class="btn pri" data-chk>Sjekk svar</button></div></div>`}
-  if(q.k=='open'){total++;return `<div class="qa" data-k="open">${head}<div class="qq">${esc(q.q)}</div><p class="small">Svar for deg selv eller skriv det ned, og sjekk så fasit.</p><div class="ctrl" style="justify-content:flex-start"><button class="btn pri" data-show>Vis fasit</button></div><div class="expl" hidden><div>${q.a}</div><div class="ctrl" style="justify-content:flex-start;margin-top:10px"><button class="btn" data-self="1">Jeg kunne det</button><button class="btn" data-self="0">Ikke helt ennå</button></div></div></div>`}
-  if(q.k=='fill'){total++;let t=esc(q.text).replace(/\[([^\]]+)\]/g,(m,g)=>{const a=g.split('|');return `<select data-r="${a[0]}"><option value="">…</option>${shuffle(a).map(o=>`<option>${o}</option>`).join('')}</select>`});return `<div class="qa" data-k="fill">${head}<div class="qq">Fyll inn riktige ord.</div><div class="fill">${t}</div><div class="ctrl" style="justify-content:flex-start"><button class="btn pri" data-chk>Sjekk svar</button></div></div>`}
+  if(q.k=='mc'){total++;const o=shuffle(q.options.map((t,i)=>({t,i})));return `<div class="qa" data-sk="${esc((q.ch||0)+':'+String(q.q||q.text||'').slice(0,70))}" data-ch="${q.ch||0}" data-k="mc" data-c="${q.correct}">${head}<div class="qq">${esc(q.q)}</div><div class="opts">${o.map(x=>`<button data-i="${x.i}">${esc(x.t)}</button>`).join('')}</div><div class="expl" hidden>${esc(q.expl||'')}</div></div>`}
+  if(q.k=='tf'){total+=q.items.length;return `<div class="qa" data-sk="${esc((q.ch||0)+':'+String(q.q||q.text||'').slice(0,70))}" data-ch="${q.ch||0}">${head}<div class="qq">${esc(q.q)}: riktig eller galt?</div>${q.items.map(([t,v])=>`<div class="tf" data-v="${v}"><span>${esc(t)}</span><div class="seg"><button data-a="true">Riktig</button><button data-a="false">Galt</button></div></div>`).join('')}</div>`}
+  if(q.k=='match'){total++;const opts=shuffle([...new Set(q.pairs.map(p=>p[1]))]);return `<div class="qa" data-sk="${esc((q.ch||0)+':'+String(q.q||q.text||'').slice(0,70))}" data-ch="${q.ch||0}" data-k="match">${head}<div class="qq">${esc(q.q)}</div><div class="rows">${q.pairs.map(([l,r])=>`<div class="row" data-r="${esc(r)}"><span>${esc(l.trim())}</span><select><option value="">Velg …</option>${opts.map(o=>`<option>${esc(o)}</option>`).join('')}</select></div>`).join('')}</div><div class="ctrl" style="justify-content:flex-start"><button class="btn pri" data-chk>Sjekk svar</button></div></div>`}
+  if(q.k=='open'){total++;return `<div class="qa" data-sk="${esc((q.ch||0)+':'+String(q.q||q.text||'').slice(0,70))}" data-ch="${q.ch||0}" data-k="open">${head}<div class="qq">${esc(q.q)}</div><p class="small">Svar for deg selv eller skriv det ned, og sjekk så fasit.</p><div class="ctrl" style="justify-content:flex-start"><button class="btn pri" data-show>Vis fasit</button></div><div class="expl" hidden><div>${q.a}</div><div class="ctrl" style="justify-content:flex-start;margin-top:10px"><button class="btn" data-self="1">Jeg kunne det</button><button class="btn" data-self="0">Ikke helt ennå</button></div></div></div>`}
+  if(q.k=='fill'){total++;let t=esc(q.text).replace(/\[([^\]]+)\]/g,(m,g)=>{const a=g.split('|');return `<select data-r="${a[0]}"><option value="">…</option>${shuffle(a).map(o=>`<option>${o}</option>`).join('')}</select>`});return `<div class="qa" data-sk="${esc((q.ch||0)+':'+String(q.q||q.text||'').slice(0,70))}" data-ch="${q.ch||0}" data-k="fill">${head}<div class="qq">Fyll inn riktige ord.</div><div class="fill">${t}</div><div class="ctrl" style="justify-content:flex-start"><button class="btn pri" data-chk>Sjekk svar</button></div></div>`}
  }).join('');
  if(EXM&&EXM.exam!==S.exam){EXM=null;exSave()}
  if(EXM&&EXM.stage=='setup'){exSetupView(items.length,total);return}
@@ -546,15 +609,15 @@ function vQuiz(){
  if($('#qmode'))$('#qmode').onclick=()=>{S.qall=!S.qall;vQuiz()};if($('#exOpen'))$('#exOpen').onclick=()=>{EXM={stage:'setup',exam:S.exam,dur:store.get('exdur',180)};exSave();vQuiz();scrollTo(0,0)};
  bindSel(vQuiz);if($('#exSel'))$('#exSel').onchange=e=>{S.exam=e.target.value;store.set('exam',S.exam);S.qshuf=false;S.qi=0;vQuiz()};
  if($('#qsh')){$('#qsh').onclick=()=>{S.qshuf=!S.qshuf;S.qi=0;vQuiz()};$('#qre').onclick=()=>{S.qi=0;vQuiz()}}
- const upd=(ok)=>{QS.done++;if(ok)QS.right++;$('#sc').textContent=`${QS.right} av ${total}`};
- app.querySelectorAll('.qa[data-k=mc]').forEach(el=>{const c=+el.dataset.c;el.querySelectorAll('.opts button').forEach(b=>b.onclick=()=>{const ok=+b.dataset.i==c;el.querySelectorAll('.opts button').forEach(x=>{x.disabled=true;if(+x.dataset.i==c)x.classList.add('right')});if(!ok)b.classList.add('wrong');const ex=el.querySelector('.expl');ex.innerHTML=`<b class="${ok?'ok':'no'}">${ok?'Riktig.':'Ikke riktig.'}</b> `+ex.innerHTML;ex.hidden=false;upd(ok)})});
- app.querySelectorAll('.tf').forEach(el=>el.querySelectorAll('button').forEach(b=>b.onclick=()=>{if(el.dataset.done)return;el.dataset.done=1;const ok=b.dataset.a==el.dataset.v;b.setAttribute('aria-pressed','true');el.classList.add(ok?'right':'wrong');el.querySelector('span').insertAdjacentHTML('beforeend',` <b>${ok?'✓':'✗'} ${el.dataset.v=='true'?'Riktig':'Galt'}</b>`);upd(ok)}));
+ const upd=(ok,el)=>{QS.done++;if(ok)QS.right++;$('#sc').textContent=`${QS.right} av ${total}`;try{const qa=el&&el.closest('.qa');if(qa&&qa.dataset.sk){const tf=el.classList.contains('tf')?'#'+[...qa.querySelectorAll('.tf')].indexOf(el):'';statE(qa.dataset.sk+tf,+qa.dataset.ch,ok)}}catch(e){}};
+ app.querySelectorAll('.qa[data-k=mc]').forEach(el=>{const c=+el.dataset.c;el.querySelectorAll('.opts button').forEach(b=>b.onclick=()=>{const ok=+b.dataset.i==c;el.querySelectorAll('.opts button').forEach(x=>{x.disabled=true;if(+x.dataset.i==c)x.classList.add('right')});if(!ok)b.classList.add('wrong');const ex=el.querySelector('.expl');ex.innerHTML=`<b class="${ok?'ok':'no'}">${ok?'Riktig.':'Ikke riktig.'}</b> `+ex.innerHTML;ex.hidden=false;upd(ok,el)})});
+ app.querySelectorAll('.tf').forEach(el=>el.querySelectorAll('button').forEach(b=>b.onclick=()=>{if(el.dataset.done)return;el.dataset.done=1;const ok=b.dataset.a==el.dataset.v;b.setAttribute('aria-pressed','true');el.classList.add(ok?'right':'wrong');el.querySelector('span').insertAdjacentHTML('beforeend',` <b>${ok?'✓':'✗'} ${el.dataset.v=='true'?'Riktig':'Galt'}</b>`);upd(ok,el)}));
  app.querySelectorAll('[data-show]').forEach(b=>b.onclick=()=>{b.closest('.qa').querySelector('.expl').hidden=false;b.remove()});
- app.querySelectorAll('[data-self]').forEach(b=>b.onclick=()=>{const el=b.closest('.qa');if(el.dataset.done)return;el.dataset.done=1;el.querySelectorAll('[data-self]').forEach(x=>x.disabled=true);b.setAttribute('aria-pressed','true');b.style.borderColor=b.dataset.self=='1'?'var(--ok)':'var(--bad)';upd(b.dataset.self=='1')});
+ app.querySelectorAll('[data-self]').forEach(b=>b.onclick=()=>{const el=b.closest('.qa');if(el.dataset.done)return;el.dataset.done=1;el.querySelectorAll('[data-self]').forEach(x=>x.disabled=true);b.setAttribute('aria-pressed','true');b.style.borderColor=b.dataset.self=='1'?'var(--ok)':'var(--bad)';upd(b.dataset.self=='1',el)});
  app.querySelectorAll('[data-chk]').forEach(b=>b.onclick=()=>{const el=b.closest('.qa');if(el.dataset.done)return;let all=true;
   if(el.dataset.k=='match')el.querySelectorAll('.row').forEach(r=>{const v=r.querySelector('select').value,ok=v==r.dataset.r;r.classList.add(ok?'right':'wrong');if(!ok){all=false;r.insertAdjacentHTML('beforeend',`<span class="small" style="grid-column:1/-1">Riktig: ${esc(r.dataset.r)}</span>`)}});
   else el.querySelectorAll('select').forEach(s=>{const ok=s.value==s.dataset.r;s.classList.add(ok?'right':'wrong');if(!ok){all=false;s.insertAdjacentHTML('afterend',` <span class="small">(${esc(s.dataset.r)})</span>`)}});
-  el.dataset.done=1;b.disabled=true;b.textContent=all?'Alt riktig':'Rettet';upd(all)});
+  el.dataset.done=1;b.disabled=true;b.textContent=all?'Alt riktig':'Rettet';upd(all,el)});
  if(EXM)exWire(total);
 }
 /* ---------- Eksamensmodus ---------- */
@@ -620,11 +683,15 @@ function vSkriv(){({start:zStart,wager:zWager,q:zQ,end:zEnd})[Z.stage]();app.que
 function zStart(){const T=window.QZ_TOPICS,cnt=t=>QZ.filter(q=>q.t==t).length;
  app.innerHTML=`<div class="qz"><h2>Skriv svaret <span class="qzcnt">${QZ.length} spørsmål</span></h2>
  <div class="lab">Tema</div><div class="chips"><button class="chip" data-t="*" aria-pressed="${Z.sel.size==0}">Alle</button>${T.map(t=>`<button class="chip" data-t="${esc(t)}" aria-pressed="${Z.sel.has(t)}">${esc(t)}<small>${cnt(t)}</small></button>`).join('')}</div>
+ <div class="lab">Utvalg</div><div class="chips"><button class="chip" data-ad="1" aria-pressed="${Z.adapt!==false}">Tilpasset: mest fra det du sliter med</button><button class="chip" data-ad="0" aria-pressed="${Z.adapt===false}">Tilfeldig</button></div>
  <div class="lab">Antall spørsmål</div><div class="chips">${[10,20,40,0].map(n=>`<button class="chip" data-n="${n}" aria-pressed="${Z.n==n}">${n||'Alle'}</button>`).join('')}</div>
  <button class="go" id="zgo">Start</button></div>`;
  app.querySelectorAll('[data-t]').forEach(b=>b.onclick=()=>{const t=b.dataset.t;if(t=='*')Z.sel.clear();else Z.sel.has(t)?Z.sel.delete(t):Z.sel.add(t);zStart()});
- app.querySelectorAll('[data-n]').forEach(b=>b.onclick=()=>{Z.n=+b.dataset.n;zStart()});
- $('#zgo').onclick=()=>{let pool=QZ.filter(q=>!Z.sel.size||Z.sel.has(q.t));pool=zShuf(pool);if(Z.n)pool=pool.slice(0,Z.n);zBegin(pool)}}
+ app.querySelectorAll('[data-n]').forEach(b=>b.onclick=()=>{Z.n=+b.dataset.n;zStart()});app.querySelectorAll('[data-ad]').forEach(b=>b.onclick=()=>{Z.adapt=b.dataset.ad=='1';zStart()});
+ $('#zgo').onclick=()=>{let pool=QZ.filter(q=>!Z.sel.size||Z.sel.has(q.t));pool=Z.adapt===false?zShuf(pool):zAdapt(pool);if(Z.n)pool=pool.slice(0,Z.n);zBegin(pool)}}
+function zAdapt(pool){const tAcc={};QZ.forEach(q=>{const x=STAT.z[qzKey(q)];if(!x)return;const a=tAcc[q.t]||(tAcc[q.t]=[0,0]);a[0]++;a[1]+=x[2]});
+ const sc=q=>{const x=STAT.z[qzKey(q)],a=tAcc[q.t],weak=a?1-a[1]/a[0]:.5;let v=Math.random()*1.2+weak*1.5;if(!x)v+=1.4;else if(!x[2])v+=2.2;else v-=(Date.now()-x[3]<3*DAY?1.5:.6);return v};
+ return pool.map(q=>[sc(q),q]).sort((a,b)=>b[0]-a[0]).map(x=>x[1])}
 function zBegin(list){Z.list=list;Z.i=0;Z.score=0;Z.res=[];Z.w=1;Z.fb=null;Z.stage='q';vSkriv();window.scrollTo(0,0)}
 function zBar(){const n=Z.list.length;return `<div class="ztop"><button class="zback" data-zback>← Tilbake til tema</button><button class="zback" data-zend>Avslutt og se resultat</button></div><div class="zbar"><span>Spørsmål <b>${Z.i+1}</b> av ${n}</span><span>Riktige <b>${Z.score}</b></span></div><div class="zprog"><i style="width:${Z.i/n*100}%"></i></div>`}
 function zWager(){const q=Z.list[Z.i];
@@ -639,8 +706,8 @@ function zQ(){const q=Z.list[Z.i],f=Z.fb;
  <div class="qq">${fmtQ(q.q)}</div>
  ${f?zFb(q,f):`<textarea id="zin" placeholder="Skriv svaret ditt …" aria-label="Svar"></textarea><div class="zrow" style="margin-top:12px"><button class="go" id="zsub" style="margin-top:0">Svar</button><button class="ghost" id="zskip" style="margin-top:0">Vet ikke</button><span class="sub" style="margin:0"><kbd>Enter</kbd> for å svare</span></div>`}</div>`;
  if(!f){const inp=$('#zin');inp.focus();inp.onkeydown=e=>{if(e.key=='Enter'&&!e.shiftKey){e.preventDefault();zAns(inp.value)}};$('#zsub').onclick=()=>zAns(inp.value);$('#zskip').onclick=()=>zAns('')}
- else{$('#znext').onclick=zNext;const o=$('#zover');if(o)o.onclick=()=>{f.ok=true;f.over=true;Z.score+=1;Z.res[Z.res.length-1].ok=true;vSkriv()};$('#znext').focus()}}
-function zAns(txt){const q=Z.list[Z.i],ok=!!txt.trim()&&qzGrade(q,txt);Z.score+=ok?1:0;Z.res.push({q,ok,w:Z.w});Z.fb={ok,txt};vSkriv()}
+ else{$('#znext').onclick=zNext;const o=$('#zover');if(o)o.onclick=()=>{f.ok=true;f.over=true;Z.score+=1;{const k=qzKey(Z.list[Z.i]),x=STAT.z[k];if(x){x[1]++;x[2]=1;saveStat()}}Z.res[Z.res.length-1].ok=true;vSkriv()};$('#znext').focus()}}
+function zAns(txt){const q=Z.list[Z.i],ok=!!txt.trim()&&qzGrade(q,txt);statZ(q,ok);Z.score+=ok?1:0;Z.res.push({q,ok,w:Z.w});Z.fb={ok,txt};vSkriv()}
 function zFb(q,f){return `<div class="fb ${f.ok?'good':'bad'}"><div class="v">${f.ok?(f.over?'Godkjent av deg':'Riktig'):'Ikke riktig'}</div>
  ${f.txt.trim()?`<div class="you">Du svarte: ${esc(f.txt)}</div>`:''}<div class="ans">Svar: <span>${esc(q.d)}</span></div>${q.e?`<p>${esc(q.e)}</p>`:''}</div>
  <div class="zrow"><button class="go" id="znext">${Z.i+1<Z.list.length?'Neste':'Se resultat'}</button>${!f.ok?`<button class="ghost" id="zover">Jeg hadde egentlig rett</button>`:''}</div>`}
@@ -655,8 +722,8 @@ addEventListener('keydown',e=>{if(view()!='skriv'||Z.stage!='wager'||e.target.ma
 
 /* ---------- Firebase-kobling ---------- */
 window.AFBHOOK={
- snapshot(){return {known:[...known],stars:[...stars],state:store.get('state',{}),stateT:store.get('stateT',0)}},
- applyUser(d){if(!d)return;(d.known||[]).forEach(x=>known.add(x));(d.stars||[]).forEach(x=>stars.add(x));store.set('known',[...known]);store.set('stars',[...stars]);
+ snapshot(){return {known:[...known],stars:[...stars],state:store.get('state',{}),stateT:store.get('stateT',0),srs:SRS,stat:STAT}},
+ applyUser(d){if(!d)return;if(d.srs)Object.entries(d.srs).forEach(([k,v])=>{if(!SRS[k]||(v.t||0)>(SRS[k].t||0))SRS[k]=v});store.set('srs',SRS);if(d.stat){['z','e'].forEach(g=>Object.entries(d.stat[g]||{}).forEach(([k,v])=>{const l=STAT[g][k],ti=g=='z'?3:4;if(!l||(v[ti]||0)>(l[ti]||0))STAT[g][k]=v}));store.set('stat',STAT)}(d.known||[]).forEach(x=>known.add(x));(d.stars||[]).forEach(x=>stars.add(x));store.set('known',[...known]);store.set('stars',[...stars]);
   if(d.state&&(d.stateT||0)>store.get('stateT',0)){const t=d.state;S.ch=t.ch||0;S.sec=t.sec??-1;S.mode=t.mode||'alle';S.i=t.i||0;S.qi=t.qi||0;if(t.exam)S.exam=t.exam;store.set('state',t);store.set('stateT',d.stateT);if(t.view&&t.view!=view()){location.hash=t.view;return}}
   if(D)route()},
  setCards(list){const local=[...MINE.values()];MINE.clear();list.forEach(x=>MINE.set(x._id,x));return local},
@@ -664,8 +731,28 @@ window.AFBHOOK={
  rerender(){if(D&&!document.querySelector('#edDlg[open]'))route()},
  toast:m=>toast(m),esc:x=>esc(x)
 };
+/* ---------- Statistikk ---------- */
+function vStat(){const M=mastery(),rows=Object.values(M);const all=allCards();
+ const nRated=Object.keys(SRS).length,nDue=dueCount(all),zN=Object.keys(STAT.z).length,zOk=Object.values(STAT.z).filter(x=>x[2]).length,eN=Object.keys(STAT.e).length,eOk=Object.values(STAT.e).filter(x=>x[3]).length;
+ const scored=rows.filter(r=>r.score!=null),tot=rows.length?Math.round(scored.reduce((a,r)=>a+r.score,0)/rows.length):0;
+ const enough=scored.filter(r=>r.rated+r.zN+r.eN>=3);const weak=(enough.length?enough:scored).slice().sort((a,b)=>a.score-b.score).slice(0,3);
+ const col=v=>v==null?'var(--line)':v<40?'#d40000':v<70?'#e59a00':'#8fa400';
+ const lvl=v=>v==null?'Ikke startet':v<40?'Svak':v<70?'På vei':v<85?'God':'Sterk';
+ app.innerHTML=`<div class="stwrap">
+ <div class="sthead"><div><h2>Din fremgang</h2><p class="small">Kunnskapsnivå per organsystem, ut fra hvordan du vurderer flashcardene og hvordan du svarer i Skriv svaret og på eksamensoppgavene.</p></div>
+  <div class="stbig"><b>${tot} %</b><span>samlet</span></div></div>
+ <div class="stnums"><div><b>${nDue}</b><span>kort å repetere nå</span>${nDue?`<button class="btn pri" data-gorep>Repeter nå</button>`:''}</div><div><b>${nRated}</b><span>av ${all.length} kort vurdert</span></div><div><b>${zN?Math.round(zOk/zN*100)+' %':'–'}</b><span>riktig i Skriv svaret (${zN} spm.)</span></div><div><b>${eN?Math.round(eOk/eN*100)+' %':'–'}</b><span>riktig på eksamensoppgaver (${eN})</span></div></div>
+ ${weak.length?`<h3 class="sth3">Øv mest på</h3><div class="stweak">${weak.map(r=>`<div class="stw"><div><b>${r.n}. ${esc(r.title)}</b><span style="color:${col(r.score)}">${r.score} % · ${lvl(r.score)}</span></div><div class="stwb"><button class="btn" data-cards="${r.n}">Repeter kort</button><button class="btn pri" data-zch="${r.n}">Skriv svaret</button></div></div>`).join('')}</div>`:''}
+ <h3 class="sth3">Alle organsystemer</h3>
+ <div class="strows">${rows.map(r=>`<div class="str"><span class="stn">${r.n}. ${esc(r.title)}</span><span class="stbar"><i style="width:${r.score||0}%;background:${col(r.score)}"></i></span><span class="stv" style="color:${r.score==null?'var(--mute)':col(r.score)}">${r.score==null?'–':r.score+' %'}</span><span class="std">${r.rated}/${r.cards} kort${r.zN?` · ${r.zOk}/${r.zN} skriv`:''}${r.eN?` · ${r.eOk}/${r.eN} eksamen`:''}</span></div>`).join('')}</div>
+ ${!nRated&&!zN&&!eN?`<div class="empty">Ingen data ennå. Snu et flashcard og vurder det (Igjen, Vanskelig, Bra eller Lett), svar i Skriv svaret eller løs eksamensoppgaver, så fylles statistikken ut.</div>`:''}
+ <p class="small" style="margin-top:22px">Statistikken lagres i nettleseren${window.FB&&FB.user?' og på brukeren din':''}.</p></div>`;
+ app.querySelectorAll('[data-gorep]').forEach(b=>b.onclick=()=>{S.mode='rep';S.ch=0;S.sec=-1;S.i=0;S.order=null;save();location.hash='flashcards'});
+ app.querySelectorAll('[data-cards]').forEach(b=>b.onclick=()=>{S.ch=+b.dataset.cards;S.sec=-1;S.mode=dueCount(allCards().filter(c=>c.ch==S.ch))?'rep':'ikke';S.i=0;S.order=null;save();location.hash='flashcards'});
+ app.querySelectorAll('[data-zch]').forEach(b=>b.onclick=()=>{const n=+b.dataset.zch;let pool=QZ.filter(q=>QZCH(q)==n);if(!pool.length){toast('Ingen Skriv svaret-spørsmål for dette kapittelet ennå.');return}Z.adapt=true;pool=zAdapt(pool).slice(0,Math.min(20,pool.length));location.hash='skriv';setTimeout(()=>zBegin(pool),0)});
+}
 /* ---------- Ruting ---------- */
-const views={eksamen:vQuiz,flashcards:vFlash,skriv:vSkriv};
+const views={eksamen:vQuiz,flashcards:vFlash,skriv:vSkriv,statistikk:vStat};
 function view(){const h=location.hash.slice(1);return views[h]?h:'flashcards'}
 function route(){if(!D)return;const v=view();setTimeout(()=>persist(),0);document.querySelectorAll('nav a').forEach(a=>{if(a.getAttribute('href')=='#'+(v=='quiz'?'eksamen':v))a.setAttribute('aria-current','page');else a.removeAttribute('aria-current')});S.flip=false;views[v]();if(v!='flashcards')window.scrollTo(0,0)}
 addEventListener('hashchange',route);

@@ -26,12 +26,12 @@ h1,h2{font-family:"Kaluk Head",Inter,sans-serif;font-weight:600}h3{font-family:"
 button,select,input{font:inherit;color:inherit}
 button{cursor:pointer}
 :focus-visible{outline:3px solid var(--blue);outline-offset:2px}
-.top{background:var(--band);color:#fff;padding:clamp(40px,6vw,84px) max(2.5vw,14px) 0;position:relative;overflow:hidden;isolation:isolate}
+.top{background:var(--band);color:#fff;padding:clamp(26px,3.6vw,52px) max(2.5vw,14px) 0;position:relative;overflow:hidden;isolation:isolate}
 .top::before{content:"";position:absolute;inset:0;z-index:-1;background:url(header.jpg) center 25%/cover no-repeat;mix-blend-mode:multiply;opacity:.3}
 .top .in{max-width:1400px;margin:0 auto;display:flex;flex-direction:column;align-items:flex-start}
-.top h1{font:900 clamp(32px,5vw,64px)/1.02 "Kaluk Black","Kaluk Head",system-ui,sans-serif;letter-spacing:.02em;text-transform:uppercase;padding-bottom:0;text-wrap:balance;text-shadow:0 2px 18px rgba(0,0,0,.18)}
+.top h1{font:900 clamp(28px,4.2vw,54px)/1.02 "Kaluk Black","Kaluk Head",system-ui,sans-serif;letter-spacing:.02em;text-transform:uppercase;padding-bottom:0;text-wrap:balance;text-shadow:0 2px 18px rgba(0,0,0,.18)}
 .top h1 small{display:block;text-transform:uppercase;font:600 clamp(13px,1.3vw,17px)/1.4 "Kaluk Sans",Inter,sans-serif;letter-spacing:.07em;color:#e6f29a;opacity:1;margin-top:10px;text-shadow:none}
-nav{display:flex;gap:6px;flex-wrap:wrap;width:100%;margin-top:clamp(22px,3.5vw,40px);padding-top:12px;border-top:1px solid rgba(255,255,255,.22)}
+nav{display:flex;gap:6px;flex-wrap:wrap;width:100%;margin-top:clamp(16px,2.4vw,28px);padding-top:0;border-top:0}
 nav a{color:#fff;text-decoration:none;padding:12px 20px;border-radius:12px 12px 0 0;font-weight:600;font-size:16px;opacity:.85}
 nav a:hover{opacity:1;background:rgba(255,255,255,.12)}
 nav a[aria-current=page]{background:var(--bg);color:var(--red);opacity:1}
@@ -49,7 +49,7 @@ main{max-width:1400px;margin:0 auto;padding:22px max(2.5vw,14px) 60px}
 .count{color:var(--mute);font-size:14px;margin-left:auto;white-space:nowrap}
 .card:has(.aimg:not([hidden])){min-height:min(68vh,540px);width:min(840px,100%)}
 .stage{display:grid;place-items:center;perspective:1600px}
-.card{width:min(760px,100%);min-height:min(56vh,420px);position:relative;transform-style:preserve-3d;transition:transform .45s cubic-bezier(.2,.7,.3,1);cursor:pointer}
+.card{width:min(760px,100%);min-height:min(48vh,360px);position:relative;transform-style:preserve-3d;transition:transform .45s cubic-bezier(.2,.7,.3,1);cursor:pointer}
 .card.flip{transform:rotateY(180deg)}
 .face{position:absolute;inset:0;backface-visibility:hidden;border-radius:18px;padding:28px clamp(20px,4vw,44px);display:flex;flex-direction:column;justify-content:center;border:1px solid var(--line);background:var(--bg);box-shadow:0 1px 0 var(--line),0 12px 30px -18px rgba(0,0,0,.35);overflow:auto}
 .face.front{border-top:8px solid var(--red)}
@@ -175,14 +175,32 @@ dialog.ed textarea:focus,dialog.ed select:focus{outline:2px solid var(--red);bor
 .btn.danger{color:var(--bad);border-color:var(--bad)}
 #toast{position:fixed;left:50%;bottom:24px;transform:translate(-50%,20px);background:var(--ink);color:var(--bg);padding:10px 18px;border-radius:999px;font-size:14px;opacity:0;pointer-events:none;transition:.25s;z-index:99}
 #toast.on{opacity:1;transform:translate(-50%,0)}
+
+/* Roligere oppsett */
+.ctrl.main{gap:10px;margin-top:14px}
+.ctrl.main .btn{min-width:56px;font-size:17px}
+.ctrl.main .btn.pri{min-width:120px}
+.ctrl.tools{gap:2px 4px;margin-top:6px}
+.tl{background:none;border:0;padding:8px 10px;border-radius:8px;color:var(--mute);font-size:14px;font-weight:500;cursor:pointer}
+.tl:hover{background:var(--soft);color:var(--ink)}
+.tl[aria-pressed=true]{color:var(--ink);font-weight:600}
+.tl.kan[aria-pressed=true]{background:var(--hlbg);color:var(--ok)}
+.count.c2{text-align:center;font-size:13px;color:var(--mute);margin-top:6px}
+#qlist.one .qa{display:none}#qlist.one .qa.cur{display:block}
+.qprog{width:100%;margin:0 0 22px}
+.qpos{margin-left:auto;font-size:14px;color:var(--mute)}
+.qnav .btn:disabled{opacity:.35;cursor:default}
+.score:has(.qpos){border-bottom:0;margin-bottom:4px}
+.seg button{white-space:nowrap}
+@media(max-width:560px){.top h1 small{display:none}.bar .seg{width:100%;display:flex}.bar .seg button{flex:1;padding-left:6px;padding-right:6px;font-size:14px}.bar select{width:100%}.ctrl.tools .tl{padding:7px 8px;font-size:13px}}
 /* Skriv svaret: mørk quiz, etter brukerens AFB-quiz */
 .qz{--q-bg:#f3f3f1;--q-panel:#ffffff;--q-line:#e0b8b4;--q-ink:#1d1d22;--q-mute:#6a6a72;--q-acc:#d40000;--q-lil:#13254a;--q-teal:#13254a;--q-good:#4f7a00;--q-bad:#d40000;--q-red:#d40000;background:var(--q-bg);color:var(--q-ink);border-radius:18px;padding:clamp(18px,3.5vw,40px);max-width:900px;margin:0 auto;box-shadow:0 6px 24px rgba(0,0,0,.08);border:1px solid #e6e6e2}
 .qz h2{font-size:clamp(24px,3vw,34px);margin-bottom:6px}
 .qz .sub{color:var(--q-mute);margin:0 0 20px}
 .qz .lab{font:600 12px/1 "Kaluk Sans",Inter,sans-serif;text-transform:uppercase;letter-spacing:.08em;color:var(--q-mute);margin:20px 0 10px}
 .qz .chips{display:flex;flex-wrap:wrap;gap:8px}
-.qz .chip{background:#fff;border:1px solid var(--q-red);border-radius:999px;padding:8px 14px;font-size:14px}
-.qz .chip:hover{background:#fdeceb}.qz .chip[aria-pressed=true]{background:var(--q-red);border-color:var(--q-red);color:#fff;font-weight:600}
+.qz .chip{background:#fff;border:1px solid rgb(212 0 0/.32);border-radius:999px;padding:8px 14px;font-size:14px}
+.qz .chip:hover{background:#fdeceb;border-color:var(--q-red)}.qz .chip[aria-pressed=true]{background:var(--q-red);border-color:var(--q-red);color:#fff;font-weight:600}
 .qz .chip small{opacity:.7;margin-left:4px}
 .qz .go{background:var(--q-red);color:#fff;border:0;border-radius:12px;padding:13px 26px;font-weight:700;font-size:16px;margin-top:26px}
 .qz .go:disabled{opacity:.4;cursor:default}
@@ -222,7 +240,7 @@ dialog.ed textarea:focus,dialog.ed select:focus{outline:2px solid var(--red);bor
 
 </div></header>
 <main id="app"><p class="empty" id="loading">Laster kortene …</p></main>
-<footer>Laget fra notatene «Anatomi, fysiologi og biokjemi 2026». Eksamensoppgaver og fasit fra NOKUT, nasjonal deleksamen AFB. Valgt eksamen og hvilke kort du kan, huskes i denne nettleseren.</footer>
+<footer>Laget fra notatene «Anatomi, fysiologi og biokjemi 2026» og NOKUTs eksamener.</footer>
 <script src="quizq.js"></script>
 <script>
 {
@@ -295,12 +313,12 @@ function deck(){let c=allCards();if(S.ch)c=c.filter(x=>x.ch==S.ch);if(S.ch&&S.se
  if(S.order){const m=new Map(c.map(x=>[x.id,x]));const o=S.order.filter(id=>m.has(id)).map(id=>m.get(id));if(o.length==c.length)return o}return c}
 function vFlash(){
  const d=deck();if(S.i>=d.length)S.i=Math.max(0,d.length-1);const c=d[S.i];
- app.innerHTML=`<div class="bar">${chapterSel(true)}${S.ch?secSel():''}<div class="seg" role="group" aria-label="Utvalg">${[['alle','Alle'],['ikke','Kan ikke ennå'],['stjerne','Stjernemerket'],['mine','Mine kort']].map(([v,l])=>`<button data-m="${v}" aria-pressed="${S.mode==v}">${l}</button>`).join('')}</div><span class="count">${d.length?`Kort ${S.i+1} av ${d.length}`:''}</span></div>
+ app.innerHTML=`<div class="bar">${chapterSel(true)}${S.ch?secSel():''}<div class="seg" role="group" aria-label="Utvalg">${[['alle','Alle'],['ikke','Ikke lært'],['stjerne','Stjerne'],['mine','Mine kort']].map(([v,l])=>`<button data-m="${v}" aria-pressed="${S.mode==v}">${l}</button>`).join('')}</div></div>
  ${c?`<div class="stage"><div class="card ${S.flip?'flip':''} ${known.has(c.id)?'known':''}" id="card" tabindex="0" role="button" aria-label="Snu kortet"><div class="face front"><span class="lab">${c.ch?c.ch+". ":""}${esc(c.cht)} · ${esc(c.sec)}${c.edited?" · redigert av deg":""}</span><div class="q">${c.q}</div><span class="hint">Trykk for å snu</span></div><div class="face back"><span class="lab">Svar</span><div class="a">${c.a}</div><img class="aimg" id="aimg" alt="Eget bilde" hidden></div></div></div>
- <div class="prog"><i style="width:${(S.i+1)/d.length*100}%"></i></div>
- <div class="ctrl"><button class="btn" id="prev">← Forrige</button><button class="btn pri" id="flipB">Snu</button><button class="btn" id="next">Neste →</button><button class="btn kan" id="kan" aria-pressed="${known.has(c.id)}">${known.has(c.id)?'✓ Kan':'Kan'}</button><button class="btn star" id="star" aria-pressed="${stars.has(c.id)}" aria-label="Stjernemerk">${stars.has(c.id)?'★':'☆'}</button><button class="btn" id="shuf">Stokk</button><button class="btn" id="edit">✎ Rediger</button><button class="btn" id="newc">+ Nytt kort</button></div>
- <div class="ctrl imgrow"><label class="btn"><span id="imgLab">Legg til bilde</span><input type="file" accept="image/*" id="imgIn" hidden></label><button class="btn" id="imgDel" hidden>Fjern bilde</button></div>`
- :`<div class="empty">${S.mode=='ikke'?'Du kan alle kortene i dette utvalget. Bra jobbet!':S.mode=='stjerne'?'Ingen stjernemerkede kort her ennå.':S.mode=='mine'?'Du har ikke laget eller redigert noen kort her ennå.':'Ingen kort her ennå.'}<p><button class="btn pri" id="newc">+ Lag et nytt kort</button></p></div>`}<p class="acctp">${acctLine()}</p>`;
+ <div class="prog"><i style="width:${(S.i+1)/d.length*100}%"></i></div><div class="count c2">${S.i+1} / ${d.length}</div>
+ <div class="ctrl main"><button class="btn" id="prev" aria-label="Forrige kort">←</button><button class="btn pri" id="flipB">Snu</button><button class="btn" id="next" aria-label="Neste kort">→</button></div>
+ <div class="ctrl tools"><button class="tl kan" id="kan" aria-pressed="${known.has(c.id)}">${known.has(c.id)?'✓ Kan':'Kan'}</button><button class="tl star" id="star" aria-pressed="${stars.has(c.id)}">${stars.has(c.id)?'★ Stjerne':'☆ Stjerne'}</button><button class="tl" id="shuf">Stokk</button><button class="tl" id="edit">Rediger</button><button class="tl" id="newc">+ Nytt kort</button><label class="tl"><span id="imgLab">Legg til bilde</span><input type="file" accept="image/*" id="imgIn" hidden></label><button class="tl" id="imgDel" hidden>Fjern bilde</button></div>`
+ :`<div class="empty">${S.mode=='ikke'?'Du kan alle kortene i dette utvalget. Bra jobbet!':S.mode=='stjerne'?'Ingen stjernemerkede kort her ennå.':S.mode=='mine'?'Du har ikke laget eller redigert noen kort her ennå.':'Ingen kort her ennå.'}<p><button class="btn pri" id="newc">+ Lag et nytt kort</button></p></div>`}${S.mode=='mine'?`<p class="acctp">${acctLine()}</p>`:''}`;
  bindSel(vFlash);
  app.querySelectorAll('[data-m]').forEach(b=>b.onclick=()=>{S.mode=b.dataset.m;S.i=0;S.flip=false;save();vFlash()});
  $('#newc').onclick=()=>openEditor(null);
@@ -376,16 +394,23 @@ function vQuiz(){
  else{const c=D.chapters.find(x=>x.n==S.ch);(c.sections||[]).forEach((s,i)=>{if(S.sec>=0&&S.sec!=i)return;items.push(...toItems(s,c).map(x=>({...x,s:s.title})))})}
  if(S.qshuf)items=shuffle(items);
  QS.right=0;QS.done=0;let total=0;
- const html=items.map((q,n)=>{const head=S.exam?`<div class="src"><b>${q.nr<999?'Oppgave '+q.nr:'Oppgave'}</b> · ${esc(q.s)}${q.src?' · '+esc(q.src):''}</div>`:`<div class="src">${esc(q.s)}${q.src?' · '+esc(q.src):''}</div>`;
+ const html=items.map((q,n)=>{const head=S.exam?`<div class="src"><b>${q.nr<999?'Oppgave '+q.nr:'Oppgave'}</b> · ${esc(q.s)}</div>`:`<div class="src">${esc(q.s)}</div>`;
   if(q.k=='mc'){total++;const o=shuffle(q.options.map((t,i)=>({t,i})));return `<div class="qa" data-k="mc" data-c="${q.correct}">${head}<div class="qq">${esc(q.q)}</div><div class="opts">${o.map(x=>`<button data-i="${x.i}">${esc(x.t)}</button>`).join('')}</div><div class="expl" hidden>${esc(q.expl||'')}</div></div>`}
   if(q.k=='tf'){total+=q.items.length;return `<div class="qa">${head}<div class="qq">${esc(q.q)}: riktig eller galt?</div>${q.items.map(([t,v])=>`<div class="tf" data-v="${v}"><span>${esc(t)}</span><div class="seg"><button data-a="true">Riktig</button><button data-a="false">Galt</button></div></div>`).join('')}</div>`}
   if(q.k=='match'){total++;const opts=shuffle([...new Set(q.pairs.map(p=>p[1]))]);return `<div class="qa" data-k="match">${head}<div class="qq">${esc(q.q)}</div><div class="rows">${q.pairs.map(([l,r])=>`<div class="row" data-r="${esc(r)}"><span>${esc(l.trim())}</span><select><option value="">Velg …</option>${opts.map(o=>`<option>${esc(o)}</option>`).join('')}</select></div>`).join('')}</div><div class="ctrl" style="justify-content:flex-start"><button class="btn pri" data-chk>Sjekk svar</button></div></div>`}
   if(q.k=='open'){total++;return `<div class="qa" data-k="open">${head}<div class="qq">${esc(q.q)}</div><p class="small">Svar for deg selv eller skriv det ned, og sjekk så fasit.</p><div class="ctrl" style="justify-content:flex-start"><button class="btn pri" data-show>Vis fasit</button></div><div class="expl" hidden><div>${q.a}</div><div class="ctrl" style="justify-content:flex-start;margin-top:10px"><button class="btn" data-self="1">Jeg kunne det</button><button class="btn" data-self="0">Ikke helt ennå</button></div></div></div>`}
   if(q.k=='fill'){total++;let t=esc(q.text).replace(/\[([^\]]+)\]/g,(m,g)=>{const a=g.split('|');return `<select data-r="${a[0]}"><option value="">…</option>${shuffle(a).map(o=>`<option>${o}</option>`).join('')}</select>`});return `<div class="qa" data-k="fill">${head}<div class="qq">Fyll inn riktige ord.</div><div class="fill">${t}</div><div class="ctrl" style="justify-content:flex-start"><button class="btn pri" data-chk>Sjekk svar</button></div></div>`}
  }).join('');
- app.innerHTML=`<div class="bar">${examSel()}${S.exam?'':chapterSel(false)+secSel()}<button class="btn" id="qsh">${S.qshuf?'Vis i rekkefølge':'Stokk oppgavene'}</button><button class="btn" id="qre">Start på nytt</button></div><div class="score"><b id="sc">0 av ${total}</b><span class="small">riktige · ${items.length} oppgaver i dette utvalget</span></div>${html||'<div class="empty">Ingen oppgaver her ennå.</div>'}`;
- bindSel(vQuiz);$('#exSel').onchange=e=>{S.exam=e.target.value;store.set('exam',S.exam);S.qshuf=false;vQuiz()};
- $('#qsh').onclick=()=>{S.qshuf=!S.qshuf;vQuiz()};$('#qre').onclick=vQuiz;
+ const one=!S.qall&&items.length>1;S.qi=Math.min(S.qi||0,Math.max(0,items.length-1));
+ app.innerHTML=`<div class="bar">${examSel()}${S.exam?'':chapterSel(false)+secSel()}<span style="flex:1"></span><button class="tl" id="qmode">${one?'Vis alle på én side':'Én oppgave om gangen'}</button><button class="tl" id="qsh">${S.qshuf?'Vis i rekkefølge':'Stokk'}</button><button class="tl" id="qre">Start på nytt</button></div>
+ <div class="score"><b id="sc">0 av ${total}</b><span class="small">riktige</span>${one?`<span class="qpos" id="qpos"></span>`:''}</div>${one?`<div class="prog qprog"><i id="qbar"></i></div>`:''}
+ <div id="qlist" class="${one?'one':''}">${html||'<div class="empty">Ingen oppgaver her ennå.</div>'}</div>
+ ${one?`<div class="ctrl main qnav"><button class="btn" id="qprev">← Forrige</button><button class="btn pri" id="qnext">Neste oppgave →</button></div>`:''}`;
+ if(one){const qs=[...app.querySelectorAll('#qlist .qa')];const show=()=>{qs.forEach((el,i)=>el.classList.toggle('cur',i==S.qi));$('#qpos').textContent=`Oppgave ${S.qi+1} av ${qs.length}`;$('#qbar').style.width=((S.qi+1)/qs.length*100)+'%';$('#qprev').disabled=S.qi==0;$('#qnext').textContent=S.qi>=qs.length-1?'Ferdig':'Neste oppgave →'};
+  $('#qprev').onclick=()=>{if(S.qi>0){S.qi--;show();scrollTo({top:0,behavior:'smooth'})}};$('#qnext').onclick=()=>{if(S.qi<qs.length-1){S.qi++;show();scrollTo({top:0,behavior:'smooth'})}};show()}
+ $('#qmode').onclick=()=>{S.qall=!S.qall;vQuiz()};
+ bindSel(vQuiz);$('#exSel').onchange=e=>{S.exam=e.target.value;store.set('exam',S.exam);S.qshuf=false;S.qi=0;vQuiz()};
+ $('#qsh').onclick=()=>{S.qshuf=!S.qshuf;S.qi=0;vQuiz()};$('#qre').onclick=()=>{S.qi=0;vQuiz()};
  const upd=(ok)=>{QS.done++;if(ok)QS.right++;$('#sc').textContent=`${QS.right} av ${total}`};
  app.querySelectorAll('.qa[data-k=mc]').forEach(el=>{const c=+el.dataset.c;el.querySelectorAll('.opts button').forEach(b=>b.onclick=()=>{const ok=+b.dataset.i==c;el.querySelectorAll('.opts button').forEach(x=>{x.disabled=true;if(+x.dataset.i==c)x.classList.add('right')});if(!ok)b.classList.add('wrong');const ex=el.querySelector('.expl');ex.innerHTML=`<b class="${ok?'ok':'no'}">${ok?'Riktig.':'Ikke riktig.'}</b> `+ex.innerHTML;ex.hidden=false;upd(ok)})});
  app.querySelectorAll('.tf').forEach(el=>el.querySelectorAll('button').forEach(b=>b.onclick=()=>{if(el.dataset.done)return;el.dataset.done=1;const ok=b.dataset.a==el.dataset.v;b.setAttribute('aria-pressed','true');el.classList.add(ok?'right':'wrong');el.querySelector('span').insertAdjacentHTML('beforeend',` <b>${ok?'✓':'✗'} ${el.dataset.v=='true'?'Riktig':'Galt'}</b>`);upd(ok)}));

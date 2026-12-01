@@ -14,6 +14,7 @@
    COLOUR white paper, ink #17181c, artery red #b3261e band, vein blue #2a58a8, highlighter #ffd43b; night #121317
    TYPE Plus Jakarta Sans 800 display + Inter text
    LAYOUT red band with title and tabs on one line; tool below at up to 1100px; phone stacks filters above the card */
+@font-face{font-family:"Kaluk Black";src:url(kaluk-black.ttf) format("truetype");font-weight:100 900;font-display:swap}
 @font-face{font-family:"Kaluk Head";src:url(kaluk-semibold.ttf) format("truetype");font-weight:100 900;font-display:swap}
 @font-face{font-family:"Kaluk Sans";src:url(kaluk-vf.ttf) format("truetype");font-weight:100 900;font-style:normal;font-display:swap}
 :root{color-scheme:light dark;--bg:light-dark(#fbfcf7,#1c0100);--ink:light-dark(#3a0300,#fbfcf7);--mute:light-dark(rgb(58 3 0/.66),rgb(229 183 150/.8));--line:light-dark(rgb(229 183 150/.55),rgb(229 183 150/.18));--soft:light-dark(rgb(229 183 150/.2),rgb(229 183 150/.08));--red:light-dark(#bd0100,#ff4a3a);--redbg:light-dark(rgb(244 0 0/.08),rgb(244 0 0/.18));--blue:light-dark(#3a0300,#e5b796);--bluebg:light-dark(rgb(229 183 150/.32),rgb(229 183 150/.14));--hl:#c5db00;--hlbg:light-dark(rgb(197 219 0/.22),rgb(197 219 0/.16));--ok:light-dark(#5a6600,#c5db00);--okbg:light-dark(rgb(197 219 0/.2),rgb(197 219 0/.12));--bad:light-dark(#bd0100,#ff4a3a);--band:#c90500}
@@ -28,7 +29,7 @@ button{cursor:pointer}
 .top{background:var(--band);color:#fff;padding:clamp(40px,6vw,84px) max(2.5vw,14px) 0;position:relative;overflow:hidden;isolation:isolate}
 .top::before{content:"";position:absolute;inset:0;z-index:-1;background:url(header.jpg) center 25%/cover no-repeat;mix-blend-mode:multiply;opacity:.3}
 .top .in{max-width:1400px;margin:0 auto;display:flex;flex-direction:column;align-items:flex-start}
-.top h1{font:600 clamp(32px,5vw,64px)/1.02 "Kaluk Head",system-ui,sans-serif;letter-spacing:-.01em;text-transform:uppercase;padding-bottom:0;text-wrap:balance;text-shadow:0 2px 18px rgba(0,0,0,.18)}
+.top h1{font:900 clamp(32px,5vw,64px)/1.02 "Kaluk Black","Kaluk Head",system-ui,sans-serif;letter-spacing:-.005em;text-transform:uppercase;padding-bottom:0;text-wrap:balance;text-shadow:0 2px 18px rgba(0,0,0,.18)}
 .top h1 small{display:block;text-transform:none;font:500 clamp(15px,1.6vw,20px)/1.35 "Kaluk Sans",Inter,sans-serif;letter-spacing:-.005em;opacity:.9;margin-top:10px;text-shadow:none}
 nav{display:flex;gap:6px;flex-wrap:wrap;width:100%;margin-top:clamp(22px,3.5vw,40px);padding-top:12px;border-top:1px solid rgba(255,255,255,.22)}
 nav a{color:#fff;text-decoration:none;padding:12px 20px;border-radius:12px 12px 0 0;font-weight:600;font-size:16px;opacity:.85}

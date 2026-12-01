@@ -252,7 +252,7 @@ body.exam-on nav a:not([aria-current]){pointer-events:none;opacity:.4}
 .qz .zbar{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;font-size:14px;color:var(--q-mute)}
 .qz .zbar b{color:var(--q-ink)}
 .qz .zprog{height:4px;background:var(--q-line);border-radius:4px;margin:10px 0 24px;overflow:hidden}.qz .zprog i{display:block;height:100%;background:var(--q-red)}
-.qz .tag{color:var(--q-teal);font:600 13px/1.3 "Kaluk Sans",Inter,sans-serif;text-transform:uppercase;letter-spacing:.06em}
+.qz .tag{color:var(--q-teal);font:600 clamp(16px,1.8vw,19px)/1.3 "Kaluk Sans",Inter,sans-serif;text-transform:uppercase;letter-spacing:.06em}
 .qz .head{font:600 clamp(26px,4vw,40px)/1.1 "Kaluk Head",sans-serif;margin:6px 0 4px}
 .qz .qq{font-size:clamp(18px,2.2vw,22px);line-height:1.45;margin:18px 0}
 .qz .o{color:var(--q-acc);font-weight:600}.qz .l{color:var(--q-lil);font-weight:600}
@@ -597,14 +597,14 @@ function zStart(){const T=window.QZ_TOPICS,cnt=t=>QZ.filter(q=>q.t==t).length;
 function zBegin(list){Z.list=list;Z.i=0;Z.score=0;Z.res=[];Z.w=1;Z.fb=null;Z.stage='q';vSkriv();window.scrollTo(0,0)}
 function zBar(){const n=Z.list.length;return `<div class="ztop"><button class="zback" data-zback>← Tilbake til tema</button><button class="zback" data-zend>Avslutt og se resultat</button></div><div class="zbar"><span>Spørsmål <b>${Z.i+1}</b> av ${n}</span><span>Riktige <b>${Z.score}</b></span></div><div class="zprog"><i style="width:${Z.i/n*100}%"></i></div>`}
 function zWager(){const q=Z.list[Z.i];
- app.innerHTML=`<div class="qz">${zBar()}<div class="tag">${esc(q.t)} · ${esc(q.s)}</div><div class="head">${esc(q.h)}</div>
+ app.innerHTML=`<div class="qz">${zBar()}<div class="tag">${esc(q.t)} · ${esc(q.s)}</div>
  <div class="lab">Hvor sikker er du? Sats poeng</div><div class="wag">${[1,2,3,4,5,6,7,8,9,10].map(w=>`<button data-w="${w}">${w}</button>`).join('')}</div>
  <p class="sub" style="margin-top:12px">Riktig gir +sats, feil gir −sats. Tast 1–9 eller 0 for 10.</p>
  </div>`;
  app.querySelectorAll('[data-w]').forEach(b=>b.onclick=()=>zSetW(+b.dataset.w));}
 function zSetW(w){Z.w=w;Z.stage='q';Z.fb=null;vSkriv()}
 function zQ(){const q=Z.list[Z.i],f=Z.fb;
- app.innerHTML=`<div class="qz">${zBar()}<div class="tag">${esc(q.t)} · ${esc(q.s)}</div><div class="head">${esc(q.h)}</div>
+ app.innerHTML=`<div class="qz">${zBar()}<div class="tag">${esc(q.t)} · ${esc(q.s)}</div>
  <div class="qq">${fmtQ(q.q)}</div>
  ${f?zFb(q,f):`<textarea id="zin" placeholder="Skriv svaret ditt …" aria-label="Svar"></textarea><div class="zrow" style="margin-top:12px"><button class="go" id="zsub" style="margin-top:0">Svar</button><button class="ghost" id="zskip" style="margin-top:0">Vet ikke</button><span class="sub" style="margin:0"><kbd>Enter</kbd> for å svare</span></div>`}</div>`;
  if(!f){const inp=$('#zin');inp.focus();inp.onkeydown=e=>{if(e.key=='Enter'&&!e.shiftKey){e.preventDefault();zAns(inp.value)}};$('#zsub').onclick=()=>zAns(inp.value);$('#zskip').onclick=()=>zAns('')}
@@ -617,7 +617,7 @@ function zNext(){Z.i++;Z.fb=null;Z.stage=Z.i<Z.list.length?'q':'end';vSkriv();wi
 function zEnd(){const r=Z.res,ok=r.filter(x=>x.ok).length,by={};r.forEach(x=>{(by[x.q.t]??={n:0,ok:0}).n++;if(x.ok)by[x.q.t].ok++});const miss=r.filter(x=>!x.ok).map(x=>x.q);
  app.innerHTML=`<div class="qz"><div class="tag">Resultat</div><div class="big">${ok} av ${r.length}</div><p class="sub">riktige${r.length?` (${Math.round(ok/r.length*100)} %)`:''}</p>
  ${r.length?`<div class="lab">Per tema</div>${Object.entries(by).map(([t,v])=>`<div class="zstat"><span>${esc(t)}</span><span class="m"><i style="width:${v.ok/v.n*100}%"></i></span><b>${v.ok}/${v.n}</b></div>`).join('')}`:''}
- ${miss.length?`<div class="lab">Bommet på</div>${miss.map(q=>`<p style="margin:6px 0"><b>${esc(q.h)}:</b> <span style="color:var(--q-lil)">${esc(q.d)}</span></p>`).join('')}`:''}
+ ${miss.length?`<div class="lab">Bommet på</div>${miss.map(q=>`<p style="margin:6px 0"><b>${esc(q.q.replace(/[*_]/g,''))}</b><br> <span style="color:var(--q-lil)">${esc(q.d)}</span></p>`).join('')}`:''}
  <div class="zrow">${miss.length?`<button class="go" id="zmiss">Øv på de ${miss.length} du bommet på</button>`:''}<button class="${miss.length?'ghost':'go'}" id="znew">Ny runde</button></div></div>`;
  if(miss.length)$('#zmiss').onclick=()=>zBegin(zShuf(miss));$('#znew').onclick=()=>{Z.stage='start';vSkriv()}}
 addEventListener('keydown',e=>{if(view()!='skriv'||Z.stage!='wager'||e.target.matches('input,textarea'))return;if(/^[0-9]$/.test(e.key)){zSetW(e.key=='0'?10:+e.key)}});

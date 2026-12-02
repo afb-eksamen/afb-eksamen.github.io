@@ -348,6 +348,7 @@ label.chk{display:flex!important;flex-direction:row;align-items:center;gap:8px;f
 .notelink{text-align:right;margin:0 0 12px;font-size:19px;line-height:1.45;color:var(--ink,#3a0300)}.notelink a{color:#bd0100;font-weight:600;text-decoration:underline;text-underline-offset:3px;word-break:break-word}
 .card{display:grid}.card>.face{position:relative;inset:auto;grid-area:1/1;padding-top:48px;padding-bottom:44px}
 .zcloze{font-size:18px;line-height:2.1;margin:14px 0 4px}.zgap{font:inherit;font-size:16px;padding:2px 8px;margin:0 2px;border:0;border-bottom:2px solid #bd0100;border-radius:6px 6px 0 0;background:#fff;color:inherit;max-width:100%;min-width:5ch}.zgap:focus{outline:2px solid #c5db00;outline-offset:1px}.zcloze .gok{color:#5f7000;background:#eef59c;padding:1px 6px;border-radius:5px}.zcloze .gbad{background:#fde3e0;padding:1px 6px;border-radius:5px}.zcloze .gbad s{color:#bd0100}.zcloze .gbad b{color:#3a0300}@media(max-width:560px){.zcloze{font-size:16px;line-height:2}}
+.card .fmore{margin-top:16px;border-top:1px solid rgba(189,1,0,.18);padding-top:10px}.card .fmore summary{cursor:pointer;list-style:none;font-weight:700;color:#bd0100;font-size:.92em}.card .fmore summary::-webkit-details-marker{display:none}.card .fmore summary::before{content:"↓ ";font-size:1.15em}.card .fmore[open] summary::before{content:"↑ "}.card .fmore[open]{font-size:.95em}.card .fmore[open] summary{margin-bottom:8px}
 </style>
 </head>
 <body>
@@ -543,7 +544,7 @@ function vFlash(){
  const flip=()=>{S.flip=!S.flip;$('#card').classList.toggle('flip',S.flip);$('#navrow').hidden=S.flip;$('#raterow').hidden=!S.flip};
  $('#flipBack').onclick=flip;
  app.querySelectorAll('[data-rate]').forEach(b=>b.onclick=()=>{rate(c.id,+b.dataset.rate);S.flip=false;if(S.mode=='rep'||(S.mode=='ikke'&&known.has(c.id)))vFlash();else go(1)});
- $('#card').onclick=flip;$('#flipB').onclick=flip;
+ $('#card').onclick=e=>{if(e.target.closest('details'))return;flip()};$('#flipB').onclick=flip;
  $('#prev').onclick=()=>go(-1);$('#next').onclick=()=>go(1);
  if($('#kan'))$('#kan').onclick=()=>{known.has(c.id)?known.delete(c.id):known.add(c.id);save();if(S.mode=='ikke'&&known.has(c.id)){S.flip=false;vFlash()}else vFlash()};
  $('#star').onclick=()=>{stars.has(c.id)?stars.delete(c.id):stars.add(c.id);save();vFlash()};

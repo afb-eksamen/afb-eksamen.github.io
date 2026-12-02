@@ -1,0 +1,8 @@
+/* Skriv svaret: fyll-inn-oppgaver. {{svar|alternativ!ikke-godta}} blir et tomt felt. */
+window.QZ.push(
+{t:"Blod og immunologi",s:"T-hjelpeceller",h:"Fyll inn",
+ q:"Fyll inn: Hva gjør *T-hjelpecellene*?",
+ c:"T-hjelpecellene {{styrer|dirigerer|koordinerer|kontrollerer}} det ervervede immunforsvaret, som en «dirigent».\n\n1. En {{antigenpresenterende celle|antigenpresenterende|apc}} (f.eks. makrofag eller dendrittisk celle) viser fram biter av mikroben ({{antigen|antigener}}) på overflaten sin.\n2. T-hjelpecellen {{gjenkjenner|kjenner igjen|binder}} antigenet og blir aktivert.\n3. Den skiller ut {{cytokiner|cytokin|interleukiner|signalstoffer}} (signalstoffer) som:\n• aktiverer {{B-lymfocytter|B-celler|B-lymfocytt|B-celle!t lymf|t celle|tlymf}}, som blir til plasmaceller og lager {{antistoffer|antistoff|immunglobuliner|immunglobulin}}\n• aktiverer {{T-drepeceller|drepeceller|cytotoksiske T-celler|cytotoksiske|T-dreper!b lymf|b celle|hjelpe}} (cytotoksiske T-celler), som dreper infiserte celler\n• gjør {{makrofagene|makrofager|makrofag}} mer effektive\n4. Noen blir til {{hukommelsesceller|hukommelsesceller|minneceller|hukommelse}}, så forsvaret går raskere neste gang.\n\n(Hiv angriper {{T-hjelpecellene|T-hjelpeceller|hjelpeceller|CD4!drepe|b lymf|b celle}}. Derfor svekkes hele immunforsvaret ved aids.)",
+ d:"Styrer det ervervede immunforsvaret: gjenkjenner antigen fra en antigenpresenterende celle og skiller ut cytokiner som aktiverer B-lymfocytter (antistoffer), T-drepeceller og makrofager. Noen blir hukommelsesceller.",
+ e:"Hiv angriper T-hjelpecellene, og da svekkes både antistoffproduksjonen og T-drepecellene."}
+);

@@ -347,6 +347,7 @@ label.chk{display:flex!important;flex-direction:row;align-items:center;gap:8px;f
 .qz .ztop{display:flex;justify-content:space-between;gap:10px;margin:-6px 0 16px}.qz .zback{background:none;border:0;padding:6px 0;color:var(--q-red);font-weight:600;font-size:14px}.qz .zback:hover{text-decoration:underline}.qz .chip small{color:var(--q-mute)}.qz .chip[aria-pressed=true] small{color:#fff}.qz .ghost:hover{background:#fdeceb}.qz .go:hover{background:#b00000}.qz .zprog{background:#e6e6e2}.qz .fb{box-shadow:0 1px 3px rgba(0,0,0,.06)}
 .notelink{text-align:right;margin:0 0 12px;font-size:19px;line-height:1.45;color:var(--ink,#3a0300)}.notelink a{color:#bd0100;font-weight:600;text-decoration:underline;text-underline-offset:3px;word-break:break-word}
 .card{display:grid}.card>.face{position:relative;inset:auto;grid-area:1/1;padding-top:48px;padding-bottom:44px}
+.zcloze{font-size:18px;line-height:2.1;margin:14px 0 4px}.zgap{font:inherit;font-size:16px;padding:2px 8px;margin:0 2px;border:0;border-bottom:2px solid #bd0100;border-radius:6px 6px 0 0;background:#fff;color:inherit;max-width:100%;min-width:5ch}.zgap:focus{outline:2px solid #c5db00;outline-offset:1px}.zcloze .gok{color:#5f7000;background:#eef59c;padding:1px 6px;border-radius:5px}.zcloze .gbad{background:#fde3e0;padding:1px 6px;border-radius:5px}.zcloze .gbad s{color:#bd0100}.zcloze .gbad b{color:#3a0300}@media(max-width:560px){.zcloze{font-size:16px;line-height:2}}
 </style>
 </head>
 <body>
@@ -359,6 +360,7 @@ label.chk{display:flex!important;flex-direction:row;align-items:center;gap:8px;f
 <footer><p class="notelink">Trenger du å lese mer? Sjekk ut notatene mine her: <a href="https://bitter-holiday-07e.notion.site/Anatomi-fysiologi-og-biokjemi-2026-4173e1e711e9812bbc99f7d18721d7bb" target="_blank" rel="noopener">Anatomi, fysiologi og biokjemi 2026</a></p>Laget fra notatene «Anatomi, fysiologi og biokjemi 2026» og NOKUTs eksamener.</footer>
 <script src="quizq.js"></script>
 <script src="quizbilde.js"></script>
+<script src="quizfyll.js"></script>
 <script src="firebase-config.js"></script>
 <script>
 {
@@ -728,15 +730,23 @@ function zWager(){const q=Z.list[Z.i];
  </div>`;
  app.querySelectorAll('[data-w]').forEach(b=>b.onclick=()=>zSetW(+b.dataset.w));}
 function zSetW(w){Z.w=w;Z.stage='q';Z.fb=null;vSkriv()}
+/* Fyll-inn (cloze) */
+const zGaps=q=>{const g=[];q.c.replace(/\{\{([^}]+)\}\}/g,(m,x)=>{const[a,b]=x.split('!');g.push({a:a.split('|'),x:b?b.split('|'):[]})});return g};
+const zGapOk=(g,v)=>!!(v||'').trim()&&qzGrade({a:g.a,x:g.x},v);
+function zCloze(q,vals,fb){let i=0;return `<div class="zcloze">${q.c.split(/(\{\{[^}]+\}\})/).map(part=>{if(!part.startsWith('{{'))return esc(part).replace(/\n/g,'<br>');const k=i++,g=zGaps(q)[k];
+ if(!fb)return `<input class="zgap" data-gi="${k}" autocomplete="off" autocapitalize="off" spellcheck="false" aria-label="Felt ${k+1}" style="width:${Math.max(6,g.a[0].length+1)}ch">`;
+ const v=vals[k]||'',ok=zGapOk(g,v);return ok?`<b class="gok">${esc(v)}</b>`:`<span class="gbad">${v.trim()?`<s>${esc(v)}</s> `:''}<b>${esc(g.a[0])}</b></span>`}).join('')}</div>`}
 function zQ(){const q=Z.list[Z.i],f=Z.fb;
  app.innerHTML=`<div class="qz">${zBar()}<div class="tag">${esc(q.t)} · ${esc(q.s)}</div>
  <div class="qq">${fmtQ(q.q)}</div>${q.img?`<img class="qimg" src="${esc(q.img)}" alt="Figur til spørsmålet">`:''}
- ${f?zFb(q,f):`<textarea id="zin" placeholder="Skriv svaret ditt …" aria-label="Svar"></textarea><div class="zrow" style="margin-top:12px"><button class="go" id="zsub" style="margin-top:0">Svar</button><button class="ghost" id="zskip" style="margin-top:0">Vet ikke</button><span class="sub" style="margin:0"><kbd>Enter</kbd> for å svare</span></div>`}</div>`;
- if(!f){const inp=$('#zin');inp.focus();inp.onkeydown=e=>{if(e.key=='Enter'&&!e.shiftKey){e.preventDefault();zAns(inp.value)}};$('#zsub').onclick=()=>zAns(inp.value);$('#zskip').onclick=()=>zAns('')}
+ ${q.c?zCloze(q,f?JSON.parse(f.txt||'[]'):[],!!f):''}${f?zFb(q,f):q.c?`<div class="zrow" style="margin-top:14px"><button class="go" id="zsub" style="margin-top:0">Sjekk</button><button class="ghost" id="zskip" style="margin-top:0">Vet ikke</button><span class="sub" style="margin:0"><kbd>Enter</kbd> går til neste felt</span></div>`:`<textarea id="zin" placeholder="Skriv svaret ditt …" aria-label="Svar"></textarea><div class="zrow" style="margin-top:12px"><button class="go" id="zsub" style="margin-top:0">Svar</button><button class="ghost" id="zskip" style="margin-top:0">Vet ikke</button><span class="sub" style="margin:0"><kbd>Enter</kbd> for å svare</span></div>`}</div>`;
+ if(!f&&q.c){const G=[...app.querySelectorAll('.zgap')],sub=()=>zAnsC(q,G.map(x=>x.value));G[0].focus();G.forEach((x,i)=>x.onkeydown=e=>{if(e.key=='Enter'){e.preventDefault();i<G.length-1?G[i+1].focus():sub()}});$('#zsub').onclick=sub;$('#zskip').onclick=()=>zAnsC(q,G.map(()=>''))}
+ else if(!f){const inp=$('#zin');inp.focus();inp.onkeydown=e=>{if(e.key=='Enter'&&!e.shiftKey){e.preventDefault();zAns(inp.value)}};$('#zsub').onclick=()=>zAns(inp.value);$('#zskip').onclick=()=>zAns('')}
  else{$('#znext').onclick=zNext;const o=$('#zover');if(o)o.onclick=()=>{f.ok=true;f.over=true;Z.score+=1;{const k=qzKey(Z.list[Z.i]),x=STAT.z[k];if(x){x[1]++;x[2]=1;saveStat()}}Z.res[Z.res.length-1].ok=true;vSkriv()};$('#znext').focus()}}
+function zAnsC(q,vals){const G=zGaps(q),n=G.filter((g,i)=>zGapOk(g,vals[i])).length,ok=n==G.length;statZ(q,ok);Z.score+=ok?1:0;Z.res.push({q,ok,w:Z.w});Z.fb={ok,txt:JSON.stringify(vals),n,of:G.length};vSkriv()}
 function zAns(txt){const q=Z.list[Z.i],ok=!!txt.trim()&&qzGrade(q,txt);statZ(q,ok);Z.score+=ok?1:0;Z.res.push({q,ok,w:Z.w});Z.fb={ok,txt};vSkriv()}
 function zFb(q,f){return `<div class="fb ${f.ok?'good':'bad'}"><div class="v">${f.ok?(f.over?'Godkjent av deg':'Riktig'):'Ikke riktig'}</div>
- ${f.txt.trim()?`<div class="you">Du svarte: ${esc(f.txt)}</div>`:''}<div class="ans">Svar: <span>${esc(q.d)}</span></div>${q.e?`<p>${esc(q.e)}</p>`:''}${q.l?`<details class="zmore"><summary>Forklar mer</summary>${q.l.split('\n\n').map(x=>`<p>${esc(x)}</p>`).join('')}</details>`:''}</div>
+ ${q.c?`<div class="you">${f.n} av ${f.of} felt riktig. Rett svar står i fet skrift over.</div>`:`${f.txt.trim()?`<div class="you">Du svarte: ${esc(f.txt)}</div>`:''}<div class="ans">Svar: <span>${esc(q.d)}</span></div>`}${q.e?`<p>${esc(q.e)}</p>`:''}${q.l?`<details class="zmore"><summary>Forklar mer</summary>${q.l.split('\n\n').map(x=>`<p>${esc(x)}</p>`).join('')}</details>`:''}</div>
  <div class="zrow"><button class="go" id="znext">${Z.i+1<Z.list.length?'Neste':'Se resultat'}</button>${!f.ok?`<button class="ghost" id="zover">Jeg hadde egentlig rett</button>`:''}</div>`}
 function zNext(){Z.i++;Z.fb=null;Z.stage=Z.i<Z.list.length?'q':'end';vSkriv();window.scrollTo(0,0)}
 function zEnd(){const r=Z.res,ok=r.filter(x=>x.ok).length,by={};r.forEach(x=>{(by[x.q.t]??={n:0,ok:0}).n++;if(x.ok)by[x.q.t].ok++});const miss=r.filter(x=>!x.ok).map(x=>x.q);

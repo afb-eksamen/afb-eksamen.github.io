@@ -287,6 +287,7 @@ body.exam-on nav a:not([aria-current]){pointer-events:none;opacity:.4}
 @media(max-width:700px){.stnums{grid-template-columns:repeat(2,minmax(0,1fr))}.str{grid-template-columns:minmax(0,1fr) 52px;grid-template-areas:"n v" "b b" "d d"}.stbar{margin-top:6px}.rb{padding:8px 2px}.rb b{font-size:13px}nav a{padding:9px 9px;font-size:13px}}
 @media(max-width:700px){nav{flex-wrap:nowrap;gap:3px}nav a{white-space:nowrap;padding:9px 8px!important;font-size:12.5px!important;border-radius:10px 10px 0 0}nav a[aria-current=page]{letter-spacing:.01em}}
 label.chk{display:flex!important;flex-direction:row;align-items:center;gap:8px;font:500 14px Inter,sans-serif}label.chk input{width:18px;height:18px;accent-color:var(--red)}
+.zmore{margin-top:12px;border-top:1px solid #eee;padding-top:10px}.zmore summary{cursor:pointer;font-weight:600;color:var(--q-red);list-style:none}.zmore summary::before{content:"▸ "}.zmore[open] summary::before{content:"▾ "}.zmore p{margin:10px 0 0}
 /* Roligere oppsett */
 .ctrl.main{gap:10px;margin-top:14px}
 .ctrl.main .btn{min-width:56px;font-size:17px}
@@ -693,9 +694,14 @@ addEventListener('beforeunload',e=>{if(EXM&&EXM.stage=='run'){e.preventDefault()
 
 /* ---------- Skriv svaret ---------- */
 const Z={sel:new Set(),n:20,list:[],i:0,score:0,res:[],w:0,stage:'start'};
+/* Lagre og gjenopprett pågående Skriv svaret-runde */
+function zSave(){try{const ix=q=>QZ.indexOf(q);const st=Z.stage=='start'?null:{stage:Z.stage,li:Z.list.map(ix),i:Z.i,score:Z.score,res:Z.res.map(r=>[ix(r.q),r.ok?1:0]),fb:Z.fb||null,sel:[...Z.sel],n:Z.n,adapt:Z.adapt,t:Date.now()};
+ store.set('zst',st);if(window.FB&&FB.user)FB.queue()}catch(e){}}
+function zLoad(st){if(!st||!st.li||st.li.some(i=>!QZ[i]))return;Z.stage=st.stage=='wager'?'q':st.stage;Z.list=st.li.map(i=>QZ[i]);Z.i=Math.min(st.i||0,Z.list.length-1);Z.score=st.score||0;Z.res=(st.res||[]).filter(r=>QZ[r[0]]).map(r=>({q:QZ[r[0]],ok:!!r[1],w:1}));Z.fb=st.fb||null;Z.sel=new Set(st.sel||[]);if(st.n!=null)Z.n=st.n;if(st.adapt!=null)Z.adapt=st.adapt;Z.w=1}
+zLoad(store.get('zst',null));
 const fmtQ=t=>esc(t).replace(/\*([^*]+)\*/g,'<span class="o">$1</span>').replace(/_([^_]+)_/g,'<span class="l">$1</span>');
 const zShuf=a=>{a=a.slice();for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a};
-function vSkriv(){({start:zStart,wager:zWager,q:zQ,end:zEnd})[Z.stage]();app.querySelectorAll('[data-zback]').forEach(b=>b.onclick=()=>{Z.stage='start';vSkriv();window.scrollTo(0,0)});app.querySelectorAll('[data-zend]').forEach(b=>b.onclick=()=>{Z.stage='end';vSkriv();window.scrollTo(0,0)})}
+function vSkriv(){({start:zStart,wager:zWager,q:zQ,end:zEnd})[Z.stage]();zSave();app.querySelectorAll('[data-zback]').forEach(b=>b.onclick=()=>{Z.stage='start';vSkriv();window.scrollTo(0,0)});app.querySelectorAll('[data-zend]').forEach(b=>b.onclick=()=>{Z.stage='end';vSkriv();window.scrollTo(0,0)})}
 function zStart(){const T=window.QZ_TOPICS,cnt=t=>QZ.filter(q=>q.t==t).length;
  app.innerHTML=`<div class="qz"><h2>Skriv svaret <span class="qzcnt">${QZ.length} spørsmål</span></h2>
  <div class="lab">Tema</div><div class="chips"><button class="chip" data-t="*" aria-pressed="${Z.sel.size==0}">Alle</button>${T.map(t=>`<button class="chip" data-t="${esc(t)}" aria-pressed="${Z.sel.has(t)}">${esc(t)}<small>${cnt(t)}</small></button>`).join('')}</div>
@@ -725,7 +731,7 @@ function zQ(){const q=Z.list[Z.i],f=Z.fb;
  else{$('#znext').onclick=zNext;const o=$('#zover');if(o)o.onclick=()=>{f.ok=true;f.over=true;Z.score+=1;{const k=qzKey(Z.list[Z.i]),x=STAT.z[k];if(x){x[1]++;x[2]=1;saveStat()}}Z.res[Z.res.length-1].ok=true;vSkriv()};$('#znext').focus()}}
 function zAns(txt){const q=Z.list[Z.i],ok=!!txt.trim()&&qzGrade(q,txt);statZ(q,ok);Z.score+=ok?1:0;Z.res.push({q,ok,w:Z.w});Z.fb={ok,txt};vSkriv()}
 function zFb(q,f){return `<div class="fb ${f.ok?'good':'bad'}"><div class="v">${f.ok?(f.over?'Godkjent av deg':'Riktig'):'Ikke riktig'}</div>
- ${f.txt.trim()?`<div class="you">Du svarte: ${esc(f.txt)}</div>`:''}<div class="ans">Svar: <span>${esc(q.d)}</span></div>${q.e?`<p>${esc(q.e)}</p>`:''}</div>
+ ${f.txt.trim()?`<div class="you">Du svarte: ${esc(f.txt)}</div>`:''}<div class="ans">Svar: <span>${esc(q.d)}</span></div>${q.e?`<p>${esc(q.e)}</p>`:''}${q.l?`<details class="zmore"><summary>Forklar mer</summary>${q.l.split('\n\n').map(x=>`<p>${esc(x)}</p>`).join('')}</details>`:''}</div>
  <div class="zrow"><button class="go" id="znext">${Z.i+1<Z.list.length?'Neste':'Se resultat'}</button>${!f.ok?`<button class="ghost" id="zover">Jeg hadde egentlig rett</button>`:''}</div>`}
 function zNext(){Z.i++;Z.fb=null;Z.stage=Z.i<Z.list.length?'q':'end';vSkriv();window.scrollTo(0,0)}
 function zEnd(){const r=Z.res,ok=r.filter(x=>x.ok).length,by={};r.forEach(x=>{(by[x.q.t]??={n:0,ok:0}).n++;if(x.ok)by[x.q.t].ok++});const miss=r.filter(x=>!x.ok).map(x=>x.q);
@@ -738,8 +744,8 @@ addEventListener('keydown',e=>{if(view()!='skriv'||Z.stage!='wager'||e.target.ma
 
 /* ---------- Firebase-kobling ---------- */
 window.AFBHOOK={
- snapshot(){return {known:[...known],stars:[...stars],state:store.get('state',{}),stateT:store.get('stateT',0),srs:SRS,stat:STAT,hideimg:[...HIDEIMG]}},
- applyUser(d){if(!d)return;if(d.hideimg){d.hideimg.forEach(x=>HIDEIMG.add(x));store.set('hideimg',[...HIDEIMG])}if(d.srs)Object.entries(d.srs).forEach(([k,v])=>{if(!SRS[k]||(v.t||0)>(SRS[k].t||0))SRS[k]=v});store.set('srs',SRS);if(d.stat){['z','e'].forEach(g=>Object.entries(d.stat[g]||{}).forEach(([k,v])=>{const l=STAT[g][k],ti=g=='z'?3:4;if(!l||(v[ti]||0)>(l[ti]||0))STAT[g][k]=v}));store.set('stat',STAT)}(d.known||[]).forEach(x=>known.add(x));(d.stars||[]).forEach(x=>stars.add(x));store.set('known',[...known]);store.set('stars',[...stars]);
+ snapshot(){return {known:[...known],stars:[...stars],state:store.get('state',{}),stateT:store.get('stateT',0),srs:SRS,stat:STAT,hideimg:[...HIDEIMG],zst:store.get('zst',null)}},
+ applyUser(d){if(!d)return;if(d.zst&&(d.zst.t||0)>((store.get('zst',null)||{}).t||0)){store.set('zst',d.zst);zLoad(d.zst)}if(d.hideimg){d.hideimg.forEach(x=>HIDEIMG.add(x));store.set('hideimg',[...HIDEIMG])}if(d.srs)Object.entries(d.srs).forEach(([k,v])=>{if(!SRS[k]||(v.t||0)>(SRS[k].t||0))SRS[k]=v});store.set('srs',SRS);if(d.stat){['z','e'].forEach(g=>Object.entries(d.stat[g]||{}).forEach(([k,v])=>{const l=STAT[g][k],ti=g=='z'?3:4;if(!l||(v[ti]||0)>(l[ti]||0))STAT[g][k]=v}));store.set('stat',STAT)}(d.known||[]).forEach(x=>known.add(x));(d.stars||[]).forEach(x=>stars.add(x));store.set('known',[...known]);store.set('stars',[...stars]);
   if(d.state&&(d.stateT||0)>store.get('stateT',0)){const t=d.state;S.ch=t.ch||0;S.sec=t.sec??-1;S.mode=t.mode||'alle';S.i=t.i||0;S.qi=t.qi||0;if(t.exam)S.exam=t.exam;store.set('state',t);store.set('stateT',d.stateT);if(t.view&&t.view!=view()){location.hash=t.view;return}}
   if(D)route()},
  setCards(list){const local=[...MINE.values()];MINE.clear();list.forEach(x=>MINE.set(x._id,x));return local},

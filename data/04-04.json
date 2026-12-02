@@ -1,10 +1,62 @@
-{"title":"Dominant og recessiv arvegang","flash":[
-{"q":"Dominant arvegang","a":"Egenskapen kommer til uttrykk med <b>minst ett</b> allel: <b>AA eller Aa</b>. Ingen friske bærere. F.eks. Huntingtons sykdom."},
-{"q":"Recessiv arvegang","a":"Egenskapen kommer bare til uttrykk ved <b>homozygot aa</b>. Aa er frisk <b>bærer</b>. F.eks. cystisk fibrose."},
-{"q":"To bærere (Aa × Aa) av en recessiv sykdom: sjanser per barn?","a":"<b>25 %</b> syk, <b>50 %</b> bærer, <b>25 %</b> verken syk eller bærer."},
-{"q":"Dominant sykdom (Aa × aa): sjanse per barn?","a":"<b>50 %</b>."},
-{"q":"Hvordan kan to friske foreldre få et barn med recessiv sykdom?","a":"Begge er <b>bærere (Aa)</b>, og barnet arver a fra begge (aa)."},
-{"q":"Hvilket utsagn om et recessivt gen er riktig?","a":"Det <b>viker til fordel for et dominant gen</b>."}],
-"deep":[{"title":"Krysningsskjema: Aa × Aa","fig":"krysning","body":"<table><tr><th></th><th>A (mor)</th><th>a (mor)</th></tr><tr><td><b>A (far)</b></td><td>AA frisk</td><td>Aa bærer</td></tr><tr><td><b>a (far)</b></td><td>Aa bærer</td><td><b>aa syk</b></td></tr></table><p>25 % syk, 50 % bærer, 25 % frisk uten anlegg. Gjelder for <b>hvert</b> barn.</p>"}],
-"quiz":[{"q":"Hvilket utsagn om et recessivt gen er riktig?","options":["Det kommer til uttrykk ved heterozygot genotype","Det er et dominant gen i recessiv arvegang","Det avleses dersom et av allelene er et dominant gen","Det viker til fordel for et dominant gen"],"correct":3,"expl":"Recessive gener kommer bare til uttrykk ved aa.","src":"NOKUT aug. 2021, oppg. 103"},
-{"q":"To friske foreldre har fått ett barn med en recessivt arvelig sykdom. Hvor stor er sjansen for at neste barn også får sykdommen?","options":["0 %","25 %","50 %","100 %"],"correct":1,"expl":"Begge er Aa. Sjansen er 25 % for hvert barn.","src":"Øvingsoppgave"}]}
+{
+ "title": "Dominant og recessiv arvegang",
+ "flash": [
+  {
+   "q": "Dominant arvegang",
+   "a": "Egenskapen kommer til uttrykk med <b>minst ett</b> allel: <b>AA eller Aa</b>. Ingen friske bærere. F.eks. Huntingtons sykdom."
+  },
+  {
+   "q": "Recessiv arvegang",
+   "a": "Egenskapen kommer bare til uttrykk ved <b>homozygot aa</b>. Aa er frisk <b>bærer</b>. F.eks. cystisk fibrose."
+  },
+  {
+   "q": "To bærere (Aa × Aa) av en recessiv sykdom: sjanser per barn?",
+   "a": "<b>25 %</b> syk, <b>50 %</b> bærer, <b>25 %</b> verken syk eller bærer."
+  },
+  {
+   "q": "Dominant sykdom (Aa × aa): sjanse per barn?",
+   "a": "<b>50 %</b>."
+  },
+  {
+   "q": "Hvordan kan to friske foreldre få et barn med recessiv sykdom?",
+   "a": "Begge er <b>bærere (Aa)</b>, og barnet arver a fra begge (aa)."
+  },
+  {
+   "q": "Hvilket utsagn om et recessivt gen er riktig?",
+   "a": "Det kommer <b>bare til uttrykk</b> når personen har to recessive alleler (<b>aa</b>). Sammen med et dominant allel (Aa) blir det <b>skjult</b>."
+  }
+ ],
+ "deep": [
+  {
+   "title": "Krysningsskjema: Aa × Aa",
+   "fig": "krysning",
+   "body": "<table><tr><th></th><th>A (mor)</th><th>a (mor)</th></tr><tr><td><b>A (far)</b></td><td>AA frisk</td><td>Aa bærer</td></tr><tr><td><b>a (far)</b></td><td>Aa bærer</td><td><b>aa syk</b></td></tr></table><p>25 % syk, 50 % bærer, 25 % frisk uten anlegg. Gjelder for <b>hvert</b> barn.</p>"
+  }
+ ],
+ "quiz": [
+  {
+   "q": "Hvilket utsagn om et recessivt gen er riktig?",
+   "options": [
+    "Det kommer til uttrykk ved heterozygot genotype",
+    "Det er et dominant gen i recessiv arvegang",
+    "Det avleses dersom et av allelene er et dominant gen",
+    "Det viker til fordel for et dominant gen"
+   ],
+   "correct": 3,
+   "expl": "Recessive gener kommer bare til uttrykk ved aa.",
+   "src": "NOKUT aug. 2021, oppg. 103"
+  },
+  {
+   "q": "To friske foreldre har fått ett barn med en recessivt arvelig sykdom. Hvor stor er sjansen for at neste barn også får sykdommen?",
+   "options": [
+    "0 %",
+    "25 %",
+    "50 %",
+    "100 %"
+   ],
+   "correct": 1,
+   "expl": "Begge er Aa. Sjansen er 25 % for hvert barn.",
+   "src": "Øvingsoppgave"
+  }
+ ]
+}

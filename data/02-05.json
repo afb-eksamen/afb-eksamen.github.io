@@ -1,178 +1,178 @@
 {
-"title": "Cellens energiomsetning",
-"flash": [
-{
-"q": "Hvilke næringsstoffer kan cellen bruke til å lage ATP?",
-"a": "<b>Glukose, fettsyrer, aminosyrer</b> (og ketonlegemer ved sult)."
-},
-{
-"q": "Glykolysen: hvor, krever O₂, resultat?",
-"a": "I <b>cytosol</b>, krever <b>ikke</b> O₂. Glukose → 2 pyruvat + <b>2 ATP</b>."
-},
-{
-"q": "Anaerob metabolisme gir …",
-"a": "<b>Lite ATP og mye laktat</b> (melkesyre)."
-},
-{
-"q": "Aerob metabolisme: hvor og hva blir sluttproduktene?",
-"a": "I <b>mitokondriene</b>. Pyruvat brytes ned til <b>CO₂ og H₂O</b> via sitronsyresyklus og oksidativ fosforylering."
-},
-{
-"q": "Hvor mye ATP gir aerob nedbrytning av ett glukosemolekyl?",
-"a": "Opptil ca. <b>30–38 ATP</b> (notatene: 36)."
-},
-{
-"q": "Hvilket avfallsstoff dannes ved energiproduksjon i mitokondriene?",
-"a": "<b>CO₂</b> (og vann)."
-},
-{
-"q": "Hva skjer med nitrogenet når aminosyrer brytes ned?",
-"a": "Det blir til <b>urea</b>, som skilles ut i urinen."
-},
-{
-"q": "Hvor kommer kroppsvarmen fra?",
-"a": "Mye av energien fra omsetningen av næringsstoffer blir til <b>varme</b>."
-},
-{
-"q": "Hva er ketonlegemer?",
-"a": "Lages i <b>leveren</b> fra fettsyrer ved glukosemangel (sult, insulinmangel). Hjernen og musklene kan bruke dem."
-},
-{
-"q": "Hva er ketoacidose?",
-"a": "For mye ketonlegemer (syrer) → <b>pH i blodet faller</b>. Livstruende."
-},
-{
-"q": "Felle: Produserer bare aerob metabolisme ATP?",
-"a": "Nei, <b>både aerob og anaerob</b> metabolisme gir ATP. Aerob gir betydelig mer."
-}
-],
-"deep": [
-{
-"title": "Fra glukose til ATP",
-"fig": "celleanding",
-"body": "<table><tr><th>Trinn</th><th>Hvor</th><th>O₂?</th><th>Resultat</th></tr><tr><td><b>Glykolyse</b></td><td>cytosol</td><td>nei</td><td>glukose → 2 pyruvat + 2 ATP</td></tr><tr><td><b>Anaerob</b></td><td>cytosol</td><td>nei</td><td>pyruvat → laktat. Lite ATP</td></tr><tr><td><b>Aerob</b></td><td>mitokondriene</td><td>ja</td><td>→ CO₂ + H₂O, opptil ca. 36 ATP</td></tr></table>"
-},
-{
-"title": "Ketonlegemer og ketoacidose",
-"body": "<p>Ved glukosemangel i cellene (sult, diabetes type 1) brukes mer fettsyrer. Overskudd av fettsyrer gjør at leveren lager <b>ketonlegemer</b> (ketose). De er syrer, og for mye gir <b>ketoacidose</b> med fall i blodets pH.</p>"
-},
-{
-"title": "Fettsyrer, aminosyrer og varme",
-"body": "<ul><li><b>Fettsyrer:</b> aerob prosess som gir <b>mye ATP</b>, og det dannes CO₂ og H₂O.</li><li><b>Aminosyrer:</b> aerob prosess, men normalt ikke viktig for energiproduksjonen. Nitrogenet blir til <b>urea</b>, som skilles ut i urinen.</li><li><b>Varme:</b> når cellene omsetter næringsstoffer, blir mye av energien til varme. Det er grunnlaget for kroppstemperaturen.</li></ul><p class='tip'>I celleåndingen reagerer glukose og oksygen i mitokondriene. Det dannes ATP og avfallsstoffene vann og karbondioksid. Uten oksygen blir nedbrytningsproduktet melkesyre (laktat).</p>"
-}
-],
-"quiz": [
-{
-"q": "Hva produseres ved anaerob energiomsetning av glukose i cellene?",
-"options": [
-"Lite ATP og mye laktat",
-"Lite laktat og mye ATP",
-"Lite laktat og lite ATP",
-"Mye ATP og mye laktat"
-],
-"correct": 0,
-"expl": "Uten O₂ blir pyruvat til laktat, og bare glykolysens 2 ATP dannes.",
-"src": "NOKUT des. 2025; apr. 2026; des. 2023"
-},
-{
-"q": "Hvilket utsagn om energiomsetningen i en celle er riktig?",
-"options": [
-"Det produseres mest energi når det er anaerobe forhold",
-"Det dannes mye ATP og lite melkesyre ved oksygenmangel",
-"Det produseres mye energi når det er oksygen til stede",
-"Det dannes mest ATP ved glykolysen i cytosol"
-],
-"correct": 2,
-"expl": "Aerob metabolisme gir mest ATP.",
-"src": "NOKUT aug. 2021, oppg. 107"
-},
-{
-"q": "Hvor inngår pyruvat i den aerobe dannelsen av ATP?",
-"options": [
-"I mitokondriene",
-"I cytosol",
-"I golgiapparatet",
-"I ribosomene"
-],
-"correct": 0,
-"expl": "Aerob metabolisme skjer i mitokondriene.",
-"src": "NOKUT aug. 2021, oppg. 108"
-},
-{
-"q": "Hvilket avfallsstoff dannes ved produksjon av energi i mitokondriene?",
-"options": [
-"Melkesyre",
-"Pyruvat",
-"Karbondioksid",
-"Sitronsyre"
-],
-"correct": 2,
-"expl": "Sluttproduktene er CO₂ og H₂O.",
-"src": "NOKUT aug. 2021, oppg. 109"
-},
-{
-"q": "Hvilket utsagn om cellens energiomsetning er riktig?",
-"options": [
-"Aerob metabolisme produserer oksygen",
-"Både aerob og anaerob metabolisme produserer ATP",
-"Anaerob metabolisme krever oksygen",
-"Anaerob metabolisme foregår i mitokondriene"
-],
-"correct": 1,
-"expl": "Begge gir ATP, aerob mest.",
-"src": "NOKUT aug. 2017; des. 2022, oppg. 50"
-},
-{
-"q": "Hvilket utsagn om energiomsetning i cellene er riktig?",
-"options": [
-"Glykolyse er en aerob prosess",
-"Aerob metabolisme er ikke avhengig av oksygen",
-"Under aerobe forhold dannes melkesyre",
-"Aerob metabolisme foregår i mitokondriene"
-],
-"correct": 3,
-"expl": "Glykolysen er anaerob, og melkesyre dannes uten O₂.",
-"src": "NOKUT aug. 2019, oppg. 7.3"
-},
-{
-"q": "Hvilket utsagn om glykolysen er riktig?",
-"options": [
-"I cytosol brytes glukose ned gjennom aerob metabolisme",
-"Pyruvat omdannes under anaerobe forhold til laktat",
-"Høy intracellulær konsentrasjon av laktat gir høy pH",
-"Pyruvat omdannes under anaerobe forhold til CO₂ og vann"
-],
-"correct": 1,
-"expl": "Laktat er en syre og senker pH.",
-"src": "NOKUT apr. 2022, oppg. 49"
-}
-],
-"fill": [
-{
-"src": "NOKUT des. 2020",
-"text": "Anaerob metabolisme foregår i [cytosol|plasma|mitokondriene]. Her brytes [glukose|laktose|glukagon] ned til pyruvat. Dersom det ikke er oksygen til stede, brytes pyruvat videre ned til [laktat|laktose|laktase]. Aerob metabolisme foregår i [mitokondriene|plasma|cytosol]. Her brytes pyruvat ned til [H₂O og CO₂|H⁺ og HCO₃⁻|CO₂ og H⁺] når oksygen er til stede. Ved aerob metabolisme dannes [betydelig mer|betydelig mindre] ATP enn ved anaerob metabolisme."
-}
-],
-"open": [
-{
-"q": "Forklar anaerob og aerob glukosemetabolisme i kroppens celler. (4 p)",
-"a": "<b>Anaerob</b>: glykolysen i cytoplasma spalter glukose til pyruvat og gir <b>2 ATP</b> per glukose. Uten O₂ omdannes pyruvat til <b>melkesyre/laktat</b>. Rask, men lite effektiv. <b>Aerob</b>: med O₂ går pyruvat inn i <b>mitokondriene</b>, gjennom sitronsyresyklus og elektrontransportkjede, og glukose brytes helt ned til <b>CO₂ og H₂O</b>. Gir ca. <b>30–38 ATP</b> per glukose.",
-"src": "NOKUT des. 2018, oppg. 1c"
-},
-{
-"q": "Beskriv cellens anaerobe metabolisme av glukose, og si hvor den aerobe metabolismen foregår. (3 p)",
-"a": "Uten O₂ spaltes glukose i <b>glykolysen</b> i cytoplasma til pyruvat, som omdannes til <b>melkesyre (laktat)</b>. Bare <b>2 ATP</b> per glukose. Den aerobe metabolismen skjer i <b>mitokondriene</b>.",
-"src": "NOKUT aug. 2020, oppg. 1f–g"
-},
-{
-"q": "Beskriv aerob glukosemetabolisme i kroppens celler. (3 p)",
-"a": "<b>Glykolysen</b> i cytosol spalter glukose til 2 pyruvat (2 ATP). Med O₂ fraktes pyruvat inn i <b>mitokondriene</b>, blir acetyl-CoA og brytes ned i <b>sitronsyresyklusen</b> til CO₂. Elektronene går til <b>elektrontransportkjeden</b>, der O₂ tar imot dem og danner vann, og energien gir mye ATP (oksidativ fosforylering). Totalt ca. <b>30–38 ATP</b>; sluttprodukter <b>CO₂ og H₂O</b>.",
-"src": "NOKUT aug. 2022, oppg. 49"
-},
-{
-"q": "Beskriv glukosemetabolismen i en celle uten oksygen (anaerob metabolisme). (3 p)",
-"a": "Glukose spaltes i <b>glykolysen</b> i cytosol til 2 pyruvat. Uten O₂ omdannes pyruvat til <b>laktat (melkesyre)</b>, slik at NAD⁺ gjenvinnes og glykolysen kan fortsette. Bare <b>2 ATP</b> per glukose, og laktat kan gi lavere pH.",
-"src": "NOKUT apr. 2023, oppg. 50"
-}
-]
+ "title": "Cellens energiomsetning",
+ "flash": [
+  {
+   "q": "Hvilke næringsstoffer kan cellen bruke til å lage ATP?",
+   "a": "<b>Glukose, fettsyrer, aminosyrer</b> (og ketonlegemer ved sult)."
+  },
+  {
+   "q": "Glykolysen: hvor, krever O₂, resultat?",
+   "a": "I <b>cytosol</b>, krever <b>ikke</b> O₂. Glukose → 2 pyruvat + <b>2 ATP</b>."
+  },
+  {
+   "q": "Anaerob metabolisme gir …",
+   "a": "<b>Lite ATP og mye laktat</b> (melkesyre)."
+  },
+  {
+   "q": "Aerob metabolisme: hvor og hva blir sluttproduktene?",
+   "a": "I <b>mitokondriene</b>. Pyruvat brytes ned til <b>CO₂ og H₂O</b> via sitronsyresyklus og oksidativ fosforylering."
+  },
+  {
+   "q": "Hvor mye ATP gir aerob nedbrytning av ett glukosemolekyl?",
+   "a": "Opptil ca. <b>30–38 ATP</b> (notatene: 36)."
+  },
+  {
+   "q": "Hvilket avfallsstoff dannes ved energiproduksjon i mitokondriene?",
+   "a": "<b>CO₂</b> (og vann)."
+  },
+  {
+   "q": "Hva skjer med nitrogenet når aminosyrer brytes ned?",
+   "a": "Det blir til <b>urea</b>, som skilles ut i urinen."
+  },
+  {
+   "q": "Hvor kommer kroppsvarmen fra?",
+   "a": "Fra <b>stoffskiftet</b>: når næringsstoffer brytes ned, blir mye av energien (ca. 60 %) til <b>varme</b> i stedet for ATP. Mest varme lages i leveren og musklene."
+  },
+  {
+   "q": "Hva er ketonlegemer?",
+   "a": "<b>Små sure energimolekyler</b> som leveren lager av <b>fettsyrer</b> når det er lite glukose (sult, insulinmangel). Hjernen og musklene kan bruke dem som drivstoff."
+  },
+  {
+   "q": "Hva er ketoacidose?",
+   "a": "For mye ketonlegemer (syrer) → <b>pH i blodet faller</b>. Livstruende."
+  },
+  {
+   "q": "Felle: Produserer bare aerob metabolisme ATP?",
+   "a": "Nei, <b>både aerob og anaerob</b> metabolisme gir ATP. Aerob gir betydelig mer."
+  }
+ ],
+ "deep": [
+  {
+   "title": "Fra glukose til ATP",
+   "fig": "celleanding",
+   "body": "<table><tr><th>Trinn</th><th>Hvor</th><th>O₂?</th><th>Resultat</th></tr><tr><td><b>Glykolyse</b></td><td>cytosol</td><td>nei</td><td>glukose → 2 pyruvat + 2 ATP</td></tr><tr><td><b>Anaerob</b></td><td>cytosol</td><td>nei</td><td>pyruvat → laktat. Lite ATP</td></tr><tr><td><b>Aerob</b></td><td>mitokondriene</td><td>ja</td><td>→ CO₂ + H₂O, opptil ca. 36 ATP</td></tr></table>"
+  },
+  {
+   "title": "Ketonlegemer og ketoacidose",
+   "body": "<p>Ved glukosemangel i cellene (sult, diabetes type 1) brukes mer fettsyrer. Overskudd av fettsyrer gjør at leveren lager <b>ketonlegemer</b> (ketose). De er syrer, og for mye gir <b>ketoacidose</b> med fall i blodets pH.</p>"
+  },
+  {
+   "title": "Fettsyrer, aminosyrer og varme",
+   "body": "<ul><li><b>Fettsyrer:</b> aerob prosess som gir <b>mye ATP</b>, og det dannes CO₂ og H₂O.</li><li><b>Aminosyrer:</b> aerob prosess, men normalt ikke viktig for energiproduksjonen. Nitrogenet blir til <b>urea</b>, som skilles ut i urinen.</li><li><b>Varme:</b> når cellene omsetter næringsstoffer, blir mye av energien til varme. Det er grunnlaget for kroppstemperaturen.</li></ul><p class='tip'>I celleåndingen reagerer glukose og oksygen i mitokondriene. Det dannes ATP og avfallsstoffene vann og karbondioksid. Uten oksygen blir nedbrytningsproduktet melkesyre (laktat).</p>"
+  }
+ ],
+ "quiz": [
+  {
+   "q": "Hva produseres ved anaerob energiomsetning av glukose i cellene?",
+   "options": [
+    "Lite ATP og mye laktat",
+    "Lite laktat og mye ATP",
+    "Lite laktat og lite ATP",
+    "Mye ATP og mye laktat"
+   ],
+   "correct": 0,
+   "expl": "Uten O₂ blir pyruvat til laktat, og bare glykolysens 2 ATP dannes.",
+   "src": "NOKUT des. 2025; apr. 2026; des. 2023"
+  },
+  {
+   "q": "Hvilket utsagn om energiomsetningen i en celle er riktig?",
+   "options": [
+    "Det produseres mest energi når det er anaerobe forhold",
+    "Det dannes mye ATP og lite melkesyre ved oksygenmangel",
+    "Det produseres mye energi når det er oksygen til stede",
+    "Det dannes mest ATP ved glykolysen i cytosol"
+   ],
+   "correct": 2,
+   "expl": "Aerob metabolisme gir mest ATP.",
+   "src": "NOKUT aug. 2021, oppg. 107"
+  },
+  {
+   "q": "Hvor inngår pyruvat i den aerobe dannelsen av ATP?",
+   "options": [
+    "I mitokondriene",
+    "I cytosol",
+    "I golgiapparatet",
+    "I ribosomene"
+   ],
+   "correct": 0,
+   "expl": "Aerob metabolisme skjer i mitokondriene.",
+   "src": "NOKUT aug. 2021, oppg. 108"
+  },
+  {
+   "q": "Hvilket avfallsstoff dannes ved produksjon av energi i mitokondriene?",
+   "options": [
+    "Melkesyre",
+    "Pyruvat",
+    "Karbondioksid",
+    "Sitronsyre"
+   ],
+   "correct": 2,
+   "expl": "Sluttproduktene er CO₂ og H₂O.",
+   "src": "NOKUT aug. 2021, oppg. 109"
+  },
+  {
+   "q": "Hvilket utsagn om cellens energiomsetning er riktig?",
+   "options": [
+    "Aerob metabolisme produserer oksygen",
+    "Både aerob og anaerob metabolisme produserer ATP",
+    "Anaerob metabolisme krever oksygen",
+    "Anaerob metabolisme foregår i mitokondriene"
+   ],
+   "correct": 1,
+   "expl": "Begge gir ATP, aerob mest.",
+   "src": "NOKUT aug. 2017; des. 2022, oppg. 50"
+  },
+  {
+   "q": "Hvilket utsagn om energiomsetning i cellene er riktig?",
+   "options": [
+    "Glykolyse er en aerob prosess",
+    "Aerob metabolisme er ikke avhengig av oksygen",
+    "Under aerobe forhold dannes melkesyre",
+    "Aerob metabolisme foregår i mitokondriene"
+   ],
+   "correct": 3,
+   "expl": "Glykolysen er anaerob, og melkesyre dannes uten O₂.",
+   "src": "NOKUT aug. 2019, oppg. 7.3"
+  },
+  {
+   "q": "Hvilket utsagn om glykolysen er riktig?",
+   "options": [
+    "I cytosol brytes glukose ned gjennom aerob metabolisme",
+    "Pyruvat omdannes under anaerobe forhold til laktat",
+    "Høy intracellulær konsentrasjon av laktat gir høy pH",
+    "Pyruvat omdannes under anaerobe forhold til CO₂ og vann"
+   ],
+   "correct": 1,
+   "expl": "Laktat er en syre og senker pH.",
+   "src": "NOKUT apr. 2022, oppg. 49"
+  }
+ ],
+ "fill": [
+  {
+   "src": "NOKUT des. 2020",
+   "text": "Anaerob metabolisme foregår i [cytosol|plasma|mitokondriene]. Her brytes [glukose|laktose|glukagon] ned til pyruvat. Dersom det ikke er oksygen til stede, brytes pyruvat videre ned til [laktat|laktose|laktase]. Aerob metabolisme foregår i [mitokondriene|plasma|cytosol]. Her brytes pyruvat ned til [H₂O og CO₂|H⁺ og HCO₃⁻|CO₂ og H⁺] når oksygen er til stede. Ved aerob metabolisme dannes [betydelig mer|betydelig mindre] ATP enn ved anaerob metabolisme."
+  }
+ ],
+ "open": [
+  {
+   "q": "Forklar anaerob og aerob glukosemetabolisme i kroppens celler. (4 p)",
+   "a": "<b>Anaerob</b>: glykolysen i cytoplasma spalter glukose til pyruvat og gir <b>2 ATP</b> per glukose. Uten O₂ omdannes pyruvat til <b>melkesyre/laktat</b>. Rask, men lite effektiv. <b>Aerob</b>: med O₂ går pyruvat inn i <b>mitokondriene</b>, gjennom sitronsyresyklus og elektrontransportkjede, og glukose brytes helt ned til <b>CO₂ og H₂O</b>. Gir ca. <b>30–38 ATP</b> per glukose.",
+   "src": "NOKUT des. 2018, oppg. 1c"
+  },
+  {
+   "q": "Beskriv cellens anaerobe metabolisme av glukose, og si hvor den aerobe metabolismen foregår. (3 p)",
+   "a": "Uten O₂ spaltes glukose i <b>glykolysen</b> i cytoplasma til pyruvat, som omdannes til <b>melkesyre (laktat)</b>. Bare <b>2 ATP</b> per glukose. Den aerobe metabolismen skjer i <b>mitokondriene</b>.",
+   "src": "NOKUT aug. 2020, oppg. 1f–g"
+  },
+  {
+   "q": "Beskriv aerob glukosemetabolisme i kroppens celler. (3 p)",
+   "a": "<b>Glykolysen</b> i cytosol spalter glukose til 2 pyruvat (2 ATP). Med O₂ fraktes pyruvat inn i <b>mitokondriene</b>, blir acetyl-CoA og brytes ned i <b>sitronsyresyklusen</b> til CO₂. Elektronene går til <b>elektrontransportkjeden</b>, der O₂ tar imot dem og danner vann, og energien gir mye ATP (oksidativ fosforylering). Totalt ca. <b>30–38 ATP</b>; sluttprodukter <b>CO₂ og H₂O</b>.",
+   "src": "NOKUT aug. 2022, oppg. 49"
+  },
+  {
+   "q": "Beskriv glukosemetabolismen i en celle uten oksygen (anaerob metabolisme). (3 p)",
+   "a": "Glukose spaltes i <b>glykolysen</b> i cytosol til 2 pyruvat. Uten O₂ omdannes pyruvat til <b>laktat (melkesyre)</b>, slik at NAD⁺ gjenvinnes og glykolysen kan fortsette. Bare <b>2 ATP</b> per glukose, og laktat kan gi lavere pH.",
+   "src": "NOKUT apr. 2023, oppg. 50"
+  }
+ ]
 }

@@ -1,23 +1,164 @@
-{"title":"Trombocytter og hemostase","flash":[
-{"q":"Trombocytter","a":"Celledeler (fra <b>megakaryocytter</b>) laget i rød beinmarg. Lever <b>8–9 dager</b> (litt over en uke)."},
-{"q":"Hemostasens tre trinn","a":"1 <b>Vasokonstriksjon</b> → 2 <b>blodplateplugg</b> → 3 <b>koagulasjon</b>."},
-{"q":"Blodplatepluggen","a":"Trombocytter treffer <b>kollagen</b>, aktiveres, blir klebrige og skiller ut stoffer (ADP, tromboksan) som aktiverer flere."},
-{"q":"Koagulasjonen","a":"Kjedereaksjon → <b>trombin</b> gjør <b>fibrinogen</b> om til <b>fibrin</b>, som lager nett rundt pluggen."},
-{"q":"Fibrinolyse","a":"<b>Plasmin</b> bryter ned fibrin og løser opp koagelet. D-dimer er nedbrytningsbiter."},
-{"q":"Hvor lages de fleste koagulasjonsfaktorene, og hvilket vitamin trengs?","a":"I <b>leveren</b>, og <b>vitamin K</b>."},
-{"q":"Primær og sekundær hemostase","a":"<b>Primær:</b> vasokonstriksjon + blodplateplugg. <b>Sekundær:</b> koagulasjon."},
-{"q":"Endotelin","a":"Sterkest karsammentrekkende stoff, frigjøres når veggen skades."},
-{"q":"Virchows triade","a":"Endret <b>blodsammensetning</b>, <b>endotelskade</b>, endret <b>blodstrøm</b> (stase)."},
-{"q":"Arteriell og venøs propp","a":"<b>Arteriell:</b> trombocyttaktivering → infarkt, slag. <b>Venøs:</b> overaktiv koagulasjon → DVT, lungeemboli."},
-{"q":"Blodkoagel består av","a":"Blodplateplugg + fibrin + erytrocytter."}],
-"deep":[{"title":"Hemostasen trinn for trinn","fig":"hemostase","body":"<ol><li><b>Vasokonstriksjon</b> (glatt muskel, endotelin, reflekser).</li><li><b>Blodplateplugg</b>: kollagen aktiverer trombocytter.</li><li><b>Koagulasjon</b>: trombin, fibrinogen → fibrin.</li></ol><p>Etterpå: <b>fibrinolyse</b> med plasmin.</p><p class='trap'>Leukocytter lager ikke pluggen, og plasmin <b>løser opp</b>, det forsterker ikke.</p>"},
-{"title":"Trombose","body":"<p>En propp i en hel åre. En venøs propp fra leggen går til <b>lungene</b> (lungeemboli), ikke til hjertet eller hjernen.</p>"}],
-"quiz":[{"q":"I hvilken rekkefølge foregår de hemostatiske mekanismene?","options":["Plateplugg, koagulasjon, karkontraksjon","Plateplugg, karkontraksjon, koagulasjon","Koagulasjon, plateplugg, karkontraksjon","Karkontraksjon, plateplugg, koagulasjon"],"correct":3,"expl":"","src":"NOKUT apr. 2026, oppg. 5; aug. 2021, oppg. 43"},
-{"q":"Hvilket utsagn om hemostasen er riktig?","options":["Kutt gir vasodilatasjon","Leukocyttene danner blodplateplugg","Pluggen forsterkes med plasminogentråder","Koagulasjonen ender med et fibrinnettverk rundt pluggen"],"correct":3,"expl":"","src":"NOKUT aug. 2021, oppg. 44"},
-{"q":"Hvor lenge lever trombocytter?","options":["Ca. 120 dager","2–3 måneder","Litt mer enn en uke","Ca. et halvt år"],"correct":2,"expl":"","src":"NOKUT apr. 2021, oppg. 87"},
-{"q":"Hvor produseres de fleste koagulasjonsfaktorene?","options":["I blodet","I milten","I beinmargen","I leveren"],"correct":3,"expl":"","src":"NOKUT apr. 2021, oppg. 88"},
-{"q":"Hvilket vitamin er viktig for koagulasjon?","options":["A","D","E","K"],"correct":3,"expl":"","src":"NOKUT apr. 2021, oppg. 89"}],
-"tf":[{"q":"Utsagn om hemostasen","src":"NOKUT aug. 2020, oppg. 7.10","items":[["Hemostasen starter med vasokonstriksjon",true],["Aktiverte blodplater danner fibrinogen",false],["Koagulasjonsfaktorer reagerer, og det dannes fibrin",true],["Hemostasen er fullført når platepluggen er dannet",false]]}],
-"fill":[{"src":"NOKUT des. 2020; apr. 2021; apr. 2022","text":"En skadet blodåre vil spontant [kontrahere|dilatere] fordi den har [glatt muskulatur|trombin|nitrogenoksid] i veggen. Det [reduserer|aktiverer] akutt blødning. [Trombocytter|Erytrocytter|Fibrinogen] som kommer i kontakt med [kollagen|D-dimer|erytrocytter] blir [aktivert|inaktivert] og danner [blodplateplugg|koagulasjonsfaktorer|albumin]. Koagulasjonen [forsterker|hemmer|oppløser] blodplatepluggen ved hjelp av [fibrin|plasmin|troponin]."}],
-"open":[{"q":"Beskriv fasene i hemostasen.","a":"1) <b>Karkontraksjon</b>. 2) <b>Blodplateplugg</b>: trombocytter fester seg til kollagen og aktiveres. 3) <b>Koagulasjon</b>: kaskade, trombin gjør fibrinogen til <b>fibrin</b>. Senere fibrinolyse.","src":"NOKUT des. 2016; apr. 2018; des. 2018; des. 2023"},
-{"q":"Hva kalles prosessen der et koagel løses opp?","a":"<b>Fibrinolyse</b> (plasmin bryter ned fibrin).","src":"NOKUT aug. 2019, oppg. 5f"}]}
+{
+ "title": "Trombocytter og hemostase",
+ "flash": [
+  {
+   "q": "Trombocytter",
+   "a": "<b>Små cellebiter uten kjerne</b> (fra megakaryocytter i rød beinmarg) som <b>stanser blødning</b>: de klistrer seg til skadestedet og danner en blodplateplugg. Lever ca. 8–10 dager."
+  },
+  {
+   "q": "Hemostasens tre trinn",
+   "a": "1 <b>Vasokonstriksjon</b> → 2 <b>blodplateplugg</b> → 3 <b>koagulasjon</b>."
+  },
+  {
+   "q": "Blodplatepluggen",
+   "a": "Trombocytter treffer <b>kollagen</b>, aktiveres, blir klebrige og skiller ut stoffer (ADP, tromboksan) som aktiverer flere."
+  },
+  {
+   "q": "Koagulasjonen",
+   "a": "Kjedereaksjon → <b>trombin</b> gjør <b>fibrinogen</b> om til <b>fibrin</b>, som lager nett rundt pluggen."
+  },
+  {
+   "q": "Fibrinolyse",
+   "a": "<b>Plasmin</b> bryter ned fibrin og løser opp koagelet. D-dimer er nedbrytningsbiter."
+  },
+  {
+   "q": "Hvor lages de fleste koagulasjonsfaktorene, og hvilket vitamin trengs?",
+   "a": "I <b>leveren</b>, og <b>vitamin K</b>."
+  },
+  {
+   "q": "Primær og sekundær hemostase",
+   "a": "<b>Primær:</b> vasokonstriksjon + blodplateplugg. <b>Sekundær:</b> koagulasjon."
+  },
+  {
+   "q": "Endotelin",
+   "a": "Sterkest karsammentrekkende stoff, frigjøres når veggen skades."
+  },
+  {
+   "q": "Virchows triade",
+   "a": "Endret <b>blodsammensetning</b>, <b>endotelskade</b>, endret <b>blodstrøm</b> (stase)."
+  },
+  {
+   "q": "Arteriell og venøs propp",
+   "a": "<b>Arteriell:</b> trombocyttaktivering → infarkt, slag. <b>Venøs:</b> overaktiv koagulasjon → DVT, lungeemboli."
+  },
+  {
+   "q": "Blodkoagel består av",
+   "a": "Blodplateplugg + fibrin + erytrocytter."
+  }
+ ],
+ "deep": [
+  {
+   "title": "Hemostasen trinn for trinn",
+   "fig": "hemostase",
+   "body": "<ol><li><b>Vasokonstriksjon</b> (glatt muskel, endotelin, reflekser).</li><li><b>Blodplateplugg</b>: kollagen aktiverer trombocytter.</li><li><b>Koagulasjon</b>: trombin, fibrinogen → fibrin.</li></ol><p>Etterpå: <b>fibrinolyse</b> med plasmin.</p><p class='trap'>Leukocytter lager ikke pluggen, og plasmin <b>løser opp</b>, det forsterker ikke.</p>"
+  },
+  {
+   "title": "Trombose",
+   "body": "<p>En propp i en hel åre. En venøs propp fra leggen går til <b>lungene</b> (lungeemboli), ikke til hjertet eller hjernen.</p>"
+  }
+ ],
+ "quiz": [
+  {
+   "q": "I hvilken rekkefølge foregår de hemostatiske mekanismene?",
+   "options": [
+    "Plateplugg, koagulasjon, karkontraksjon",
+    "Plateplugg, karkontraksjon, koagulasjon",
+    "Koagulasjon, plateplugg, karkontraksjon",
+    "Karkontraksjon, plateplugg, koagulasjon"
+   ],
+   "correct": 3,
+   "expl": "",
+   "src": "NOKUT apr. 2026, oppg. 5; aug. 2021, oppg. 43"
+  },
+  {
+   "q": "Hvilket utsagn om hemostasen er riktig?",
+   "options": [
+    "Kutt gir vasodilatasjon",
+    "Leukocyttene danner blodplateplugg",
+    "Pluggen forsterkes med plasminogentråder",
+    "Koagulasjonen ender med et fibrinnettverk rundt pluggen"
+   ],
+   "correct": 3,
+   "expl": "",
+   "src": "NOKUT aug. 2021, oppg. 44"
+  },
+  {
+   "q": "Hvor lenge lever trombocytter?",
+   "options": [
+    "Ca. 120 dager",
+    "2–3 måneder",
+    "Litt mer enn en uke",
+    "Ca. et halvt år"
+   ],
+   "correct": 2,
+   "expl": "",
+   "src": "NOKUT apr. 2021, oppg. 87"
+  },
+  {
+   "q": "Hvor produseres de fleste koagulasjonsfaktorene?",
+   "options": [
+    "I blodet",
+    "I milten",
+    "I beinmargen",
+    "I leveren"
+   ],
+   "correct": 3,
+   "expl": "",
+   "src": "NOKUT apr. 2021, oppg. 88"
+  },
+  {
+   "q": "Hvilket vitamin er viktig for koagulasjon?",
+   "options": [
+    "A",
+    "D",
+    "E",
+    "K"
+   ],
+   "correct": 3,
+   "expl": "",
+   "src": "NOKUT apr. 2021, oppg. 89"
+  }
+ ],
+ "tf": [
+  {
+   "q": "Utsagn om hemostasen",
+   "src": "NOKUT aug. 2020, oppg. 7.10",
+   "items": [
+    [
+     "Hemostasen starter med vasokonstriksjon",
+     true
+    ],
+    [
+     "Aktiverte blodplater danner fibrinogen",
+     false
+    ],
+    [
+     "Koagulasjonsfaktorer reagerer, og det dannes fibrin",
+     true
+    ],
+    [
+     "Hemostasen er fullført når platepluggen er dannet",
+     false
+    ]
+   ]
+  }
+ ],
+ "fill": [
+  {
+   "src": "NOKUT des. 2020; apr. 2021; apr. 2022",
+   "text": "En skadet blodåre vil spontant [kontrahere|dilatere] fordi den har [glatt muskulatur|trombin|nitrogenoksid] i veggen. Det [reduserer|aktiverer] akutt blødning. [Trombocytter|Erytrocytter|Fibrinogen] som kommer i kontakt med [kollagen|D-dimer|erytrocytter] blir [aktivert|inaktivert] og danner [blodplateplugg|koagulasjonsfaktorer|albumin]. Koagulasjonen [forsterker|hemmer|oppløser] blodplatepluggen ved hjelp av [fibrin|plasmin|troponin]."
+  }
+ ],
+ "open": [
+  {
+   "q": "Beskriv fasene i hemostasen.",
+   "a": "1) <b>Karkontraksjon</b>. 2) <b>Blodplateplugg</b>: trombocytter fester seg til kollagen og aktiveres. 3) <b>Koagulasjon</b>: kaskade, trombin gjør fibrinogen til <b>fibrin</b>. Senere fibrinolyse.",
+   "src": "NOKUT des. 2016; apr. 2018; des. 2018; des. 2023"
+  },
+  {
+   "q": "Hva kalles prosessen der et koagel løses opp?",
+   "a": "<b>Fibrinolyse</b> (plasmin bryter ned fibrin).",
+   "src": "NOKUT aug. 2019, oppg. 5f"
+  }
+ ]
+}

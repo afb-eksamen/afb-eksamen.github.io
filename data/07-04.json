@@ -1,10 +1,48 @@
-{"title":"Lukt og smak","flash":[
-{"q":"Hvilken type reseptorer har lukt- og smakscellene?","a":"<b>Kjemoreseptorer.</b>"},
-{"q":"Hvor sitter luktesansecellene?","a":"I slimhinnen i <b>taket av nesehulen</b>. Stoffene må løses i slimet."},
-{"q":"Hvor tolkes lukt?","a":"Luktenerven (I) → luktekolben → <b>luktesentrene i temporallappen</b>. Nær det limbiske systemet: lukt vekker minner."},
-{"q":"De fem smakskvalitetene","a":"<b>Søtt, surt, salt, bittert og umami.</b>"},
-{"q":"Hvor sitter smakscellene?","a":"I <b>smaksløker</b>, mest på tungen. Alle smaksløker kan registrere alle fem kvalitetene."},
-{"q":"Fjernsans vs. nærsans","a":"Lukt er en <b>fjernsans</b>, smak en <b>nærsans</b>."},
-{"q":"Hvorfor smaker maten mindre når nesen er tett?","a":"Mye av «smaken» er egentlig <b>lukt</b>."}],
-"deep":[],
-"quiz":[{"q":"Luktesansecellene sitter øverst i nesehulen. Hvilken type reseptorer har de?","options":["Kjemoreseptorer","Baroreseptorer","Mekanoreseptorer","Fotoreseptorer"],"correct":0,"expl":"","src":"NOKUT aug. 2018, oppg. 7.10"}]}
+{
+ "title": "Lukt og smak",
+ "flash": [
+  {
+   "q": "Hvilken type reseptorer har lukt- og smakscellene?",
+   "a": "<b>Kjemoreseptorer.</b>"
+  },
+  {
+   "q": "Hvor sitter luktesansecellene?",
+   "a": "I slimhinnen i <b>taket av nesehulen</b>. Stoffene må løses i slimet."
+  },
+  {
+   "q": "Hvor tolkes lukt?",
+   "a": "Luktenerven (I) → luktekolben → <b>luktesentrene i temporallappen</b>. Nær det limbiske systemet: lukt vekker minner."
+  },
+  {
+   "q": "De fem smakskvalitetene",
+   "a": "<b>Søtt, surt, salt, bittert og umami.</b>"
+  },
+  {
+   "q": "Hvor sitter smakscellene?",
+   "a": "I <b>smaksløker</b>, mest på tungen. Alle smaksløker kan registrere alle fem kvalitetene."
+  },
+  {
+   "q": "Fjernsans vs. nærsans",
+   "a": "<b>Fjernsans</b>: registrerer noe på avstand (lukt, syn, hørsel). <b>Nærsans</b>: krever direkte kontakt (smak, berøring). Lukt er en fjernsans, smak en nærsans."
+  },
+  {
+   "q": "Hvorfor smaker maten mindre når nesen er tett?",
+   "a": "Mye av «smaken» er egentlig <b>lukt</b>."
+  }
+ ],
+ "deep": [],
+ "quiz": [
+  {
+   "q": "Luktesansecellene sitter øverst i nesehulen. Hvilken type reseptorer har de?",
+   "options": [
+    "Kjemoreseptorer",
+    "Baroreseptorer",
+    "Mekanoreseptorer",
+    "Fotoreseptorer"
+   ],
+   "correct": 0,
+   "expl": "",
+   "src": "NOKUT aug. 2018, oppg. 7.10"
+  }
+ ]
+}

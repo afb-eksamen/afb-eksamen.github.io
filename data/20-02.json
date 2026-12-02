@@ -3,7 +3,7 @@
  "flash": [
   {
    "q": "Osteoblaster",
-   "a": "<b>Bygger</b> nytt beinvev."
+   "a": "<b>Bygger</b> nytt beinvev.<br><br>(Viktige ved vekst og når et brudd gror. Belastning stimulerer dem.)"
   },
   {
    "q": "Osteoklaster",
@@ -43,7 +43,7 @@
   },
   {
    "q": "Hvor er rød beinmarg hos voksne?",
-   "a": "I <b>spongiøst bein</b>, mest i <b>flate knokler</b>."
+   "a": "I <b>spongiøst bein</b>, mest i <b>flate knokler</b>.<br><br>(F.eks. bekken, brystbein, ribbein og virvler. Hos barn finnes rød beinmarg også i rørknoklene.)"
   },
   {
    "q": "Bruskvev",

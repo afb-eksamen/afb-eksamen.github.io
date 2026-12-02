@@ -1,8 +1,54 @@
-{"title":"Membranpotensialet","flash":[
-{"q":"Hva er membranpotensialet?","a":"En <b>elektrisk spenningsforskjell</b> mellom innsiden og utsiden av cellemembranen."},
-{"q":"Hvilepotensialet i en nervecelle","a":"Ca. <b>−70 mV</b>: innsiden er negativ."},
-{"q":"Hvorfor er innsiden negativ i hvile?","a":"1) Na⁺-K⁺-pumpen pumper ut 3 positive og inn 2. 2) <b>K⁺ lekker ut</b> lettere enn Na⁺ kommer inn. 3) Store negative proteiner blir inne."},
-{"q":"Hva utløser et aksjonspotensial?","a":"<b>Åpning av Na⁺-kanaler</b>: Na⁺ strømmer inn, og innsiden blir positiv (depolarisering)."}],
-"deep":[{"title":"Hvorfor innsiden er negativ","fig":"hvilepotensial","body":"<ol><li><b>Na⁺-K⁺-pumpen</b> pumper 3 Na⁺ ut og 2 K⁺ inn.</li><li>Membranen slipper <b>K⁺</b> lettere gjennom, så K⁺ lekker ut med positiv ladning.</li><li>Store <b>negative proteiner</b> kan ikke komme ut.</li></ol><p>Resultat: ca. −70 mV i nerveceller. Grunnlaget for nerveimpulser og muskelkontraksjon.</p>"}],
-"quiz":[{"q":"Hva kan utløse et aksjonspotensial i nevronets cellemembran?","options":["Lukking av K⁺-kanaler","Lukking av Na⁺-kanaler","Åpning av Na⁺-kanaler","Åpning av K⁺-kanaler"],"correct":2,"expl":"Na⁺ strømmer inn → depolarisering.","src":"NOKUT aug. 2021, oppg. 69"},
-{"q":"Hvilken påstand om cellemembranen er riktig?","options":["Er ugjennomtrengelig for vann","Består av nukleinsyrer","Har antigener i overflaten","Er positivt ladet på innsiden"],"correct":2,"expl":"I hvile er innsiden negativ.","src":"NOKUT des. 2020"}]}
+{
+ "title": "Membranpotensialet",
+ "flash": [
+  {
+   "q": "Hva er membranpotensialet?",
+   "a": "En <b>elektrisk spenningsforskjell</b> mellom innsiden og utsiden av cellemembranen."
+  },
+  {
+   "q": "Hvilepotensialet i en nervecelle",
+   "a": "Ca. <b>−70 mV</b>: innsiden er negativ.<br><br>(Skyldes Na⁺-K⁺-pumpen, at K⁺ lekker ut, og store negative proteiner som blir inne i cellen.)"
+  },
+  {
+   "q": "Hvorfor er innsiden negativ i hvile?",
+   "a": "1) Na⁺-K⁺-pumpen pumper ut 3 positive og inn 2. 2) <b>K⁺ lekker ut</b> lettere enn Na⁺ kommer inn. 3) Store negative proteiner blir inne."
+  },
+  {
+   "q": "Hva utløser et aksjonspotensial?",
+   "a": "<b>Åpning av Na⁺-kanaler</b>: Na⁺ strømmer inn, og innsiden blir positiv (depolarisering)."
+  }
+ ],
+ "deep": [
+  {
+   "title": "Hvorfor innsiden er negativ",
+   "fig": "hvilepotensial",
+   "body": "<ol><li><b>Na⁺-K⁺-pumpen</b> pumper 3 Na⁺ ut og 2 K⁺ inn.</li><li>Membranen slipper <b>K⁺</b> lettere gjennom, så K⁺ lekker ut med positiv ladning.</li><li>Store <b>negative proteiner</b> kan ikke komme ut.</li></ol><p>Resultat: ca. −70 mV i nerveceller. Grunnlaget for nerveimpulser og muskelkontraksjon.</p>"
+  }
+ ],
+ "quiz": [
+  {
+   "q": "Hva kan utløse et aksjonspotensial i nevronets cellemembran?",
+   "options": [
+    "Lukking av K⁺-kanaler",
+    "Lukking av Na⁺-kanaler",
+    "Åpning av Na⁺-kanaler",
+    "Åpning av K⁺-kanaler"
+   ],
+   "correct": 2,
+   "expl": "Na⁺ strømmer inn → depolarisering.",
+   "src": "NOKUT aug. 2021, oppg. 69"
+  },
+  {
+   "q": "Hvilken påstand om cellemembranen er riktig?",
+   "options": [
+    "Er ugjennomtrengelig for vann",
+    "Består av nukleinsyrer",
+    "Har antigener i overflaten",
+    "Er positivt ladet på innsiden"
+   ],
+   "correct": 2,
+   "expl": "I hvile er innsiden negativ.",
+   "src": "NOKUT des. 2020"
+  }
+ ]
+}

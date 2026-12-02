@@ -3,7 +3,7 @@
  "flash": [
   {
    "q": "Syklusens lengde og dag 1",
-   "a": "Ca. <b>28 dager</b>. Dag 1 = første blødningsdag."
+   "a": "Ca. <b>28 dager</b>. Dag 1 = første blødningsdag.<br><br>(Lengden varierer ofte fra 21 til 35 dager. Eggløsningen kommer ca. 14 dager før neste menstruasjon.)"
   },
   {
    "q": "Eggstokken (ovarium) gjennom syklusen",
@@ -15,7 +15,7 @@
   },
   {
    "q": "Hva utløser eggløsningen?",
-   "a": "Mye østrogen gir en kraftig <b>LH-topp</b>."
+   "a": "Mye østrogen gir en kraftig <b>LH-topp</b>.<br><br>(Dette er positiv tilbakekobling: høyt østrogen øker LH i stedet for å hemme det.)"
   },
   {
    "q": "Når er progesteron høyest?",
@@ -23,7 +23,7 @@
   },
   {
    "q": "Når øker østrogen?",
-   "a": "<b>Fram mot eggløsningen.</b>"
+   "a": "<b>Fram mot eggløsningen.</b><br><br>(Den voksende follikkelen lager mer og mer østrogen, som bygger opp endometriet.)"
   },
   {
    "q": "Hvorfor kommer menstruasjonen?",
@@ -31,7 +31,7 @@
   },
   {
    "q": "Felle: Avstøtes myometriet ved menstruasjon?",
-   "a": "Nei, <b>endometriet</b>."
+   "a": "Nei, <b>endometriet</b>.<br><br>(Det er slimhinnen (endometriet) som støtes av. Myometriet er muskellaget som trekker seg sammen og gir menstruasjonssmerter.)"
   }
  ],
  "deep": [

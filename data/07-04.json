@@ -3,7 +3,7 @@
  "flash": [
   {
    "q": "Hvilken type reseptorer har lukt- og smakscellene?",
-   "a": "<b>Kjemoreseptorer.</b>"
+   "a": "<b>Kjemoreseptorer.</b><br><br>(De reagerer på kjemiske stoffer som må være løst i væske: i slimet i nesen eller i spyttet.)"
   },
   {
    "q": "Hvor sitter luktesansecellene?",
@@ -15,7 +15,7 @@
   },
   {
    "q": "De fem smakskvalitetene",
-   "a": "<b>Søtt, surt, salt, bittert og umami.</b>"
+   "a": "<b>Søtt, surt, salt, bittert og umami.</b><br><br>(Umami er smaken av glutamat, f.eks. i buljong, parmesan og soyasaus.)"
   },
   {
    "q": "Hvor sitter smakscellene?",
@@ -27,7 +27,7 @@
   },
   {
    "q": "Hvorfor smaker maten mindre når nesen er tett?",
-   "a": "Mye av «smaken» er egentlig <b>lukt</b>."
+   "a": "Mye av «smaken» er egentlig <b>lukt</b>.<br><br>(Vi kjenner bare de fem smakskvalitetene med tungen. Resten av «smaken» er luktmolekyler som når nesen bakfra.)"
   }
  ],
  "deep": [],

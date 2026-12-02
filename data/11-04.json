@@ -15,7 +15,7 @@
   },
   {
    "q": "Total perifer motstand (TPM)",
-   "a": "Motstanden blodet møter, mest i <b>arteriolene</b>."
+   "a": "Motstanden blodet møter, mest i <b>arteriolene</b>.<br><br>(Øker ved vasokonstriksjon og synker ved vasodilatasjon. BT = MV × TPM.)"
   },
   {
    "q": "Vasokonstriksjon i arteriolene",
@@ -27,7 +27,7 @@
   },
   {
    "q": "Hva bidrar mest til motstanden i arteriolene?",
-   "a": "<b>Blodårens diameter.</b>"
+   "a": "<b>Blodårens diameter.</b><br><br>(Liten endring i diameteren gir stor endring i motstanden. Halvert diameter gir ca. 16 ganger så stor motstand.)"
   },
   {
    "q": "Lokal autoregulering av blodstrøm",

@@ -3,7 +3,7 @@
  "flash": [
   {
    "q": "Tidevolum",
-   "a": "Luft inn og ut i én vanlig innpust: <b>500 ml</b>."
+   "a": "Luft inn og ut i én vanlig innpust: <b>500 ml</b>.<br><br>(I hvile puster vi ca. 0,5 L inn og ut per åndedrag. Ca. 150 ml av dette blir i dødrommet.)"
   },
   {
    "q": "Dødrom",
@@ -11,7 +11,7 @@
   },
   {
    "q": "Normal respirasjonsfrekvens",
-   "a": "Ca. <b>12–20</b> per minutt hos voksne i hvile."
+   "a": "Ca. <b>12–20</b> per minutt hos voksne i hvile.<br><br>(Rask pust kalles takypné, f.eks. ved feber, angst eller lungebetennelse.)"
   },
   {
    "q": "Vitalkapasitet",
@@ -39,11 +39,11 @@
   },
   {
    "q": "pO₂ og pCO₂ i arterieblod",
-   "a": "pO₂ ca. <b>13 kPa</b>, pCO₂ ca. <b>5,3 kPa</b>."
+   "a": "pO₂ ca. <b>13 kPa</b>, pCO₂ ca. <b>5,3 kPa</b>.<br><br>(Arterieblod kommer rett fra lungene og har mye O₂ og lite CO₂.)"
   },
   {
    "q": "pO₂ og pCO₂ i venøst blod",
-   "a": "pO₂ ca. <b>5 kPa</b>, pCO₂ ca. <b>6 kPa</b>."
+   "a": "pO₂ ca. <b>5 kPa</b>, pCO₂ ca. <b>6 kPa</b>.<br><br>(Venøst blod har gitt fra seg O₂ og tatt opp CO₂ i vevet.)"
   },
   {
    "q": "Hyperventilering",

@@ -31,19 +31,19 @@
   },
   {
    "q": "P-takken",
-   "a": "Depolarisering av <b>atriene</b>."
+   "a": "Depolarisering av <b>atriene</b>.<br><br>(Den lille første bølgen på EKG-et, rett før atriene trekker seg sammen.)"
   },
   {
    "q": "QRS-komplekset",
-   "a": "Depolarisering av <b>ventriklene</b>."
+   "a": "Depolarisering av <b>ventriklene</b>.<br><br>(Den store toppen på EKG-et, rett før ventriklene trekker seg sammen. Atrienes repolarisering skjules her.)"
   },
   {
    "q": "T-takken",
-   "a": "Repolarisering av <b>ventriklene</b>."
+   "a": "Repolarisering av <b>ventriklene</b>.<br><br>(Ventriklene «lader opp» igjen før neste slag.)"
   },
   {
    "q": "Hvilken del av EKG svarer til AV-knuten?",
-   "a": "<b>Fra P til Q.</b>"
+   "a": "<b>Fra P til Q.</b><br><br>(Den flate strekningen mellom P og Q viser forsinkelsen i AV-knuten.)"
   },
   {
    "q": "Hva registrerer et EKG?",

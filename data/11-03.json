@@ -11,15 +11,15 @@
   },
   {
    "q": "A. brachialis (overarmsarterien)",
-   "a": "<b>Overarmen</b>, kjennes i albuebøyen."
+   "a": "<b>Overarmen</b>, kjennes i albuebøyen.<br><br>(Her setter vi stetoskopet når vi måler blodtrykket.)"
   },
   {
    "q": "A. radialis (spolebeinsarterien)",
-   "a": "<b>Underarmen</b>, tommelsiden av håndleddet."
+   "a": "<b>Underarmen</b>, tommelsiden av håndleddet.<br><br>(Her kjenner vi vanligvis pulsen.)"
   },
   {
    "q": "A. renalis (nyrearterien)",
-   "a": "Til <b>nyrene</b>, i buken."
+   "a": "Til <b>nyrene</b>, i buken.<br><br>(Går fra aorta abdominalis til hver nyre og fører ca. 20–25 % av minuttvolumet.)"
   },
   {
    "q": "A. iliaca communis (felles hoftearterie)",
@@ -27,15 +27,15 @@
   },
   {
    "q": "A. femoralis (lårarterien)",
-   "a": "<b>Låret</b>, kjennes i lysken."
+   "a": "<b>Låret</b>, kjennes i lysken.<br><br>(Brukes ofte til å føre inn katetre, f.eks. ved hjerteundersøkelser.)"
   },
   {
    "q": "A. poplitea (knehasearterien)",
-   "a": "I <b>knehasen</b>."
+   "a": "I <b>knehasen</b>.<br><br>(Fortsettelsen av a. femoralis bak kneet. Pulsen kjennes i knehasen.)"
   },
   {
    "q": "A. tibialis posterior (bakre leggarterie)",
-   "a": "<b>Leggen</b>, bak indre ankelknoke."
+   "a": "<b>Leggen</b>, bak indre ankelknoke.<br><br>(Pulsen kjennes bak den indre ankelknoken. Brukes for å sjekke blodsirkulasjonen i føttene.)"
   },
   {
    "q": "A. dorsalis pedis (fotryggarterien)",

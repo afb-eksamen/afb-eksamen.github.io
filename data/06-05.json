@@ -1,14 +1,78 @@
-{"title":"Gliaceller, grå og hvit substans","flash":[
-{"q":"Astrocytter","a":"CNS: støtte, næring, kontrollerer ioner, fjerner nevrotransmittere, del av <b>blod-hjerne-barrieren</b>."},
-{"q":"Oligodendrocytter","a":"Lager <b>myelin i CNS</b>."},
-{"q":"Mikroglia","a":"<b>Immunceller i CNS</b>, fagocytterer som makrofager."},
-{"q":"Ependymceller","a":"Kler ventriklene, lager <b>cerebrospinalvæske</b>."},
-{"q":"Schwanns celler","a":"Lager <b>myelin i PNS</b>."},
-{"q":"Satellittceller","a":"Støtte rundt cellekropper i ganglier (PNS)."},
-{"q":"Grå substans","a":"<b>Cellekropper, dendritter og synapser.</b> Ytterst i hjernen (barken), innerst i ryggmargen (sommerfugl)."},
-{"q":"Hvit substans","a":"<b>Myeliniserte aksoner.</b> Innerst i hjernen, ytterst i ryggmargen."},
-{"q":"Nevn to funksjoner til gliacellene","a":"Lage <b>myelin</b>, ernære og støtte nervecellene, del av <b>blod-hjerne-barrieren</b>, fagocytose (mikroglia), lage cerebrospinalvæske."}],
-"deep":[{"title":"Grå og hvit substans","fig":"graa-hvit","body":"<table><tr><th></th><th>Grå</th><th>Hvit</th></tr><tr><td>Inneholder</td><td>cellekropper, dendritter, synapser</td><td>myeliniserte aksoner</td></tr><tr><td>Hjernen</td><td><b>ytterst</b> (bark) + dype kjerner</td><td>innenfor</td></tr><tr><td>Ryggmargen</td><td><b>innerst</b> (H-form)</td><td>ytterst</td></tr></table><p class='tip'>Grå = behandler. Hvit = ledninger.</p>"},
-{"title":"Gliacellene","body":"<table><tr><th>Celle</th><th>Hvor</th><th>Jobb</th></tr><tr><td>Astrocytter</td><td>CNS</td><td>næring, miljø, blod-hjerne-barriere</td></tr><tr><td>Oligodendrocytter</td><td>CNS</td><td>myelin</td></tr><tr><td>Mikroglia</td><td>CNS</td><td>forsvar</td></tr><tr><td>Ependymceller</td><td>CNS</td><td>cerebrospinalvæske</td></tr><tr><td>Schwanns celler</td><td>PNS</td><td>myelin</td></tr><tr><td>Satellittceller</td><td>PNS</td><td>støtte i ganglier</td></tr></table>"}],
-"quiz":[{"q":"Hvilke funksjoner har myelin?","options":["Produserer cerebrospinalvæske","Beskytter hjernevevet mot uønskede stoffer","Fungerer som nevrotransmitter","Isolerer aksonet og øker nerveledningshastigheten"],"correct":3,"expl":"","src":"NOKUT apr. 2017, oppg. 5.7"},
-{"q":"Hvor ligger den grå substansen i ryggmargen?","options":["Ytterst","Innerst, formet som en H","Bare i bakre rot","Den finnes ikke i ryggmargen"],"correct":1,"expl":"Omvendt av hjernen.","src":"Øvingsoppgave"}]}
+{
+ "title": "Gliaceller, grå og hvit substans",
+ "flash": [
+  {
+   "q": "Astrocytter",
+   "a": "CNS: støtte, næring, kontrollerer ioner, fjerner nevrotransmittere, del av <b>blod-hjerne-barrieren</b>."
+  },
+  {
+   "q": "Oligodendrocytter",
+   "a": "Lager <b>myelin i CNS</b>.<br><br>(Én oligodendrocytt kan lage myelin rundt flere aksoner. Ved MS angripes dette myelinet.)"
+  },
+  {
+   "q": "Mikroglia",
+   "a": "<b>Immunceller i CNS</b>, fagocytterer som makrofager."
+  },
+  {
+   "q": "Ependymceller",
+   "a": "Kler ventriklene, lager <b>cerebrospinalvæske</b>.<br><br>(De kler ventriklene og sentralkanalen, og er en del av plexus choroideus.)"
+  },
+  {
+   "q": "Schwanns celler",
+   "a": "Lager <b>myelin i PNS</b>.<br><br>(Én Schwann-celle myeliniserer én bit av ett akson. Perifere nerver kan derfor vokse ut igjen etter skade.)"
+  },
+  {
+   "q": "Satellittceller",
+   "a": "Støtte rundt cellekropper i ganglier (PNS)."
+  },
+  {
+   "q": "Grå substans",
+   "a": "<b>Cellekropper, dendritter og synapser.</b> Ytterst i hjernen (barken), innerst i ryggmargen (sommerfugl)."
+  },
+  {
+   "q": "Hvit substans",
+   "a": "<b>Myeliniserte aksoner.</b> Innerst i hjernen, ytterst i ryggmargen."
+  },
+  {
+   "q": "Nevn to funksjoner til gliacellene",
+   "a": "Lage <b>myelin</b>, ernære og støtte nervecellene, del av <b>blod-hjerne-barrieren</b>, fagocytose (mikroglia), lage cerebrospinalvæske."
+  }
+ ],
+ "deep": [
+  {
+   "title": "Grå og hvit substans",
+   "fig": "graa-hvit",
+   "body": "<table><tr><th></th><th>Grå</th><th>Hvit</th></tr><tr><td>Inneholder</td><td>cellekropper, dendritter, synapser</td><td>myeliniserte aksoner</td></tr><tr><td>Hjernen</td><td><b>ytterst</b> (bark) + dype kjerner</td><td>innenfor</td></tr><tr><td>Ryggmargen</td><td><b>innerst</b> (H-form)</td><td>ytterst</td></tr></table><p class='tip'>Grå = behandler. Hvit = ledninger.</p>"
+  },
+  {
+   "title": "Gliacellene",
+   "body": "<table><tr><th>Celle</th><th>Hvor</th><th>Jobb</th></tr><tr><td>Astrocytter</td><td>CNS</td><td>næring, miljø, blod-hjerne-barriere</td></tr><tr><td>Oligodendrocytter</td><td>CNS</td><td>myelin</td></tr><tr><td>Mikroglia</td><td>CNS</td><td>forsvar</td></tr><tr><td>Ependymceller</td><td>CNS</td><td>cerebrospinalvæske</td></tr><tr><td>Schwanns celler</td><td>PNS</td><td>myelin</td></tr><tr><td>Satellittceller</td><td>PNS</td><td>støtte i ganglier</td></tr></table>"
+  }
+ ],
+ "quiz": [
+  {
+   "q": "Hvilke funksjoner har myelin?",
+   "options": [
+    "Produserer cerebrospinalvæske",
+    "Beskytter hjernevevet mot uønskede stoffer",
+    "Fungerer som nevrotransmitter",
+    "Isolerer aksonet og øker nerveledningshastigheten"
+   ],
+   "correct": 3,
+   "expl": "",
+   "src": "NOKUT apr. 2017, oppg. 5.7"
+  },
+  {
+   "q": "Hvor ligger den grå substansen i ryggmargen?",
+   "options": [
+    "Ytterst",
+    "Innerst, formet som en H",
+    "Bare i bakre rot",
+    "Den finnes ikke i ryggmargen"
+   ],
+   "correct": 1,
+   "expl": "Omvendt av hjernen.",
+   "src": "Øvingsoppgave"
+  }
+ ]
+}

@@ -1,8 +1,46 @@
-{"title":"Ryggmargen","flash":[
-{"q":"Hvor ligger ryggmargen, og hvor langt ned går den?","a":"I <b>virvelkanalen</b>, fra hjernestammen til ca. <b>1.–2. lendevirvel</b>. Spinalpunksjon tas lavere."},
-{"q":"Hvor mange par spinalnerver?","a":"<b>31 par</b>, ett fra hvert segment."},
-{"q":"Bakre (dorsal) rot","a":"<b>Sensoriske</b> fibrer <b>inn</b> til ryggmargen. Cellekroppene i spinalgangliet."},
-{"q":"Fremre (ventral) rot","a":"<b>Motoriske</b> (og autonome) fibrer <b>ut</b>."},
-{"q":"Huskeregel for røttene","a":"<b>D</b>orsal = <b>D</b>ata inn. <b>V</b>entral = <b>V</b>irker ut."}],
-"deep":[{"title":"Ryggmargssegmentet","fig":"ryggmarg","body":"<p>Hvert segment har en <b>bakre rot</b> (sensorisk, inn, med spinalganglion) og en <b>fremre rot</b> (motorisk, ut) på hver side. De slår seg sammen til én <b>spinalnerve</b> med både sensoriske og motoriske fibrer.</p>"}],
-"quiz":[{"q":"Hvilken type nervefibre finnes i den ventrale nerveroten?","options":["Sensoriske og motoriske","Sensoriske","Afferente","Motoriske"],"correct":3,"expl":"Ventral = virker ut.","src":"NOKUT apr. 2021, oppg. 95"}]}
+{
+ "title": "Ryggmargen",
+ "flash": [
+  {
+   "q": "Hvor ligger ryggmargen, og hvor langt ned går den?",
+   "a": "I <b>virvelkanalen</b>, fra hjernestammen til ca. <b>1.–2. lendevirvel</b>. Spinalpunksjon tas lavere."
+  },
+  {
+   "q": "Hvor mange par spinalnerver?",
+   "a": "<b>31 par</b>, ett fra hvert segment.<br><br>(8 cervikale, 12 torakale, 5 lumbale, 5 sakrale og 1 coccygeal.)"
+  },
+  {
+   "q": "Bakre (dorsal) rot",
+   "a": "<b>Sensoriske</b> fibrer <b>inn</b> til ryggmargen. Cellekroppene i spinalgangliet."
+  },
+  {
+   "q": "Fremre (ventral) rot",
+   "a": "<b>Motoriske</b> (og autonome) fibrer <b>ut</b>."
+  },
+  {
+   "q": "Huskeregel for røttene",
+   "a": "<b>D</b>orsal = <b>D</b>ata inn. <b>V</b>entral = <b>V</b>irker ut."
+  }
+ ],
+ "deep": [
+  {
+   "title": "Ryggmargssegmentet",
+   "fig": "ryggmarg",
+   "body": "<p>Hvert segment har en <b>bakre rot</b> (sensorisk, inn, med spinalganglion) og en <b>fremre rot</b> (motorisk, ut) på hver side. De slår seg sammen til én <b>spinalnerve</b> med både sensoriske og motoriske fibrer.</p>"
+  }
+ ],
+ "quiz": [
+  {
+   "q": "Hvilken type nervefibre finnes i den ventrale nerveroten?",
+   "options": [
+    "Sensoriske og motoriske",
+    "Sensoriske",
+    "Afferente",
+    "Motoriske"
+   ],
+   "correct": 3,
+   "expl": "Ventral = virker ut.",
+   "src": "NOKUT apr. 2021, oppg. 95"
+  }
+ ]
+}

@@ -2,29 +2,131 @@
  "title": "Oppbygning og barriereforsvaret",
  "notion": "4173e1e711e981ea837fd529104c45a5",
  "flash": [
-  {"q": "Hva er immunforsvarets tre hovedoppgaver?", "a": "1) Hindre og uskadeliggjøre <b>mikroorganismer</b>. 2) Fjerne <b>kreftceller</b> og andre unormale celler. 3) Sette i gang <b>inflammasjon</b> ved vevsskade, så døde og skadde celler fjernes. I tillegg danner det ervervede forsvaret <b>hukommelse</b>."},
-  {"q": "Hvilke tre deler har immunforsvaret?", "a": "<b>Ytre medfødt</b> (barriereforsvaret), <b>indre medfødt</b> og <b>ervervet spesifikt</b>."},
-  {"q": "Hovedfunksjon: ytre medfødt forsvar", "a": "<b>Hindrer inntrenging</b> og vekst av mikrober."},
-  {"q": "Hovedfunksjon: indre medfødt forsvar", "a": "<b>Samme reaksjonsmønster</b> mot alt fremmed. Raskt, uspesifikt, ingen hukommelse."},
-  {"q": "Hovedfunksjon: ervervet spesifikt forsvar", "a": "<b>Spesiell reaksjon</b> tilpasset hvert enkelt antigen. Tregt første gang (1–2 uker), men danner hukommelse."},
-  {"q": "Hva er et antigen?", "a": "Et stoff (ofte et protein på overflaten av en mikrobe) som kan <b>aktivere det ervervede spesifikke immunforsvaret</b>."},
-  {"q": "Nevn eksempler på barriereforsvaret", "a": "Hel hud (<b>flerlaget plateepitel</b>), slimhinner med slim, <b>cilier</b>, hoste og nysing, <b>lav pH</b> (hud, skjede, magesekk), enzymer (lysozym) i tårer og spytt, skylling med urin, avskalling og <b>normalflora</b>."},
-  {"q": "Hvordan beskytter normalfloraen oss?", "a": "Den <b>utkonkurrerer</b> sykdomsfremkallende mikroorganismer."},
-  {"q": "Hva er pH i huden, skjeden og magesekken?", "a": "Huden ca. <b>5,5</b>, skjeden ca. <b>3,5</b>, magesekken ca. <b>1–2</b>."},
-  {"q": "Felle: Hører makrofager og nøytrofile granulocytter til barriereforsvaret?", "a": "Nei. De er celler i det <b>indre medfødte</b> forsvaret. Barriereforsvaret er hindringer som hud, slim, cilier, pH og normalflora."}
+  {
+   "q": "Hva er immunforsvarets tre hovedoppgaver?",
+   "a": "1) Hindre og uskadeliggjøre <b>mikroorganismer</b>. 2) Fjerne <b>kreftceller</b> og andre unormale celler. 3) Sette i gang <b>inflammasjon</b> ved vevsskade, så døde og skadde celler fjernes. I tillegg danner det ervervede forsvaret <b>hukommelse</b>."
+  },
+  {
+   "q": "Hvilke tre deler har immunforsvaret?",
+   "a": "<b>Ytre medfødt</b> (barriereforsvaret), <b>indre medfødt</b> og <b>ervervet spesifikt</b>."
+  },
+  {
+   "q": "Hovedfunksjon: ytre medfødt forsvar",
+   "a": "<b>Hindrer inntrenging</b> og vekst av mikrober.<br><br>(Eksempler: hel hud, slimhinner, cilier, magesyre og normalflora.)"
+  },
+  {
+   "q": "Hovedfunksjon: indre medfødt forsvar",
+   "a": "<b>Samme reaksjonsmønster</b> mot alt fremmed. Raskt, uspesifikt, ingen hukommelse."
+  },
+  {
+   "q": "Hovedfunksjon: ervervet spesifikt forsvar",
+   "a": "<b>Spesiell reaksjon</b> tilpasset hvert enkelt antigen. Tregt første gang (1–2 uker), men danner hukommelse."
+  },
+  {
+   "q": "Hva er et antigen?",
+   "a": "Et stoff (ofte et protein på overflaten av en mikrobe) som kan <b>aktivere det ervervede spesifikke immunforsvaret</b>."
+  },
+  {
+   "q": "Nevn eksempler på barriereforsvaret",
+   "a": "Hel hud (<b>flerlaget plateepitel</b>), slimhinner med slim, <b>cilier</b>, hoste og nysing, <b>lav pH</b> (hud, skjede, magesekk), enzymer (lysozym) i tårer og spytt, skylling med urin, avskalling og <b>normalflora</b>."
+  },
+  {
+   "q": "Hvordan beskytter normalfloraen oss?",
+   "a": "Den <b>utkonkurrerer</b> sykdomsfremkallende mikroorganismer."
+  },
+  {
+   "q": "Hva er pH i huden, skjeden og magesekken?",
+   "a": "Huden ca. <b>5,5</b>, skjeden ca. <b>3,5</b>, magesekken ca. <b>1–2</b>."
+  },
+  {
+   "q": "Felle: Hører makrofager og nøytrofile granulocytter til barriereforsvaret?",
+   "a": "Nei. De er celler i det <b>indre medfødte</b> forsvaret. Barriereforsvaret er hindringer som hud, slim, cilier, pH og normalflora."
+  }
  ],
  "deep": [
-  {"title": "De tre delene av immunforsvaret", "fig": "tre-deler",
-   "body": "<table><tr><th>Del</th><th>Kjennetegn</th><th>Eksempler</th></tr><tr><td><b>Ytre medfødt</b> (barriere)</td><td>«Du kommer ikke inn»</td><td>Hud, slimhinner, cilier, lav pH, normalflora</td></tr><tr><td><b>Indre medfødt</b></td><td>«Du ser fremmed ut, jeg spiser deg». Likt hver gang, raskt, ingen hukommelse</td><td>Fagocytter, mastceller, NK-celler. Komplement, interferon, CRP. Inflammasjon og feber</td></tr><tr><td><b>Ervervet spesifikt</b></td><td>Angriper én bestemt mikrobe. Tregt første gang, men husker</td><td>B-lymfocytter (antistoffer) og T-lymfocytter</td></tr></table><p>Delene samarbeider: det medfødte reagerer først, og det ervervede trenger det medfødte for å bli aktivert.</p>"},
-  {"title": "Barriereforsvaret i detalj", "fig": "barriere",
-   "body": "<ul><li><b>Hel hud:</b> flerlaget plateepitel med tette celleforbindelser og et ytre lag av døde, keratinfylte celler.</li><li><b>Slimhinner:</b> ofte bare ett cellelag, men dekket av seigt slim som fanger mikrober.</li><li><b>Cilier</b> (flimmerhår) børster slimet opp mot svelget. Hoste og nysing hjelper til.</li><li><b>Lav pH</b> og <b>saltsyre</b> i magesekken dreper mikrober.</li><li><b>Enzymer</b> (lysozym) i tårer, spytt og svette.</li><li><b>Skylling</b> med tårer, spytt og urin, og <b>avskalling</b> av celler.</li><li><b>Normalflora</b> utkonkurrerer sykdomsfremkallende mikrober.</li></ul>"}
+  {
+   "title": "De tre delene av immunforsvaret",
+   "fig": "tre-deler",
+   "body": "<table><tr><th>Del</th><th>Kjennetegn</th><th>Eksempler</th></tr><tr><td><b>Ytre medfødt</b> (barriere)</td><td>«Du kommer ikke inn»</td><td>Hud, slimhinner, cilier, lav pH, normalflora</td></tr><tr><td><b>Indre medfødt</b></td><td>«Du ser fremmed ut, jeg spiser deg». Likt hver gang, raskt, ingen hukommelse</td><td>Fagocytter, mastceller, NK-celler. Komplement, interferon, CRP. Inflammasjon og feber</td></tr><tr><td><b>Ervervet spesifikt</b></td><td>Angriper én bestemt mikrobe. Tregt første gang, men husker</td><td>B-lymfocytter (antistoffer) og T-lymfocytter</td></tr></table><p>Delene samarbeider: det medfødte reagerer først, og det ervervede trenger det medfødte for å bli aktivert.</p>"
+  },
+  {
+   "title": "Barriereforsvaret i detalj",
+   "fig": "barriere",
+   "body": "<ul><li><b>Hel hud:</b> flerlaget plateepitel med tette celleforbindelser og et ytre lag av døde, keratinfylte celler.</li><li><b>Slimhinner:</b> ofte bare ett cellelag, men dekket av seigt slim som fanger mikrober.</li><li><b>Cilier</b> (flimmerhår) børster slimet opp mot svelget. Hoste og nysing hjelper til.</li><li><b>Lav pH</b> og <b>saltsyre</b> i magesekken dreper mikrober.</li><li><b>Enzymer</b> (lysozym) i tårer, spytt og svette.</li><li><b>Skylling</b> med tårer, spytt og urin, og <b>avskalling</b> av celler.</li><li><b>Normalflora</b> utkonkurrerer sykdomsfremkallende mikrober.</li></ul>"
+  }
  ],
  "quiz": [
-  {"q": "Hvilken av disse tilhører barriereforsvaret (ytre medfødt)?", "options": ["Nøytrofile granulocytter", "B-lymfocytter", "Cilier", "Histamin"], "correct": 2, "expl": "Barriereforsvar: cilier, normalflora, lav pH, flerlaget plateepitel. Celler og histamin hører til det indre forsvaret.", "src": "NOKUT aug. 2021, oppg. 120"},
-  {"q": "Hvilken del av immunforsvaret har «samme reaksjonsmønster mot alle fremmede antigener»?", "options": ["Det ytre medfødte", "Det indre medfødte", "Det ervervede spesifikke", "Alle tre"], "correct": 1, "expl": "Ytre: hindrer inntrenging. Indre: samme reaksjon mot alt. Ervervet: spesifikk reaksjon.", "src": "NOKUT apr. 2021, oppg. 83"},
-  {"q": "Hvilken del tilhører mastceller og granulocytter?", "options": ["Ytre medfødt", "Indre medfødt", "Ervervet spesifikt", "Barriereforsvaret"], "correct": 1, "expl": "Mastceller og granulocytter er celler i det indre medfødte forsvaret.", "src": "NOKUT apr. 2021, oppg. 22"}
+  {
+   "q": "Hvilken av disse tilhører barriereforsvaret (ytre medfødt)?",
+   "options": [
+    "Nøytrofile granulocytter",
+    "B-lymfocytter",
+    "Cilier",
+    "Histamin"
+   ],
+   "correct": 2,
+   "expl": "Barriereforsvar: cilier, normalflora, lav pH, flerlaget plateepitel. Celler og histamin hører til det indre forsvaret.",
+   "src": "NOKUT aug. 2021, oppg. 120"
+  },
+  {
+   "q": "Hvilken del av immunforsvaret har «samme reaksjonsmønster mot alle fremmede antigener»?",
+   "options": [
+    "Det ytre medfødte",
+    "Det indre medfødte",
+    "Det ervervede spesifikke",
+    "Alle tre"
+   ],
+   "correct": 1,
+   "expl": "Ytre: hindrer inntrenging. Indre: samme reaksjon mot alt. Ervervet: spesifikk reaksjon.",
+   "src": "NOKUT apr. 2021, oppg. 83"
+  },
+  {
+   "q": "Hvilken del tilhører mastceller og granulocytter?",
+   "options": [
+    "Ytre medfødt",
+    "Indre medfødt",
+    "Ervervet spesifikt",
+    "Barriereforsvaret"
+   ],
+   "correct": 1,
+   "expl": "Mastceller og granulocytter er celler i det indre medfødte forsvaret.",
+   "src": "NOKUT apr. 2021, oppg. 22"
+  }
  ],
  "match": [
-  {"q": "Hvilken del av immunsystemet tilhører eksemplene?", "src": "NOKUT apr. 2021, oppg. 22; aug. 2022, oppg. 17; apr. 2024, oppg. 38", "pairs": [["T-lymfocytter", "Ervervet spesifikt"], ["B-lymfocytter", "Ervervet spesifikt"], ["Cilier", "Ytre medfødt (barriere)"], ["Lav pH i skjeden", "Ytre medfødt (barriere)"], ["Normalflora", "Ytre medfødt (barriere)"], ["Mastceller", "Indre medfødt"], ["Granulocytter", "Indre medfødt"]]}
+  {
+   "q": "Hvilken del av immunsystemet tilhører eksemplene?",
+   "src": "NOKUT apr. 2021, oppg. 22; aug. 2022, oppg. 17; apr. 2024, oppg. 38",
+   "pairs": [
+    [
+     "T-lymfocytter",
+     "Ervervet spesifikt"
+    ],
+    [
+     "B-lymfocytter",
+     "Ervervet spesifikt"
+    ],
+    [
+     "Cilier",
+     "Ytre medfødt (barriere)"
+    ],
+    [
+     "Lav pH i skjeden",
+     "Ytre medfødt (barriere)"
+    ],
+    [
+     "Normalflora",
+     "Ytre medfødt (barriere)"
+    ],
+    [
+     "Mastceller",
+     "Indre medfødt"
+    ],
+    [
+     "Granulocytter",
+     "Indre medfødt"
+    ]
+   ]
+  }
  ]
 }

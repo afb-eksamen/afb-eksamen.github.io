@@ -15,7 +15,7 @@
   },
   {
    "q": "Krever ioneabsorpsjon energi?",
-   "a": "<b>Ja, alltid</b>, direkte eller indirekte."
+   "a": "<b>Ja, alltid</b>, direkte eller indirekte.<br><br>(Na⁺-K⁺-pumpen bruker ATP direkte. Andre ioner og glukose følger med Na⁺ (sekundæraktiv).)"
   },
   {
    "q": "Fettløselige vitaminer",
@@ -27,11 +27,11 @@
   },
   {
    "q": "Folsyre og B12",
-   "a": "Trengs til <b>DNA/RNA</b> og <b>erytrocytter</b>."
+   "a": "Trengs til <b>DNA/RNA</b> og <b>erytrocytter</b>.<br><br>(Mangel gir anemi med store røde blodceller, fordi celledelingen i beinmargen svikter.)"
   },
   {
    "q": "Vitamin C",
-   "a": "Trengs til <b>kollagen</b>. Mangel gir skjørbuk."
+   "a": "Trengs til <b>kollagen</b>. Mangel gir skjørbuk.<br><br>(Finnes i frukt og grønnsaker. Skjørbuk gir blødende tannkjøtt og dårlig sårheling.)"
   },
   {
    "q": "Jern: opptak, transport, lager",
@@ -43,11 +43,11 @@
   },
   {
    "q": "Jod",
-   "a": "Trengs til <b>T3 og T4</b>. Mangel gir struma."
+   "a": "Trengs til <b>T3 og T4</b>. Mangel gir struma.<br><br>(Jodsalt og fisk er viktige kilder i Norge.)"
   },
   {
    "q": "Første funn ved jernmangel",
-   "a": "<b>Lav ferritin.</b>"
+   "a": "<b>Lav ferritin.</b><br><br>(Ferritin viser jernlagrene. De tømmes før hemoglobinet faller.)"
   }
  ],
  "deep": [

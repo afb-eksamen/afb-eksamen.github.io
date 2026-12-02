@@ -11,7 +11,7 @@
   },
   {
    "q": "Hva gjør de øvre luftveiene med innåndingsluften?",
-   "a": "<b>Renser, varmer og fukter</b> den."
+   "a": "<b>Renser, varmer og fukter</b> den.<br><br>(Nesehårene og slimet fanger partikler, blodårene i slimhinnen varmer, og slimhinnen fukter lufta.)"
   },
   {
    "q": "Strupelokket (epiglottis)",
@@ -31,7 +31,7 @@
   },
   {
    "q": "Hva holder luftrøret (trachea) åpent?",
-   "a": "<b>C-formede bruskringer.</b>"
+   "a": "<b>C-formede bruskringer.</b><br><br>(Ringene er åpne bak (mot spiserøret), så spiserøret kan utvide seg når vi svelger.)"
   },
   {
    "q": "Latin: cavum nasi (nesehulen), farynx, larynx (strupehodet), trakea (luftrøret), pulmones",

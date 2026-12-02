@@ -23,11 +23,11 @@
   },
   {
    "q": "Termoreseptorer",
-   "a": "<b>Varme og kulde</b>, i huden og hypotalamus."
+   "a": "<b>Varme og kulde</b>, i huden og hypotalamus.<br><br>(Eksempel: du kjenner at badevannet er varmt. Termoreseptorer i hypotalamus måler blodets temperatur.)"
   },
   {
    "q": "Fotoreseptorer",
-   "a": "<b>Lys</b>: staver og tapper i netthinnen."
+   "a": "<b>Lys</b>: staver og tapper i netthinnen.<br><br>(Staver gir mørkesyn (svart-hvitt), tapper gir fargesyn og skarpsyn.)"
   },
   {
    "q": "Nociseptorer",
@@ -35,11 +35,11 @@
   },
   {
    "q": "Perifere kjemoreseptorer",
-   "a": "pO₂ og pCO₂ i <b>arterieblodet</b>."
+   "a": "pO₂ og pCO₂ i <b>arterieblodet</b>.<br><br>(De ligger i aortabuen og a. carotis og reagerer særlig når pO₂ blir lavt.)"
   },
   {
    "q": "Sentrale kjemoreseptorer",
-   "a": "pCO₂ og <b>H⁺</b> i vevsvæsken i hjernen."
+   "a": "pCO₂ og <b>H⁺</b> i vevsvæsken i hjernen.<br><br>(De ligger i hjernestammen. CO₂ går over blod-hjerne-barrieren og blir til H⁺, og det er det viktigste signalet for pusten.)"
   },
   {
    "q": "Osmoreseptorer",

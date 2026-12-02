@@ -44,7 +44,7 @@
   },
   {
    "q": "Hvilke celler hører til det ervervede (spesifikke) forsvaret?",
-   "a": "Bare <b>B- og T-lymfocytter</b>."
+   "a": "Bare <b>B- og T-lymfocytter</b>.<br><br>(Begge kan gjenkjenne ett bestemt antigen og danner hukommelse. NK-celler er lymfocytter, men hører til det medfødte forsvaret.)"
   },
   {
    "q": "Hva gjør makrofagen som den nøytrofile granulocytten ikke gjør i samme grad?",
@@ -60,7 +60,7 @@
   },
   {
    "q": "Hva gjør T-drepecellene (cytotoksiske T-celler)?",
-   "a": "<b>Dreper</b> virusinfiserte celler og kreftceller."
+   "a": "<b>Dreper</b> virusinfiserte celler og kreftceller.<br><br>(De gjenkjenner fremmed antigen på overflaten av en infisert celle og får den til å dø (apoptose).)"
   },
   {
    "q": "Hva er et antigen?",

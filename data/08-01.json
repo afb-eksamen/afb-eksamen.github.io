@@ -7,7 +7,7 @@
   },
   {
    "q": "Hva er en målcelle?",
-   "a": "En celle som har <b>reseptorer</b> for hormonet."
+   "a": "En celle som har <b>reseptorer</b> for hormonet.<br><br>(Eksempel: insulin virker på muskel-, fett- og leverceller fordi de har insulinreseptorer.)"
   },
   {
    "q": "Lokalt virkende (parakrine) hormoner",
@@ -31,7 +31,7 @@
   },
   {
    "q": "Epifysen",
-   "a": "<b>Melatonin</b>: døgnrytme."
+   "a": "<b>Melatonin</b>: døgnrytme.<br><br>(Melatonin skilles ut når det er mørkt og gjør oss søvnige.)"
   },
   {
    "q": "Skjoldkjertelen og biskjoldkjertlene",
@@ -43,7 +43,7 @@
   },
   {
    "q": "Hormon fra hjertet",
-   "a": "<b>ANP</b>: mer Na⁺ og vann ut i urinen."
+   "a": "<b>ANP</b>: mer Na⁺ og vann ut i urinen.<br><br>(Skilles ut når forkamrene strekkes av mye blod, og senker dermed blodvolum og blodtrykk.)"
   },
   {
    "q": "Hormonsystemets fire hovedområder",

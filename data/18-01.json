@@ -1,15 +1,113 @@
-{"title":"Kroppstemperatur og varmeutveksling","flash":[
-{"q":"Hvor kommer kroppsvarmen fra?","a":"<b>Kjemiske prosesser</b> (stoffskiftet), mest i leveren og musklene."},
-{"q":"Kjernetemperatur","a":"Temperaturen i hjernen og organene i bryst og buk. Ca. <b>37 °C</b>, varierer 0,5–1,0 °C gjennom døgnet (lavest om morgenen)."},
-{"q":"Varmestråling","a":"Varme sendes ut som <b>infrarøde stråler</b> til kaldere omgivelser. Mest varmetap i hvile."},
-{"q":"Varmeledning","a":"Varme går over ved <b>direkte kontakt</b>, f.eks. kald bakke."},
-{"q":"Varmestrømning (konveksjon)","a":"<b>Luft eller vann i bevegelse</b> fjerner varme. F.eks. vind."},
-{"q":"Fordampning","a":"Svette fordamper og <b>krever energi</b>. Eneste måten når det er varmere ute enn i kroppen."},
-{"q":"40 °C og tørr luft: varmetap?","a":"<b>Fordampning.</b>"},
-{"q":"Ligger på kaldt underlag: varmetap?","a":"<b>Varmeledning.</b>"}],
-"deep":[{"title":"Fire måter å utveksle varme","fig":"varmetap","body":"<table><tr><th>Måte</th><th>Hva skjer</th></tr><tr><td>Stråling</td><td>infrarødt til kaldere omgivelser</td></tr><tr><td>Ledning</td><td>direkte kontakt</td></tr><tr><td>Strømning</td><td>luft/vann i bevegelse</td></tr><tr><td>Fordampning</td><td>svette fordamper, krever energi</td></tr></table>"}],
-"quiz":[{"q":"Varmetap ved 40 °C og 10 % luftfuktighet?","options":["Varmeledning","Varmestrøm","Varmestråling","Fordampning"],"correct":3,"expl":"","src":"NOKUT des. 2020"},
-{"q":"Mest varmetap hos en som ligger på kaldt underlag?","options":["Varmeledning","Varmestrøm","Varmestråling","Fordampning"],"correct":0,"expl":"","src":"NOKUT des. 2020"},
-{"q":"Hvilken beskrivelse passer til varmeledning?","options":["Varme går fra kaldt til varmt","Kortere bølgelengde enn lys","Reduseres ved luftstrømninger","Varmeutveksling mellom objekter i fysisk kontakt"],"correct":3,"expl":"","src":"NOKUT apr. 2022, oppg. 12"}],
-"tf":[{"q":"Utsagn om varmeutveksling","src":"NOKUT aug. 2021, oppg. 32","items":[["Varmeledning er varme fjernet med luft- eller vannstrømmer",false],["Varmestrømning er elektromagnetiske bølger",false],["Varmestråling er varme mellom kroppen og gjenstander den berører",false],["Fordampning er energikrevende overgang fra væske til gass",true]]}],
-"open":[{"q":"Beskriv fire måter kroppen kan utveksle varme med omgivelsene.","a":"<b>Stråling</b> (infrarødt, uten kontakt), <b>ledning</b> (direkte kontakt), <b>strømning</b> (luft/vann i bevegelse), <b>fordampning</b> (svette, krever energi).","src":"NOKUT aug. 2022; des. 2023"}]}
+{
+ "title": "Kroppstemperatur og varmeutveksling",
+ "flash": [
+  {
+   "q": "Hvor kommer kroppsvarmen fra?",
+   "a": "<b>Kjemiske prosesser</b> (stoffskiftet), mest i leveren og musklene."
+  },
+  {
+   "q": "Kjernetemperatur",
+   "a": "Temperaturen i hjernen og organene i bryst og buk. Ca. <b>37 °C</b>, varierer 0,5–1,0 °C gjennom døgnet (lavest om morgenen)."
+  },
+  {
+   "q": "Varmestråling",
+   "a": "Varme sendes ut som <b>infrarøde stråler</b> til kaldere omgivelser. Mest varmetap i hvile."
+  },
+  {
+   "q": "Varmeledning",
+   "a": "Varme går over ved <b>direkte kontakt</b>, f.eks. kald bakke."
+  },
+  {
+   "q": "Varmestrømning (konveksjon)",
+   "a": "<b>Luft eller vann i bevegelse</b> fjerner varme. F.eks. vind."
+  },
+  {
+   "q": "Fordampning",
+   "a": "Svette fordamper og <b>krever energi</b>. Eneste måten når det er varmere ute enn i kroppen."
+  },
+  {
+   "q": "40 °C og tørr luft: varmetap?",
+   "a": "<b>Fordampning.</b><br><br>(Når lufta er varmere enn huden, kan vi bare kvitte oss med varme ved at svette fordamper.)"
+  },
+  {
+   "q": "Ligger på kaldt underlag: varmetap?",
+   "a": "<b>Varmeledning.</b><br><br>(Varmen går direkte over til det kalde underlaget. Derfor trenger man liggeunderlag på tur.)"
+  }
+ ],
+ "deep": [
+  {
+   "title": "Fire måter å utveksle varme",
+   "fig": "varmetap",
+   "body": "<table><tr><th>Måte</th><th>Hva skjer</th></tr><tr><td>Stråling</td><td>infrarødt til kaldere omgivelser</td></tr><tr><td>Ledning</td><td>direkte kontakt</td></tr><tr><td>Strømning</td><td>luft/vann i bevegelse</td></tr><tr><td>Fordampning</td><td>svette fordamper, krever energi</td></tr></table>"
+  }
+ ],
+ "quiz": [
+  {
+   "q": "Varmetap ved 40 °C og 10 % luftfuktighet?",
+   "options": [
+    "Varmeledning",
+    "Varmestrøm",
+    "Varmestråling",
+    "Fordampning"
+   ],
+   "correct": 3,
+   "expl": "",
+   "src": "NOKUT des. 2020"
+  },
+  {
+   "q": "Mest varmetap hos en som ligger på kaldt underlag?",
+   "options": [
+    "Varmeledning",
+    "Varmestrøm",
+    "Varmestråling",
+    "Fordampning"
+   ],
+   "correct": 0,
+   "expl": "",
+   "src": "NOKUT des. 2020"
+  },
+  {
+   "q": "Hvilken beskrivelse passer til varmeledning?",
+   "options": [
+    "Varme går fra kaldt til varmt",
+    "Kortere bølgelengde enn lys",
+    "Reduseres ved luftstrømninger",
+    "Varmeutveksling mellom objekter i fysisk kontakt"
+   ],
+   "correct": 3,
+   "expl": "",
+   "src": "NOKUT apr. 2022, oppg. 12"
+  }
+ ],
+ "tf": [
+  {
+   "q": "Utsagn om varmeutveksling",
+   "src": "NOKUT aug. 2021, oppg. 32",
+   "items": [
+    [
+     "Varmeledning er varme fjernet med luft- eller vannstrømmer",
+     false
+    ],
+    [
+     "Varmestrømning er elektromagnetiske bølger",
+     false
+    ],
+    [
+     "Varmestråling er varme mellom kroppen og gjenstander den berører",
+     false
+    ],
+    [
+     "Fordampning er energikrevende overgang fra væske til gass",
+     true
+    ]
+   ]
+  }
+ ],
+ "open": [
+  {
+   "q": "Beskriv fire måter kroppen kan utveksle varme med omgivelsene.",
+   "a": "<b>Stråling</b> (infrarødt, uten kontakt), <b>ledning</b> (direkte kontakt), <b>strømning</b> (luft/vann i bevegelse), <b>fordampning</b> (svette, krever energi).",
+   "src": "NOKUT aug. 2022; des. 2023"
+  }
+ ]
+}

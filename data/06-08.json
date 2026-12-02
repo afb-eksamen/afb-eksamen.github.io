@@ -15,7 +15,7 @@
   },
   {
    "q": "Occipitallappen",
-   "a": "Bakerst. <b>Synsbark</b>: bevisst syn."
+   "a": "Bakerst. <b>Synsbark</b>: bevisst syn.<br><br>(Skade her kan gi blindhet selv om øynene er friske (kortikal blindhet).)"
   },
   {
    "q": "Brocas område",
@@ -27,11 +27,11 @@
   },
   {
    "q": "Hvilken hjernehalvdel har språkområdene?",
-   "a": "Hos de fleste <b>venstre</b>."
+   "a": "Hos de fleste <b>venstre</b>.<br><br>(Derfor gir hjerneslag i venstre hjernehalvdel ofte språkvansker (afasi) og lammelse i høyre side.)"
   },
   {
    "q": "Hvorfor har hender og ansikt store områder i sensorisk bark?",
-   "a": "<b>Større tetthet av sanseceller</b> per cm² hud."
+   "a": "<b>Større tetthet av sanseceller</b> per cm² hud.<br><br>(Fingertuppene og leppene trenger presis følelse. Derfor ser «homunculus» ut med store hender og lepper.)"
   }
  ],
  "deep": [

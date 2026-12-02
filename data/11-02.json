@@ -1,14 +1,138 @@
-{"title":"Blodårenes oppbygning og funksjon","flash":[
-{"q":"Hva kler innsiden av alle blodårer?","a":"<b>Endotel</b> (enlaget plateepitel)."},
-{"q":"Arterier","a":"<b>Tykk vegg</b> med mye <b>elastiske fibre</b>. Leder blod fra hjertet under høyt trykk og <b>holder trykket oppe</b> i diastolen."},
-{"q":"Arterioler","a":"Mye <b>glatt muskulatur</b>: «motstandsårer» som <b>regulerer blodtrykk og blodstrøm</b> til organene."},
-{"q":"Kapillærer","a":"Bare <b>endotel + basalmembran</b>. <b>Utveksling</b> av stoffer."},
-{"q":"Vener","a":"Tynn vegg, stor diameter, <b>klaffer</b> i armer og bein. Leder blod tilbake og er <b>blodreservoar</b>."},
-{"q":"Hvor er det meste av blodvolumet?","a":"I det <b>venøse systemet</b>."},
-{"q":"Felle: Regulerer de store arteriene blodstrømmen til organene?","a":"Nei, det gjør <b>arteriolene</b>."}],
-"deep":[{"title":"Fem typer blodårer","fig":"blodarer","body":"<table><tr><th>Åre</th><th>Vegg</th><th>Funksjon</th></tr><tr><td>Arterier</td><td>tykk, elastisk</td><td>høyt trykk, holder trykket oppe</td></tr><tr><td>Arterioler</td><td>mye glatt muskel</td><td>regulerer motstand og blodstrøm</td></tr><tr><td>Kapillærer</td><td>endotel + basalmembran</td><td>utveksling</td></tr><tr><td>Venoler</td><td>tynn</td><td>samler fra kapillærene</td></tr><tr><td>Vener</td><td>tynn, klaffer</td><td>retur, reservoar</td></tr></table>"}],
-"match":[{"q":"Plasser egenskapene til riktig blodåretype.","src":"NOKUT des. 2020, oppg. 6","pairs":[["Mer elastiske fibre enn de andre","Arterier"],["Tåler høyt hydrostatisk trykk","Arterier "],["Utveksler stoffer","Kapillærer"],["Vegg av endotel og basalmembran","Kapillærer "],["Regulerer blodstrøm til vev","Arterioler"],["Har klaffer (i armer og bein)","Vener"]]},
-{"q":"Finn riktig beskrivelse av blodårene.","src":"NOKUT apr. 2018, oppg. 1c","pairs":[["Arterier","Leder blod ut til organer; høyt trykk, mye elastiske fibre"],["Arterioler","Blodtrykksregulering; mye glatt muskulatur"],["Kapillærer","Utveksling mellom blod og vev; vegg av endotel"],["Vener","Blodreservoar; lavt trykk og tynn vegg"]]}],
-"tf":[{"q":"Utsagn om blodårene","src":"NOKUT aug. 2021; apr. 2026, oppg. 2","items":[["Lungevenene frakter oksygenfattig blod",false],["Kapillærveggen har mange lag",false],["Arteriene er elastiske",true],["Arteriolene regulerer blodstrømmen til organene",true],["Arteriene i lungekretsløpet frakter oksygenrikt blod",false],["De store arterienes elastisitet bidrar til å opprettholde blodtrykk og blodstrøm",true]]}],
-"open":[{"q":"Beskriv en funksjon for arterier, arterioler, kapillærer og vener.","a":"Arterier: <b>holder trykket oppe</b>, leder blod fra hjertet. Arterioler: <b>regulerer blodstrømmen</b> og trykket. Kapillærer: <b>utveksler stoffer</b>. Vener: <b>returnerer blod</b> og er <b>reservoar</b>.","src":"NOKUT des. 2021, oppg. 5; aug. 2017"},
-{"q":"Beskriv oppbygningen av arterioler.","a":"<b>Endotel</b> innerst, et relativt <b>tykt lag glatt muskulatur</b> i forhold til diameteren, tynt bindevev ytterst. Innervert av sympatikus.","src":"NOKUT aug. 2022, oppg. 11"}]}
+{
+ "title": "Blodårenes oppbygning og funksjon",
+ "flash": [
+  {
+   "q": "Hva kler innsiden av alle blodårer?",
+   "a": "<b>Endotel</b> (enlaget plateepitel)."
+  },
+  {
+   "q": "Arterier",
+   "a": "<b>Tykk vegg</b> med mye <b>elastiske fibre</b>. Leder blod fra hjertet under høyt trykk og <b>holder trykket oppe</b> i diastolen."
+  },
+  {
+   "q": "Arterioler",
+   "a": "Mye <b>glatt muskulatur</b>: «motstandsårer» som <b>regulerer blodtrykk og blodstrøm</b> til organene."
+  },
+  {
+   "q": "Kapillærer",
+   "a": "Bare <b>endotel + basalmembran</b>. <b>Utveksling</b> av stoffer."
+  },
+  {
+   "q": "Vener",
+   "a": "Tynn vegg, stor diameter, <b>klaffer</b> i armer og bein. Leder blod tilbake og er <b>blodreservoar</b>."
+  },
+  {
+   "q": "Hvor er det meste av blodvolumet?",
+   "a": "I det <b>venøse systemet</b>.<br><br>(Ca. 60–70 % av blodet er i venene. De fungerer som blodreservoar.)"
+  },
+  {
+   "q": "Felle: Regulerer de store arteriene blodstrømmen til organene?",
+   "a": "Nei, det gjør <b>arteriolene</b>.<br><br>(Arteriolene har mye glatt muskulatur og kan endre diameter, så de styrer hvor mye blod hvert organ får.)"
+  }
+ ],
+ "deep": [
+  {
+   "title": "Fem typer blodårer",
+   "fig": "blodarer",
+   "body": "<table><tr><th>Åre</th><th>Vegg</th><th>Funksjon</th></tr><tr><td>Arterier</td><td>tykk, elastisk</td><td>høyt trykk, holder trykket oppe</td></tr><tr><td>Arterioler</td><td>mye glatt muskel</td><td>regulerer motstand og blodstrøm</td></tr><tr><td>Kapillærer</td><td>endotel + basalmembran</td><td>utveksling</td></tr><tr><td>Venoler</td><td>tynn</td><td>samler fra kapillærene</td></tr><tr><td>Vener</td><td>tynn, klaffer</td><td>retur, reservoar</td></tr></table>"
+  }
+ ],
+ "match": [
+  {
+   "q": "Plasser egenskapene til riktig blodåretype.",
+   "src": "NOKUT des. 2020, oppg. 6",
+   "pairs": [
+    [
+     "Mer elastiske fibre enn de andre",
+     "Arterier"
+    ],
+    [
+     "Tåler høyt hydrostatisk trykk",
+     "Arterier "
+    ],
+    [
+     "Utveksler stoffer",
+     "Kapillærer"
+    ],
+    [
+     "Vegg av endotel og basalmembran",
+     "Kapillærer "
+    ],
+    [
+     "Regulerer blodstrøm til vev",
+     "Arterioler"
+    ],
+    [
+     "Har klaffer (i armer og bein)",
+     "Vener"
+    ]
+   ]
+  },
+  {
+   "q": "Finn riktig beskrivelse av blodårene.",
+   "src": "NOKUT apr. 2018, oppg. 1c",
+   "pairs": [
+    [
+     "Arterier",
+     "Leder blod ut til organer; høyt trykk, mye elastiske fibre"
+    ],
+    [
+     "Arterioler",
+     "Blodtrykksregulering; mye glatt muskulatur"
+    ],
+    [
+     "Kapillærer",
+     "Utveksling mellom blod og vev; vegg av endotel"
+    ],
+    [
+     "Vener",
+     "Blodreservoar; lavt trykk og tynn vegg"
+    ]
+   ]
+  }
+ ],
+ "tf": [
+  {
+   "q": "Utsagn om blodårene",
+   "src": "NOKUT aug. 2021; apr. 2026, oppg. 2",
+   "items": [
+    [
+     "Lungevenene frakter oksygenfattig blod",
+     false
+    ],
+    [
+     "Kapillærveggen har mange lag",
+     false
+    ],
+    [
+     "Arteriene er elastiske",
+     true
+    ],
+    [
+     "Arteriolene regulerer blodstrømmen til organene",
+     true
+    ],
+    [
+     "Arteriene i lungekretsløpet frakter oksygenrikt blod",
+     false
+    ],
+    [
+     "De store arterienes elastisitet bidrar til å opprettholde blodtrykk og blodstrøm",
+     true
+    ]
+   ]
+  }
+ ],
+ "open": [
+  {
+   "q": "Beskriv en funksjon for arterier, arterioler, kapillærer og vener.",
+   "a": "Arterier: <b>holder trykket oppe</b>, leder blod fra hjertet. Arterioler: <b>regulerer blodstrømmen</b> og trykket. Kapillærer: <b>utveksler stoffer</b>. Vener: <b>returnerer blod</b> og er <b>reservoar</b>.",
+   "src": "NOKUT des. 2021, oppg. 5; aug. 2017"
+  },
+  {
+   "q": "Beskriv oppbygningen av arterioler.",
+   "a": "<b>Endotel</b> innerst, et relativt <b>tykt lag glatt muskulatur</b> i forhold til diameteren, tynt bindevev ytterst. Innervert av sympatikus.",
+   "src": "NOKUT aug. 2022, oppg. 11"
+  }
+ ]
+}

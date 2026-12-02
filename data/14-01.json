@@ -23,7 +23,7 @@
   },
   {
    "q": "Hvor mye av minuttvolumet får nyrene?",
-   "a": "Ca. <b>20–25 %</b>, for å rense blodet."
+   "a": "Ca. <b>20–25 %</b>, for å rense blodet.<br><br>(Ca. 1–1,2 L blod per minutt går gjennom nyrene, selv om de veier bare ca. 300 g til sammen.)"
   },
   {
    "q": "Urinblærens vegg",
@@ -35,7 +35,7 @@
   },
   {
    "q": "Hvorfor får kvinner oftere urinveisinfeksjon?",
-   "a": "<b>Kortere urinrør</b> nær endetarmsåpningen."
+   "a": "<b>Kortere urinrør</b> nær endetarmsåpningen.<br><br>(Bakterier fra tarmen (oftest E. coli) har kort vei opp til blæren.)"
   }
  ],
  "deep": [

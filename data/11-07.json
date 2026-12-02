@@ -15,7 +15,7 @@
   },
   {
    "q": "Hvilket plasmaprotein betyr mest for væskefordelingen?",
-   "a": "<b>Albumin.</b>"
+   "a": "<b>Albumin.</b><br><br>(Albumin trekker væske inn i kapillærene (proteinosmotisk trykk). Lavt albumin gir ødem.)"
   },
   {
    "q": "For lite albumin",
@@ -39,7 +39,7 @@
   },
   {
    "q": "Hva gir mer lymfevæske?",
-   "a": "<b>Økt hydrostatisk trykk i vevsvæsken.</b>"
+   "a": "<b>Økt hydrostatisk trykk i vevsvæsken.</b><br><br>(Mer væske presses ut av kapillærene enn som går tilbake, og lymfesystemet tar overskuddet.)"
   }
  ],
  "deep": [

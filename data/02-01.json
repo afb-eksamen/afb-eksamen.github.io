@@ -1,88 +1,88 @@
 {
-"title": "Grunnstoffer og ioner",
-"flash": [
-{
-"q": "C, H, O, N, P, Fe",
-"a": "Karbon, hydrogen, oksygen, nitrogen, fosfor, jern."
-},
-{
-"q": "Na, Cl, K, Ca, Mg",
-"a": "Natrium, klor, kalium, kalsium, magnesium."
-},
-{
-"q": "Hva er et ion, og hvordan skrives ladningen?",
-"a": "Et atom eller molekyl med <b>elektrisk ladning</b>. Ladningen skrives oppe til høyre, f.eks. Na⁺, Ca²⁺, Cl⁻."
-},
-{
-"q": "Natriumion, kaliumion, kalsiumion, kloridion",
-"a": "<b>Na⁺, K⁺, Ca²⁺, Cl⁻</b>."
-},
-{
-"q": "Hvilket ion dominerer i ekstracellulærvæsken?",
-"a": "<b>Na⁺</b>."
-},
-{
-"q": "Grunnstoffer i karbohydrater og lipider",
-"a": "<b>C, H, O</b> (fosfolipider har i tillegg P)."
-},
-{
-"q": "Grunnstoffer i proteiner",
-"a": "C, H, O og <b>N</b> (noen har S)."
-},
-{
-"q": "Grunnstoffer i nukleinsyrer",
-"a": "C, H, O, N og <b>P</b>."
-},
-{
-"q": "Hvorfor dannes urea når aminosyrer brytes ned?",
-"a": "Aminosyrer inneholder <b>nitrogen</b>, som må skilles ut. Det skjer som urea."
-}
-],
-"deep": [
-{
-"title": "Grunnstoffer i næringsstoffene",
-"body": "<table><tr><th>Makromolekyl</th><th>Grunnstoffer</th></tr><tr><td>Karbohydrater</td><td>C, H, O</td></tr><tr><td>Lipider</td><td>C, H, O (+ P i fosfolipider)</td></tr><tr><td>Proteiner</td><td>C, H, O, <b>N</b> (+ S)</td></tr><tr><td>Nukleinsyrer</td><td>C, H, O, N, <b>P</b></td></tr></table><p><b>Kationer</b> (positive): Na⁺, K⁺, H⁺, Ca²⁺, Mg²⁺, Fe²⁺. <b>Anioner</b> (negative): Cl⁻, HCO₃⁻, PO₄³⁻.</p>"
-},
-{
-"title": "Kjemiske tegn",
-"body": "<table><tr><th>Tegn</th><th>Grunnstoff</th><th>Tegn</th><th>Grunnstoff</th></tr><tr><td>C</td><td>karbon</td><td>Na</td><td>natrium</td></tr><tr><td>H</td><td>hydrogen</td><td>Cl</td><td>klor</td></tr><tr><td>O</td><td>oksygen</td><td>K</td><td>kalium</td></tr><tr><td>N</td><td>nitrogen</td><td>Ca</td><td>kalsium</td></tr><tr><td>P</td><td>fosfor</td><td>Mg</td><td>magnesium</td></tr><tr><td>Fe</td><td>jern</td><td></td><td></td></tr></table>"
-},
-{
-"title": "Ioner",
-"body": "<p>Et <b>ion</b> er et atom eller molekyl med elektrisk ladning. Ladningen skrives som et tall og fortegn oppe til høyre:</p><ul><li><b>Positive</b> (kationer): Na⁺, K⁺, H⁺, Ca²⁺, Mg²⁺, Fe²⁺</li><li><b>Negative</b> (anioner): Cl⁻, HCO₃⁻ (hydrogenkarbonat), PO₄³⁻ (fosfat)</li></ul>"
-}
-],
-"quiz": [
-{
-"q": "Hvilket alternativ er et eksempel på et næringsstoff?",
-"options": [
-"Bilirubin",
-"Urea",
-"Kreatinin",
-"Fettsyre"
-],
-"correct": 3,
-"expl": "De andre er avfallsstoffer.",
-"src": "NOKUT aug. 2021, oppg. 37"
-},
-{
-"q": "Hvilket ion dominerer i ekstracellulærvæsken?",
-"options": [
-"Na⁺",
-"Fe²⁺",
-"K⁺",
-"Cl⁻"
-],
-"correct": 0,
-"expl": "Na⁺ dominerer ute, K⁺ inne i cellene.",
-"src": "NOKUT des. 2020"
-}
-],
-"open": [
-{
-"q": "Nevn de kjemiske tegnene, med ladning, for natriumion, kaliumion, kalsiumion og kloridion. (4 p)",
-"a": "<b>Na⁺, K⁺, Ca²⁺, Cl⁻.</b>",
-"src": "NOKUT aug. 2020, oppg. 5d"
-}
-]
+ "title": "Grunnstoffer og ioner",
+ "flash": [
+  {
+   "q": "C, H, O, N, P, Fe",
+   "a": "Karbon, hydrogen, oksygen, nitrogen, fosfor, jern."
+  },
+  {
+   "q": "Na, Cl, K, Ca, Mg",
+   "a": "Natrium, klor, kalium, kalsium, magnesium."
+  },
+  {
+   "q": "Hva er et ion, og hvordan skrives ladningen?",
+   "a": "Et atom eller molekyl med <b>elektrisk ladning</b>. Ladningen skrives oppe til høyre, f.eks. Na⁺, Ca²⁺, Cl⁻."
+  },
+  {
+   "q": "Natriumion, kaliumion, kalsiumion, kloridion",
+   "a": "<b>Na⁺, K⁺, Ca²⁺, Cl⁻</b>."
+  },
+  {
+   "q": "Hvilket ion dominerer i ekstracellulærvæsken?",
+   "a": "<b>Na⁺</b>.<br><br>(K⁺ dominerer inne i cellene. Huskeregel: «salt hav utenfor».)"
+  },
+  {
+   "q": "Grunnstoffer i karbohydrater og lipider",
+   "a": "<b>C, H, O</b> (fosfolipider har i tillegg P)."
+  },
+  {
+   "q": "Grunnstoffer i proteiner",
+   "a": "C, H, O og <b>N</b> (noen har S)."
+  },
+  {
+   "q": "Grunnstoffer i nukleinsyrer",
+   "a": "C, H, O, N og <b>P</b>.<br><br>(P (fosfor) finnes i fosfatgruppene som binder nukleotidene sammen i DNA og RNA.)"
+  },
+  {
+   "q": "Hvorfor dannes urea når aminosyrer brytes ned?",
+   "a": "Aminosyrer inneholder <b>nitrogen</b>, som må skilles ut. Det skjer som urea."
+  }
+ ],
+ "deep": [
+  {
+   "title": "Grunnstoffer i næringsstoffene",
+   "body": "<table><tr><th>Makromolekyl</th><th>Grunnstoffer</th></tr><tr><td>Karbohydrater</td><td>C, H, O</td></tr><tr><td>Lipider</td><td>C, H, O (+ P i fosfolipider)</td></tr><tr><td>Proteiner</td><td>C, H, O, <b>N</b> (+ S)</td></tr><tr><td>Nukleinsyrer</td><td>C, H, O, N, <b>P</b></td></tr></table><p><b>Kationer</b> (positive): Na⁺, K⁺, H⁺, Ca²⁺, Mg²⁺, Fe²⁺. <b>Anioner</b> (negative): Cl⁻, HCO₃⁻, PO₄³⁻.</p>"
+  },
+  {
+   "title": "Kjemiske tegn",
+   "body": "<table><tr><th>Tegn</th><th>Grunnstoff</th><th>Tegn</th><th>Grunnstoff</th></tr><tr><td>C</td><td>karbon</td><td>Na</td><td>natrium</td></tr><tr><td>H</td><td>hydrogen</td><td>Cl</td><td>klor</td></tr><tr><td>O</td><td>oksygen</td><td>K</td><td>kalium</td></tr><tr><td>N</td><td>nitrogen</td><td>Ca</td><td>kalsium</td></tr><tr><td>P</td><td>fosfor</td><td>Mg</td><td>magnesium</td></tr><tr><td>Fe</td><td>jern</td><td></td><td></td></tr></table>"
+  },
+  {
+   "title": "Ioner",
+   "body": "<p>Et <b>ion</b> er et atom eller molekyl med elektrisk ladning. Ladningen skrives som et tall og fortegn oppe til høyre:</p><ul><li><b>Positive</b> (kationer): Na⁺, K⁺, H⁺, Ca²⁺, Mg²⁺, Fe²⁺</li><li><b>Negative</b> (anioner): Cl⁻, HCO₃⁻ (hydrogenkarbonat), PO₄³⁻ (fosfat)</li></ul>"
+  }
+ ],
+ "quiz": [
+  {
+   "q": "Hvilket alternativ er et eksempel på et næringsstoff?",
+   "options": [
+    "Bilirubin",
+    "Urea",
+    "Kreatinin",
+    "Fettsyre"
+   ],
+   "correct": 3,
+   "expl": "De andre er avfallsstoffer.",
+   "src": "NOKUT aug. 2021, oppg. 37"
+  },
+  {
+   "q": "Hvilket ion dominerer i ekstracellulærvæsken?",
+   "options": [
+    "Na⁺",
+    "Fe²⁺",
+    "K⁺",
+    "Cl⁻"
+   ],
+   "correct": 0,
+   "expl": "Na⁺ dominerer ute, K⁺ inne i cellene.",
+   "src": "NOKUT des. 2020"
+  }
+ ],
+ "open": [
+  {
+   "q": "Nevn de kjemiske tegnene, med ladning, for natriumion, kaliumion, kalsiumion og kloridion. (4 p)",
+   "a": "<b>Na⁺, K⁺, Ca²⁺, Cl⁻.</b>",
+   "src": "NOKUT aug. 2020, oppg. 5d"
+  }
+ ]
 }

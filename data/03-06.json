@@ -27,11 +27,11 @@
   },
   {
    "q": "Ribosom",
-   "a": "<b>Setter sammen aminosyrer</b> til protein."
+   "a": "<b>Setter sammen aminosyrer</b> til protein.<br><br>(Ribosomet leser mRNA tre baser om gangen og kobler sammen aminosyrene som tRNA kommer med.)"
   },
   {
    "q": "Hvor i cellen produseres proteiner?",
-   "a": "<b>På ribosomene.</b>"
+   "a": "<b>På ribosomene.</b><br><br>(Frie ribosomer lager proteiner til cellen selv. Ribosomer på kornet ER lager proteiner som skal ut av cellen.)"
   }
  ],
  "deep": [

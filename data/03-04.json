@@ -1,25 +1,173 @@
-{"title":"Transport over cellemembranen","flash":[
-{"q":"Passiv transport","a":"Krever <b>ikke energi</b>, går <b>med</b> konsentrasjonsforskjellen. F.eks. diffusjon av O₂, osmose."},
-{"q":"Aktiv transport","a":"Krever <b>energi (ATP)</b>, kan gå <b>mot</b> konsentrasjonsforskjellen. F.eks. Na⁺-K⁺-pumpen, endo- og eksocytose."},
-{"q":"Hva er diffusjon?","a":"Passiv bevegelse av stoffer <b>fra høy til lav konsentrasjon</b> (eller partialtrykk) til likevekt."},
-{"q":"Hva gjør diffusjonen raskere?","a":"Stor konsentrasjonsforskjell, <b>kort avstand</b>, <b>stor flate</b> og høy temperatur."},
-{"q":"Hva gjør Na⁺-K⁺-pumpen?","a":"Pumper <b>3 Na⁺ ut og 2 K⁺ inn</b> per ATP. Opprettholder membranpotensialet og hindrer at cellen sveller."},
-{"q":"Eksocytose","a":"Vesikler tømmer innholdet <b>ut</b> av cellen. F.eks. hormoner, enzymer, nevrotransmittere."},
-{"q":"Endocytose","a":"Membranen snører seg rundt stoffer og tar dem <b>inn</b> i cellen."},
-{"q":"Fagocytose","a":"«Celle-eting», en form for <b>endocytose</b>. Nøytrofile og makrofager tar inn mikrober og bryter dem ned med lysosomene."},
-{"q":"Hva er osmose?","a":"<b>Passiv transport av vann</b> gjennom en semipermeabel membran mot stedet med <b>høyest osmolaritet</b>."},
-{"q":"Hva er osmolaritet?","a":"Konsentrasjonen av osmotisk aktive partikler per liter (mosmol/L). Plasma ca. <b>290 mosmol/L</b>."},
-{"q":"Celle i hypoton væske","a":"Vann går inn, cellen <b>sveller</b>."},
-{"q":"Celle i hyperton væske","a":"Vann går ut, cellen <b>skrumper</b>."},
-{"q":"Hvordan transporteres O₂ fra blodet til cellene?","a":"Ved <b>diffusjon</b>."}],
-"deep":[{"title":"Passiv og aktiv transport","fig":"transport","body":"<p><b>Passiv</b> (ingen energi, med gradienten): diffusjon, ionekanaler, transportproteiner (glukose), osmose.</p><p><b>Aktiv</b> (ATP, kan gå mot gradienten): Na⁺-K⁺-pumpen, eksocytose, endocytose, fagocytose.</p>"},
-{"title":"Osmose i tre væsker","fig":"osmose","body":"<ul><li><b>Hypoton</b> (lavere konsentrasjon ute): cellen tar inn vann og <b>sveller</b>.</li><li><b>Isoton</b> (f.eks. NaCl 0,9 %): ingenting skjer.</li><li><b>Hyperton</b> (høyere konsentrasjon ute): cellen mister vann og <b>skrumper</b>.</li></ul><p class='tip'>Vann følger de løste stoffene.</p>"}],
-"quiz":[{"q":"Hvilken beskrivelse av osmose er riktig?","options":["Transport av salter","Drivkraften for diffusjon av gasser","Passiv transport av vann","Transport som krever ATP"],"correct":2,"expl":"Vann diffunderer mot høyest konsentrasjon av løste stoffer.","src":"NOKUT des. 2025, oppg. 36"},
-{"q":"En celle plasseres i en væske med lavere konsentrasjon av stoffer enn inne i cellen. Hva skjer?","options":["Osmolariteten inne i cellen øker","Innsiden blir mindre hypoton","Cellen sveller","Cellen krymper"],"correct":2,"expl":"Vann går inn ved osmose.","src":"NOKUT aug. 2021, oppg. 115"},
-{"q":"Hvordan skjer transport av oksygen fra blodet til cellene?","options":["Ved osmose","Ved aktiv transport","Ved diffusjon","Ved hjelp av transportproteiner"],"correct":2,"expl":"Gasser diffunderer.","src":"NOKUT aug. 2021, oppg. 110"},
-{"q":"Hvilket utsagn om transportmekanismer er riktig?","options":["Diffusjon er aktiv transport","Glukose transporteres ved osmose","Endocytose er transport ut av cellen","Vann transporteres over cellemembranen ved osmose"],"correct":3,"expl":"","src":"NOKUT des. 2016, oppg. 5.1"},
-{"q":"Hvilken transportform krever ikke energi?","options":["Endocytose","Eksocytose","Osmose","Na⁺-K⁺-pumpen"],"correct":2,"expl":"Osmose er passiv.","src":"NOKUT aug. 2017; des. 2022"},
-{"q":"Hvilket utsagn er riktig?","options":["Røde blodceller har evne til fagocytose","Fagocytose er et eksempel på eksocytose","Endocytose innebærer at stoffer transporteres fra ECV inn i cellen","Ved eksocytose transporteres stoffer inn i cellen"],"correct":2,"expl":"Fagocytose er endocytose.","src":"NOKUT apr. 2018; des. 2022"},
-{"q":"Hvilken transportform over cellemembranen krever energi?","options":["Passiv transport","Osmose","Diffusjon","Endocytose"],"correct":3,"expl":"Endocytose er aktiv.","src":"NOKUT aug. 2020; aug. 2018"},
-{"q":"Hvordan vandrer vann ved osmose gjennom en semipermeabel membran?","options":["Til stedet med lavest osmolaritet","Til stedet med mest vann","Til stedet med høyest osmolaritet","Fra stedet med høyest osmolaritet"],"correct":2,"expl":"Vann følger de løste stoffene.","src":"NOKUT aug. 2022, oppg. 43"}],
-"fill":[{"src":"NOKUT des. 2020","text":"Diffusjon er en form for [passiv|aktiv] transport. Det innebærer at cellen [ikke bruker|bruker] energi. Forskjeller i [partialtrykk|metning] av CO₂ og O₂ er en forutsetning, og gassene går fra [høyt|lavt] til lavt inntil likevekt. Forutsetninger for optimal diffusjon er [kort|stor] avstand, [stort|lite] areal og [forskjell|likevekt] i partialtrykk."}]}
+{
+ "title": "Transport over cellemembranen",
+ "flash": [
+  {
+   "q": "Passiv transport",
+   "a": "Krever <b>ikke energi</b>, går <b>med</b> konsentrasjonsforskjellen. F.eks. diffusjon av O₂, osmose."
+  },
+  {
+   "q": "Aktiv transport",
+   "a": "Krever <b>energi (ATP)</b>, kan gå <b>mot</b> konsentrasjonsforskjellen. F.eks. Na⁺-K⁺-pumpen, endo- og eksocytose."
+  },
+  {
+   "q": "Hva er diffusjon?",
+   "a": "Passiv bevegelse av stoffer <b>fra høy til lav konsentrasjon</b> (eller partialtrykk) til likevekt."
+  },
+  {
+   "q": "Hva gjør diffusjonen raskere?",
+   "a": "Stor konsentrasjonsforskjell, <b>kort avstand</b>, <b>stor flate</b> og høy temperatur."
+  },
+  {
+   "q": "Hva gjør Na⁺-K⁺-pumpen?",
+   "a": "Pumper <b>3 Na⁺ ut og 2 K⁺ inn</b> per ATP. Opprettholder membranpotensialet og hindrer at cellen sveller."
+  },
+  {
+   "q": "Eksocytose",
+   "a": "Vesikler tømmer innholdet <b>ut</b> av cellen. F.eks. hormoner, enzymer, nevrotransmittere."
+  },
+  {
+   "q": "Endocytose",
+   "a": "Membranen snører seg rundt stoffer og tar dem <b>inn</b> i cellen."
+  },
+  {
+   "q": "Fagocytose",
+   "a": "«Celle-eting», en form for <b>endocytose</b>. Nøytrofile og makrofager tar inn mikrober og bryter dem ned med lysosomene."
+  },
+  {
+   "q": "Hva er osmose?",
+   "a": "<b>Passiv transport av vann</b> gjennom en semipermeabel membran mot stedet med <b>høyest osmolaritet</b>."
+  },
+  {
+   "q": "Hva er osmolaritet?",
+   "a": "Konsentrasjonen av osmotisk aktive partikler per liter (mosmol/L). Plasma ca. <b>290 mosmol/L</b>."
+  },
+  {
+   "q": "Celle i hypoton væske",
+   "a": "Vann går inn, cellen <b>sveller</b>.<br><br>(Hypoton = lavere konsentrasjon av løste stoffer enn i cellen. Røde blodceller i rent vann kan sprekke.)"
+  },
+  {
+   "q": "Celle i hyperton væske",
+   "a": "Vann går ut, cellen <b>skrumper</b>.<br><br>(Hyperton = høyere konsentrasjon enn i cellen. Røde blodceller i saltvann skrumper.)"
+  },
+  {
+   "q": "Hvordan transporteres O₂ fra blodet til cellene?",
+   "a": "Ved <b>diffusjon</b>.<br><br>(O₂ går fra høyt partialtrykk i blodet til lavt i cellene, uten energibruk.)"
+  }
+ ],
+ "deep": [
+  {
+   "title": "Passiv og aktiv transport",
+   "fig": "transport",
+   "body": "<p><b>Passiv</b> (ingen energi, med gradienten): diffusjon, ionekanaler, transportproteiner (glukose), osmose.</p><p><b>Aktiv</b> (ATP, kan gå mot gradienten): Na⁺-K⁺-pumpen, eksocytose, endocytose, fagocytose.</p>"
+  },
+  {
+   "title": "Osmose i tre væsker",
+   "fig": "osmose",
+   "body": "<ul><li><b>Hypoton</b> (lavere konsentrasjon ute): cellen tar inn vann og <b>sveller</b>.</li><li><b>Isoton</b> (f.eks. NaCl 0,9 %): ingenting skjer.</li><li><b>Hyperton</b> (høyere konsentrasjon ute): cellen mister vann og <b>skrumper</b>.</li></ul><p class='tip'>Vann følger de løste stoffene.</p>"
+  }
+ ],
+ "quiz": [
+  {
+   "q": "Hvilken beskrivelse av osmose er riktig?",
+   "options": [
+    "Transport av salter",
+    "Drivkraften for diffusjon av gasser",
+    "Passiv transport av vann",
+    "Transport som krever ATP"
+   ],
+   "correct": 2,
+   "expl": "Vann diffunderer mot høyest konsentrasjon av løste stoffer.",
+   "src": "NOKUT des. 2025, oppg. 36"
+  },
+  {
+   "q": "En celle plasseres i en væske med lavere konsentrasjon av stoffer enn inne i cellen. Hva skjer?",
+   "options": [
+    "Osmolariteten inne i cellen øker",
+    "Innsiden blir mindre hypoton",
+    "Cellen sveller",
+    "Cellen krymper"
+   ],
+   "correct": 2,
+   "expl": "Vann går inn ved osmose.",
+   "src": "NOKUT aug. 2021, oppg. 115"
+  },
+  {
+   "q": "Hvordan skjer transport av oksygen fra blodet til cellene?",
+   "options": [
+    "Ved osmose",
+    "Ved aktiv transport",
+    "Ved diffusjon",
+    "Ved hjelp av transportproteiner"
+   ],
+   "correct": 2,
+   "expl": "Gasser diffunderer.",
+   "src": "NOKUT aug. 2021, oppg. 110"
+  },
+  {
+   "q": "Hvilket utsagn om transportmekanismer er riktig?",
+   "options": [
+    "Diffusjon er aktiv transport",
+    "Glukose transporteres ved osmose",
+    "Endocytose er transport ut av cellen",
+    "Vann transporteres over cellemembranen ved osmose"
+   ],
+   "correct": 3,
+   "expl": "",
+   "src": "NOKUT des. 2016, oppg. 5.1"
+  },
+  {
+   "q": "Hvilken transportform krever ikke energi?",
+   "options": [
+    "Endocytose",
+    "Eksocytose",
+    "Osmose",
+    "Na⁺-K⁺-pumpen"
+   ],
+   "correct": 2,
+   "expl": "Osmose er passiv.",
+   "src": "NOKUT aug. 2017; des. 2022"
+  },
+  {
+   "q": "Hvilket utsagn er riktig?",
+   "options": [
+    "Røde blodceller har evne til fagocytose",
+    "Fagocytose er et eksempel på eksocytose",
+    "Endocytose innebærer at stoffer transporteres fra ECV inn i cellen",
+    "Ved eksocytose transporteres stoffer inn i cellen"
+   ],
+   "correct": 2,
+   "expl": "Fagocytose er endocytose.",
+   "src": "NOKUT apr. 2018; des. 2022"
+  },
+  {
+   "q": "Hvilken transportform over cellemembranen krever energi?",
+   "options": [
+    "Passiv transport",
+    "Osmose",
+    "Diffusjon",
+    "Endocytose"
+   ],
+   "correct": 3,
+   "expl": "Endocytose er aktiv.",
+   "src": "NOKUT aug. 2020; aug. 2018"
+  },
+  {
+   "q": "Hvordan vandrer vann ved osmose gjennom en semipermeabel membran?",
+   "options": [
+    "Til stedet med lavest osmolaritet",
+    "Til stedet med mest vann",
+    "Til stedet med høyest osmolaritet",
+    "Fra stedet med høyest osmolaritet"
+   ],
+   "correct": 2,
+   "expl": "Vann følger de løste stoffene.",
+   "src": "NOKUT aug. 2022, oppg. 43"
+  }
+ ],
+ "fill": [
+  {
+   "src": "NOKUT des. 2020",
+   "text": "Diffusjon er en form for [passiv|aktiv] transport. Det innebærer at cellen [ikke bruker|bruker] energi. Forskjeller i [partialtrykk|metning] av CO₂ og O₂ er en forutsetning, og gassene går fra [høyt|lavt] til lavt inntil likevekt. Forutsetninger for optimal diffusjon er [kort|stor] avstand, [stort|lite] areal og [forskjell|likevekt] i partialtrykk."
+  }
+ ]
+}

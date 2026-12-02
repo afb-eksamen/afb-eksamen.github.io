@@ -31,15 +31,15 @@
   },
   {
    "q": "Hvor skjer over 90 % av absorpsjonen?",
-   "a": "I <b>tynntarmen</b>."
+   "a": "I <b>tynntarmen</b>.<br><br>(Tynntarmen har en enorm overflate (folder, villi, mikrovilli).)"
   },
   {
    "q": "Hvilket nervesystem regulerer magetømmingen?",
-   "a": "Det <b>autonome</b>."
+   "a": "Det <b>autonome</b>.<br><br>(Parasympatikus øker tømmingen, sympatikus hemmer den. Hormoner som CCK og sekretin bremser den også.)"
   },
   {
    "q": "Hvilket nervesystem bidrar til peristaltikken?",
-   "a": "Det <b>enteriske</b>."
+   "a": "Det <b>enteriske</b>.<br><br>(Nervenettet i tarmveggen kan styre peristaltikken selv. Det autonome nervesystemet justerer.)"
   }
  ],
  "deep": [

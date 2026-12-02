@@ -1,21 +1,183 @@
-{"title":"Det autonome nervesystemet","flash":[
-{"q":"Sympatisk vs. parasympatisk kort sagt","a":"<b>Sympatisk:</b> «kamp og flukt». <b>Parasympatisk:</b> «hvile og fordøyelse»."},
-{"q":"Hvor går sympatikus og parasympatikus ut fra?","a":"<b>Sympatisk:</b> ryggmargen T1–L2. <b>Parasympatisk:</b> hjernestammen (n. vagus) og S2–S4."},
-{"q":"Nevrotransmitter mot målcellen: sympatisk og parasympatisk","a":"<b>Sympatisk:</b> noradrenalin (alfa- og beta-adrenerge reseptorer). <b>Parasympatisk:</b> acetylkolin."},
-{"q":"Pupiller","a":"Sympatisk: <b>utvides</b>. Parasympatisk: <b>trekkes sammen</b>."},
-{"q":"Hjertet","a":"Sympatisk: <b>økt frekvens og kontraksjonskraft</b>. Parasympatisk: <b>lavere frekvens</b>."},
-{"q":"Luftveier","a":"Sympatisk: bronkiene <b>utvides</b>. Parasympatisk: trekkes sammen, mer slim."},
-{"q":"Spyttkjertler","a":"Sympatisk: lite, seigt. Parasympatisk: <b>mye, tyntflytende</b>."},
-{"q":"Fordøyelse","a":"Sympatisk: <b>hemmer</b>. Parasympatisk: <b>stimulerer</b> peristaltikk og sekresjon."},
-{"q":"Urinveier","a":"Sympatisk: indre lukkemuskel trekkes sammen. Parasympatisk: <b>blæremuskelen</b> trekkes sammen (vannlating)."},
-{"q":"Blodårer og binyremarg","a":"Sympatisk: <b>arterioler snevres</b> (hud, tarm) og <b>binyremargen skiller ut adrenalin</b>."},
-{"q":"Svettekjertler","a":"<b>Bare sympatisk</b>: økt svetting."},
-{"q":"Hvilken hjernenerve leder parasympatiske fibre til hjertet?","a":"<b>N. vagus</b> (X)."}],
-"deep":[{"title":"Sympatisk og parasympatisk virkning","fig":"autonom","body":"<table><tr><th>Organ</th><th>Sympatisk</th><th>Parasympatisk</th></tr><tr><td>Pupiller</td><td>utvides</td><td>trekkes sammen</td></tr><tr><td>Svette</td><td>økt</td><td>ingen</td></tr><tr><td>Spytt</td><td>lite, seigt</td><td>mye, tynt</td></tr><tr><td>Hjertet</td><td>frekvens og kraft opp</td><td>frekvens ned</td></tr><tr><td>Bronkier</td><td>utvides</td><td>trekkes sammen</td></tr><tr><td>Fordøyelse</td><td>hemmes</td><td>stimuleres</td></tr><tr><td>Blære</td><td>indre lukkemuskel lukker</td><td>blæremuskel tømmer</td></tr><tr><td>Kjønnsorganer</td><td>ejakulasjon</td><td>ereksjon</td></tr><tr><td>Arterioler</td><td>snevres</td><td>–</td></tr><tr><td>Binyremarg</td><td>adrenalin</td><td>–</td></tr></table>"}],
-"quiz":[{"q":"Hvilken del av nervesystemet sender impulser til hjertet som øker hjertefrekvensen?","options":["Det sensoriske","Det sympatiske","Det parasympatiske","Det viljestyrte motoriske"],"correct":1,"expl":"","src":"NOKUT apr. 2017, oppg. 5.6"},
-{"q":"Hvilken virkning av det parasympatiske nervesystemet er riktig?","options":["Det utvider pupillene","Det øker hjertefrekvensen og minuttvolumet","Det stimulerer sekresjon av spytt","Det hemmer tarmmotilitet"],"correct":2,"expl":"","src":"NOKUT apr. 2022, oppg. 38"}],
-"match":[{"q":"Hvilken del av nervesystemet regulerer vevet/organet?","src":"NOKUT des. 2021, oppg. 19; apr. 2021, oppg. 20","pairs":[["Hjertets kontraktilitet","Bare sympatisk"],["Sinusknuten","Både sympatisk og parasympatisk"],["Arterioler i huden","Bare sympatisk "],["Tarmveggens muskulatur","Både sympatisk og parasympatisk "],["Interkostalmuskler","Bare somatisk-motorisk"],["Svettekjertler","Bare sympatisk  "]]},
-{"q":"Hvilken del av nervesystemet står for hva ved vannlating?","src":"NOKUT des. 2025, oppg. 32; apr. 2021, oppg. 30","pairs":[["Sender informasjon om økt strekk i blæra","Sensorisk"],["Sammentrekning av blæremuskulaturen","Parasympatisk"],["Kontraherer indre lukkemuskel","Sympatisk"],["Kontraherer viljestyrt ytre lukkemuskel","Somatisk-motorisk"]]},
-{"q":"Sympatisk eller parasympatisk effekt?","src":"NOKUT aug. 2022, oppg. 34","pairs":[["Arteriolkonstriksjon","Sympatisk"],["Utvidelse av bronkier","Sympatisk "],["Pupillen trekker seg sammen","Parasympatisk"],["Økt kontraktilitet i myokard","Sympatisk  "],["Redusert hjertefrekvens","Parasympatisk "],["Redusert motilitet i fordøyelseskanalen","Sympatisk   "]]}],
-"fill":[{"src":"NOKUT apr. 2021, oppg. 3","text":"Blodtrykksfall registreres av [baroreseptorer|fotoreseptorer|osmoreseptorer] i aortabuen og a. carotis. Informasjonen sendes til sirkulasjonssenteret i [hjernestammen|lillehjernen|hypotalamus], som sender impulser via det [autonome|somatiske] nervesystemet. Ved for lavt blodtrykk økes den [sympatiske|parasympatiske] aktiviteten, minuttvolumet [økes|reduseres], og arterioler [kontraheres|dilateres]. Dette gir [økt|redusert] total perifer motstand. I tillegg stimuleres [binyremargen|binyrebarken] til produksjon av [adrenalin|acetylkolin|angiotensinogen]."}],
-"open":[{"q":"Gjør rede for hvordan kroppens temperatur registreres og reguleres av nervesystemet.","a":"1) <b>Termoreseptorer</b> i hud og kroppens indre. 2) Signaler til hjernen. 3) <b>Temperatursenteret i hypotalamus</b> setter i gang respons. 4) <b>Det autonome</b> nervesystemet styrer blodårenes diameter og svettekjertlene. 5) <b>Det somatisk-motoriske</b> styrer skjelving. 6) Varmt: utvidede hudårer og svette. Kaldt: innsnevring og skjelving.","src":"NOKUT des. 2021, oppg. 28"}]}
+{
+ "title": "Det autonome nervesystemet",
+ "flash": [
+  {
+   "q": "Sympatisk vs. parasympatisk kort sagt",
+   "a": "<b>Sympatisk:</b> «kamp og flukt». <b>Parasympatisk:</b> «hvile og fordøyelse»."
+  },
+  {
+   "q": "Hvor går sympatikus og parasympatikus ut fra?",
+   "a": "<b>Sympatisk:</b> ryggmargen T1–L2. <b>Parasympatisk:</b> hjernestammen (n. vagus) og S2–S4."
+  },
+  {
+   "q": "Nevrotransmitter mot målcellen: sympatisk og parasympatisk",
+   "a": "<b>Sympatisk:</b> noradrenalin (alfa- og beta-adrenerge reseptorer). <b>Parasympatisk:</b> acetylkolin."
+  },
+  {
+   "q": "Pupiller",
+   "a": "Sympatisk: <b>utvides</b>. Parasympatisk: <b>trekkes sammen</b>."
+  },
+  {
+   "q": "Hjertet",
+   "a": "Sympatisk: <b>økt frekvens og kontraksjonskraft</b>. Parasympatisk: <b>lavere frekvens</b>."
+  },
+  {
+   "q": "Luftveier",
+   "a": "Sympatisk: bronkiene <b>utvides</b>. Parasympatisk: trekkes sammen, mer slim."
+  },
+  {
+   "q": "Spyttkjertler",
+   "a": "Sympatisk: lite, seigt. Parasympatisk: <b>mye, tyntflytende</b>."
+  },
+  {
+   "q": "Fordøyelse",
+   "a": "Sympatisk: <b>hemmer</b>. Parasympatisk: <b>stimulerer</b> peristaltikk og sekresjon."
+  },
+  {
+   "q": "Urinveier",
+   "a": "Sympatisk: indre lukkemuskel trekkes sammen. Parasympatisk: <b>blæremuskelen</b> trekkes sammen (vannlating)."
+  },
+  {
+   "q": "Blodårer og binyremarg",
+   "a": "Sympatisk: <b>arterioler snevres</b> (hud, tarm) og <b>binyremargen skiller ut adrenalin</b>."
+  },
+  {
+   "q": "Svettekjertler",
+   "a": "<b>Bare sympatisk</b>: økt svetting.<br><br>(Eksempel: du svetter når du er nervøs før eksamen (sympatisk aktivering).)"
+  },
+  {
+   "q": "Hvilken hjernenerve leder parasympatiske fibre til hjertet?",
+   "a": "<b>N. vagus</b> (X)."
+  }
+ ],
+ "deep": [
+  {
+   "title": "Sympatisk og parasympatisk virkning",
+   "fig": "autonom",
+   "body": "<table><tr><th>Organ</th><th>Sympatisk</th><th>Parasympatisk</th></tr><tr><td>Pupiller</td><td>utvides</td><td>trekkes sammen</td></tr><tr><td>Svette</td><td>økt</td><td>ingen</td></tr><tr><td>Spytt</td><td>lite, seigt</td><td>mye, tynt</td></tr><tr><td>Hjertet</td><td>frekvens og kraft opp</td><td>frekvens ned</td></tr><tr><td>Bronkier</td><td>utvides</td><td>trekkes sammen</td></tr><tr><td>Fordøyelse</td><td>hemmes</td><td>stimuleres</td></tr><tr><td>Blære</td><td>indre lukkemuskel lukker</td><td>blæremuskel tømmer</td></tr><tr><td>Kjønnsorganer</td><td>ejakulasjon</td><td>ereksjon</td></tr><tr><td>Arterioler</td><td>snevres</td><td>–</td></tr><tr><td>Binyremarg</td><td>adrenalin</td><td>–</td></tr></table>"
+  }
+ ],
+ "quiz": [
+  {
+   "q": "Hvilken del av nervesystemet sender impulser til hjertet som øker hjertefrekvensen?",
+   "options": [
+    "Det sensoriske",
+    "Det sympatiske",
+    "Det parasympatiske",
+    "Det viljestyrte motoriske"
+   ],
+   "correct": 1,
+   "expl": "",
+   "src": "NOKUT apr. 2017, oppg. 5.6"
+  },
+  {
+   "q": "Hvilken virkning av det parasympatiske nervesystemet er riktig?",
+   "options": [
+    "Det utvider pupillene",
+    "Det øker hjertefrekvensen og minuttvolumet",
+    "Det stimulerer sekresjon av spytt",
+    "Det hemmer tarmmotilitet"
+   ],
+   "correct": 2,
+   "expl": "",
+   "src": "NOKUT apr. 2022, oppg. 38"
+  }
+ ],
+ "match": [
+  {
+   "q": "Hvilken del av nervesystemet regulerer vevet/organet?",
+   "src": "NOKUT des. 2021, oppg. 19; apr. 2021, oppg. 20",
+   "pairs": [
+    [
+     "Hjertets kontraktilitet",
+     "Bare sympatisk"
+    ],
+    [
+     "Sinusknuten",
+     "Både sympatisk og parasympatisk"
+    ],
+    [
+     "Arterioler i huden",
+     "Bare sympatisk "
+    ],
+    [
+     "Tarmveggens muskulatur",
+     "Både sympatisk og parasympatisk "
+    ],
+    [
+     "Interkostalmuskler",
+     "Bare somatisk-motorisk"
+    ],
+    [
+     "Svettekjertler",
+     "Bare sympatisk  "
+    ]
+   ]
+  },
+  {
+   "q": "Hvilken del av nervesystemet står for hva ved vannlating?",
+   "src": "NOKUT des. 2025, oppg. 32; apr. 2021, oppg. 30",
+   "pairs": [
+    [
+     "Sender informasjon om økt strekk i blæra",
+     "Sensorisk"
+    ],
+    [
+     "Sammentrekning av blæremuskulaturen",
+     "Parasympatisk"
+    ],
+    [
+     "Kontraherer indre lukkemuskel",
+     "Sympatisk"
+    ],
+    [
+     "Kontraherer viljestyrt ytre lukkemuskel",
+     "Somatisk-motorisk"
+    ]
+   ]
+  },
+  {
+   "q": "Sympatisk eller parasympatisk effekt?",
+   "src": "NOKUT aug. 2022, oppg. 34",
+   "pairs": [
+    [
+     "Arteriolkonstriksjon",
+     "Sympatisk"
+    ],
+    [
+     "Utvidelse av bronkier",
+     "Sympatisk "
+    ],
+    [
+     "Pupillen trekker seg sammen",
+     "Parasympatisk"
+    ],
+    [
+     "Økt kontraktilitet i myokard",
+     "Sympatisk  "
+    ],
+    [
+     "Redusert hjertefrekvens",
+     "Parasympatisk "
+    ],
+    [
+     "Redusert motilitet i fordøyelseskanalen",
+     "Sympatisk   "
+    ]
+   ]
+  }
+ ],
+ "fill": [
+  {
+   "src": "NOKUT apr. 2021, oppg. 3",
+   "text": "Blodtrykksfall registreres av [baroreseptorer|fotoreseptorer|osmoreseptorer] i aortabuen og a. carotis. Informasjonen sendes til sirkulasjonssenteret i [hjernestammen|lillehjernen|hypotalamus], som sender impulser via det [autonome|somatiske] nervesystemet. Ved for lavt blodtrykk økes den [sympatiske|parasympatiske] aktiviteten, minuttvolumet [økes|reduseres], og arterioler [kontraheres|dilateres]. Dette gir [økt|redusert] total perifer motstand. I tillegg stimuleres [binyremargen|binyrebarken] til produksjon av [adrenalin|acetylkolin|angiotensinogen]."
+  }
+ ],
+ "open": [
+  {
+   "q": "Gjør rede for hvordan kroppens temperatur registreres og reguleres av nervesystemet.",
+   "a": "1) <b>Termoreseptorer</b> i hud og kroppens indre. 2) Signaler til hjernen. 3) <b>Temperatursenteret i hypotalamus</b> setter i gang respons. 4) <b>Det autonome</b> nervesystemet styrer blodårenes diameter og svettekjertlene. 5) <b>Det somatisk-motoriske</b> styrer skjelving. 6) Varmt: utvidede hudårer og svette. Kaldt: innsnevring og skjelving.",
+   "src": "NOKUT des. 2021, oppg. 28"
+  }
+ ]
+}

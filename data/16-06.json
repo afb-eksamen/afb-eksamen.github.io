@@ -3,7 +3,7 @@
  "flash": [
   {
    "q": "Hvor skjer det meste av absorpsjonen?",
-   "a": "I <b>tynntarmen</b>."
+   "a": "I <b>tynntarmen</b>.<br><br>(Tynntarmen har villi og mikrovilli som gir en overflate på over 100 m².)"
   },
   {
    "q": "Hva gir tynntarmen stor overflate?",
@@ -15,7 +15,7 @@
   },
   {
    "q": "Hvordan tas vannet opp?",
-   "a": "Ved <b>osmose</b>, sammen med næringsstoffene."
+   "a": "Ved <b>osmose</b>, sammen med næringsstoffene.<br><br>(Næringsstoffer og salter tas opp først, og vannet følger etter ved osmose.)"
   },
   {
    "q": "Jern",
@@ -27,7 +27,7 @@
   },
   {
    "q": "Fettløselige vitaminer",
-   "a": "<b>A, D, E, K</b> tas opp sammen med fett."
+   "a": "<b>A, D, E, K</b> tas opp sammen med fett.<br><br>(Derfor kan fettmalabsorpsjon (f.eks. ved gallesteinsblokkering) gi mangel på A, D, E og K.)"
   },
   {
    "q": "Duodenum (tolvfingertarmen)",

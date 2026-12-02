@@ -19,11 +19,11 @@
   },
   {
    "q": "Hvordan dannes kjønnscellene?",
-   "a": "Ved <b>meiose</b>."
+   "a": "Ved <b>meiose</b>.<br><br>(Meiose gir kjønnsceller med 23 kromosomer (haploide), slik at zygoten får 46 etter befruktning.)"
   },
   {
    "q": "Felle: Hvor mange kromosomer har en zygote?",
-   "a": "<b>46</b>, ikke 23."
+   "a": "<b>46</b>, ikke 23.<br><br>(23 fra sædcellen + 23 fra eggcellen = 46.)"
   }
  ],
  "deep": [

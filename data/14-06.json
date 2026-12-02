@@ -1,15 +1,100 @@
-{"title":"Vannlating","flash":[
-{"q":"Vannlatingsrefleksen","a":"Strekk (ca. 300–400 ml) → <b>sensoriske</b> fibrer til <b>sakral ryggmarg</b> → <b>parasympatisk</b>: blæremuskelen trekker seg sammen → <b>sympatikus hemmes</b>: indre lukkemuskel slapper av."},
-{"q":"Sensorisk (vannlating)","a":"Melder fra om <b>strekk</b> i blæren."},
-{"q":"Parasympatisk (vannlating)","a":"<b>Blæremuskelen</b> (detrusor) trekker seg sammen."},
-{"q":"Sympatisk (vannlating)","a":"Holder <b>indre lukkemuskel</b> lukket (fyllingsfasen)."},
-{"q":"Somatisk-motorisk (vannlating)","a":"Holder <b>ytre lukkemuskel</b> (viljestyrt, tverrstripet) lukket."},
-{"q":"Hvordan utsetter vi vannlatingen?","a":"Motoriske fibrer fra hjernen får den <b>ytre lukkemuskelen</b> til å kontrahere."},
-{"q":"Fyllingsfasen og tømmingsfasen","a":"<b>Fylling:</b> sympatikus (L1–L2). <b>Tømming:</b> parasympatikus (S2–S4)."},
-{"q":"Felle: Hindrer parasympatikus blæretømming?","a":"Nei, den <b>gir</b> tømming."}],
-"deep":[{"title":"Nervestyring av blæren","fig":"vannlating","body":"<table><tr><th>Nervesystem</th><th>Virkning</th></tr><tr><td>Sensorisk</td><td>strekk i blæren</td></tr><tr><td>Parasympatisk</td><td>blæremuskelen kontraherer</td></tr><tr><td>Sympatisk</td><td>indre lukkemuskel lukket</td></tr><tr><td>Somatisk-motorisk</td><td>ytre lukkemuskel lukket</td></tr></table><p class='tip'>Hjernen hemmer refleksen til det passer. Små barn har ikke denne kontrollen.</p>"}],
-"quiz":[{"q":"Hvilket utsagn om vannlating er riktig?","options":["Ved strekk sendes sensoriske impulser til ryggmargen","Parasympatiske impulser hindrer tømming","Lukkemuskelen kontraherer under vannlating","Den viljestyrte lukkemuskelen styres av det autonome nervesystemet"],"correct":0,"expl":"","src":"NOKUT des. 2016; apr. 2024"}],
-"match":[{"q":"Virkning av de ulike delene av nervesystemet ved vannlating.","src":"NOKUT des. 2025; apr. 2021; apr. 2022; des. 2022; des. 2023","pairs":[["Informasjon om økt strekk i urinblæra","Sensorisk"],["Sammentrekning av blæremuskulaturen","Parasympatisk"],["Kontraherer ikke-viljestyrt indre lukkemuskel","Sympatisk"],["Kontraherer viljestyrt ytre lukkemuskel","Somatisk-motorisk"]]}],
-"fill":[{"src":"NOKUT aug. 2021, oppg. 18","text":"Urinvolum over ca. [400|50|100] ml gir strekk i blæreveggen. Impulser går i [sensoriske|motoriske|parasympatiske] nerveceller til [ryggmargen|hjernestammen|hypotalamus]. Impulser i [parasympatiske|sympatiske|somatisk-motoriske] nerveceller får blæra til å trekke seg sammen. Hemming av sympatiske impulser til den [indre|ytre] lukkemuskelen åpner urinrøret. Hjernen kan hindre vannlating via [somatisk-motoriske|parasympatiske|sympatiske] nerveceller til den viljestyrte [ytre|indre] lukkemuskelen."}],
-"open":[{"q":"Forklar hvordan autonome nervesignaler påvirker urinblæra og indre lukkemuskel ved vannlating.","a":"Økt <b>parasympatisk</b> aktivitet: blærens glatte muskulatur trekker seg sammen (1 p). <b>Hemming av sympatiske</b> fibrer: indre lukkemuskel slapper av (1 p).","src":"NOKUT des. 2024, oppg. 36"},
-{"q":"Forklar vannlating hos voksne, også hvordan tømmingen påvirkes via nervesystemet.","a":"Strekkreseptorer → sensoriske impulser til <b>sakral ryggmarg</b> → <b>parasympatisk</b> kontraksjon av detrusor, indre lukkemuskel åpner (sympatikus hemmes). Signal til hjernen gir trang. <b>Ytre lukkemuskel</b> er viljestyrt (somatisk), så vi kan holde igjen. Hjernen hemmer eller tillater refleksen.","src":"NOKUT apr. 2018, oppg. 4c (6 p)"}]}
+{
+ "title": "Vannlating",
+ "flash": [
+  {
+   "q": "Vannlatingsrefleksen",
+   "a": "Strekk (ca. 300–400 ml) → <b>sensoriske</b> fibrer til <b>sakral ryggmarg</b> → <b>parasympatisk</b>: blæremuskelen trekker seg sammen → <b>sympatikus hemmes</b>: indre lukkemuskel slapper av."
+  },
+  {
+   "q": "Sensorisk (vannlating)",
+   "a": "Melder fra om <b>strekk</b> i blæren.<br><br>(Strekkreseptorer i blæreveggen sender signal til ryggmargen (S2–S4) og hjernen når blæren fylles.)"
+  },
+  {
+   "q": "Parasympatisk (vannlating)",
+   "a": "<b>Blæremuskelen</b> (detrusor) trekker seg sammen."
+  },
+  {
+   "q": "Sympatisk (vannlating)",
+   "a": "Holder <b>indre lukkemuskel</b> lukket (fyllingsfasen)."
+  },
+  {
+   "q": "Somatisk-motorisk (vannlating)",
+   "a": "Holder <b>ytre lukkemuskel</b> (viljestyrt, tverrstripet) lukket."
+  },
+  {
+   "q": "Hvordan utsetter vi vannlatingen?",
+   "a": "Motoriske fibrer fra hjernen får den <b>ytre lukkemuskelen</b> til å kontrahere."
+  },
+  {
+   "q": "Fyllingsfasen og tømmingsfasen",
+   "a": "<b>Fylling:</b> sympatikus (L1–L2). <b>Tømming:</b> parasympatikus (S2–S4)."
+  },
+  {
+   "q": "Felle: Hindrer parasympatikus blæretømming?",
+   "a": "Nei, den <b>gir</b> tømming.<br><br>(Parasympatikus får blæremuskelen (detrusor) til å trekke seg sammen. Sympatikus holder igjen.)"
+  }
+ ],
+ "deep": [
+  {
+   "title": "Nervestyring av blæren",
+   "fig": "vannlating",
+   "body": "<table><tr><th>Nervesystem</th><th>Virkning</th></tr><tr><td>Sensorisk</td><td>strekk i blæren</td></tr><tr><td>Parasympatisk</td><td>blæremuskelen kontraherer</td></tr><tr><td>Sympatisk</td><td>indre lukkemuskel lukket</td></tr><tr><td>Somatisk-motorisk</td><td>ytre lukkemuskel lukket</td></tr></table><p class='tip'>Hjernen hemmer refleksen til det passer. Små barn har ikke denne kontrollen.</p>"
+  }
+ ],
+ "quiz": [
+  {
+   "q": "Hvilket utsagn om vannlating er riktig?",
+   "options": [
+    "Ved strekk sendes sensoriske impulser til ryggmargen",
+    "Parasympatiske impulser hindrer tømming",
+    "Lukkemuskelen kontraherer under vannlating",
+    "Den viljestyrte lukkemuskelen styres av det autonome nervesystemet"
+   ],
+   "correct": 0,
+   "expl": "",
+   "src": "NOKUT des. 2016; apr. 2024"
+  }
+ ],
+ "match": [
+  {
+   "q": "Virkning av de ulike delene av nervesystemet ved vannlating.",
+   "src": "NOKUT des. 2025; apr. 2021; apr. 2022; des. 2022; des. 2023",
+   "pairs": [
+    [
+     "Informasjon om økt strekk i urinblæra",
+     "Sensorisk"
+    ],
+    [
+     "Sammentrekning av blæremuskulaturen",
+     "Parasympatisk"
+    ],
+    [
+     "Kontraherer ikke-viljestyrt indre lukkemuskel",
+     "Sympatisk"
+    ],
+    [
+     "Kontraherer viljestyrt ytre lukkemuskel",
+     "Somatisk-motorisk"
+    ]
+   ]
+  }
+ ],
+ "fill": [
+  {
+   "src": "NOKUT aug. 2021, oppg. 18",
+   "text": "Urinvolum over ca. [400|50|100] ml gir strekk i blæreveggen. Impulser går i [sensoriske|motoriske|parasympatiske] nerveceller til [ryggmargen|hjernestammen|hypotalamus]. Impulser i [parasympatiske|sympatiske|somatisk-motoriske] nerveceller får blæra til å trekke seg sammen. Hemming av sympatiske impulser til den [indre|ytre] lukkemuskelen åpner urinrøret. Hjernen kan hindre vannlating via [somatisk-motoriske|parasympatiske|sympatiske] nerveceller til den viljestyrte [ytre|indre] lukkemuskelen."
+  }
+ ],
+ "open": [
+  {
+   "q": "Forklar hvordan autonome nervesignaler påvirker urinblæra og indre lukkemuskel ved vannlating.",
+   "a": "Økt <b>parasympatisk</b> aktivitet: blærens glatte muskulatur trekker seg sammen (1 p). <b>Hemming av sympatiske</b> fibrer: indre lukkemuskel slapper av (1 p).",
+   "src": "NOKUT des. 2024, oppg. 36"
+  },
+  {
+   "q": "Forklar vannlating hos voksne, også hvordan tømmingen påvirkes via nervesystemet.",
+   "a": "Strekkreseptorer → sensoriske impulser til <b>sakral ryggmarg</b> → <b>parasympatisk</b> kontraksjon av detrusor, indre lukkemuskel åpner (sympatikus hemmes). Signal til hjernen gir trang. <b>Ytre lukkemuskel</b> er viljestyrt (somatisk), så vi kan holde igjen. Hjernen hemmer eller tillater refleksen.",
+   "src": "NOKUT apr. 2018, oppg. 4c (6 p)"
+  }
+ ]
+}

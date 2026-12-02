@@ -3,11 +3,11 @@
  "flash": [
   {
    "q": "Hornhinnen (cornea)",
-   "a": "Klar «vindusrute» foran. <b>Bryter lyset mest</b>."
+   "a": "Klar «vindusrute» foran. <b>Bryter lyset mest</b>.<br><br>(Hornhinnen har ingen blodårer og får oksygen fra lufta og tårevæsken.)"
   },
   {
    "q": "Senehinnen (sklera)",
-   "a": "Det ytre, hvite og sterke laget."
+   "a": "Det ytre, hvite og sterke laget.<br><br>(Senehinnen er «det hvite i øyet» og holder øyeeplets form.)"
   },
   {
    "q": "Årehinnen (choroidea)",
@@ -27,11 +27,11 @@
   },
   {
    "q": "Hvor skjer lysbrytningen i øyet?",
-   "a": "I <b>hornhinnen og linsen</b>."
+   "a": "I <b>hornhinnen og linsen</b>.<br><br>(Hornhinnen står for mesteparten av brytningen. Linsen finjusterer (akkommodasjon).)"
   },
   {
    "q": "Den gule flekken",
-   "a": "Bare <b>tapper</b> tett i tett: <b>skarpest syn</b>."
+   "a": "Bare <b>tapper</b> tett i tett: <b>skarpest syn</b>.<br><br>(Når du ser rett på noe, faller bildet på den gule flekken.)"
   },
   {
    "q": "Den blinde flekken",
@@ -51,7 +51,7 @@
   },
   {
    "q": "Hvorfor ser vi ikke farger i mørket?",
-   "a": "<b>Tappene stimuleres ikke nok.</b>"
+   "a": "<b>Tappene stimuleres ikke nok.</b><br><br>(Tappene trenger mye lys. I mørket ser vi bare med stavene, som ikke skiller farger.)"
   },
   {
    "q": "Lysets vei fra cornea (hornhinnen) til synsbarken",
@@ -59,7 +59,7 @@
   },
   {
    "q": "Hvilken synsbark får inntrykk fra høyre halvdel av synsfeltet?",
-   "a": "<b>Venstre.</b>"
+   "a": "<b>Venstre.</b><br><br>(Synsnervefibrene fra nesesiden av netthinnen krysser i synsnervekrysningen (chiasma opticum).)"
   }
  ],
  "deep": [

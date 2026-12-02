@@ -23,7 +23,7 @@
   },
   {
    "q": "Hvor lages de fleste koagulasjonsfaktorene, og hvilket vitamin trengs?",
-   "a": "I <b>leveren</b>, og <b>vitamin K</b>."
+   "a": "I <b>leveren</b>, og <b>vitamin K</b>.<br><br>(Vitamin K lages også av tarmbakteriene. Blodfortynnende Marevan virker ved å hemme vitamin K.)"
   },
   {
    "q": "Primær og sekundær hemostase",
@@ -43,7 +43,7 @@
   },
   {
    "q": "Blodkoagel består av",
-   "a": "Blodplateplugg + fibrin + erytrocytter."
+   "a": "Blodplateplugg + fibrin + erytrocytter.<br><br>(Fibrinnettet holder blodplatene og de røde blodcellene sammen til en fast propp.)"
   }
  ],
  "deep": [

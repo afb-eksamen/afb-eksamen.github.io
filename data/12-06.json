@@ -3,7 +3,7 @@
  "flash": [
   {
    "q": "Hva bestemmer blodtypen?",
-   "a": "<b>Antigener</b> på erytrocyttenes overflate."
+   "a": "<b>Antigener</b> på erytrocyttenes overflate.<br><br>(De viktigste er A, B (AB0-systemet) og D (Rh-systemet).)"
   },
   {
    "q": "AB0: antistoffer i plasma",
@@ -11,11 +11,11 @@
   },
   {
    "q": "Blodtype A",
-   "a": "Antigen A, <b>anti-B</b> i plasma."
+   "a": "Antigen A, <b>anti-B</b> i plasma.<br><br>(Kan få blod fra A og 0.)"
   },
   {
    "q": "Blodtype B",
-   "a": "Antigen B, <b>anti-A</b> i plasma."
+   "a": "Antigen B, <b>anti-A</b> i plasma.<br><br>(Kan få blod fra B og 0.)"
   },
   {
    "q": "Blodtype AB",
@@ -51,7 +51,7 @@
   },
   {
    "q": "Felle: Finnes det «anti-0»?",
-   "a": "Nei. Det finnes ikke noe 0-antigen."
+   "a": "Nei. Det finnes ikke noe 0-antigen.<br><br>(Blodtype 0 betyr at erytrocyttene mangler både A- og B-antigen.)"
   },
   {
    "q": "Transfusjon: når observere ekstra nøye?",

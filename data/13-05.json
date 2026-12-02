@@ -28,15 +28,15 @@
   },
   {
    "q": "IgM",
-   "a": "Lages <b>først</b> ved en ny infeksjon."
+   "a": "Lages <b>først</b> ved en ny infeksjon.<br><br>(Høy IgM tyder på en fersk infeksjon. IgG kommer senere og varer lenger.)"
   },
   {
    "q": "IgA",
-   "a": "I <b>slimhinner, spytt og morsmelk</b>."
+   "a": "I <b>slimhinner, spytt og morsmelk</b>.<br><br>(Beskytter der mikrobene kommer inn. Spedbarn får IgA via morsmelken.)"
   },
   {
    "q": "IgE",
-   "a": "<b>Allergi</b> og parasitter."
+   "a": "<b>Allergi</b> og parasitter.<br><br>(IgE binder seg til mastceller, som slipper ut histamin, f.eks. ved pollenallergi.)"
   },
   {
    "q": "Hva gjør T-drepeceller (CD8)?",

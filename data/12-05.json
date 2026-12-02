@@ -1,12 +1,78 @@
-{"title":"Albumin og lipoproteiner","flash":[
-{"q":"Albumin: to hovedfunksjoner","a":"<b>Transportprotein</b> (fettsyrer, bilirubin, hormoner, legemidler) og <b>proteinosmotisk trykk</b> som holder væske i blodbanen."},
-{"q":"Hvor lages albumin?","a":"I <b>leveren</b>."},
-{"q":"Hvorfor trengs lipoproteiner?","a":"Fett (kolesterol, triglyserider) er ikke vannløselig. Lipoproteiner frakter også vitamin <b>A, D, E og K</b>."},
-{"q":"Kylomikroner","a":"Fett fra <b>tarmen</b> (via lymfen) til blodet."},
-{"q":"VLDL","a":"Triglyserider fra <b>leveren</b> ut til vevet."},
-{"q":"LDL","a":"Kolesterol <b>fra leveren ut til cellene</b> («det dårlige»)."},
-{"q":"HDL","a":"Kolesterol <b>fra cellene tilbake til leveren</b> («det gode»)."}],
-"deep":[{"title":"Lipoproteinene","fig":"lipoproteiner","body":"<table><tr><th>Lipoprotein</th><th>Frakter</th></tr><tr><td>Kylomikroner</td><td>fett fra tarmen</td></tr><tr><td>VLDL</td><td>triglyserider fra leveren</td></tr><tr><td>LDL</td><td>kolesterol leveren → cellene</td></tr><tr><td>HDL</td><td>kolesterol cellene → leveren</td></tr></table><p class='tip'>Husk: <b>H</b>DL = <b>H</b>jem til leveren.</p>"}],
-"quiz":[{"q":"Hvilket utsagn om albumin er riktig?","options":["Har betydning for det osmotiske trykket i blodet","Viktig i koagulasjonen","Viktig for reabsorpsjon i distale tubuli","Er et antistoff"],"correct":0,"expl":"","src":"NOKUT apr. 2021, oppg. 119; des. 2017"},
-{"q":"Hva er viktigst for det proteinosmotiske trykket i plasma?","options":["Na⁺","Glukose","Albumin","Kolesterol"],"correct":2,"expl":"","src":"NOKUT des. 2020"},
-{"q":"Hvilket lipoprotein frakter kolesterol fra cellene til leveren?","options":["VLDL","LDL","HDL","Kylomikroner"],"correct":2,"expl":"","src":"NOKUT apr. 2021, oppg. 90"}]}
+{
+ "title": "Albumin og lipoproteiner",
+ "flash": [
+  {
+   "q": "Albumin: to hovedfunksjoner",
+   "a": "<b>Transportprotein</b> (fettsyrer, bilirubin, hormoner, legemidler) og <b>proteinosmotisk trykk</b> som holder væske i blodbanen."
+  },
+  {
+   "q": "Hvor lages albumin?",
+   "a": "I <b>leveren</b>.<br><br>(Ved leversvikt blir albumin lavt, og det kan gi ødem og væske i buken (ascites).)"
+  },
+  {
+   "q": "Hvorfor trengs lipoproteiner?",
+   "a": "Fett (kolesterol, triglyserider) er ikke vannløselig. Lipoproteiner frakter også vitamin <b>A, D, E og K</b>."
+  },
+  {
+   "q": "Kylomikroner",
+   "a": "Fett fra <b>tarmen</b> (via lymfen) til blodet."
+  },
+  {
+   "q": "VLDL",
+   "a": "Triglyserider fra <b>leveren</b> ut til vevet.<br><br>(VLDL = very low density lipoprotein. Fører fett som leveren har laget, ut til muskler og fettvev.)"
+  },
+  {
+   "q": "LDL",
+   "a": "Kolesterol <b>fra leveren ut til cellene</b> («det dårlige»)."
+  },
+  {
+   "q": "HDL",
+   "a": "Kolesterol <b>fra cellene tilbake til leveren</b> («det gode»)."
+  }
+ ],
+ "deep": [
+  {
+   "title": "Lipoproteinene",
+   "fig": "lipoproteiner",
+   "body": "<table><tr><th>Lipoprotein</th><th>Frakter</th></tr><tr><td>Kylomikroner</td><td>fett fra tarmen</td></tr><tr><td>VLDL</td><td>triglyserider fra leveren</td></tr><tr><td>LDL</td><td>kolesterol leveren → cellene</td></tr><tr><td>HDL</td><td>kolesterol cellene → leveren</td></tr></table><p class='tip'>Husk: <b>H</b>DL = <b>H</b>jem til leveren.</p>"
+  }
+ ],
+ "quiz": [
+  {
+   "q": "Hvilket utsagn om albumin er riktig?",
+   "options": [
+    "Har betydning for det osmotiske trykket i blodet",
+    "Viktig i koagulasjonen",
+    "Viktig for reabsorpsjon i distale tubuli",
+    "Er et antistoff"
+   ],
+   "correct": 0,
+   "expl": "",
+   "src": "NOKUT apr. 2021, oppg. 119; des. 2017"
+  },
+  {
+   "q": "Hva er viktigst for det proteinosmotiske trykket i plasma?",
+   "options": [
+    "Na⁺",
+    "Glukose",
+    "Albumin",
+    "Kolesterol"
+   ],
+   "correct": 2,
+   "expl": "",
+   "src": "NOKUT des. 2020"
+  },
+  {
+   "q": "Hvilket lipoprotein frakter kolesterol fra cellene til leveren?",
+   "options": [
+    "VLDL",
+    "LDL",
+    "HDL",
+    "Kylomikroner"
+   ],
+   "correct": 2,
+   "expl": "",
+   "src": "NOKUT apr. 2021, oppg. 90"
+  }
+ ]
+}

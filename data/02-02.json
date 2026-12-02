@@ -1,98 +1,98 @@
 {
-"title": "Karbohydrater, lipider og proteiner",
-"flash": [
-{
-"q": "Monosakkarider",
-"a": "Én sukkerenhet: <b>glukose, fruktose, galaktose</b>. Bare disse kan tas opp fra tarmen."
-},
-{
-"q": "Disakkarider",
-"a": "To sukkerenheter: <b>sukrose</b> (glukose + fruktose), <b>laktose</b> (glukose + galaktose), <b>maltose</b> (glukose + glukose)."
-},
-{
-"q": "Polysakkarider",
-"a": "Mange sukkerenheter: <b>stivelse</b>, <b>glykogen</b> (lager i lever og muskler), <b>cellulose</b> (kostfiber)."
-},
-{
-"q": "Triglyserider",
-"a": "<b>Glyserol + 3 fettsyrer.</b> Energilager i fettvev, isolasjon, støtdemping."
-},
-{
-"q": "Fosfolipider",
-"a": "Glyserol + 2 fettsyrer + fosfat. Hydrofilt hode, hydrofobe haler. Danner <b>cellemembranen</b>."
-},
-{
-"q": "Steroider",
-"a": "Ringstruktur fra <b>kolesterol</b>: kortisol, aldosteron, østrogen, testosteron, gallesyrer, vitamin D."
-},
-{
-"q": "Hva er proteiner bygd av?",
-"a": "<b>Aminosyrer</b> (20 ulike) bundet med peptidbindinger. Rekkefølgen bestemmer formen og egenskapene."
-},
-{
-"q": "Hva betyr det at et protein denatureres?",
-"a": "Det mister formen (f.eks. pga. høy temperatur, feil pH, saltsyre) og virker dårligere eller ikke."
-},
-{
-"q": "Eksempel på et lipoprotein",
-"a": "<b>Kylomikron</b>."
-}
-],
-"deep": [
-{
-"title": "Tre næringsstoffgrupper",
-"fig": "makromolekyler",
-"body": "<p><b>Karbohydrater:</b> mono-, di- og polysakkarider. Bare monosakkarider tas opp fra tarmen.</p><p><b>Lipider:</b> triglyserider (energilager), fosfolipider (membraner) og steroider (hormoner, kolesterol, vitamin D).</p><p><b>Proteiner:</b> kjeder av aminosyrer. Funksjoner: enzymer, hormoner (insulin), transport (hemoglobin, albumin), antistoffer, struktur (kollagen, aktin, myosin).</p>"
-},
-{
-"title": "Karbohydrater",
-"body": "<table><tr><th>Gruppe</th><th>Hva</th><th>Eksempler</th></tr><tr><td><b>Monosakkarider</b></td><td>én sukkerenhet. Det er bare disse som kan tas opp fra tarmen.</td><td>glukose, fruktose, galaktose</td></tr><tr><td><b>Disakkarider</b></td><td>to sukkerenheter</td><td>sukrose (glukose + fruktose), laktose (glukose + galaktose), maltose (glukose + glukose)</td></tr><tr><td><b>Polysakkarider</b></td><td>mange sukkerenheter</td><td>stivelse (i planter), <b>glykogen</b> (lager i lever og muskler), cellulose (kostfiber, kan ikke brytes ned av oss)</td></tr></table>"
-},
-{
-"title": "Lipider (fett)",
-"body": "<table><tr><th>Gruppe</th><th>Oppbygning</th><th>Funksjon</th></tr><tr><td><b>Triglyserider</b></td><td>glyserol + 3 fettsyrer</td><td>energilager i fettvev, isolasjon og støtdemping</td></tr><tr><td><b>Fosfolipider</b></td><td>glyserol + 2 fettsyrer + fosfatgruppe. Vannelskende (hydrofilt) «hode» og vannavvisende (hydrofobe) «haler».</td><td>danner <b>cellemembranen</b></td></tr><tr><td><b>Steroider</b></td><td>ringstruktur. Utgangsstoffet er kolesterol.</td><td>kolesterol i membraner, steroidhormoner (kortisol, aldosteron, østrogen, testosteron), gallesyrer, vitamin D</td></tr></table>"
-},
-{
-"title": "Proteiner",
-"body": "<ul><li>Bygd opp av <b>aminosyrer</b> (20 ulike) bundet sammen i lange kjeder med peptidbindinger.</li><li><b>Rekkefølgen</b> av aminosyrene bestemmer hvordan kjeden folder seg, og dermed proteinets form og egenskaper.</li><li>Funksjoner: enzymer, hormoner (f.eks. insulin), transport (hemoglobin, albumin), membranproteiner, antistoffer, struktur (kollagen, aktin og myosin).</li><li>Høy temperatur, feil pH eller saltsyre kan <b>denaturere</b> proteinet, så det mister formen og virker dårligere eller ikke i det hele tatt.</li></ul>"
-}
-],
-"quiz": [
-{
-"q": "Hva består proteiner av?",
-"options": [
-"Aminosyrer",
-"Monosakkarider",
-"Lipider",
-"Nukleotider"
-],
-"correct": 0,
-"expl": "Proteiner er kjeder av aminosyrer.",
-"src": "NOKUT aug. 2021, oppg. 104"
-},
-{
-"q": "Hvilket alternativ er et eksempel på et lipoprotein?",
-"options": [
-"Albumin",
-"Plasminogen",
-"Fibrinogen",
-"Kylomikron"
-],
-"correct": 3,
-"expl": "Kylomikroner frakter fett fra tarmen.",
-"src": "NOKUT aug. 2021, oppg. 38"
-},
-{
-"q": "Hva er proteiner bygget opp av?",
-"options": [
-"Monosakkarider",
-"Aminosyrer",
-"Nukleotider",
-"Triglyserider"
-],
-"correct": 1,
-"expl": "",
-"src": "NOKUT des. 2017, oppg. 7.2"
-}
-]
+ "title": "Karbohydrater, lipider og proteiner",
+ "flash": [
+  {
+   "q": "Monosakkarider",
+   "a": "Én sukkerenhet: <b>glukose, fruktose, galaktose</b>. Bare disse kan tas opp fra tarmen."
+  },
+  {
+   "q": "Disakkarider",
+   "a": "To sukkerenheter: <b>sukrose</b> (glukose + fruktose), <b>laktose</b> (glukose + galaktose), <b>maltose</b> (glukose + glukose)."
+  },
+  {
+   "q": "Polysakkarider",
+   "a": "Mange sukkerenheter: <b>stivelse</b>, <b>glykogen</b> (lager i lever og muskler), <b>cellulose</b> (kostfiber)."
+  },
+  {
+   "q": "Triglyserider",
+   "a": "<b>Glyserol + 3 fettsyrer.</b> Energilager i fettvev, isolasjon, støtdemping."
+  },
+  {
+   "q": "Fosfolipider",
+   "a": "Glyserol + 2 fettsyrer + fosfat. Hydrofilt hode, hydrofobe haler. Danner <b>cellemembranen</b>."
+  },
+  {
+   "q": "Steroider",
+   "a": "Ringstruktur fra <b>kolesterol</b>: kortisol, aldosteron, østrogen, testosteron, gallesyrer, vitamin D."
+  },
+  {
+   "q": "Hva er proteiner bygd av?",
+   "a": "<b>Aminosyrer</b> (20 ulike) bundet med peptidbindinger. Rekkefølgen bestemmer formen og egenskapene."
+  },
+  {
+   "q": "Hva betyr det at et protein denatureres?",
+   "a": "Det mister formen (f.eks. pga. høy temperatur, feil pH, saltsyre) og virker dårligere eller ikke."
+  },
+  {
+   "q": "Eksempel på et lipoprotein",
+   "a": "<b>Kylomikron</b>.<br><br>(Lipoproteiner er «transportbåter» for fett i blodet. Andre eksempler: VLDL, LDL og HDL.)"
+  }
+ ],
+ "deep": [
+  {
+   "title": "Tre næringsstoffgrupper",
+   "fig": "makromolekyler",
+   "body": "<p><b>Karbohydrater:</b> mono-, di- og polysakkarider. Bare monosakkarider tas opp fra tarmen.</p><p><b>Lipider:</b> triglyserider (energilager), fosfolipider (membraner) og steroider (hormoner, kolesterol, vitamin D).</p><p><b>Proteiner:</b> kjeder av aminosyrer. Funksjoner: enzymer, hormoner (insulin), transport (hemoglobin, albumin), antistoffer, struktur (kollagen, aktin, myosin).</p>"
+  },
+  {
+   "title": "Karbohydrater",
+   "body": "<table><tr><th>Gruppe</th><th>Hva</th><th>Eksempler</th></tr><tr><td><b>Monosakkarider</b></td><td>én sukkerenhet. Det er bare disse som kan tas opp fra tarmen.</td><td>glukose, fruktose, galaktose</td></tr><tr><td><b>Disakkarider</b></td><td>to sukkerenheter</td><td>sukrose (glukose + fruktose), laktose (glukose + galaktose), maltose (glukose + glukose)</td></tr><tr><td><b>Polysakkarider</b></td><td>mange sukkerenheter</td><td>stivelse (i planter), <b>glykogen</b> (lager i lever og muskler), cellulose (kostfiber, kan ikke brytes ned av oss)</td></tr></table>"
+  },
+  {
+   "title": "Lipider (fett)",
+   "body": "<table><tr><th>Gruppe</th><th>Oppbygning</th><th>Funksjon</th></tr><tr><td><b>Triglyserider</b></td><td>glyserol + 3 fettsyrer</td><td>energilager i fettvev, isolasjon og støtdemping</td></tr><tr><td><b>Fosfolipider</b></td><td>glyserol + 2 fettsyrer + fosfatgruppe. Vannelskende (hydrofilt) «hode» og vannavvisende (hydrofobe) «haler».</td><td>danner <b>cellemembranen</b></td></tr><tr><td><b>Steroider</b></td><td>ringstruktur. Utgangsstoffet er kolesterol.</td><td>kolesterol i membraner, steroidhormoner (kortisol, aldosteron, østrogen, testosteron), gallesyrer, vitamin D</td></tr></table>"
+  },
+  {
+   "title": "Proteiner",
+   "body": "<ul><li>Bygd opp av <b>aminosyrer</b> (20 ulike) bundet sammen i lange kjeder med peptidbindinger.</li><li><b>Rekkefølgen</b> av aminosyrene bestemmer hvordan kjeden folder seg, og dermed proteinets form og egenskaper.</li><li>Funksjoner: enzymer, hormoner (f.eks. insulin), transport (hemoglobin, albumin), membranproteiner, antistoffer, struktur (kollagen, aktin og myosin).</li><li>Høy temperatur, feil pH eller saltsyre kan <b>denaturere</b> proteinet, så det mister formen og virker dårligere eller ikke i det hele tatt.</li></ul>"
+  }
+ ],
+ "quiz": [
+  {
+   "q": "Hva består proteiner av?",
+   "options": [
+    "Aminosyrer",
+    "Monosakkarider",
+    "Lipider",
+    "Nukleotider"
+   ],
+   "correct": 0,
+   "expl": "Proteiner er kjeder av aminosyrer.",
+   "src": "NOKUT aug. 2021, oppg. 104"
+  },
+  {
+   "q": "Hvilket alternativ er et eksempel på et lipoprotein?",
+   "options": [
+    "Albumin",
+    "Plasminogen",
+    "Fibrinogen",
+    "Kylomikron"
+   ],
+   "correct": 3,
+   "expl": "Kylomikroner frakter fett fra tarmen.",
+   "src": "NOKUT aug. 2021, oppg. 38"
+  },
+  {
+   "q": "Hva er proteiner bygget opp av?",
+   "options": [
+    "Monosakkarider",
+    "Aminosyrer",
+    "Nukleotider",
+    "Triglyserider"
+   ],
+   "correct": 1,
+   "expl": "",
+   "src": "NOKUT des. 2017, oppg. 7.2"
+  }
+ ]
 }

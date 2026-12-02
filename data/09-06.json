@@ -27,7 +27,7 @@
   },
   {
    "q": "Hva avgjør oksygenmetningen?",
-   "a": "<b>pO₂.</b>"
+   "a": "<b>pO₂.</b><br><br>(Høyt pO₂ i lungene gir høy metning. Lavt pO₂ i vevet gjør at hemoglobin slipper O₂.)"
   },
   {
    "q": "Metning ved pO₂ 12, 8, 6 og 5 kPa",

@@ -23,7 +23,7 @@
   },
   {
    "q": "Gjennom hvilket medium går lydbølgene i det indre øret?",
-   "a": "<b>Væske.</b>"
+   "a": "<b>Væske.</b><br><br>(Sneglehuset er fylt med væske (perilymfe og endolymfe). Stigbøylen setter væsken i bevegelse via det ovale vinduet.)"
   },
   {
    "q": "Hårcellene på basilarmembranen",
@@ -31,7 +31,7 @@
   },
   {
    "q": "Buegangene",
-   "a": "Registrerer <b>dreiebevegelser</b> av hodet."
+   "a": "Registrerer <b>dreiebevegelser</b> av hodet.<br><br>(Tre buede rør fylt med væske. Når du snurrer rundt, beveger væsken seg og bøyer hårcellene.)"
   },
   {
    "q": "Otolittorganene",
@@ -39,7 +39,7 @@
   },
   {
    "q": "Hvor ligger likevektsorganet?",
-   "a": "I <b>det indre øret</b>. Signalene går i n. VIII."
+   "a": "I <b>det indre øret</b>. Signalene går i n. VIII.<br><br>(Likevektsorganet består av buegangene (dreiing) og hinnesekkene (stilling og lineær bevegelse).)"
   }
  ],
  "deep": [

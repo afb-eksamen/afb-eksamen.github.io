@@ -1,21 +1,128 @@
-{"title":"Insulin og glukagon","flash":[
-{"q":"Hvor lages insulin og glukagon?","a":"I de <b>langerhanske øyene</b> i <b>bukspyttkjertelen</b>. Insulin i <b>β-celler</b>, glukagon i <b>α-celler</b>."},
-{"q":"Når skilles insulin ut, og hva gjør det?","a":"Når blodglukosen <b>stiger</b>. <b>Senker</b> blodglukosen: glukoseopptak i muskel og fett, <b>glykogenlagring</b>, proteinsyntese, fettlagring."},
-{"q":"Når skilles glukagon ut, og hva gjør det?","a":"Når blodglukosen er <b>lav</b> (faste). <b>Øker</b> blodglukosen: glykogen → glukose i leveren, <b>glukoneogenese</b>, fettnedbrytning."},
-{"q":"Du glemmer å spise under eksamen. Hvilket hormon skilles ut?","a":"<b>Glukagon.</b>"},
-{"q":"Hvordan kommer glukose inn i muskel- og fettceller?","a":"Insulin binder reseptoren → flere <b>GLUT4</b>-transportører i membranen → fasilitert diffusjon."},
-{"q":"Glykogen vs. glukagon","a":"<b>Glykogen</b> = lager av glukose. <b>Glukagon</b> = hormonet."},
-{"q":"Glykogenolyse vs. glukoneogenese","a":"<b>Glykogenolyse:</b> glykogen → glukose. <b>Glukoneogenese:</b> ny glukose fra aminosyrer, glyserol, laktat."},
-{"q":"Virker glukagon på muskelglykogen?","a":"<b>Nei</b>. Muskelglykogen brukes bare av muskelen selv."},
-{"q":"Diabetes type 1 vs. type 2","a":"<b>Type 1:</b> autoimmun, absolutt insulinmangel, insulin livsviktig. <b>Type 2:</b> nedsatt insulinfølsomhet, livsstil."},
-{"q":"Normal fastende blodglukose","a":"Ca. <b>4–6 mmol/L</b>. Diabetes: fastende ≥ 7,0 eller HbA1c ≥ 48 mmol/mol."},
-{"q":"Felle: Er insulin katabolt?","a":"Nei, insulin er <b>anabolt</b> (lagringshormonet). Glukagon er katabolt."}],
-"deep":[{"title":"Etter måltid og 3–4 timer senere","fig":"blodglukose","body":"<p><b>Absorpsjonsfasen:</b> blodglukosen stiger → <b>betaceller</b> skiller ut <b>insulin</b> → glukose inn i cellene og lagres som glykogen → blodglukosen synker.</p><p><b>Postabsorpsjonsfasen:</b> blodglukosen faller → <b>alfaceller</b> skiller ut <b>glukagon</b> → glykogenolyse og glukoneogenese i leveren → blodglukosen holdes oppe.</p><p class='trap'>Insulin er det <b>eneste</b> hormonet som senker blodglukosen.</p>"},
-{"title":"Insulin og glukagon i hvert vev","body":"<table><tr><th>Vev</th><th>Insulin</th><th>Glukagon</th></tr><tr><td>Lever</td><td>glykogensyntese, fettsyresyntese</td><td>glykogenolyse, glukoneogenese, ketogenese</td></tr><tr><td>Muskel</td><td>glukoseopptak, glykogen, proteinsyntese</td><td>ingen virkning</td></tr><tr><td>Fett</td><td>glukose- og fettopptak, lagring</td><td>lipolyse</td></tr></table>"}],
-"quiz":[{"q":"Hvilket utsagn er riktig?","options":["Insulin senker blodglukose ved å hemme glukoseopptak","Insulin lagrer glukose som glukagon","Insulin er et katabolt hormon","Insulin øker lagrene av fettstoffer"],"correct":3,"expl":"","src":"NOKUT des. 2020"},
-{"q":"Du glemmer å spise under eksamen. Hvilket hormon skilles etter hvert ut?","options":["Glykogen","Kalsitonin","Insulin","Glukagon"],"correct":3,"expl":"","src":"NOKUT des. 2020"},
-{"q":"Hva er én av virkningene av glukagon?","options":["Øker blodglukose ved at glykogen brytes ned til glukose","Reduserer blodglukose","Øker mengden glykogen","Reduserer frisetting av glukose fra leveren"],"correct":0,"expl":"","src":"NOKUT apr. 2017; des. 2022"},
-{"q":"Hva skjer som følge av at insulin skilles ut i blodet?","options":["Glykogenlageret i leveren øker","Blodglukosen øker","Glukagonutskillelsen øker","Glykogennedbrytningen øker"],"correct":0,"expl":"","src":"NOKUT aug. 2019; aug. 2018"}],
-"fill":[{"src":"NOKUT apr. 2021, oppg. 18","text":"Insulin produseres i [bukspyttkjertelen|skjoldkjertelen|binyrene] i [betacellene|alfacellene]. Når glukosen i blodet [stiger|synker], frisettes insulin og skilles ut i [blodbanen|tolvfingertarmen|gallegangen]. Insulin påvirker [reseptorer|enzymer|ioner] i cellemembranen slik at glukose kan transporteres [inn i|ut av] cellene. Overskudd lagres som [glykogen|glukagon|glutamat] i lever og muskler."}],
-"open":[{"q":"Forklar virkningen av glukagon.","a":"Nedbrytning av <b>glykogen til glukose i leveren</b> (1 p), <b>glukoneogenese</b> (1 p) og <b>fettnedbrytning</b> (1 p).","src":"NOKUT des. 2025, oppg. 22"},
-{"q":"Beskriv fire funksjoner som insulin har.","a":"Senker blodglukosen (glukoseopptak i muskel og fett), lagring som <b>glykogen</b> i lever og muskler, øker <b>proteinsyntesen</b>, øker syntese og lagring av <b>triglyserider</b>.","src":"NOKUT des. 2024; des. 2021"}]}
+{
+ "title": "Insulin og glukagon",
+ "flash": [
+  {
+   "q": "Hvor lages insulin og glukagon?",
+   "a": "I de <b>langerhanske øyene</b> i <b>bukspyttkjertelen</b>. Insulin i <b>β-celler</b>, glukagon i <b>α-celler</b>."
+  },
+  {
+   "q": "Når skilles insulin ut, og hva gjør det?",
+   "a": "Når blodglukosen <b>stiger</b>. <b>Senker</b> blodglukosen: glukoseopptak i muskel og fett, <b>glykogenlagring</b>, proteinsyntese, fettlagring."
+  },
+  {
+   "q": "Når skilles glukagon ut, og hva gjør det?",
+   "a": "Når blodglukosen er <b>lav</b> (faste). <b>Øker</b> blodglukosen: glykogen → glukose i leveren, <b>glukoneogenese</b>, fettnedbrytning."
+  },
+  {
+   "q": "Du glemmer å spise under eksamen. Hvilket hormon skilles ut?",
+   "a": "<b>Glukagon.</b><br><br>(Lav blodglukose → alfacellene skiller ut glukagon → leveren bryter ned glykogen til glukose.)"
+  },
+  {
+   "q": "Hvordan kommer glukose inn i muskel- og fettceller?",
+   "a": "Insulin binder reseptoren → flere <b>GLUT4</b>-transportører i membranen → fasilitert diffusjon."
+  },
+  {
+   "q": "Glykogen vs. glukagon",
+   "a": "<b>Glykogen</b> = lager av glukose. <b>Glukagon</b> = hormonet."
+  },
+  {
+   "q": "Glykogenolyse vs. glukoneogenese",
+   "a": "<b>Glykogenolyse:</b> glykogen → glukose. <b>Glukoneogenese:</b> ny glukose fra aminosyrer, glyserol, laktat."
+  },
+  {
+   "q": "Virker glukagon på muskelglykogen?",
+   "a": "<b>Nei</b>. Muskelglykogen brukes bare av muskelen selv."
+  },
+  {
+   "q": "Diabetes type 1 vs. type 2",
+   "a": "<b>Type 1:</b> autoimmun, absolutt insulinmangel, insulin livsviktig. <b>Type 2:</b> nedsatt insulinfølsomhet, livsstil."
+  },
+  {
+   "q": "Normal fastende blodglukose",
+   "a": "Ca. <b>4–6 mmol/L</b>. Diabetes: fastende ≥ 7,0 eller HbA1c ≥ 48 mmol/mol."
+  },
+  {
+   "q": "Felle: Er insulin katabolt?",
+   "a": "Nei, insulin er <b>anabolt</b> (lagringshormonet). Glukagon er katabolt."
+  }
+ ],
+ "deep": [
+  {
+   "title": "Etter måltid og 3–4 timer senere",
+   "fig": "blodglukose",
+   "body": "<p><b>Absorpsjonsfasen:</b> blodglukosen stiger → <b>betaceller</b> skiller ut <b>insulin</b> → glukose inn i cellene og lagres som glykogen → blodglukosen synker.</p><p><b>Postabsorpsjonsfasen:</b> blodglukosen faller → <b>alfaceller</b> skiller ut <b>glukagon</b> → glykogenolyse og glukoneogenese i leveren → blodglukosen holdes oppe.</p><p class='trap'>Insulin er det <b>eneste</b> hormonet som senker blodglukosen.</p>"
+  },
+  {
+   "title": "Insulin og glukagon i hvert vev",
+   "body": "<table><tr><th>Vev</th><th>Insulin</th><th>Glukagon</th></tr><tr><td>Lever</td><td>glykogensyntese, fettsyresyntese</td><td>glykogenolyse, glukoneogenese, ketogenese</td></tr><tr><td>Muskel</td><td>glukoseopptak, glykogen, proteinsyntese</td><td>ingen virkning</td></tr><tr><td>Fett</td><td>glukose- og fettopptak, lagring</td><td>lipolyse</td></tr></table>"
+  }
+ ],
+ "quiz": [
+  {
+   "q": "Hvilket utsagn er riktig?",
+   "options": [
+    "Insulin senker blodglukose ved å hemme glukoseopptak",
+    "Insulin lagrer glukose som glukagon",
+    "Insulin er et katabolt hormon",
+    "Insulin øker lagrene av fettstoffer"
+   ],
+   "correct": 3,
+   "expl": "",
+   "src": "NOKUT des. 2020"
+  },
+  {
+   "q": "Du glemmer å spise under eksamen. Hvilket hormon skilles etter hvert ut?",
+   "options": [
+    "Glykogen",
+    "Kalsitonin",
+    "Insulin",
+    "Glukagon"
+   ],
+   "correct": 3,
+   "expl": "",
+   "src": "NOKUT des. 2020"
+  },
+  {
+   "q": "Hva er én av virkningene av glukagon?",
+   "options": [
+    "Øker blodglukose ved at glykogen brytes ned til glukose",
+    "Reduserer blodglukose",
+    "Øker mengden glykogen",
+    "Reduserer frisetting av glukose fra leveren"
+   ],
+   "correct": 0,
+   "expl": "",
+   "src": "NOKUT apr. 2017; des. 2022"
+  },
+  {
+   "q": "Hva skjer som følge av at insulin skilles ut i blodet?",
+   "options": [
+    "Glykogenlageret i leveren øker",
+    "Blodglukosen øker",
+    "Glukagonutskillelsen øker",
+    "Glykogennedbrytningen øker"
+   ],
+   "correct": 0,
+   "expl": "",
+   "src": "NOKUT aug. 2019; aug. 2018"
+  }
+ ],
+ "fill": [
+  {
+   "src": "NOKUT apr. 2021, oppg. 18",
+   "text": "Insulin produseres i [bukspyttkjertelen|skjoldkjertelen|binyrene] i [betacellene|alfacellene]. Når glukosen i blodet [stiger|synker], frisettes insulin og skilles ut i [blodbanen|tolvfingertarmen|gallegangen]. Insulin påvirker [reseptorer|enzymer|ioner] i cellemembranen slik at glukose kan transporteres [inn i|ut av] cellene. Overskudd lagres som [glykogen|glukagon|glutamat] i lever og muskler."
+  }
+ ],
+ "open": [
+  {
+   "q": "Forklar virkningen av glukagon.",
+   "a": "Nedbrytning av <b>glykogen til glukose i leveren</b> (1 p), <b>glukoneogenese</b> (1 p) og <b>fettnedbrytning</b> (1 p).",
+   "src": "NOKUT des. 2025, oppg. 22"
+  },
+  {
+   "q": "Beskriv fire funksjoner som insulin har.",
+   "a": "Senker blodglukosen (glukoseopptak i muskel og fett), lagring som <b>glykogen</b> i lever og muskler, øker <b>proteinsyntesen</b>, øker syntese og lagring av <b>triglyserider</b>.",
+   "src": "NOKUT des. 2024; des. 2021"
+  }
+ ]
+}

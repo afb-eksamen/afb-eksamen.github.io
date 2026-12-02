@@ -27,7 +27,7 @@
   },
   {
    "q": "Hvilke klaffer er åpne når ventriklene pumper ut blod?",
-   "a": "<b>Pulmonalklaffen og aortaklaffen.</b>"
+   "a": "<b>Pulmonalklaffen og aortaklaffen.</b><br><br>(I systolen presses blodet ut i lungearterien og aorta. AV-klaffene er lukket så blodet ikke går tilbake til atriene.)"
   },
   {
    "q": "Hvor kommer blodet til høyre atrium fra?",
@@ -47,7 +47,7 @@
   },
   {
    "q": "Hvilken klaff er åpen i diastolen?",
-   "a": "AV-klaffene, f.eks. <b>bikuspidalklaffen</b>."
+   "a": "AV-klaffene, f.eks. <b>bikuspidalklaffen</b>.<br><br>(I diastolen er AV-klaffene (trikuspidal og mitral) åpne så ventriklene fylles, mens aorta- og pulmonalklaffen er lukket.)"
   }
  ],
  "deep": [

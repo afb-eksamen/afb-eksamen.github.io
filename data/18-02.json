@@ -1,20 +1,149 @@
-{"title":"Regulering av kjernetemperaturen","flash":[
-{"q":"Hvor er temperatursenteret?","a":"I <b>hypotalamus</b>."},
-{"q":"Temperaturreguleringen steg for steg","a":"<b>Termoreseptorer</b> (hud og indre) → <b>hypotalamus</b> sammenligner med settpunktet → autonomt til <b>hudkar og svettekjertler</b>, somatisk-motorisk til <b>skjelettmuskulatur</b>."},
-{"q":"Kulde: blodårer","a":"<b>Konstriksjon</b> i huden → mindre varmetap. Huden blir blek og kald."},
-{"q":"Kulde: muskler","a":"<b>Skjelving</b> og bevegelse øker varmeproduksjonen."},
-{"q":"Varme: blodårer","a":"<b>Dilatasjon</b> i huden → mer varme avgis."},
-{"q":"Varme: svettekjertler","a":"<b>Svetting</b>: fordampning kjøler."},
-{"q":"Hva isolerer?","a":"<b>Underhudsfettet</b>."},
-{"q":"Ved økende feber","a":"<b>Skjelving</b> og <b>konstriksjon</b> i huden (ikke svetting)."},
-{"q":"Hva begrenser varmetap?","a":"<b>Redusert blodstrøm til huden.</b>"}],
-"deep":[{"title":"Hypotalamus som termostat","fig":"termoregulering","body":"<table><tr><th></th><th>Kulde</th><th>Varme</th></tr><tr><td>Hudkar</td><td>konstriksjon</td><td>dilatasjon</td></tr><tr><td>Muskler</td><td>skjelving</td><td>mindre aktivitet</td></tr><tr><td>Svettekjertler</td><td>ingen svette</td><td>svetting</td></tr></table><p class='tip'>6 p: termoreseptorer, hypotalamus, autonomt (kar, svette), somatisk-motorisk (skjelving), svar ved varme og kulde.</p>"}],
-"quiz":[{"q":"Hvilken mekanisme begrenser varmetap?","options":["Økt blodstrøm til huden","Økt blodstrøm til temperatursenteret","Redusert blodstrøm til temperatursenteret","Redusert blodstrøm til huden"],"correct":3,"expl":"","src":"NOKUT aug. 2017; aug. 2018"}],
-"tf":[{"q":"Hva skjer ved økende feber?","src":"NOKUT apr. 2021, oppg. 92","items":[["Skjelving",true],["Svetting",false],["Arteriolkonstriksjon i huden",true],["Arterioldilatasjon i huden",false]]},
-{"q":"Senke for høy kroppstemperatur","src":"NOKUT apr. 2026, oppg. 45","items":[["Kontraksjon av arterioler i huden",false],["Svetting",true]]},
-{"q":"Temperaturregulering hos friske","src":"NOKUT des. 2018; aug. 2019","items":[["Svetting reduserer kroppstemperaturen",true],["Når vi svetter, reduseres fordampningen",false],["Utvidede hudkar reduserer varmetapet",false],["Utvidede hudkar reduserer kroppstemperaturen",true]]}],
-"fill":[{"src":"NOKUT aug. 2021, oppg. 30","text":"Når kroppstemperaturen faller, går informasjon til temperatursenteret i [hypotalamus|talamus|hjernestammen]. Senteret [øker|reduserer] aktiviteten i motoriske nerveceller til [skjelettmuskulaturen|huden|lungene]. Responsen kalles [skjelvinger|svetting] og skal produsere [varme|ATP|væske]."},
-{"src":"NOKUT aug. 2021, oppg. 31","text":"Huden og [underhudsfettet|svette|kroppshår] isolerer. Hudens varmeregulering påvirkes av [blodstrømmen|lymfestrømmen]. Varmetapet [avtar|øker] med redusert blodstrøm til huden. Øker varmeproduksjonen, vil blodstrømmen til huden [øke|avta], slik at varmetapet [øker|avtar]."}],
-"open":[{"q":"Gjør rede for hvordan kroppens temperatur registreres og reguleres av nervesystemet.","a":"<b>Termoreseptorer</b> i hud og indre → <b>hypotalamus</b>. <b>Autonomt:</b> blodårenes diameter og svettekjertler. <b>Somatisk-motorisk:</b> skjelving. Varme: dilatasjon og svette. Kulde: konstriksjon og skjelving.","src":"NOKUT des. 2021, oppg. 28 (6 p); apr. 2017"},
-{"q":"Forklar hvordan blodårer og skjelettmuskulatur deltar når det blir kaldere.","a":"<b>Arteriolene i huden konstrikterer</b>, mindre varmetap (1 p). <b>Skjelving</b> og bevegelse øker varmeproduksjonen (1 p).","src":"NOKUT des. 2024; des. 2017; apr. 2024"},
-{"q":"Forklar hvordan blodårer og svettekjertler deltar når det blir varmere.","a":"<b>Vasodilatasjon</b> i huden gir mer varmt blod til overflaten. <b>Svette</b> fordamper og kjøler.","src":"NOKUT des. 2017; apr. 2024"}]}
+{
+ "title": "Regulering av kjernetemperaturen",
+ "flash": [
+  {
+   "q": "Hvor er temperatursenteret?",
+   "a": "I <b>hypotalamus</b>.<br><br>(Hypotalamus fungerer som en termostat og sammenligner temperaturen med settpunktet (ca. 37 °C).)"
+  },
+  {
+   "q": "Temperaturreguleringen steg for steg",
+   "a": "<b>Termoreseptorer</b> (hud og indre) → <b>hypotalamus</b> sammenligner med settpunktet → autonomt til <b>hudkar og svettekjertler</b>, somatisk-motorisk til <b>skjelettmuskulatur</b>."
+  },
+  {
+   "q": "Kulde: blodårer",
+   "a": "<b>Konstriksjon</b> i huden → mindre varmetap. Huden blir blek og kald."
+  },
+  {
+   "q": "Kulde: muskler",
+   "a": "<b>Skjelving</b> og bevegelse øker varmeproduksjonen."
+  },
+  {
+   "q": "Varme: blodårer",
+   "a": "<b>Dilatasjon</b> i huden → mer varme avgis.<br><br>(Huden blir rød og varm, og varmen stråles ut.)"
+  },
+  {
+   "q": "Varme: svettekjertler",
+   "a": "<b>Svetting</b>: fordampning kjøler.<br><br>(Fordampningen krever energi, som tas fra huden, så den kjøles ned.)"
+  },
+  {
+   "q": "Hva isolerer?",
+   "a": "<b>Underhudsfettet</b>.<br><br>(Fett leder varme dårlig. Derfor fryser tynne personer lettere.)"
+  },
+  {
+   "q": "Ved økende feber",
+   "a": "<b>Skjelving</b> og <b>konstriksjon</b> i huden (ikke svetting)."
+  },
+  {
+   "q": "Hva begrenser varmetap?",
+   "a": "<b>Redusert blodstrøm til huden.</b><br><br>(Vasokonstriksjon i huden holder det varme blodet inne i kroppskjernen.)"
+  }
+ ],
+ "deep": [
+  {
+   "title": "Hypotalamus som termostat",
+   "fig": "termoregulering",
+   "body": "<table><tr><th></th><th>Kulde</th><th>Varme</th></tr><tr><td>Hudkar</td><td>konstriksjon</td><td>dilatasjon</td></tr><tr><td>Muskler</td><td>skjelving</td><td>mindre aktivitet</td></tr><tr><td>Svettekjertler</td><td>ingen svette</td><td>svetting</td></tr></table><p class='tip'>6 p: termoreseptorer, hypotalamus, autonomt (kar, svette), somatisk-motorisk (skjelving), svar ved varme og kulde.</p>"
+  }
+ ],
+ "quiz": [
+  {
+   "q": "Hvilken mekanisme begrenser varmetap?",
+   "options": [
+    "Økt blodstrøm til huden",
+    "Økt blodstrøm til temperatursenteret",
+    "Redusert blodstrøm til temperatursenteret",
+    "Redusert blodstrøm til huden"
+   ],
+   "correct": 3,
+   "expl": "",
+   "src": "NOKUT aug. 2017; aug. 2018"
+  }
+ ],
+ "tf": [
+  {
+   "q": "Hva skjer ved økende feber?",
+   "src": "NOKUT apr. 2021, oppg. 92",
+   "items": [
+    [
+     "Skjelving",
+     true
+    ],
+    [
+     "Svetting",
+     false
+    ],
+    [
+     "Arteriolkonstriksjon i huden",
+     true
+    ],
+    [
+     "Arterioldilatasjon i huden",
+     false
+    ]
+   ]
+  },
+  {
+   "q": "Senke for høy kroppstemperatur",
+   "src": "NOKUT apr. 2026, oppg. 45",
+   "items": [
+    [
+     "Kontraksjon av arterioler i huden",
+     false
+    ],
+    [
+     "Svetting",
+     true
+    ]
+   ]
+  },
+  {
+   "q": "Temperaturregulering hos friske",
+   "src": "NOKUT des. 2018; aug. 2019",
+   "items": [
+    [
+     "Svetting reduserer kroppstemperaturen",
+     true
+    ],
+    [
+     "Når vi svetter, reduseres fordampningen",
+     false
+    ],
+    [
+     "Utvidede hudkar reduserer varmetapet",
+     false
+    ],
+    [
+     "Utvidede hudkar reduserer kroppstemperaturen",
+     true
+    ]
+   ]
+  }
+ ],
+ "fill": [
+  {
+   "src": "NOKUT aug. 2021, oppg. 30",
+   "text": "Når kroppstemperaturen faller, går informasjon til temperatursenteret i [hypotalamus|talamus|hjernestammen]. Senteret [øker|reduserer] aktiviteten i motoriske nerveceller til [skjelettmuskulaturen|huden|lungene]. Responsen kalles [skjelvinger|svetting] og skal produsere [varme|ATP|væske]."
+  },
+  {
+   "src": "NOKUT aug. 2021, oppg. 31",
+   "text": "Huden og [underhudsfettet|svette|kroppshår] isolerer. Hudens varmeregulering påvirkes av [blodstrømmen|lymfestrømmen]. Varmetapet [avtar|øker] med redusert blodstrøm til huden. Øker varmeproduksjonen, vil blodstrømmen til huden [øke|avta], slik at varmetapet [øker|avtar]."
+  }
+ ],
+ "open": [
+  {
+   "q": "Gjør rede for hvordan kroppens temperatur registreres og reguleres av nervesystemet.",
+   "a": "<b>Termoreseptorer</b> i hud og indre → <b>hypotalamus</b>. <b>Autonomt:</b> blodårenes diameter og svettekjertler. <b>Somatisk-motorisk:</b> skjelving. Varme: dilatasjon og svette. Kulde: konstriksjon og skjelving.",
+   "src": "NOKUT des. 2021, oppg. 28 (6 p); apr. 2017"
+  },
+  {
+   "q": "Forklar hvordan blodårer og skjelettmuskulatur deltar når det blir kaldere.",
+   "a": "<b>Arteriolene i huden konstrikterer</b>, mindre varmetap (1 p). <b>Skjelving</b> og bevegelse øker varmeproduksjonen (1 p).",
+   "src": "NOKUT des. 2024; des. 2017; apr. 2024"
+  },
+  {
+   "q": "Forklar hvordan blodårer og svettekjertler deltar når det blir varmere.",
+   "a": "<b>Vasodilatasjon</b> i huden gir mer varmt blod til overflaten. <b>Svette</b> fordamper og kjøler.",
+   "src": "NOKUT des. 2017; apr. 2024"
+  }
+ ]
+}

@@ -3,7 +3,7 @@
  "flash": [
   {
    "q": "M. deltoideus (deltamuskelen)",
-   "a": "Skulderen. <b>Abduksjon</b> i skulderen."
+   "a": "Skulderen. <b>Abduksjon</b> i skulderen.<br><br>(Eksempel: løfte armen ut til siden. Også et vanlig sted for vaksinesprøyter.)"
   },
   {
    "q": "M. trapezius (kappemuskelen)",
@@ -15,7 +15,7 @@
   },
   {
    "q": "M. pectoralis major (den store brystmuskelen)",
-   "a": "Brystet. Trekker armen <b>fram og inn</b>."
+   "a": "Brystet. Trekker armen <b>fram og inn</b>.<br><br>(Eksempel: klemme noe inn mot brystet, eller armhevinger og benkpress.)"
   },
   {
    "q": "M. biceps brachii (den tohodete overarmsmuskelen)",
@@ -23,7 +23,7 @@
   },
   {
    "q": "M. triceps brachii (den trehodete overarmsmuskelen)",
-   "a": "Baksiden av overarmen. <b>Ekstensjon</b> i albuen."
+   "a": "Baksiden av overarmen. <b>Ekstensjon</b> i albuen.<br><br>(Antagonist til biceps. Brukes f.eks. i armhevinger.)"
   },
   {
    "q": "M. rectus abdominis (den rette bukmuskelen)",
@@ -31,7 +31,7 @@
   },
   {
    "q": "M. gluteus maximus (den store setemuskelen)",
-   "a": "Setet. <b>Ekstensjon</b> i hoften."
+   "a": "Setet. <b>Ekstensjon</b> i hoften.<br><br>(Eksempel: reise seg fra stol, gå i trapper. Også et vanlig sted for sprøyter.)"
   },
   {
    "q": "M. gluteus medius (den mellomste setemuskelen) og minimus",
@@ -39,7 +39,7 @@
   },
   {
    "q": "M. quadriceps femoris (den firehodete lårmuskelen)",
-   "a": "Forsiden av låret. <b>Ekstensjon</b> i kneet."
+   "a": "Forsiden av låret. <b>Ekstensjon</b> i kneet.<br><br>(Eksempel: sparke ball, reise seg fra huk. Den eneste muskelen som strekker kneet.)"
   },
   {
    "q": "Hamstringsmusklene",
@@ -47,7 +47,7 @@
   },
   {
    "q": "Adduktorene",
-   "a": "Innsiden av låret. <b>Adduksjon</b>."
+   "a": "Innsiden av låret. <b>Adduksjon</b>.<br><br>(Fører beinet inn mot midtlinjen, f.eks. når du knipser beina sammen.)"
   },
   {
    "q": "M. triceps surae (leggmuskelen)",

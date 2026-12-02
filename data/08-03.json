@@ -1,20 +1,175 @@
-{"title":"Binyrene","flash":[
-{"q":"Binyrebarkens tre lag (utenfra)","a":"<b>Aldosteron</b> (salt) – <b>kortisol</b> (sukker) – <b>androgener</b> (sex). Margen: <b>adrenalin</b> (stress)."},
-{"q":"Aldosteron","a":"Øker <b>reabsorpsjon av Na⁺</b> (og vann) og <b>sekresjon av K⁺</b> i distale tubuli og samlerør. Utløses av angiotensin II og høyt K⁺."},
-{"q":"Kortisol: fire virkninger","a":"<b>Øker blodglukosen</b> (glukoneogenese), bryter ned <b>proteiner</b> og <b>fett</b>, <b>hemmer immunsystemet</b> (og DNA-syntese)."},
-{"q":"Felle: Stimulerer kortisol betennelse?","a":"Nei, kortisol <b>hemmer</b> betennelse."},
-{"q":"Androgener fra binyrebarken","a":"Påvirker <b>seksualatferd hos kvinner</b>, kroppsbehåring."},
-{"q":"Adrenalins virkninger","a":"Øker <b>hjertefrekvens og slagvolum</b>, mest <b>vasokonstriksjon</b>, <b>utvider luftveiene</b>, bryter ned <b>glykogen</b> og <b>triglyserider</b>."},
-{"q":"Hva styrer binyremargen?","a":"Det <b>sympatiske</b> nervesystemet (ikke hypofysen)."},
-{"q":"Hvilke hormoner øker blodglukosen?","a":"<b>Glukagon, adrenalin, kortisol og veksthormon.</b> Bare insulin senker den."},
-{"q":"Felles virkning av adrenalin og kortisol","a":"Begge <b>øker blodglukosen</b>."}],
-"deep":[{"title":"Salt, sukker, sex og stress","fig":"binyre","body":"<table><tr><th>Lag</th><th>Hormon</th><th>Styres av</th></tr><tr><td>Ytterst</td><td>aldosteron (salt)</td><td>angiotensin II, høyt K⁺</td></tr><tr><td>Midterst</td><td>kortisol (sukker)</td><td>CRH → ACTH</td></tr><tr><td>Innerst</td><td>androgener (sex)</td><td>ACTH</td></tr><tr><td>Margen</td><td>adrenalin (stress)</td><td>sympatikus</td></tr></table><p class='trap'>Adrenalin lages i <b>margen</b>, ikke barken.</p>"}],
-"quiz":[{"q":"Hvilken funksjon passer for kortisol?","options":["Reduserer blodglukose ved å øke opptaket i cellene","Hemmer nedbrytning av glykogen","Øker proteinsyntesen","Øker blodglukose og hemmer immunsystemet"],"correct":3,"expl":"","src":"NOKUT apr. 2021, oppg. 73; des. 2022"},
-{"q":"Hvilket utsagn om binyremargen er riktig?","options":["Hormonene har samme virkning som parasympatikus","Produserer kortisol","Produserer aldosteron","Hormonene har samme virkning som det sympatiske nervesystemet"],"correct":3,"expl":"","src":"NOKUT apr. 2021, oppg. 75"},
-{"q":"Hvilket utsagn om adrenalin er riktig?","options":["Kontraherer tverrstripet muskulatur i luftveiene","Kontraherer glatt muskulatur i luftveiene","Øker motstanden i arteriolene i skjelettmuskulatur","Øker hjertets frekvens og slagvolum"],"correct":3,"expl":"","src":"NOKUT apr. 2021; apr. 2018; apr. 2023"},
-{"q":"Hvilket utsagn er riktig?","options":["Adrenalin stimulerer nedbrytningen av triglyserider","Aldosteron øker blodglukosen","Androgener produseres i binyremargen","Hypofysen stimulerer binyremargen"],"correct":0,"expl":"","src":"NOKUT apr. 2021, oppg. 77"},
-{"q":"Hvilken virkning har både adrenalin og kortisol?","options":["Begge hemmer immunsystemet","Begge reduserer proteinsyntesen","Begge øker blodglukosen","Begge øker hjertefrekvensen"],"correct":2,"expl":"","src":"NOKUT des. 2024, oppg. 46"},
-{"q":"Hvilken påstand om adrenalin er riktig?","options":["Dannes i binyrebarken","Hemmer nedbryting av glykogen","Gir økt blodglukose","Har samme virkning som parasympatikus"],"correct":2,"expl":"","src":"NOKUT aug. 2018, oppg. 7.8"}],
-"tf":[{"q":"Utsagn om kortisol og blodglukose","src":"NOKUT des. 2021, oppg. 13; aug. 2021, oppg. 11","items":[["Kortisol stimulerer nedbryting av proteiner i vev",true],["Kortisol øker blodglukosen",true],["Kortisol stimulerer betennelsesprosessen",false],["Kortisol øker nedbrytning av fett",true],["Kortisol bidrar til å redusere blodglukosen",false],["Adrenalin og glukagon har samme effekt på blodglukosen",true],["Insulin bidrar til å redusere blodglukosen",true],["Glukagon bidrar til å øke blodglukosen",true]]}],
-"fill":[{"src":"NOKUT apr. 2021, oppg. 2","text":"Et blodtrykksfall registreres i nyrenes [afferente|efferente|distale] arterioler. Det fører til utskillelse av [renin|ACE|erytropoietin], som omdanner [angiotensinogen|angiotensin I|angiotensin II] til [angiotensin I|angiotensinogen|angiotensin II]. Aldosteron fra [binyrebarken|nefronet|binyremargen] stimuleres av [angiotensin II|angiotensinogen|angiotensin I]. Aldosteron gir økt [reabsorpsjon|filtrasjon|sekresjon] av Na⁺, og vann følger ved [osmose|diffusjon|endocytose]. Blodtrykket [øker|synker]."}],
-"open":[{"q":"Nevn hvilken virkning adrenalin har på hjertet, blodårer i huden og blodtrykket.","a":"Hjertet: <b>økt frekvens og kraft</b>. Hudens blodårer: <b>vasokonstriksjon</b>. Blodtrykket: <b>øker</b>.","src":"NOKUT aug. 2018, oppg. 1d"}]}
+{
+ "title": "Binyrene",
+ "flash": [
+  {
+   "q": "Binyrebarkens tre lag (utenfra)",
+   "a": "<b>Aldosteron</b> (salt) – <b>kortisol</b> (sukker) – <b>androgener</b> (sex). Margen: <b>adrenalin</b> (stress)."
+  },
+  {
+   "q": "Aldosteron",
+   "a": "Øker <b>reabsorpsjon av Na⁺</b> (og vann) og <b>sekresjon av K⁺</b> i distale tubuli og samlerør. Utløses av angiotensin II og høyt K⁺."
+  },
+  {
+   "q": "Kortisol: fire virkninger",
+   "a": "<b>Øker blodglukosen</b> (glukoneogenese), bryter ned <b>proteiner</b> og <b>fett</b>, <b>hemmer immunsystemet</b> (og DNA-syntese)."
+  },
+  {
+   "q": "Felle: Stimulerer kortisol betennelse?",
+   "a": "Nei, kortisol <b>hemmer</b> betennelse.<br><br>(Derfor brukes kortisonpreparater (f.eks. prednisolon) mot astma, allergi og leddgikt.)"
+  },
+  {
+   "q": "Androgener fra binyrebarken",
+   "a": "Påvirker <b>seksualatferd hos kvinner</b>, kroppsbehåring."
+  },
+  {
+   "q": "Adrenalins virkninger",
+   "a": "Øker <b>hjertefrekvens og slagvolum</b>, mest <b>vasokonstriksjon</b>, <b>utvider luftveiene</b>, bryter ned <b>glykogen</b> og <b>triglyserider</b>."
+  },
+  {
+   "q": "Hva styrer binyremargen?",
+   "a": "Det <b>sympatiske</b> nervesystemet (ikke hypofysen)."
+  },
+  {
+   "q": "Hvilke hormoner øker blodglukosen?",
+   "a": "<b>Glukagon, adrenalin, kortisol og veksthormon.</b> Bare insulin senker den."
+  },
+  {
+   "q": "Felles virkning av adrenalin og kortisol",
+   "a": "Begge <b>øker blodglukosen</b>.<br><br>(Begge er stresshormoner som sørger for nok glukose til hjernen og musklene.)"
+  }
+ ],
+ "deep": [
+  {
+   "title": "Salt, sukker, sex og stress",
+   "fig": "binyre",
+   "body": "<table><tr><th>Lag</th><th>Hormon</th><th>Styres av</th></tr><tr><td>Ytterst</td><td>aldosteron (salt)</td><td>angiotensin II, høyt K⁺</td></tr><tr><td>Midterst</td><td>kortisol (sukker)</td><td>CRH → ACTH</td></tr><tr><td>Innerst</td><td>androgener (sex)</td><td>ACTH</td></tr><tr><td>Margen</td><td>adrenalin (stress)</td><td>sympatikus</td></tr></table><p class='trap'>Adrenalin lages i <b>margen</b>, ikke barken.</p>"
+  }
+ ],
+ "quiz": [
+  {
+   "q": "Hvilken funksjon passer for kortisol?",
+   "options": [
+    "Reduserer blodglukose ved å øke opptaket i cellene",
+    "Hemmer nedbrytning av glykogen",
+    "Øker proteinsyntesen",
+    "Øker blodglukose og hemmer immunsystemet"
+   ],
+   "correct": 3,
+   "expl": "",
+   "src": "NOKUT apr. 2021, oppg. 73; des. 2022"
+  },
+  {
+   "q": "Hvilket utsagn om binyremargen er riktig?",
+   "options": [
+    "Hormonene har samme virkning som parasympatikus",
+    "Produserer kortisol",
+    "Produserer aldosteron",
+    "Hormonene har samme virkning som det sympatiske nervesystemet"
+   ],
+   "correct": 3,
+   "expl": "",
+   "src": "NOKUT apr. 2021, oppg. 75"
+  },
+  {
+   "q": "Hvilket utsagn om adrenalin er riktig?",
+   "options": [
+    "Kontraherer tverrstripet muskulatur i luftveiene",
+    "Kontraherer glatt muskulatur i luftveiene",
+    "Øker motstanden i arteriolene i skjelettmuskulatur",
+    "Øker hjertets frekvens og slagvolum"
+   ],
+   "correct": 3,
+   "expl": "",
+   "src": "NOKUT apr. 2021; apr. 2018; apr. 2023"
+  },
+  {
+   "q": "Hvilket utsagn er riktig?",
+   "options": [
+    "Adrenalin stimulerer nedbrytningen av triglyserider",
+    "Aldosteron øker blodglukosen",
+    "Androgener produseres i binyremargen",
+    "Hypofysen stimulerer binyremargen"
+   ],
+   "correct": 0,
+   "expl": "",
+   "src": "NOKUT apr. 2021, oppg. 77"
+  },
+  {
+   "q": "Hvilken virkning har både adrenalin og kortisol?",
+   "options": [
+    "Begge hemmer immunsystemet",
+    "Begge reduserer proteinsyntesen",
+    "Begge øker blodglukosen",
+    "Begge øker hjertefrekvensen"
+   ],
+   "correct": 2,
+   "expl": "",
+   "src": "NOKUT des. 2024, oppg. 46"
+  },
+  {
+   "q": "Hvilken påstand om adrenalin er riktig?",
+   "options": [
+    "Dannes i binyrebarken",
+    "Hemmer nedbryting av glykogen",
+    "Gir økt blodglukose",
+    "Har samme virkning som parasympatikus"
+   ],
+   "correct": 2,
+   "expl": "",
+   "src": "NOKUT aug. 2018, oppg. 7.8"
+  }
+ ],
+ "tf": [
+  {
+   "q": "Utsagn om kortisol og blodglukose",
+   "src": "NOKUT des. 2021, oppg. 13; aug. 2021, oppg. 11",
+   "items": [
+    [
+     "Kortisol stimulerer nedbryting av proteiner i vev",
+     true
+    ],
+    [
+     "Kortisol øker blodglukosen",
+     true
+    ],
+    [
+     "Kortisol stimulerer betennelsesprosessen",
+     false
+    ],
+    [
+     "Kortisol øker nedbrytning av fett",
+     true
+    ],
+    [
+     "Kortisol bidrar til å redusere blodglukosen",
+     false
+    ],
+    [
+     "Adrenalin og glukagon har samme effekt på blodglukosen",
+     true
+    ],
+    [
+     "Insulin bidrar til å redusere blodglukosen",
+     true
+    ],
+    [
+     "Glukagon bidrar til å øke blodglukosen",
+     true
+    ]
+   ]
+  }
+ ],
+ "fill": [
+  {
+   "src": "NOKUT apr. 2021, oppg. 2",
+   "text": "Et blodtrykksfall registreres i nyrenes [afferente|efferente|distale] arterioler. Det fører til utskillelse av [renin|ACE|erytropoietin], som omdanner [angiotensinogen|angiotensin I|angiotensin II] til [angiotensin I|angiotensinogen|angiotensin II]. Aldosteron fra [binyrebarken|nefronet|binyremargen] stimuleres av [angiotensin II|angiotensinogen|angiotensin I]. Aldosteron gir økt [reabsorpsjon|filtrasjon|sekresjon] av Na⁺, og vann følger ved [osmose|diffusjon|endocytose]. Blodtrykket [øker|synker]."
+  }
+ ],
+ "open": [
+  {
+   "q": "Nevn hvilken virkning adrenalin har på hjertet, blodårer i huden og blodtrykket.",
+   "a": "Hjertet: <b>økt frekvens og kraft</b>. Hudens blodårer: <b>vasokonstriksjon</b>. Blodtrykket: <b>øker</b>.",
+   "src": "NOKUT aug. 2018, oppg. 1d"
+  }
+ ]
+}

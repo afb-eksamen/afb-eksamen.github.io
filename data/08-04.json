@@ -11,7 +11,7 @@
   },
   {
    "q": "Hvilket organ virker TSH på?",
-   "a": "<b>Skjoldkjertelen.</b>"
+   "a": "<b>Skjoldkjertelen.</b><br><br>(TSH binder seg til reseptorer på skjoldkjertelcellene og øker produksjonen av T3 og T4.)"
   },
   {
    "q": "Hypertyreose",
@@ -27,7 +27,7 @@
   },
   {
    "q": "Struma",
-   "a": "Forstørret skjoldkjertel."
+   "a": "Forstørret skjoldkjertel.<br><br>(Kan skyldes jodmangel, hypertyreose (f.eks. Graves sykdom) eller knuter.)"
   },
   {
    "q": "Felle: Hemmer eller fremmer T3/T4 TSH?",

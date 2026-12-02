@@ -1,8 +1,48 @@
-{"title":"Sansing og temperaturregulering i huden","flash":[
-{"q":"Hudens sansereseptorer","a":"<b>Mekanoreseptorer</b> (berøring, trykk), <b>nociseptorer</b> (smerte, frie nerveender), <b>termoreseptorer</b> (varme, kulde)."},
-{"q":"Huden når vi er for varme","a":"Arteriolene <b>utvides</b> og vi <b>svetter</b>."},
-{"q":"Huden når vi er for kalde","a":"Arteriolene <b>trekker seg sammen</b>, ingen svette."},
-{"q":"Svette","a":"Viktig for temperaturreguleringen. Styres av <b>sympatikus</b>, er salt og litt surt, ikke rent vann."}],
-"deep":[{"title":"Huden og varmen","body":"<table><tr><th></th><th>For varm</th><th>For kald</th></tr><tr><td>Hudkar</td><td>utvides</td><td>trekker seg sammen</td></tr><tr><td>Svette</td><td>ja, fordamper og kjøler</td><td>nei</td></tr></table>"}],
-"quiz":[{"q":"Hvilket utsagn om svettekjertler og svette er riktig?","options":["Stimuleres av parasympatikus","Svetting er viktig for temperaturreguleringen","Svette øker pH på huden","Svette er rent vann"],"correct":1,"expl":"","src":"NOKUT aug. 2017; aug. 2018"}],
-"open":[{"q":"Forklar hvordan huden bidrar til å kvitte seg med varme ved fysisk aktivitet.","a":"Arteriolene i huden <b>utvides</b>, mer varmt blod når overflaten og varme avgis. <b>Svette</b> fordamper og kjøler.","src":"Øvingsoppgave"}]}
+{
+ "title": "Sansing og temperaturregulering i huden",
+ "flash": [
+  {
+   "q": "Hudens sansereseptorer",
+   "a": "<b>Mekanoreseptorer</b> (berøring, trykk), <b>nociseptorer</b> (smerte, frie nerveender), <b>termoreseptorer</b> (varme, kulde)."
+  },
+  {
+   "q": "Huden når vi er for varme",
+   "a": "Arteriolene <b>utvides</b> og vi <b>svetter</b>.<br><br>(Mer varmt blod til huden gir varmetap, og svetten kjøler ved fordampning.)"
+  },
+  {
+   "q": "Huden når vi er for kalde",
+   "a": "Arteriolene <b>trekker seg sammen</b>, ingen svette.<br><br>(Mindre blod til huden holder varmen inne. Huden blir blek og kald, og vi kan skjelve.)"
+  },
+  {
+   "q": "Svette",
+   "a": "Viktig for temperaturreguleringen. Styres av <b>sympatikus</b>, er salt og litt surt, ikke rent vann."
+  }
+ ],
+ "deep": [
+  {
+   "title": "Huden og varmen",
+   "body": "<table><tr><th></th><th>For varm</th><th>For kald</th></tr><tr><td>Hudkar</td><td>utvides</td><td>trekker seg sammen</td></tr><tr><td>Svette</td><td>ja, fordamper og kjøler</td><td>nei</td></tr></table>"
+  }
+ ],
+ "quiz": [
+  {
+   "q": "Hvilket utsagn om svettekjertler og svette er riktig?",
+   "options": [
+    "Stimuleres av parasympatikus",
+    "Svetting er viktig for temperaturreguleringen",
+    "Svette øker pH på huden",
+    "Svette er rent vann"
+   ],
+   "correct": 1,
+   "expl": "",
+   "src": "NOKUT aug. 2017; aug. 2018"
+  }
+ ],
+ "open": [
+  {
+   "q": "Forklar hvordan huden bidrar til å kvitte seg med varme ved fysisk aktivitet.",
+   "a": "Arteriolene i huden <b>utvides</b>, mer varmt blod når overflaten og varme avgis. <b>Svette</b> fordamper og kjøler.",
+   "src": "Øvingsoppgave"
+  }
+ ]
+}

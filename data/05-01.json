@@ -1,8 +1,46 @@
-{"title":"Stamceller","flash":[
-{"q":"Hva er stamceller?","a":"Umodne, <b>udifferensierte</b> celler som kan dele seg og gi opphav til <b>spesialiserte</b> celler."},
-{"q":"Hva er differensiering?","a":"Cellen utvikler seg til en spesialisert celle: samme DNA, men <b>ulike gener slås på</b>."},
-{"q":"Embryonale vs. voksne stamceller","a":"<b>Embryonale</b> kan bli nesten alle celletyper. <b>Voksne</b> (vevsstamceller) bare noen få, og fornyer vevet sitt."},
-{"q":"Eksempler på voksne stamceller","a":"<b>Rød beinmarg</b> (alle blodceller), hudens basallag, tarmslimhinnen."},
-{"q":"Hvilke vev fornyes nesten ikke?","a":"<b>Nerveceller og hjertemuskelceller.</b>"}],
-"deep":[{"title":"Fra stamcelle til blodceller","fig":"hematopoiese","body":"<p>Den hematopoetiske stamcellen i rød beinmarg fornyer seg selv og gir opphav til en <b>myeloid</b> stamcelle (→ blodplater, røde blodceller, granulocytter, monocytter) og en <b>lymfoid</b> stamcelle (→ lymfocytter og NK-celler). Cytokiner og hormoner avgjør hva som blir laget.</p>"}],
-"quiz":[{"q":"Hva er stamceller?","options":["Fullt utviklede differensierte celler som deler seg hele livet","Celler som kan reparere skadede celler og vev","Celler som kan gjennomgå celledeling og gi opphav til spesialiserte celler","Celler som kun finnes i den befruktede eggcellen"],"correct":2,"expl":"","src":"NOKUT des. 2022, oppg. 46"}]}
+{
+ "title": "Stamceller",
+ "flash": [
+  {
+   "q": "Hva er stamceller?",
+   "a": "Umodne, <b>udifferensierte</b> celler som kan dele seg og gi opphav til <b>spesialiserte</b> celler."
+  },
+  {
+   "q": "Hva er differensiering?",
+   "a": "Cellen utvikler seg til en spesialisert celle: samme DNA, men <b>ulike gener slås på</b>."
+  },
+  {
+   "q": "Embryonale vs. voksne stamceller",
+   "a": "<b>Embryonale</b> kan bli nesten alle celletyper. <b>Voksne</b> (vevsstamceller) bare noen få, og fornyer vevet sitt."
+  },
+  {
+   "q": "Eksempler på voksne stamceller",
+   "a": "<b>Rød beinmarg</b> (alle blodceller), hudens basallag, tarmslimhinnen."
+  },
+  {
+   "q": "Hvilke vev fornyes nesten ikke?",
+   "a": "<b>Nerveceller og hjertemuskelceller.</b><br><br>(Skader her blir derfor ofte varige, f.eks. etter hjerteinfarkt eller hjerneslag (arrvev i stedet for nye celler).)"
+  }
+ ],
+ "deep": [
+  {
+   "title": "Fra stamcelle til blodceller",
+   "fig": "hematopoiese",
+   "body": "<p>Den hematopoetiske stamcellen i rød beinmarg fornyer seg selv og gir opphav til en <b>myeloid</b> stamcelle (→ blodplater, røde blodceller, granulocytter, monocytter) og en <b>lymfoid</b> stamcelle (→ lymfocytter og NK-celler). Cytokiner og hormoner avgjør hva som blir laget.</p>"
+  }
+ ],
+ "quiz": [
+  {
+   "q": "Hva er stamceller?",
+   "options": [
+    "Fullt utviklede differensierte celler som deler seg hele livet",
+    "Celler som kan reparere skadede celler og vev",
+    "Celler som kan gjennomgå celledeling og gi opphav til spesialiserte celler",
+    "Celler som kun finnes i den befruktede eggcellen"
+   ],
+   "correct": 2,
+   "expl": "",
+   "src": "NOKUT des. 2022, oppg. 46"
+  }
+ ]
+}

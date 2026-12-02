@@ -3,11 +3,11 @@
  "flash": [
   {
    "q": "Hvilke vev er støttevev?",
-   "a": "<b>Bindevev, bruskvev, beinvev og fettvev.</b>"
+   "a": "<b>Bindevev, bruskvev, beinvev og fettvev.</b><br><br>(Felles for dem er at cellene ligger spredt i mye mellomcellesubstans (fibre og grunnsubstans).)"
   },
   {
    "q": "Kollagen og elastin",
-   "a": "<b>Kollagen</b> gir styrke, <b>elastin</b> gir elastisitet."
+   "a": "<b>Kollagen</b> gir styrke, <b>elastin</b> gir elastisitet.<br><br>(Kollagen finnes i sener og leddbånd, elastin i huden, lungene og store arterier.)"
   },
   {
    "q": "Løst vs. fast bindevev",
@@ -39,7 +39,7 @@
   },
   {
    "q": "Osteoblaster",
-   "a": "<b>Bygger</b> beinvev."
+   "a": "<b>Bygger</b> beinvev.<br><br>(«b for bygger». De legger ned kollagen og mineraler, f.eks. når et brudd gror.)"
   },
   {
    "q": "Osteoklaster",
@@ -47,7 +47,7 @@
   },
   {
    "q": "Osteocytter",
-   "a": "<b>Vedlikeholder</b> beinsubstansen."
+   "a": "<b>Vedlikeholder</b> beinsubstansen.<br><br>(Osteocytter er osteoblaster som har murt seg inne i beinet.)"
   },
   {
    "q": "Felle: Hvilket vev mangler blodårer, brusk eller bein?",

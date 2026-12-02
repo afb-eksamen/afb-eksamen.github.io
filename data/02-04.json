@@ -1,1 +1,91 @@
-{"title": "DNA og ATP", "flash": [{"q": "Hva består et nukleotid av?", "a": "<b>Fosfatgruppe + sukker (deoksyribose) + nitrogenbase.</b>"}, {"q": "Hvilke fire baser finnes i DNA?", "a": "<b>Adenin (A), tymin (T), guanin (G), cytosin (C).</b>"}, {"q": "Hvordan parer basene seg?", "a": "<b>A–T og G–C</b> (komplementære baser)."}, {"q": "Hvordan ser DNA ut?", "a": "To tråder i en <b>dobbel helix</b>, som en vridd stige: sukker og fosfat er sidene, baseparene trinnene."}, {"q": "Hva er et gen?", "a": "Et område av DNA som er <b>oppskriften på ett bestemt protein</b>."}, {"q": "Hva bestemmer rekkefølgen av basene?", "a": "Rekkefølgen av <b>aminosyrer</b> i proteinet."}, {"q": "Hva er ATP?", "a": "Cellens <b>energibærer</b> («valuta»). ATP → ADP + fosfat frigjør energi."}, {"q": "Hva brukes energien fra ATP til?", "a": "Muskelkontraksjon, aktiv transport (Na⁺-K⁺-pumpen), oppbygging av stoffer, nerveimpulser."}, {"q": "Felle: Produserer ATP energi?", "a": "Nei, ATP er en <b>energitransportør</b>. Energien kommer fra nedbrytning av næringsstoffer."}], "deep": [{"title": "DNA: stigen med oppskriftene", "fig": "dna", "body": "<ul><li>Bygd opp av <b>nukleotider</b>: <b>fosfatgruppe + sukker (deoksyribose) + nitrogenbase</b>.</li><li>Fire baser: <b>adenin (A), tymin (T), guanin (G) og cytosin (C)</b>.</li><li>To tråder snodd rundt hverandre i en <b>dobbel helix</b>, som en vridd stige. Sukker og fosfat er «sidene», baseparene er «trinnene».</li><li>Basene parer seg alltid likt: <b>A–T og G–C</b> (komplementære baser).</li><li><b>Rekkefølgen av basene</b> er oppskriften på proteinene. Et <b>gen</b> er en bit av DNA med oppskriften på ett protein.</li></ul>"}, {"title": "ATP: cellens valuta", "fig": "atp", "body": "<ul><li>ATP (adenosintrifosfat) er cellens <b>energibærer</b>, cellens «valuta».</li><li>Når den ytterste fosfatgruppen spaltes av (<b>ATP → ADP + fosfat</b>), <b>frigjøres energi</b> som cellen kan bruke.</li><li>Energien brukes til muskelkontraksjon, aktiv transport (f.eks. Na⁺/K⁺-pumpen), oppbygging av stoffer (f.eks. proteinsyntese) og nerveimpulser.</li><li>ATP lages igjen fra ADP + fosfat med energi fra nedbrytning av næringsstoffer.</li></ul>"}], "quiz": [{"q": "Hvilket utsagn om gener er riktig?", "options": ["Et gen er alt DNA i kjønnskromosomene", "Et gen er deler av DNA som er oppskriften på et bestemt karbohydrat", "Et gen er et område av DNA som koder for et bestemt protein", "Et gen er alle nukleotidene i hele DNA-molekylet"], "correct": 2, "expl": "Gen = oppskrift på ett protein.", "src": "NOKUT aug. 2021"}, {"q": "Hvilket utsagn er FEIL?", "options": ["DNA er arvematerialet og inneholder oppskriftene på proteiner", "Et gen er et område av DNA som er oppskriften på et protein", "Rekkefølgen av nitrogenbaser bestemmer rekkefølgen av aminosyrer", "DNA inneholder seks ulike nitrogenbaser"], "correct": 3, "expl": "DNA har fire baser.", "src": "NOKUT apr. 2018, oppg. 7.4"}, {"q": "Hvilken funksjon har ATP i en celle?", "options": ["Øker hastigheten til kjemiske reaksjoner", "Er en del av arvematerialet", "Er en energitransportør i cellen", "Produserer energi for cellen"], "correct": 2, "expl": "Enzymer øker hastigheten. ATP frakter energi.", "src": "NOKUT des. 2023, oppg. 38"}]}
+{
+ "title": "DNA og ATP",
+ "flash": [
+  {
+   "q": "Hva består et nukleotid av?",
+   "a": "<b>Fosfatgruppe + sukker (deoksyribose) + nitrogenbase.</b>"
+  },
+  {
+   "q": "Hvilke fire baser finnes i DNA?",
+   "a": "<b>Adenin (A), tymin (T), guanin (G), cytosin (C).</b>"
+  },
+  {
+   "q": "Hvordan parer basene seg?",
+   "a": "<b>A–T og G–C</b> (komplementære baser)."
+  },
+  {
+   "q": "Hvordan ser DNA ut?",
+   "a": "To tråder i en <b>dobbel helix</b>, som en vridd stige: sukker og fosfat er sidene, baseparene trinnene."
+  },
+  {
+   "q": "Hva er et gen?",
+   "a": "Et område av DNA som er <b>oppskriften på ett bestemt protein</b>."
+  },
+  {
+   "q": "Hva bestemmer rekkefølgen av basene?",
+   "a": "Rekkefølgen av <b>aminosyrer</b> i proteinet.<br><br>(Tre baser (ett kodon) koder for én aminosyre. Endres en base (mutasjon), kan proteinet bli feil.)"
+  },
+  {
+   "q": "Hva er ATP?",
+   "a": "Cellens <b>energibærer</b> («valuta»). ATP → ADP + fosfat frigjør energi."
+  },
+  {
+   "q": "Hva brukes energien fra ATP til?",
+   "a": "Muskelkontraksjon, aktiv transport (Na⁺-K⁺-pumpen), oppbygging av stoffer, nerveimpulser."
+  },
+  {
+   "q": "Felle: Produserer ATP energi?",
+   "a": "Nei, ATP er en <b>energitransportør</b>. Energien kommer fra nedbrytning av næringsstoffer."
+  }
+ ],
+ "deep": [
+  {
+   "title": "DNA: stigen med oppskriftene",
+   "fig": "dna",
+   "body": "<ul><li>Bygd opp av <b>nukleotider</b>: <b>fosfatgruppe + sukker (deoksyribose) + nitrogenbase</b>.</li><li>Fire baser: <b>adenin (A), tymin (T), guanin (G) og cytosin (C)</b>.</li><li>To tråder snodd rundt hverandre i en <b>dobbel helix</b>, som en vridd stige. Sukker og fosfat er «sidene», baseparene er «trinnene».</li><li>Basene parer seg alltid likt: <b>A–T og G–C</b> (komplementære baser).</li><li><b>Rekkefølgen av basene</b> er oppskriften på proteinene. Et <b>gen</b> er en bit av DNA med oppskriften på ett protein.</li></ul>"
+  },
+  {
+   "title": "ATP: cellens valuta",
+   "fig": "atp",
+   "body": "<ul><li>ATP (adenosintrifosfat) er cellens <b>energibærer</b>, cellens «valuta».</li><li>Når den ytterste fosfatgruppen spaltes av (<b>ATP → ADP + fosfat</b>), <b>frigjøres energi</b> som cellen kan bruke.</li><li>Energien brukes til muskelkontraksjon, aktiv transport (f.eks. Na⁺/K⁺-pumpen), oppbygging av stoffer (f.eks. proteinsyntese) og nerveimpulser.</li><li>ATP lages igjen fra ADP + fosfat med energi fra nedbrytning av næringsstoffer.</li></ul>"
+  }
+ ],
+ "quiz": [
+  {
+   "q": "Hvilket utsagn om gener er riktig?",
+   "options": [
+    "Et gen er alt DNA i kjønnskromosomene",
+    "Et gen er deler av DNA som er oppskriften på et bestemt karbohydrat",
+    "Et gen er et område av DNA som koder for et bestemt protein",
+    "Et gen er alle nukleotidene i hele DNA-molekylet"
+   ],
+   "correct": 2,
+   "expl": "Gen = oppskrift på ett protein.",
+   "src": "NOKUT aug. 2021"
+  },
+  {
+   "q": "Hvilket utsagn er FEIL?",
+   "options": [
+    "DNA er arvematerialet og inneholder oppskriftene på proteiner",
+    "Et gen er et område av DNA som er oppskriften på et protein",
+    "Rekkefølgen av nitrogenbaser bestemmer rekkefølgen av aminosyrer",
+    "DNA inneholder seks ulike nitrogenbaser"
+   ],
+   "correct": 3,
+   "expl": "DNA har fire baser.",
+   "src": "NOKUT apr. 2018, oppg. 7.4"
+  },
+  {
+   "q": "Hvilken funksjon har ATP i en celle?",
+   "options": [
+    "Øker hastigheten til kjemiske reaksjoner",
+    "Er en del av arvematerialet",
+    "Er en energitransportør i cellen",
+    "Produserer energi for cellen"
+   ],
+   "correct": 2,
+   "expl": "Enzymer øker hastigheten. ATP frakter energi.",
+   "src": "NOKUT des. 2023, oppg. 38"
+  }
+ ]
+}

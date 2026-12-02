@@ -43,7 +43,7 @@
   },
   {
    "q": "Finnes normalt i urin",
-   "a": "Vann, Na⁺, K⁺, Cl⁻, <b>H⁺</b>, <b>urea</b>, <b>kreatinin</b>."
+   "a": "Vann, Na⁺, K⁺, Cl⁻, <b>H⁺</b>, <b>urea</b>, <b>kreatinin</b>.<br><br>(Urea og kreatinin er avfallsstoffer. H⁺ og K⁺ skilles ut ved sekresjon.)"
   },
   {
    "q": "Glukose i nefronet",
@@ -51,7 +51,7 @@
   },
   {
    "q": "Alkohol og urin",
-   "a": "Alkohol <b>hemmer ADH</b> → mye, tynn urin."
+   "a": "Alkohol <b>hemmer ADH</b> → mye, tynn urin.<br><br>(Derfor må man tisse mye når man drikker alkohol, og man kan bli dehydrert.)"
   }
  ],
  "deep": [

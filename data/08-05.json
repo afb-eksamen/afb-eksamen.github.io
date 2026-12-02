@@ -1,16 +1,117 @@
-{"title":"Kalsium: PTH og vitamin D","flash":[
-{"q":"Hvor lages PTH, og når skilles det ut?","a":"I <b>biskjoldkjertlene</b> når Ca²⁺ i blodet er <b>lavt</b>. Reguleres direkte av Ca²⁺, ikke via hypofysen."},
-{"q":"PTH: tre virkninger","a":"1) Øker <b>reabsorpsjon av Ca²⁺ i nyretubuli</b>. 2) <b>Frigjør Ca²⁺ fra beinvev</b> (osteoklaster). 3) Mer <b>kalsitriol</b> → mer opptak fra tarmen."},
-{"q":"PTH og fosfat","a":"PTH <b>hemmer</b> reabsorpsjonen av fosfat → fosfat i blodet <b>synker</b>."},
-{"q":"Hvordan får vi vitamin D?","a":"Dannes i <b>huden fra kolesterol</b> ved <b>sollys</b>, og fra <b>kosten</b> (fet fisk, tran)."},
-{"q":"Hvor aktiveres vitamin D?","a":"Først i leveren, så i <b>nyrene</b> til <b>kalsitriol</b>."},
-{"q":"Kalsitriol","a":"Øker <b>opptaket av kalsium fra tarmen</b> → høyere plasmakalsium."},
-{"q":"Ca²⁺ faller: hva skjer?","a":"Mer PTH → <b>utskilling av Ca²⁺ i urinen avtar</b>, mer fra bein, mer kalsitriol."},
-{"q":"Kalsitonin","a":"Fra skjoldkjertelen, <b>senker</b> Ca²⁺. Liten praktisk betydning."},
-{"q":"Rakitt","a":"Alvorlig vitamin D-mangel hos barn: myke, misformede knokler."}],
-"deep":[{"title":"Tre veier til mer kalsium","fig":"kalsium","body":"<table><tr><th>Hvor</th><th>PTH gjør</th></tr><tr><td>Nyrene</td><td>mer Ca²⁺-reabsorpsjon</td></tr><tr><td>Tarmen (indirekte)</td><td>mer kalsitriol → mer opptak</td></tr><tr><td>Beinvev</td><td>frigjør Ca²⁺ (osteoklaster)</td></tr></table><p class='tip'>Både PTH og aktivt vitamin D <b>øker</b> kalsium i blodet.</p>"}],
-"quiz":[{"q":"Hvilket utsagn om PTH er riktig?","options":["Øker frigjøringen av kalium fra beinvev","Bidrar til økt nivå av kalsium i blodet","Bidrar til økt utskillelse av kalsium i urinen","Lavt T4 øker PTH"],"correct":1,"expl":"","src":"NOKUT apr. 2021, oppg. 80"},
-{"q":"Hvilket utsagn om vitamin D er riktig?","options":["Kalsitriol aktiveres til vitamin D i binyrene","Aktivt vitamin D nedsetter absorpsjon av kalium","Aktivt vitamin D øker plasmakonsentrasjonen av kalsium","Vitamin D dannes i tarmen fra kalsitonin"],"correct":2,"expl":"","src":"NOKUT aug. 2021, oppg. 91; des. 2020"},
-{"q":"Hva skjer dersom plasmakonsentrasjonen av Ca²⁺ faller under normal verdi?","options":["Sekresjonen av PTH avtar","Utskilling av Ca²⁺ i urinen avtar","Dannelse av aktivt vitamin D avtar","Aktiviteten til osteoklastene avtar"],"correct":1,"expl":"PTH øker reabsorpsjonen i nyrene.","src":"NOKUT des. 2020"}],
-"match":[{"q":"Koble effekt med riktig hormon.","src":"NOKUT des. 2025, oppg. 24","pairs":[["T3 og T4","Stimulerer basalmetabolismen"],["Insulin","Lagring av glukose som glykogen"],["PTH","Øker frigjøring av kalsium i beinvev"],["Adrenalin","Avslappende på glatt muskulatur i luftveiene"]]}],
-"open":[{"q":"Nevn én virkning av kalsitriol, og to måter kroppen får vitamin D på.","a":"Kalsitriol <b>øker opptaket av kalsium (og fosfat) fra tarmen</b>. Vitamin D fra <b>sollys på huden</b> og fra <b>kosten</b> (fet fisk, tran) eller tilskudd.","src":"NOKUT des. 2018, oppg. 6c–d"}]}
+{
+ "title": "Kalsium: PTH og vitamin D",
+ "flash": [
+  {
+   "q": "Hvor lages PTH, og når skilles det ut?",
+   "a": "I <b>biskjoldkjertlene</b> når Ca²⁺ i blodet er <b>lavt</b>. Reguleres direkte av Ca²⁺, ikke via hypofysen."
+  },
+  {
+   "q": "PTH: tre virkninger",
+   "a": "1) Øker <b>reabsorpsjon av Ca²⁺ i nyretubuli</b>. 2) <b>Frigjør Ca²⁺ fra beinvev</b> (osteoklaster). 3) Mer <b>kalsitriol</b> → mer opptak fra tarmen."
+  },
+  {
+   "q": "PTH og fosfat",
+   "a": "PTH <b>hemmer</b> reabsorpsjonen av fosfat → fosfat i blodet <b>synker</b>."
+  },
+  {
+   "q": "Hvordan får vi vitamin D?",
+   "a": "Dannes i <b>huden fra kolesterol</b> ved <b>sollys</b>, og fra <b>kosten</b> (fet fisk, tran)."
+  },
+  {
+   "q": "Hvor aktiveres vitamin D?",
+   "a": "Først i leveren, så i <b>nyrene</b> til <b>kalsitriol</b>.<br><br>(Det første trinnet skjer i leveren, det siste i nyrene, stimulert av PTH. Ved nyresvikt kan man få vitamin D-mangel.)"
+  },
+  {
+   "q": "Kalsitriol",
+   "a": "Øker <b>opptaket av kalsium fra tarmen</b> → høyere plasmakalsium."
+  },
+  {
+   "q": "Ca²⁺ faller: hva skjer?",
+   "a": "Mer PTH → <b>utskilling av Ca²⁺ i urinen avtar</b>, mer fra bein, mer kalsitriol."
+  },
+  {
+   "q": "Kalsitonin",
+   "a": "Fra skjoldkjertelen, <b>senker</b> Ca²⁺. Liten praktisk betydning."
+  },
+  {
+   "q": "Rakitt",
+   "a": "Alvorlig vitamin D-mangel hos barn: myke, misformede knokler."
+  }
+ ],
+ "deep": [
+  {
+   "title": "Tre veier til mer kalsium",
+   "fig": "kalsium",
+   "body": "<table><tr><th>Hvor</th><th>PTH gjør</th></tr><tr><td>Nyrene</td><td>mer Ca²⁺-reabsorpsjon</td></tr><tr><td>Tarmen (indirekte)</td><td>mer kalsitriol → mer opptak</td></tr><tr><td>Beinvev</td><td>frigjør Ca²⁺ (osteoklaster)</td></tr></table><p class='tip'>Både PTH og aktivt vitamin D <b>øker</b> kalsium i blodet.</p>"
+  }
+ ],
+ "quiz": [
+  {
+   "q": "Hvilket utsagn om PTH er riktig?",
+   "options": [
+    "Øker frigjøringen av kalium fra beinvev",
+    "Bidrar til økt nivå av kalsium i blodet",
+    "Bidrar til økt utskillelse av kalsium i urinen",
+    "Lavt T4 øker PTH"
+   ],
+   "correct": 1,
+   "expl": "",
+   "src": "NOKUT apr. 2021, oppg. 80"
+  },
+  {
+   "q": "Hvilket utsagn om vitamin D er riktig?",
+   "options": [
+    "Kalsitriol aktiveres til vitamin D i binyrene",
+    "Aktivt vitamin D nedsetter absorpsjon av kalium",
+    "Aktivt vitamin D øker plasmakonsentrasjonen av kalsium",
+    "Vitamin D dannes i tarmen fra kalsitonin"
+   ],
+   "correct": 2,
+   "expl": "",
+   "src": "NOKUT aug. 2021, oppg. 91; des. 2020"
+  },
+  {
+   "q": "Hva skjer dersom plasmakonsentrasjonen av Ca²⁺ faller under normal verdi?",
+   "options": [
+    "Sekresjonen av PTH avtar",
+    "Utskilling av Ca²⁺ i urinen avtar",
+    "Dannelse av aktivt vitamin D avtar",
+    "Aktiviteten til osteoklastene avtar"
+   ],
+   "correct": 1,
+   "expl": "PTH øker reabsorpsjonen i nyrene.",
+   "src": "NOKUT des. 2020"
+  }
+ ],
+ "match": [
+  {
+   "q": "Koble effekt med riktig hormon.",
+   "src": "NOKUT des. 2025, oppg. 24",
+   "pairs": [
+    [
+     "T3 og T4",
+     "Stimulerer basalmetabolismen"
+    ],
+    [
+     "Insulin",
+     "Lagring av glukose som glykogen"
+    ],
+    [
+     "PTH",
+     "Øker frigjøring av kalsium i beinvev"
+    ],
+    [
+     "Adrenalin",
+     "Avslappende på glatt muskulatur i luftveiene"
+    ]
+   ]
+  }
+ ],
+ "open": [
+  {
+   "q": "Nevn én virkning av kalsitriol, og to måter kroppen får vitamin D på.",
+   "a": "Kalsitriol <b>øker opptaket av kalsium (og fosfat) fra tarmen</b>. Vitamin D fra <b>sollys på huden</b> og fra <b>kosten</b> (fet fisk, tran) eller tilskudd.",
+   "src": "NOKUT des. 2018, oppg. 6c–d"
+  }
+ ]
+}

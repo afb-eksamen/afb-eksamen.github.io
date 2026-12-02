@@ -7,7 +7,7 @@
   },
   {
    "q": "Sarkolemma, sarkoplasma, sarkoplasmatisk retikulum",
-   "a": "Cellemembran, cytoplasma, ER som <b>lagrer Ca²⁺</b>."
+   "a": "Cellemembran, cytoplasma, ER som <b>lagrer Ca²⁺</b>.<br><br>(«Sarko» betyr kjøtt. Muskelcellen har egne navn på de vanlige celledelene.)"
   },
   {
    "q": "Fra nerve til muskel (kort)",
@@ -15,7 +15,7 @@
   },
   {
    "q": "Hva skjer når Ca²⁺ frigjøres i muskelcellen?",
-   "a": "<b>Kontraksjon.</b> Myosin binder aktin."
+   "a": "<b>Kontraksjon.</b> Myosin binder aktin.<br><br>(Ca²⁺ binder seg til troponin og frigjør bindingsstedene på aktin, så myosinhodene kan feste seg og trekke.)"
   },
   {
    "q": "Glidefilament",
@@ -35,7 +35,7 @@
   },
   {
    "q": "Har en skjelettmuskelcelle én kjerne?",
-   "a": "Nei, <b>mange</b>."
+   "a": "Nei, <b>mange</b>.<br><br>(Skjelettmuskelcellene er dannet ved at mange celler har smeltet sammen, derfor har de mange kjerner.)"
   }
  ],
  "deep": [

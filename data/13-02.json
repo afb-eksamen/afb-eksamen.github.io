@@ -47,7 +47,7 @@
    "a": "Bare <b>B- og T-lymfocytter</b>."
   },
   {
-   "q": "Hva gjør makrofagen som den nøytrofile ikke gjør i samme grad?",
+   "q": "Hva gjør makrofagen som den nøytrofile granulocytten ikke gjør i samme grad?",
    "a": "<b>Antigenpresentasjon</b>: viser fram biter av mikroben til T-hjelpecellene. Bindeleddet til det ervervede forsvaret."
   },
   {
@@ -92,7 +92,7 @@
   {
    "title": "Medfødt forsvar sortert etter jobb",
    "fig": "leukocytt-jobber",
-   "body": "<p>I stedet for sju løsrevne navn: fire jobber.</p><ul><li><b>Spiser (fagocytose):</b> <b>nøytrofile granulocytter</b> kommer først, er raske men kortlivede, og blir til puss. <b>Monocytter → makrofager</b> («storspisere») spiser mikrober og vevsrester, viser fram antigen til T-hjelpeceller og skiller ut cytokiner. De lever lenger.</li><li><b>Histamin:</b> <b>mastceller</b> (vev) og <b>basofile</b> (blod). Utvider blodårene og gjør dem mer gjennomtrengelige → rødme, varme, hevelse, kløe.</li><li><b>Parasitter og allergi:</b> <b>eosinofile granulocytter</b>.</li><li><b>Dreper syke kroppsceller:</b> <b>NK-celler</b> dreper virusinfiserte celler og kreftceller.</li></ul><p class='tip'>Huskeregel: <b>Fagocytter = nøytrofile + makrofager. Histamin = mastceller + basofile.</b></p>"
+   "body": "<p>I stedet for sju løsrevne navn: fire jobber.</p><ul><li><b>Spiser (fagocytose):</b> <b>nøytrofile granulocytter</b> kommer først, er raske men kortlivede, og blir til puss. <b>Monocytter → makrofager</b> («storspisere») spiser mikrober og vevsrester, viser fram antigen til T-hjelpeceller og skiller ut cytokiner. De lever lenger.</li><li><b>Histamin:</b> <b>mastceller</b> (vev) og <b>basofile</b> (blod). Utvider blodårene og gjør dem mer gjennomtrengelige → rødme, varme, hevelse, kløe.</li><li><b>Parasitter og allergi:</b> <b>eosinofile granulocytter</b>.</li><li><b>Dreper syke kroppsceller:</b> <b>NK-celler</b> dreper virusinfiserte celler og kreftceller.</li></ul><p class='tip'>Huskeregel: <b>Fagocytter = nøytrofile granulocytter + makrofager. Histamin = mastceller + basofile.</b></p>"
   },
   {
    "title": "Granulocyttene og kornene (granula)",
@@ -108,7 +108,7 @@
   {
    "title": "Nøytrofile granulocytter i aksjon",
    "fig": "noytrofil-faser",
-   "body": "<p><b>1. Tilkalling:</b> skadde celler og makrofager skiller ut kjemokiner («duftspor»). Nøytrofile fester seg til kapillærveggen, presser seg ut (<b>diapedese</b>) og følger signalene (<b>kjemotaksis</b>).</p><p><b>2. Tre våpen:</b> <b>fagocytose</b> (spiser og bryter ned med enzymer og reaktive oksygenforbindelser), <b>degranulering</b> (tømmer kornene utenfor cellen) og <b>NET-feller</b> (kaster ut sitt eget DNA dekket av bakteriedrepende proteiner som et klebrig nett, og cellen dør).</p><p><b>3. Betennelse og opprydding:</b> cytokiner tilkaller flere celler. Døde nøytrofile, bakterier og vevsrester blir <b>puss</b>. Til slutt går de gjenværende i <b>apoptose</b> og ryddes bort av makrofager.</p>"
+   "body": "<p><b>1. Tilkalling:</b> skadde celler og makrofager skiller ut kjemokiner («duftspor»). Nøytrofile fester seg til kapillærveggen, presser seg ut (<b>diapedese</b>) og følger signalene (<b>kjemotaksis</b>).</p><p><b>2. Tre våpen:</b> <b>fagocytose</b> (spiser og bryter ned med enzymer og reaktive oksygenforbindelser), <b>degranulering</b> (tømmer kornene utenfor cellen) og <b>NET-feller</b> (kaster ut sitt eget DNA dekket av bakteriedrepende proteiner som et klebrig nett, og cellen dør).</p><p><b>3. Betennelse og opprydding:</b> cytokiner tilkaller flere celler. Døde nøytrofile granulocytter, bakterier og vevsrester blir <b>puss</b>. Til slutt går de gjenværende i <b>apoptose</b> og ryddes bort av makrofager.</p>"
   },
   {
    "title": "Pollenallergi: fra histamin til symptom",
@@ -151,7 +151,7 @@
    "expl": "Samme celle på to stadier. I vevet blir den større og mer effektiv til å spise og kalles makrofag («storspiser»)."
   },
   {
-   "q": "Både nøytrofile og makrofager er fagocytter. Hva kan makrofagen gjøre som den nøytrofile ikke gjør i samme grad?",
+   "q": "Både nøytrofile granulocytter og makrofager er fagocytter. Hva kan makrofagen gjøre som den nøytrofile granulocytten ikke gjør i samme grad?",
    "options": [
     "Lage antistoffer",
     "Vise fram biter av mikroben til T-lymfocytter (antigenpresentasjon)",
@@ -248,7 +248,7 @@
     "Mastceller og plasmaceller"
    ],
    "correct": 2,
-   "expl": "Fagocytter = nøytrofile + makrofager.",
+   "expl": "Fagocytter = nøytrofile granulocytter + makrofager.",
    "src": "NOKUT apr. 2026, oppg. 27"
   },
   {

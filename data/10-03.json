@@ -172,6 +172,32 @@
      "Myokardcellene i ventriklene"
     ]
    ]
+  },
+  {
+   "q": "(Figur av hjertet med ledningssystemet) Koble de ulike delene av hjertets elektriske ledningssystem til riktig tall (1–5). (2 p)",
+   "src": "NOKUT apr. 2023, oppg. 5",
+   "img": "img/eks_ledning_apr23.jpg",
+   "pairs": [
+    [
+     "AV-knuten",
+     "2"
+    ],
+    [
+     "His-bunt",
+     "3"
+    ],
+    [
+     "Purkinjefibre",
+     "4"
+    ],
+    [
+     "Høyre og venstre ledningsgren",
+     "5"
+    ]
+   ],
+   "extra": [
+    "1"
+   ]
   }
  ],
  "fill": [

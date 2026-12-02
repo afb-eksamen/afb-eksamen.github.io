@@ -72,6 +72,72 @@
      "Urethra"
     ]
    ]
+  },
+  {
+   "q": "Koble de nummererte strukturene (1–6) med riktig anatomisk betegnelse. Illustrasjonen viser et tverrsnitt av en nyre. (3 p)",
+   "src": "NOKUT apr. 2024, oppg. 13",
+   "img": "img/eks_nyre_apr24.jpg",
+   "pairs": [
+    [
+     "1",
+     "Nyrebark/cortex"
+    ],
+    [
+     "2",
+     "Nyremarg/medulla, pyramide"
+    ],
+    [
+     "3",
+     "Nyrekapsel"
+    ],
+    [
+     "4",
+     "Arteria renalis/nyrearterien"
+    ],
+    [
+     "5",
+     "Nyrekalk/calyces"
+    ],
+    [
+     "6",
+     "Ureter/urinleder"
+    ]
+   ]
+  },
+  {
+   "q": "Plasser riktig navn til riktig struktur i illustrasjonen av nyrene, urinveiene og nærliggende strukturer i abdomen (sett forfra). (3 p)",
+   "src": "NOKUT aug. 2022, oppg. 22",
+   "img": "img/eks_abdomen_aug22.jpg",
+   "pairs": [
+    [
+     "Vena renalis dexter",
+     "1"
+    ],
+    [
+     "Høyre nyre",
+     "2"
+    ],
+    [
+     "Venstre binyre",
+     "6"
+    ],
+    [
+     "Urinblæren",
+     "4"
+    ],
+    [
+     "Ureter",
+     "3"
+    ],
+    [
+     "Urethra",
+     "5"
+    ]
+   ],
+   "extra": [
+    "7",
+    "8"
+   ]
   }
  ],
  "open": [
@@ -79,6 +145,24 @@
    "q": "Beskriv nyrens oppbygning fra utsiden og inn.",
    "a": "Kapsel → bark (glomeruli) → marg med pyramider → nyrekalker → nyrebekken → urinleder.",
    "src": "Øvingsoppgave; NOKUT apr. 2017; apr. 2024"
+  },
+  {
+   "q": "Sett navn på de fire nummererte strukturene (1–4). Du kan bruke norske og/eller latinske navn. (2 p)",
+   "src": "NOKUT apr. 2026, oppg. 31",
+   "img": "img/eks_urin_apr26.jpg",
+   "a": "1 nyre (renes), 2 urinleder (ureter), 3 urinblære (vesica urinaria), 4 urinrør (urethra)."
+  },
+  {
+   "q": "Navngi de fire nummererte strukturene på illustrasjonen. Du kan bruke norske og/eller latinske navn. (2 p)",
+   "src": "NOKUT des. 2022, oppg. 37",
+   "img": "img/eks_urin_des22.jpg",
+   "a": "1 nyre (ved nyrebekkenet/hilum), 2 urinleder (ureter), 3 urinblære (vesica urinaria), 4 urinrør (urethra)."
+  },
+  {
+   "q": "(Figur av nyre) Navngi de seks nummererte strukturene. (2 p)",
+   "src": "NOKUT apr. 2017, oppg. 2e",
+   "img": "img/eks_nyre_apr17.jpg",
+   "a": "1 nyrebarken (cortex), 2 nyremargen (medulla, nyrepyramide), 3 nyrearterien (a. renalis, oksygenrikt blod), 4 nyrevenen (v. renalis), 5 nyrebekkenet (pelvis renalis), 6 urinlederen (ureter)."
   }
  ]
 }

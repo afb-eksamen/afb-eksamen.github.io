@@ -70,6 +70,21 @@
    "correct": 3,
    "expl": "",
    "src": "NOKUT aug. 2021, oppg. 73"
+  },
+  {
+   "q": "(Figur av hjertet) Hvilket av alternativene (1–6) leder blod til lungene?",
+   "options": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6"
+   ],
+   "correct": 3,
+   "expl": "4 er lungearterien (truncus pulmonalis), som fører oksygenfattig blod fra høyre ventrikkel til lungene.",
+   "src": "NOKUT des. 2023, oppg. 14",
+   "img": "img/eks_hjerte_des23.jpg"
   }
  ],
  "open": [
@@ -83,6 +98,12 @@
    "src": "NOKUT apr. 2017, oppg. 1a",
    "img": "img/eks_hjerte_apr17.jpg",
    "a": "1 øvre hulvene (v. cava superior), 2 nedre hulvene (v. cava inferior), 3 lungearterien (truncus pulmonalis), 4 aorta, 5 lungevener, 6 skilleveggen mellom ventriklene (septum), 7 pulmonalklaffen, 8 aortaklaffen, 9 venstre ventrikkel, 10 høyre atrium."
+  },
+  {
+   "q": "(Figur av hjertet) Navngi de seks nummererte strukturene. (3 p)",
+   "src": "NOKUT des. 2018, oppg. 2a",
+   "img": "img/eks_hjerte_des18.jpg",
+   "a": "1 høyre atrium, 2 øvre hulvene (v. cava superior), 3 lungearterien (truncus pulmonalis), 4 venstre ventrikkel, 5 aorta, 6 lungevenene (vv. pulmonales)."
   }
  ],
  "match": [
@@ -90,6 +111,80 @@
    "q": "Koble anatomisk struktur med riktig tall (1–6) på figuren. (3 p)",
    "src": "NOKUT aug. 2022, oppg. 10",
    "img": "img/eks_hjerte_aug22.jpg",
+   "pairs": [
+    [
+     "1",
+     "Aorta"
+    ],
+    [
+     "2",
+     "Venae pulmonales"
+    ],
+    [
+     "3",
+     "Septum"
+    ],
+    [
+     "4",
+     "Tricuspidalklaffen"
+    ],
+    [
+     "5",
+     "Pulmonalklaffen"
+    ],
+    [
+     "6",
+     "Vena cava superior"
+    ]
+   ],
+   "extra": [
+    "Vena cava inferior",
+    "Apex",
+    "Bicuspidalklaffen",
+    "Arteria pulmonalis"
+   ]
+  },
+  {
+   "q": "Koble anatomisk struktur med riktig tall (1–6) på figuren. (3 p)",
+   "src": "NOKUT des. 2022, oppg. 1",
+   "img": "img/eks_hjerte_des22.jpg",
+   "pairs": [
+    [
+     "1",
+     "Aorta"
+    ],
+    [
+     "2",
+     "Venae pulmonales"
+    ],
+    [
+     "3",
+     "Septum"
+    ],
+    [
+     "4",
+     "Tricuspidalklaffen"
+    ],
+    [
+     "5",
+     "Pulmonalklaffen"
+    ],
+    [
+     "6",
+     "Vena cava superior"
+    ]
+   ],
+   "extra": [
+    "Vena cava inferior",
+    "Apex",
+    "Bicuspidalklaffen",
+    "Arteria pulmonalis"
+   ]
+  },
+  {
+   "q": "Koble anatomisk struktur med riktig tall (1–6) på figuren. (3 p)",
+   "src": "NOKUT des. 2024, oppg. 5",
+   "img": "img/eks_hjerte_des22.jpg",
    "pairs": [
     [
      "1",

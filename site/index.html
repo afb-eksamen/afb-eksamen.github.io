@@ -378,7 +378,7 @@ let PERSIST_LAST='',TOUCHED=false;['pointerdown','keydown'].forEach(t=>document.
 function persist(force){const st={view:(typeof view=='function'?view():'flashcards'),ch:S.ch,sec:S.sec,mode:S.mode,i:S.i,qi:S.qi||0,exam:S.exam};const j=JSON.stringify(st);if(!force&&j==PERSIST_LAST)return;PERSIST_LAST=j;store.set('state',st);if(TOUCHED)store.set('stateT',Date.now());if(window.FB&&FB.user)FB.queue()}
 const shuffle=a=>{a=a.slice();for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a};
 
-function allCards(){const out=[];D.chapters.forEach(c=>(c.sections||[]).forEach((s,si)=>(s.flash||[]).forEach((f,fi)=>{const id=`${c.n}-${si}-${fi}`,e=MINE.get('e-'+id);out.push(e?{id,ch:c.n,si,sec:s.title,cht:c.title,q:rich(e)(e.q),a:rich(e)(e.a),edited:true,base:f,img:f.img}:{id,ch:c.n,si,sec:s.title,cht:c.title,q:f.q,a:f.a,img:f.img})})));
+function allCards(){const out=[];D.chapters.forEach(c=>(c.sections||[]).forEach((s,si)=>{let k=0;(s.flash||[]).forEach(f=>{const id=f.id?`${c.n}-${si}-${f.id}`:`${c.n}-${si}-${k++}`,e=MINE.get('e-'+id);out.push(e?{id,ch:c.n,si,sec:s.title,cht:c.title,q:rich(e)(e.q),a:rich(e)(e.a),edited:true,base:f,img:f.img}:{id,ch:c.n,si,sec:s.title,cht:c.title,q:f.q,a:f.a,img:f.img})})}));
  [...MINE.values()].filter(x=>x.kind=='own').sort((a,b)=>(a.t||0)-(b.t||0)).forEach(x=>{const ch=D.chapters.find(c=>c.n==x.ch);out.push({id:x._id,ch:ch?ch.n:0,si:-1,sec:'Mitt kort',cht:ch?ch.title:'Mine kort',q:rich(x)(x.q),a:rich(x)(x.a),own:true})});return out}
 /* ---------- Egne kort og redigering ---------- */
 const MINE=new Map(store.get('mine',[]).map(x=>[x._id,x]));let CDB=null,UID=null,UNAME='',CLOUD=false;

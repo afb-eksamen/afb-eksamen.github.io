@@ -64,7 +64,12 @@
   },
   {
    "q": "Hva er et antigen?",
-   "a": "Et stoff (ofte på overflaten av en mikrobe) som immunsystemet <b>kjenner igjen</b>."
+   "a": "Et stoff, oftest et protein på overflaten av en mikrobe, som immunsystemet <b>kjenner igjen som fremmed</b> og som <b>utløser en spesifikk immunrespons</b>."
+  },
+  {
+   "id": "ervervet-respons",
+   "q": "Hva skjer i den ervervede (spesifikke) immunresponsen, steg for steg?",
+   "a": "1. <b>Antigenpresentasjon:</b> en makrofag eller dendrittisk celle viser fram antigenet på overflaten sin.<br>2. <b>Aktivering</b> (klonal seleksjon og ekspansjon): den T-hjelpecellen som passer, gjenkjenner antigenet, blir aktivert og deler seg.<br>3. T-hjelpecellen skiller ut <b>cytokiner</b>, som setter i gang to grener:<br>• <b>Humoral immunrespons:</b> B-lymfocytter blir plasmaceller som lager <b>antistoffer</b><br>• <b>Cellulær immunrespons:</b> <b>T-drepeceller</b> dreper infiserte celler<br>4. <b>Immunologisk hukommelse:</b> hukommelsesceller gjør at forsvaret kommer raskere og sterkere neste gang (sekundær immunrespons)."
   },
   {
    "q": "Hva er cytokiner?",

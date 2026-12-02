@@ -28,7 +28,7 @@
   },
   {
    "q": "Hva er kjemotakse og diapedese?",
-   "a": "<b>Kjemotakse:</b> cellene tiltrekkes av signalstoffer. <b>Diapedese:</b> cellene vandrer ut gjennom kapillærveggen."
+   "a": "To trinn som får leukocyttene fra blodet og fram til infeksjonsstedet:<br><br><b>Kjemotakse:</b> leukocyttene <b>tiltrekkes av signalstoffer</b> (kjemiske «duftspor») og beveger seg mot der konsentrasjonen er høyest. Signalstoffene kommer fra bakterier, skadet vev, mastceller og makrofager (f.eks. cytokiner og komplement).<br><br><b>Diapedese:</b> leukocyttene <b>presser seg ut mellom endotelcellene</b> i kapillærveggen og vandrer ut i vevet. Det går lettere fordi histamin har gjort veggen mer gjennomtrengelig.<br><br>(Rekkefølge: leukocyttene bremser opp og fester seg til kapillærveggen → <b>diapedese</b> ut i vevet → <b>kjemotakse</b> fram til bakteriene → <b>fagocytose</b>. Nøytrofile granulocytter kommer først, makrofager litt senere.)"
   },
   {
    "q": "Hva gjør komplementsystemet?",

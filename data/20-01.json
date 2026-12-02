@@ -87,6 +87,208 @@
      "Overkjeve"
     ]
    ]
+  },
+  {
+   "q": "Velg tallet (1–10) som peker på knoklene. (5 p)",
+   "src": "NOKUT des. 2025, oppg. 28",
+   "img": "img/eks_skjelett_des25.jpg",
+   "pairs": [
+    [
+     "Tibia",
+     "9"
+    ],
+    [
+     "Os coxae",
+     "7"
+    ],
+    [
+     "Femur",
+     "8"
+    ],
+    [
+     "Radius",
+     "3"
+    ],
+    [
+     "Scapula",
+     "1"
+    ],
+    [
+     "Lumbalvirvler",
+     "5"
+    ],
+    [
+     "Karpalknokler",
+     "6"
+    ],
+    [
+     "Fibula",
+     "10"
+    ],
+    [
+     "Sternum",
+     "4"
+    ],
+    [
+     "Humerus",
+     "2"
+    ]
+   ]
+  },
+  {
+   "q": "Koble tallene (1–10) fra figuren til riktig anatomisk navn. (5 p)",
+   "src": "NOKUT apr. 2026, oppg. 28",
+   "img": "img/eks_skjelett_apr26.jpg",
+   "pairs": [
+    [
+     "1",
+     "Cranium"
+    ],
+    [
+     "2",
+     "Clavicula"
+    ],
+    [
+     "3",
+     "Humerus"
+    ],
+    [
+     "4",
+     "Ulna"
+    ],
+    [
+     "5",
+     "Fibula"
+    ],
+    [
+     "6",
+     "Cervikalvirvel"
+    ],
+    [
+     "7",
+     "Scapula"
+    ],
+    [
+     "8",
+     "Costa"
+    ],
+    [
+     "9",
+     "Os sacrum"
+    ],
+    [
+     "10",
+     "Femur"
+    ]
+   ],
+   "extra": [
+    "Radius",
+    "Tibia"
+   ]
+  },
+  {
+   "q": "Koble knoklene til riktig nummer (1–20) på illustrasjonen. (5 p)",
+   "src": "NOKUT aug. 2022, oppg. 38",
+   "img": "img/eks_skjelett_apr17.jpg",
+   "pairs": [
+    [
+     "Clavicula",
+     "11"
+    ],
+    [
+     "Fibula",
+     "19"
+    ],
+    [
+     "Humerus",
+     "13"
+    ],
+    [
+     "Radius",
+     "4"
+    ],
+    [
+     "Femur",
+     "17"
+    ],
+    [
+     "Patella",
+     "7"
+    ],
+    [
+     "Costae",
+     "2"
+    ],
+    [
+     "Sternum",
+     "12"
+    ],
+    [
+     "Ulna",
+     "5"
+    ],
+    [
+     "Scapula",
+     "1"
+    ]
+   ],
+   "extra": [
+    "3",
+    "14",
+    "18"
+   ]
+  },
+  {
+   "q": "Skriv inn tallet (1–20) som peker på knoklene. (5 p)",
+   "src": "NOKUT des. 2022, oppg. 27",
+   "img": "img/eks_skjelett_apr17.jpg",
+   "pairs": [
+    [
+     "Tibia",
+     "18"
+    ],
+    [
+     "Os coxae",
+     "14"
+    ],
+    [
+     "Femur",
+     "17"
+    ],
+    [
+     "Radius",
+     "4"
+    ],
+    [
+     "Scapula",
+     "1"
+    ],
+    [
+     "Lumbalvirvler",
+     "3"
+    ],
+    [
+     "Karpalknokler",
+     "15"
+    ],
+    [
+     "Fibula",
+     "19"
+    ],
+    [
+     "Sternum",
+     "12"
+    ],
+    [
+     "Humerus",
+     "13"
+    ]
+   ],
+   "extra": [
+    "5",
+    "11",
+    "7"
+   ]
   }
  ],
  "tf": [
@@ -120,6 +322,24 @@
    "q": "Nevn fire av skjelettets funksjoner.",
    "a": "<b>Reisverk</b>, <b>beskyttelse</b>, <b>bevegelse</b>, <b>bloddannelse</b>, <b>minerallager</b>.",
    "src": "NOKUT des. 2017; des. 2023"
+  },
+  {
+   "q": "Navngi de 20 nummererte strukturene på figuren av skjelettet. (6 p)",
+   "src": "NOKUT apr. 2017, oppg. 4a",
+   "img": "img/eks_skjelett_apr17.jpg",
+   "a": "1 scapula, 2 costae (ribbein), 3 lendevirvler, 4 radius, 5 ulna, 6 fingerknokler (falanger), 7 patella, 8 fotrotsknokler (tarsalknokler), 9 tåknokler, 10 cranium, 11 clavicula, 12 sternum, 13 humerus, 14 os coxae (hoftebeinet), 15 håndrotsknokler (karpalknokler), 16 fingerknokler (falanger), 17 femur, 18 tibia, 19 fibula, 20 mellomfotsknokler (metatarser)."
+  },
+  {
+   "q": "Navngi de seks nummererte knoklene (1–6) på illustrasjonen som viser skjelettet sett forfra. Norske og/eller latinske navn. (3 p)",
+   "src": "NOKUT apr. 2023, oppg. 15",
+   "img": "img/eks_skjelett_apr23.jpg",
+   "a": "1 <b>kraniet</b> (cranium), 2 <b>brystbeinet</b> (sternum), 3 <b>hoftebeinet</b> (os coxae / os ilium), 4 <b>håndrotsknokler</b> (karpalknokler), 5 <b>kneskjellet</b> (patella), 6 <b>leggbeinet</b> (fibula)."
+  },
+  {
+   "q": "Hva er det latinske navnet på rørknoklene mellom a) hoften og kneet, b) kneet og ankelen, c) håndleddet og albuen, d) albuen og skulderen? (3 p)",
+   "src": "NOKUT des. 2023, oppg. 49; des. 2017, oppg. 4b",
+   "img": "img/eks_skjelett_des23.jpg",
+   "a": "a) <b>femur</b>, b) <b>tibia og fibula</b>, c) <b>radius og ulna</b>, d) <b>humerus</b>."
   }
  ]
 }

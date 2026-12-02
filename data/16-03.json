@@ -60,7 +60,13 @@
   {
    "q": "Beskriv oppbygningen av en tann.",
    "a": "Krone, hals og rot. Emalje, dentin og pulpa med blodårer og nerver, som fortsetter i rotkanalen. Tannkjøtt rundt, festet i kjevebeinet.",
-   "src": "Øvingsoppgave; NOKUT aug. 2019, oppg. 4a"
+   "src": "Øvingsoppgave"
+  },
+  {
+   "q": "Navngi de fire nummererte strukturene på figuren av tannen. (2 p)",
+   "src": "NOKUT aug. 2019, oppg. 4a",
+   "img": "img/eks_tann.jpg",
+   "a": "1 <b>emalje</b>, 2 <b>tannmarg</b> (pulpa), 3 <b>tannkjøtt</b> (gingiva), 4 <b>dentin</b> (tannbein)."
   }
  ]
 }

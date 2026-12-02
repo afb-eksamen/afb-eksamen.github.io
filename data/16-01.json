@@ -98,5 +98,25 @@
    "expl": "",
    "src": "NOKUT apr. 2023, oppg. 35"
   }
+ ],
+ "open": [
+  {
+   "q": "Navngi de fire nummererte strukturene (1–4) på illustrasjonen av fordøyelsessystemet. Norske eller latinske navn. (2 p)",
+   "src": "NOKUT des. 2024, oppg. 25",
+   "img": "img/eks_fordoy_des24.jpg",
+   "a": "1 <b>spiserør</b> (øsofagus), 2 <b>lever</b> (hepar), 3 <b>bukspyttkjertel</b> (pankreas), 4 <b>tolvfingertarm</b> (duodenum; tynntarm godtas)."
+  },
+  {
+   "q": "Navngi de ni nummererte strukturene på figuren av fordøyelsessystemet. (3 p)",
+   "src": "NOKUT aug. 2020, oppg. 5a",
+   "img": "img/eks_fordoy_aug20.jpg",
+   "a": "1 <b>spiserøret</b>, 2 <b>leveren</b>, 3 <b>magesekken</b>, 4 <b>galleblæren</b>, 5 <b>bukspyttkjertelen</b>, 6 <b>tolvfingertarmen</b> (duodenum), 7 <b>colon ascendens</b> (tykktarmen), 8 <b>appendix</b>, 9 <b>endetarmen</b> (rektum)."
+  },
+  {
+   "q": "Navngi de 18 nummererte strukturene på figuren av fordøyelsessystemet. (6 p)",
+   "src": "NOKUT apr. 2017, oppg. 3a; apr. 2018, oppg. 6a",
+   "img": "img/eks_fordoy_apr17.jpg",
+   "a": "1 munnhulen, 2 leveren, 3 galleblæren, 4 tolvfingertarmen (duodenum), 5 colon transversum, 6 colon ascendens, 7 blindtarmen (cøkum), 8 blindtarmsvedhenget (appendix), 9 anus, 10 ørespyttkjertelen (gl. parotis), 11 svelget (pharynx), 12 spiserøret (øsofagus), 13 magesekken (ventrikkelen), 14 bukspyttkjertelen (pankreas), 15 colon descendens, 16 tynntarmen (jejunum/ileum), 17 colon sigmoideum, 18 endetarmen (rektum)."
+  }
  ]
 }

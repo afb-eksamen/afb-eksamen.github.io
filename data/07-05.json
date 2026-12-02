@@ -117,6 +117,55 @@
    "q": "Forklar hvordan lydbølger ledes fra omgivelsene og omformes til nerveimpulser som ledes inn til hjernen.",
    "a": "Øremuslingen samler lyden → øregangen → <b>trommehinnen</b> svinger → <b>øreknoklene</b> overfører og forsterker → <b>det ovale vinduet</b> → bølger i væsken i <b>sneglehuset</b> → basilarmembranen svinger → <b>hårcellene</b> lager nerveimpulser → <b>n. vestibulocochlearis</b> → <b>hørselsbarken</b> i temporallappen.",
    "src": "NOKUT des. 2022; apr. 2022; aug. 2017; apr. 2018"
+  },
+  {
+   "q": "(Figur av øret) Navngi de seks nummererte strukturene. (3 p)",
+   "src": "NOKUT apr. 2018, oppg. 3d",
+   "img": "img/eks_ore_apr18.jpg",
+   "a": "1 ytre øregang, 2 trommehinnen, 3 hammeren (malleus), 4 ambolten/stigbøylen (øreknoklene), 5 hørsels- og likevektsnerven (n. vestibulocochlearis), 6 sneglehuset (cochlea)."
+  },
+  {
+   "q": "(Figur av øret) Navngi de seks nummererte strukturene, og beskriv funksjonen til hårcellene på basilarmembranen. (5 p)",
+   "src": "NOKUT aug. 2020, oppg. 6a",
+   "img": "img/eks_ore_aug20.jpg",
+   "a": "1 ytre øregang, 2 trommehinnen, 3 øreknoklene (hammer, ambolt, stigbøyle), 4 hørsels- og likevektsnerven (n. vestibulocochlearis), 5 sneglehuset (cochlea), 6 øretrompeten (tuba auditiva). Hårcellene er sanseceller: når basilarmembranen svinger, bøyes hårene, og hårcellene omdanner bevegelsen til nerveimpulser i hørselsnerven. Ulike deler av membranen svarer på ulike frekvenser."
+  },
+  {
+   "q": "(Figur av øret) Sett navn på de seks nummererte strukturene. (3 p)",
+   "src": "NOKUT apr. 2024, oppg. 22",
+   "img": "img/eks_ore_apr24.jpg",
+   "a": "1 ytre øregang, 2 trommehinnen, 3 hammeren, 4 ambolten/stigbøylen, 5 hørsels- og likevektsnerven (n. vestibulocochlearis), 6 sneglehuset (cochlea)."
+  }
+ ],
+ "match": [
+  {
+   "q": "(Figur av øret) Koble anatomisk struktur til tallene 1–4. (2 p)",
+   "src": "NOKUT aug. 2022, oppg. 37",
+   "img": "img/eks_ore_aug22.jpg",
+   "pairs": [
+    [
+     "1",
+     "Øremuslingen"
+    ],
+    [
+     "2",
+     "Trommehinnen"
+    ],
+    [
+     "3",
+     "Stigbøylen"
+    ],
+    [
+     "4",
+     "Cochlea"
+    ]
+   ],
+   "extra": [
+    "Ytre øregang",
+    "Hørselsbarken",
+    "Øretrompeten",
+    "Hammeren"
+   ]
   }
  ]
 }

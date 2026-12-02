@@ -122,6 +122,48 @@
    "correct": 0,
    "expl": "",
    "src": "NOKUT des. 2020"
+  },
+  {
+   "q": "(Figur av øyet) Hvilket tall (1–12) peker på hornhinnen/cornea?",
+   "options": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6",
+    "7",
+    "8",
+    "9",
+    "10",
+    "11",
+    "12"
+   ],
+   "correct": 1,
+   "expl": "Hornhinnen er 2. Ut fra figuren: 1 forkammeret, 2 hornhinnen, 3 regnbuehinnen, 4 linsen, 5 ciliærlegemet, 6 gule flekk, 7 synsnerven, 8 netthinnen, 9 årehinnen, 10 senehinnen, 11 glasslegemet, 12 pupillen.",
+   "src": "NOKUT apr. 2022, oppg. 43",
+   "img": "img/eks_oye_apr22.jpg"
+  },
+  {
+   "q": "(Figur av øyet) Hvilket tall (1–12) peker på glasslegemet/corpus vitreum?",
+   "options": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6",
+    "7",
+    "8",
+    "9",
+    "10",
+    "11",
+    "12"
+   ],
+   "correct": 10,
+   "expl": "Glasslegemet er 11, den store geléfylte delen bak linsen.",
+   "src": "NOKUT apr. 2022, oppg. 44",
+   "img": "img/eks_oye_apr22.jpg"
   }
  ],
  "match": [
@@ -188,6 +230,14 @@
      "Synsnervekrysningen"
     ]
    ]
+  }
+ ],
+ "open": [
+  {
+   "q": "(Figur av øyet) Navngi de seks nummererte strukturene. (3 p)",
+   "src": "NOKUT des. 2016, oppg. 3g",
+   "img": "img/eks_oye_des16.jpg",
+   "a": "1 hornhinnen (cornea), 2 linsen, 3 glasslegemet, 4 senehinnen (sclera), 5 netthinnen (retina), 6 synsnerven (n. opticus)."
   }
  ]
 }

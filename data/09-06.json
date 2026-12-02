@@ -1,24 +1,178 @@
-{"title":"Gassutveksling og oksygenmetning","flash":[
-{"q":"Definer diffusjon","a":"<b>Passiv</b> transport uten ATP, drevet av molekylenes egenbevegelse, <b>fra høy til lav konsentrasjon</b> til forskjellen er utjevnet."},
-{"q":"Gassutveksling i lungene: retning","a":"<b>O₂ fra alveolene til blodet</b>, <b>CO₂ fra blodet til alveolene</b>, til likevekt."},
-{"q":"Gassutveksling i vevet: retning","a":"<b>O₂ fra blodet til cellene</b>, <b>CO₂ fra cellene til blodet</b>."},
-{"q":"Forutsetninger for effektiv gassutveksling (T-R-A-F)","a":"<b>T</b>rykkforskjell, <b>R</b>etning til likevekt, kort <b>A</b>vstand, stor <b>F</b>late."},
-{"q":"Hva er barrieren mellom luft og blod?","a":"Alveoleveggen (<b>enlaget plateepitel</b>) + basalmembran + <b>endotel</b>: svært tynn."},
-{"q":"Hva er oksygenmetning?","a":"Prosentandelen av <b>jernatomene i hemoglobinet som har bundet O₂</b>. Normalt 97–100 %."},
-{"q":"Hva avgjør oksygenmetningen?","a":"<b>pO₂.</b>"},
-{"q":"Metning ved pO₂ 12, 8, 6 og 5 kPa","a":"12 kPa: ca. <b>96 %</b>. 8 kPa: der kurven blir bratt. 6 kPa: ca. <b>80 %</b>. 5 kPa: ca. <b>70 %</b>."},
-{"q":"Hvorfor er metningskurven S-formet?","a":"Flat øverst gir <b>sikkerhetsmargin</b>; bratt i vevet slik at mye O₂ <b>slippes</b> ved små fall i pO₂."},
-{"q":"Ved 75 % metning: hvor mange av fire jernatomer har O₂?","a":"<b>3 av 4.</b>"},
-{"q":"Hva får hemoglobin til å slippe O₂ lettere?","a":"<b>Lav pH og høy temperatur</b> (arbeidende muskler)."}],
-"deep":[{"title":"Gassutveksling i lunger og vev","fig":"gassutveksling","body":"<p><b>Lungene:</b> pO₂ høy i alveolene, pCO₂ høy i blodet → O₂ inn i blodet, CO₂ ut, til likevekt. Kort avstand, stor flate.</p><p><b>Vevet:</b> cellene bruker O₂ og lager CO₂ → O₂ fra blodet til cellene, CO₂ fra cellene til blodet.</p><p class='tip'>T-R-A-F: Trykkforskjell, Retning, Avstand, Flate. Transport i blodet gir ikke poeng på denne oppgaven.</p>"},
-{"title":"Den S-formede metningskurven","fig":"metningskurve","body":"<ul><li><b>Flat øverst:</b> fra 13 til ca. 8 kPa er metningen fortsatt over 90 %.</li><li><b>Bratt under ca. 8 kPa:</b> i vevet slipper hemoglobin mye O₂.</li><li>12 kPa ≈ 96 %, 6 kPa ≈ 80 %, 5 kPa ≈ 70 %.</li></ul>"}],
-"quiz":[{"q":"Hvilken definisjon av oksygenmetning er riktig?","options":["Prosentandel av jernatomene i hemoglobinet som har bundet O₂","Antall O₂ bundet til jernatomene","Leukocyttenes metningsgrad av O₂","Andel O₂ fritt løst i plasma"],"correct":0,"expl":"","src":"NOKUT des. 2020"},
-{"q":"Hva er den avgjørende faktoren for oksygenmetningen?","options":["Mengden hemoglobin","Jerninnholdet i blodet","Partialtrykket av oksygen (pO₂)","Trykkforskjellen pCO₂–pO₂"],"correct":2,"expl":"","src":"NOKUT des. 2020"},
-{"q":"pO₂ i plasma er 12 kPa. Hvor stor er metningen?","options":["ca. 12 kPa","ca. 8 kPa","ca. 12 %","ca. 96 %"],"correct":3,"expl":"","src":"NOKUT des. 2020"},
-{"q":"Fra hvilket pO₂ avtar metningen raskt?","options":["ca. 12 kPa","ca. 8 kPa","ca. 92 %","ca. 96 %"],"correct":1,"expl":"","src":"NOKUT des. 2020"},
-{"q":"Hva skjer med bindingen av O₂ til hemoglobin når pO₂ synker?","options":["O₂ frigis i større grad","Metningen stiger","Mer fritt løst O₂","pO₂ i plasma øker"],"correct":0,"expl":"","src":"NOKUT des. 2020"},
-{"q":"pO₂ i plasma er 5 kPa. Hvor stor er metningen?","options":["Ca. 70 %","Ca. 97 %","Ca. 40 %","Ca. 5 %"],"correct":0,"expl":"","src":"NOKUT apr. 2021, oppg. 54"},
-{"q":"pO₂ i plasma er 6 kPa. Hvor stor er metningen?","options":["Ca. 96 %","Ca. 6 %","Ca. 1 %","Ca. 80 %"],"correct":3,"expl":"","src":"NOKUT apr. 2022; apr. 2024"}],
-"fill":[{"src":"NOKUT aug. 2021, oppg. 3","text":"I alveolene er partialtrykket av O₂ [høyere|lavere] enn i lungekapillærene, derfor diffunderer O₂ fra [alveolene til lungekapillærene|lungekapillærene til alveolene]. Partialtrykket av CO₂ er [høyere|lavere] i lungekapillærene, derfor diffunderer CO₂ fra [lungekapillærene til alveolene|alveolene til lungekapillærene]. At diffusjonsavstanden er [kort|lang|lik] og diffusjonsflaten er [stor|liten|lik] har betydning."}],
-"open":[{"q":"Gjør rede for gassutvekslingen mellom alveoler og lungekapillærer, med definisjon av diffusjon og forutsetninger.","a":"<b>Diffusjon:</b> passiv, uten ATP, fra høy til lav konsentrasjon til utjevning (1 p). <b>Partialtrykkforskjell</b> er forutsetningen (1 p). <b>O₂</b> fra alveolene til blodet (1 p). <b>CO₂</b> fra blodet til alveolene (1 p). <b>Kort diffusjonsavstand</b> (1 p). <b>Stor flate</b> (1 p).","src":"NOKUT apr. 2026; prøveeksamen H-26; des. 2016; apr. 2017; des. 2017; aug. 2019; aug. 2022"},
-{"q":"Forklar gassutvekslingen mellom vevskapillærene i det store kretsløpet og kroppens celler.","a":"Forskjell i <b>partialtrykk</b> mellom blod og celler (1 p). <b>O₂</b> fra blodet til cellene til likevekt (1 p). <b>CO₂</b> fra cellene til blodet til likevekt (1 p). <b>Kort diffusjonsavstand</b> (1 p).","src":"NOKUT des. 2025; des. 2018; des. 2022"}]}
+{
+ "title": "Gassutveksling og oksygenmetning",
+ "flash": [
+  {
+   "q": "Definer diffusjon",
+   "a": "<b>Passiv</b> transport uten ATP, drevet av molekylenes egenbevegelse, <b>fra høy til lav konsentrasjon</b> til forskjellen er utjevnet."
+  },
+  {
+   "q": "Gassutveksling i lungene: retning",
+   "a": "<b>O₂ fra alveolene til blodet</b>, <b>CO₂ fra blodet til alveolene</b>, til likevekt."
+  },
+  {
+   "q": "Gassutveksling i vevet: retning",
+   "a": "<b>O₂ fra blodet til cellene</b>, <b>CO₂ fra cellene til blodet</b>."
+  },
+  {
+   "q": "Forutsetninger for effektiv gassutveksling (T-R-A-F)",
+   "a": "<b>T</b>rykkforskjell, <b>R</b>etning til likevekt, kort <b>A</b>vstand, stor <b>F</b>late."
+  },
+  {
+   "q": "Hva er barrieren mellom luft og blod?",
+   "a": "Alveoleveggen (<b>enlaget plateepitel</b>) + basalmembran + <b>endotel</b>: svært tynn."
+  },
+  {
+   "q": "Hva er oksygenmetning?",
+   "a": "Prosentandelen av <b>jernatomene i hemoglobinet som har bundet O₂</b>. Normalt 97–100 %."
+  },
+  {
+   "q": "Hva avgjør oksygenmetningen?",
+   "a": "<b>pO₂.</b>"
+  },
+  {
+   "q": "Metning ved pO₂ 12, 8, 6 og 5 kPa",
+   "a": "12 kPa: ca. <b>96 %</b>. 8 kPa: der kurven blir bratt. 6 kPa: ca. <b>80 %</b>. 5 kPa: ca. <b>70 %</b>."
+  },
+  {
+   "q": "Hvorfor er metningskurven S-formet?",
+   "a": "Flat øverst gir <b>sikkerhetsmargin</b>; bratt i vevet slik at mye O₂ <b>slippes</b> ved små fall i pO₂."
+  },
+  {
+   "q": "Ved 75 % metning: hvor mange av fire jernatomer har O₂?",
+   "a": "<b>3 av 4.</b>"
+  },
+  {
+   "q": "Hva får hemoglobin til å slippe O₂ lettere?",
+   "a": "<b>Lav pH og høy temperatur</b> (arbeidende muskler)."
+  }
+ ],
+ "deep": [
+  {
+   "title": "Gassutveksling i lunger og vev",
+   "fig": "gassutveksling",
+   "body": "<p><b>Lungene:</b> pO₂ høy i alveolene, pCO₂ høy i blodet → O₂ inn i blodet, CO₂ ut, til likevekt. Kort avstand, stor flate.</p><p><b>Vevet:</b> cellene bruker O₂ og lager CO₂ → O₂ fra blodet til cellene, CO₂ fra cellene til blodet.</p><p class='tip'>T-R-A-F: Trykkforskjell, Retning, Avstand, Flate. Transport i blodet gir ikke poeng på denne oppgaven.</p>"
+  },
+  {
+   "title": "Den S-formede metningskurven",
+   "fig": "metningskurve",
+   "body": "<ul><li><b>Flat øverst:</b> fra 13 til ca. 8 kPa er metningen fortsatt over 90 %.</li><li><b>Bratt under ca. 8 kPa:</b> i vevet slipper hemoglobin mye O₂.</li><li>12 kPa ≈ 96 %, 6 kPa ≈ 80 %, 5 kPa ≈ 70 %.</li></ul>"
+  }
+ ],
+ "quiz": [
+  {
+   "q": "Hvilken definisjon av oksygenmetning er riktig?",
+   "options": [
+    "Prosentandel av jernatomene i hemoglobinet som har bundet O₂",
+    "Antall O₂ bundet til jernatomene",
+    "Leukocyttenes metningsgrad av O₂",
+    "Andel O₂ fritt løst i plasma"
+   ],
+   "correct": 0,
+   "expl": "",
+   "src": "NOKUT des. 2020"
+  },
+  {
+   "q": "Hva er den avgjørende faktoren for oksygenmetningen?",
+   "options": [
+    "Mengden hemoglobin",
+    "Jerninnholdet i blodet",
+    "Partialtrykket av oksygen (pO₂)",
+    "Trykkforskjellen pCO₂–pO₂"
+   ],
+   "correct": 2,
+   "expl": "",
+   "src": "NOKUT des. 2020"
+  },
+  {
+   "q": "pO₂ i plasma er 12 kPa. Hvor stor er metningen?",
+   "options": [
+    "ca. 12 kPa",
+    "ca. 8 kPa",
+    "ca. 12 %",
+    "ca. 96 %"
+   ],
+   "correct": 3,
+   "expl": "",
+   "src": "NOKUT des. 2020"
+  },
+  {
+   "q": "Fra hvilket pO₂ avtar metningen raskt?",
+   "options": [
+    "ca. 12 kPa",
+    "ca. 8 kPa",
+    "ca. 92 %",
+    "ca. 96 %"
+   ],
+   "correct": 1,
+   "expl": "",
+   "src": "NOKUT des. 2020"
+  },
+  {
+   "q": "Hva skjer med bindingen av O₂ til hemoglobin når pO₂ synker?",
+   "options": [
+    "O₂ frigis i større grad",
+    "Metningen stiger",
+    "Mer fritt løst O₂",
+    "pO₂ i plasma øker"
+   ],
+   "correct": 0,
+   "expl": "",
+   "src": "NOKUT des. 2020"
+  },
+  {
+   "q": "pO₂ i plasma er 5 kPa. Hvor stor er metningen?",
+   "options": [
+    "Ca. 70 %",
+    "Ca. 97 %",
+    "Ca. 40 %",
+    "Ca. 5 %"
+   ],
+   "correct": 0,
+   "expl": "",
+   "src": "NOKUT apr. 2021, oppg. 54"
+  },
+  {
+   "q": "pO₂ i plasma er 6 kPa. Hvor stor er metningen?",
+   "options": [
+    "Ca. 96 %",
+    "Ca. 6 %",
+    "Ca. 1 %",
+    "Ca. 80 %"
+   ],
+   "correct": 3,
+   "expl": "",
+   "src": "NOKUT apr. 2022; apr. 2024"
+  },
+  {
+   "q": "Figuren viser sammenhengen mellom oksygentrykk i plasma og oksygenmetning av hemoglobin i hvile. Hvor stor andel av jernatomene på hemoglobinmolekylene har oksygen bundet til seg dersom partialtrykket av oksygen i plasma er 6 kPa?",
+   "options": [
+    "Ca. 96 %",
+    "Ca. 6 %",
+    "Ca. 1 %",
+    "Ca. 80 %"
+   ],
+   "correct": 3,
+   "expl": "Les av kurven: ved 6 kPa er metningen ca. 80 %. Kurven er bratt under ca. 8 kPa, og flat (ca. 96 %) over.",
+   "src": "NOKUT apr. 2022, oppg. 3",
+   "img": "img/eks_o2kurve.jpg"
+  }
+ ],
+ "fill": [
+  {
+   "src": "NOKUT aug. 2021, oppg. 3",
+   "text": "I alveolene er partialtrykket av O₂ [høyere|lavere] enn i lungekapillærene, derfor diffunderer O₂ fra [alveolene til lungekapillærene|lungekapillærene til alveolene]. Partialtrykket av CO₂ er [høyere|lavere] i lungekapillærene, derfor diffunderer CO₂ fra [lungekapillærene til alveolene|alveolene til lungekapillærene]. At diffusjonsavstanden er [kort|lang|lik] og diffusjonsflaten er [stor|liten|lik] har betydning."
+  }
+ ],
+ "open": [
+  {
+   "q": "Gjør rede for gassutvekslingen mellom alveoler og lungekapillærer, med definisjon av diffusjon og forutsetninger.",
+   "a": "<b>Diffusjon:</b> passiv, uten ATP, fra høy til lav konsentrasjon til utjevning (1 p). <b>Partialtrykkforskjell</b> er forutsetningen (1 p). <b>O₂</b> fra alveolene til blodet (1 p). <b>CO₂</b> fra blodet til alveolene (1 p). <b>Kort diffusjonsavstand</b> (1 p). <b>Stor flate</b> (1 p).",
+   "src": "NOKUT apr. 2026; prøveeksamen H-26; des. 2016; apr. 2017; des. 2017; aug. 2019; aug. 2022"
+  },
+  {
+   "q": "Forklar gassutvekslingen mellom vevskapillærene i det store kretsløpet og kroppens celler.",
+   "a": "Forskjell i <b>partialtrykk</b> mellom blod og celler (1 p). <b>O₂</b> fra blodet til cellene til likevekt (1 p). <b>CO₂</b> fra cellene til blodet til likevekt (1 p). <b>Kort diffusjonsavstand</b> (1 p).",
+   "src": "NOKUT des. 2025; des. 2018; des. 2022"
+  }
+ ]
+}

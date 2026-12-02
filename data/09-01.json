@@ -120,6 +120,59 @@
      "Pannebihulen"
     ]
    ]
+  },
+  {
+   "q": "Koble de åtte nummererte strukturene (1–8) med riktig anatomisk navn. (4 p)",
+   "src": "NOKUT apr. 2026, oppg. 7",
+   "img": "img/eks_luft_apr26.jpg",
+   "pairs": [
+    [
+     "1",
+     "Sinus frontalis"
+    ],
+    [
+     "2",
+     "Cavum nasi"
+    ],
+    [
+     "3",
+     "Pharynx/farynx"
+    ],
+    [
+     "4",
+     "Epiglottis"
+    ],
+    [
+     "5",
+     "Trachea"
+    ],
+    [
+     "6",
+     "Høyre hovedbronkus"
+    ],
+    [
+     "7",
+     "Bronkie"
+    ],
+    [
+     "8",
+     "Pleura/pleurahulen"
+    ]
+   ]
+  }
+ ],
+ "open": [
+  {
+   "q": "(Figur av luftveiene) Navngi de åtte nummererte strukturene. (4 p)",
+   "src": "NOKUT aug. 2017, oppg. 2a",
+   "img": "img/eks_luft_aug17.jpg",
+   "a": "1 nesehulen, 2 strupehodet (larynx), 3 luftrøret (trachea), 4 høyre lunge, 5 svelget (pharynx), 6 pleura parietalis (brysthinnen), 7 pleura visceralis (lungehinnen), 8 bronkie."
+  },
+  {
+   "q": "(Figur av respirasjonsorganene) Sett navn på de anatomiske strukturene 1–4. (2 p)",
+   "src": "NOKUT apr. 2023, oppg. 10",
+   "img": "img/eks_luft_apr23.jpg",
+   "a": "1 strupehodet/strupelokket (larynx/epiglottis), 2 pleura, 3 bronkie (hovedbronkie), 4 diafragma."
   }
  ]
 }

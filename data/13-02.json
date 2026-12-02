@@ -56,7 +56,7 @@
   },
   {
    "q": "Hva gjør T-hjelpecellene?",
-   "a": "<b>Styrer</b> immunreaksjonen: aktiverer B-celler og T-drepeceller (via cytokiner)."
+   "a": "<b>Styrer</b> det ervervede immunforsvaret, som en «dirigent».<br><br>1. En <b>antigenpresenterende celle</b> (f.eks. makrofag eller dendrittisk celle) viser fram biter av mikroben (antigen) på overflaten sin.<br>2. T-hjelpecellen <b>gjenkjenner antigenet</b> og blir aktivert.<br>3. Den skiller ut <b>cytokiner</b> (signalstoffer) som:<br>• aktiverer <b>B-lymfocytter</b>, som blir til plasmaceller og lager <b>antistoffer</b><br>• aktiverer <b>T-drepeceller</b> (cytotoksiske T-celler), som dreper infiserte celler<br>• gjør <b>makrofagene</b> mer effektive<br>4. Noen blir til <b>hukommelsesceller</b>, så forsvaret går raskere neste gang.<br><br>(Hiv angriper T-hjelpecellene. Derfor svekkes hele immunforsvaret ved aids.)"
   },
   {
    "q": "Hva gjør T-drepecellene (cytotoksiske T-celler)?",

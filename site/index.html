@@ -288,6 +288,7 @@ body.exam-on nav a:not([aria-current]){pointer-events:none;opacity:.4}
 @media(max-width:700px){nav{flex-wrap:nowrap;gap:3px}nav a{white-space:nowrap;padding:9px 8px!important;font-size:12.5px!important;border-radius:10px 10px 0 0}nav a[aria-current=page]{letter-spacing:.01em}}
 label.chk{display:flex!important;flex-direction:row;align-items:center;gap:8px;font:500 14px Inter,sans-serif}label.chk input{width:18px;height:18px;accent-color:var(--red)}
 .zmore{margin-top:12px;border-top:1px solid #eee;padding-top:10px}.zmore summary{cursor:pointer;font-weight:600;color:var(--q-red);list-style:none}.zmore summary::before{content:"▸ "}.zmore[open] summary::before{content:"▾ "}.zmore p{margin:10px 0 0}
+.zmiss{list-style:none;padding:0;margin:8px 0 0;display:grid;gap:12px}.zmiss li{position:relative;padding-left:26px}.zmiss li::before{content:"";position:absolute;left:0;top:.28em;width:12px;height:12px;border-radius:3px;background:var(--q-red)}.zmiss b{display:block}.zmiss span{display:block;color:var(--q-lil);margin-top:2px}
 /* Roligere oppsett */
 .ctrl.main{gap:10px;margin-top:14px}
 .ctrl.main .btn{min-width:56px;font-size:17px}
@@ -737,7 +738,7 @@ function zNext(){Z.i++;Z.fb=null;Z.stage=Z.i<Z.list.length?'q':'end';vSkriv();wi
 function zEnd(){const r=Z.res,ok=r.filter(x=>x.ok).length,by={};r.forEach(x=>{(by[x.q.t]??={n:0,ok:0}).n++;if(x.ok)by[x.q.t].ok++});const miss=r.filter(x=>!x.ok).map(x=>x.q);
  app.innerHTML=`<div class="qz"><div class="tag">Resultat</div><div class="big">${ok} av ${r.length}</div><p class="sub">riktige${r.length?` (${Math.round(ok/r.length*100)} %)`:''}</p>
  ${r.length?`<div class="lab">Per tema</div>${Object.entries(by).map(([t,v])=>`<div class="zstat"><span>${esc(t)}</span><span class="m"><i style="width:${v.ok/v.n*100}%"></i></span><b>${v.ok}/${v.n}</b></div>`).join('')}`:''}
- ${miss.length?`<div class="lab">Bommet på</div>${miss.map(q=>`<p style="margin:6px 0"><b>${esc(q.q.replace(/[*_]/g,''))}</b><br> <span style="color:var(--q-lil)">${esc(q.d)}</span></p>`).join('')}`:''}
+ ${miss.length?`<div class="lab">Bommet på</div>${`<ul class="zmiss">${miss.map(q=>`<li><b>${esc(q.q.replace(/[*_]/g,''))}</b><span>${esc(q.d)}</span></li>`).join('')}</ul>`}`:''}
  <div class="zrow">${miss.length?`<button class="go" id="zmiss">Øv på de ${miss.length} du bommet på</button>`:''}<button class="${miss.length?'ghost':'go'}" id="znew">Ny runde</button></div></div>`;
  if(miss.length)$('#zmiss').onclick=()=>zBegin(zShuf(miss));$('#znew').onclick=()=>{Z.stage='start';vSkriv()}}
 addEventListener('keydown',e=>{if(view()!='skriv'||Z.stage!='wager'||e.target.matches('input,textarea'))return;if(/^[0-9]$/.test(e.key)){zSetW(e.key=='0'?10:+e.key)}});

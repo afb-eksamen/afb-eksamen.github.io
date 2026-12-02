@@ -345,6 +345,7 @@ label.chk{display:flex!important;flex-direction:row;align-items:center;gap:8px;f
 @media(max-width:560px){.qz .wag{grid-template-columns:repeat(5,1fr)}}
 
 .qz .ztop{display:flex;justify-content:space-between;gap:10px;margin:-6px 0 16px}.qz .zback{background:none;border:0;padding:6px 0;color:var(--q-red);font-weight:600;font-size:14px}.qz .zback:hover{text-decoration:underline}.qz .chip small{color:var(--q-mute)}.qz .chip[aria-pressed=true] small{color:#fff}.qz .ghost:hover{background:#fdeceb}.qz .go:hover{background:#b00000}.qz .zprog{background:#e6e6e2}.qz .fb{box-shadow:0 1px 3px rgba(0,0,0,.06)}
+.notelink{margin:0 0 8px;font-size:15px;color:var(--ink,#3a0300)}.notelink a{color:#bd0100;font-weight:600;text-decoration:underline;text-underline-offset:3px;word-break:break-word}
 </style>
 </head>
 <body>
@@ -354,8 +355,9 @@ label.chk{display:flex!important;flex-direction:row;align-items:center;gap:8px;f
 
 </div></header>
 <main id="app"><p class="empty" id="loading">Laster kortene …</p></main>
-<footer>Laget fra notatene «Anatomi, fysiologi og biokjemi 2026» og NOKUTs eksamener.</footer>
+<footer><p class="notelink">Trenger du å lese mer? Sjekk ut notatene mine her: <a href="https://bitter-holiday-07e.notion.site/Anatomi-fysiologi-og-biokjemi-2026-4173e1e711e9812bbc99f7d18721d7bb" target="_blank" rel="noopener">Anatomi, fysiologi og biokjemi 2026</a></p>Laget fra notatene «Anatomi, fysiologi og biokjemi 2026» og NOKUTs eksamener.</footer>
 <script src="quizq.js"></script>
+<script src="quizbilde.js"></script>
 <script src="firebase-config.js"></script>
 <script>
 {
@@ -727,7 +729,7 @@ function zWager(){const q=Z.list[Z.i];
 function zSetW(w){Z.w=w;Z.stage='q';Z.fb=null;vSkriv()}
 function zQ(){const q=Z.list[Z.i],f=Z.fb;
  app.innerHTML=`<div class="qz">${zBar()}<div class="tag">${esc(q.t)} · ${esc(q.s)}</div>
- <div class="qq">${fmtQ(q.q)}</div>
+ <div class="qq">${fmtQ(q.q)}</div>${q.img?`<img class="qimg" src="${esc(q.img)}" alt="Figur til spørsmålet">`:''}
  ${f?zFb(q,f):`<textarea id="zin" placeholder="Skriv svaret ditt …" aria-label="Svar"></textarea><div class="zrow" style="margin-top:12px"><button class="go" id="zsub" style="margin-top:0">Svar</button><button class="ghost" id="zskip" style="margin-top:0">Vet ikke</button><span class="sub" style="margin:0"><kbd>Enter</kbd> for å svare</span></div>`}</div>`;
  if(!f){const inp=$('#zin');inp.focus();inp.onkeydown=e=>{if(e.key=='Enter'&&!e.shiftKey){e.preventDefault();zAns(inp.value)}};$('#zsub').onclick=()=>zAns(inp.value);$('#zskip').onclick=()=>zAns('')}
  else{$('#znext').onclick=zNext;const o=$('#zover');if(o)o.onclick=()=>{f.ok=true;f.over=true;Z.score+=1;{const k=qzKey(Z.list[Z.i]),x=STAT.z[k];if(x){x[1]++;x[2]=1;saveStat()}}Z.res[Z.res.length-1].ok=true;vSkriv()};$('#znext').focus()}}

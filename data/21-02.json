@@ -1,18 +1,121 @@
-{"title":"Skjelettmuskelen: oppbygning og kontraksjon","flash":[
-{"q":"Muskelens oppbygning","a":"<b>Muskelfiber</b> (= muskelcelle, mange kjerner, aktin og myosin) → <b>bunter</b> → hele muskelen i bindevev → <b>sener</b> til skjelettet."},
-{"q":"Sarkolemma, sarkoplasma, sarkoplasmatisk retikulum","a":"Cellemembran, cytoplasma, ER som <b>lagrer Ca²⁺</b>."},
-{"q":"Fra nerve til muskel (kort)","a":"AP → Ca²⁺ inn i nerveenden → <b>acetylkolin</b> ut → binder reseptorer → Na⁺ inn, AP i muskelen → <b>Ca²⁺</b> fra SR → myosin drar aktin (ATP) → <b>AKE</b> spalter AK."},
-{"q":"Hva skjer når Ca²⁺ frigjøres i muskelcellen?","a":"<b>Kontraksjon.</b> Myosin binder aktin."},
-{"q":"Glidefilament","a":"Myosinhodene binder <b>aktin</b> og trekker det inn, trådene glir forbi hverandre. Krever <b>ATP</b>."},
-{"q":"Energikilder i muskelen","a":"<b>Kreatinfosfat</b> (sekunder), <b>glykogen</b>, <b>blodglukose</b>, <b>fettsyrer</b> (langvarig)."},
-{"q":"Motorisk enhet","a":"<b>Én motorisk nervecelle og alle muskelfibrene den styrer.</b>"},
-{"q":"Styrke- og utholdenhetstrening","a":"<b>Styrke:</b> mer aktin og myosin, tykkere fibrer. <b>Utholdenhet:</b> flere mitokondrier og kapillærer."},
-{"q":"Har en skjelettmuskelcelle én kjerne?","a":"Nei, <b>mange</b>."}],
-"deep":[{"title":"Nevromuskulær overføring","fig":"endeplate","body":"<ol><li>AP når nerveenden, Ca²⁺-kanaler åpnes.</li><li>Ca²⁺ gir <b>eksocytose</b> av acetylkolin.</li><li>AK <b>diffunderer</b> og binder reseptorer på sarkolemma.</li><li>Na⁺ inn, <b>depolarisering</b>, AP i muskelcellen.</li><li><b>Ca²⁺</b> fra sarkoplasmatisk retikulum.</li><li>Myosin trekker aktin (ATP), muskelen forkortes.</li><li><b>AKE</b> spalter AK, Ca²⁺ pumpes tilbake, avslapning.</li></ol>"},
-{"title":"Aktin og myosin","fig":"sarkomer","body":"<p>Myosinhodene binder aktin, vipper og trekker. Sarkomeret blir kortere, men trådene selv blir ikke kortere.</p>"}],
-"quiz":[{"q":"Hva er en motorisk enhet?","options":["En nervefiber og én muskelfiber","En nervefiber og muskelfibrene den sender signal til","Flere muskelfibre og nervefibrene de sender til","En muskelfiber og nervefibrene til den"],"correct":1,"expl":"","src":"NOKUT aug. 2021; aug. 2018; aug. 2022"},
-{"q":"Hvilket utsagn er riktig?","options":["Hver muskelfiber har forbindelse med flere nerver","Depolarisering gir reopptak av Ca²⁺","Frisetting av Ca²⁺ fra intracellulære lagre gir sammentrekning","AKE gjør at sammentrekningen fortsetter"],"correct":2,"expl":"","src":"NOKUT des. 2020"},
-{"q":"Hvilket utsagn om muskelvev er riktig?","options":["Hjertemuskel er glatt","Skjelettmuskelvev er tverrstripet","Glatt muskel har bare aktin","En skjelettmuskelcelle har én kjerne"],"correct":1,"expl":"","src":"NOKUT des. 2025, oppg. 29"},
-{"q":"Hvilket utsagn er riktig?","options":["Muskler med samme virkning kalles antagonister","Kontraksjon krever ikke ATP","Kontraksjon skjer med aktin og myosin","En motorisk enhet er en muskelgruppe"],"correct":2,"expl":"","src":"NOKUT aug. 2017, oppg. 5.18"}],
-"open":[{"q":"Beskriv hvordan en skjelettmuskel forkortes.","a":"<b>Myosinhodene</b> binder <b>aktin</b>, vipper og trekker det inn mot midten av sarkomeret med energi fra <b>ATP</b> når <b>Ca²⁺</b> er til stede. Sarkomerene og muskelen blir kortere.","src":"NOKUT aug. 2018; des. 2018; des. 2022"},
-{"q":"Nevn en energikilde skjelettmuskulatur kan bruke til å lage ATP.","a":"<b>Glukose/glykogen</b>, <b>fettsyrer</b> eller <b>kreatinfosfat</b>.","src":"NOKUT des. 2023, oppg. 53"}]}
+{
+ "title": "Skjelettmuskelen: oppbygning og kontraksjon",
+ "flash": [
+  {
+   "q": "Muskelens oppbygning",
+   "a": "<b>Muskelfiber</b> (= muskelcelle, mange kjerner, aktin og myosin) → <b>bunter</b> → hele muskelen i bindevev → <b>sener</b> til skjelettet."
+  },
+  {
+   "q": "Sarkolemma, sarkoplasma, sarkoplasmatisk retikulum",
+   "a": "Cellemembran, cytoplasma, ER som <b>lagrer Ca²⁺</b>."
+  },
+  {
+   "q": "Fra nerve til muskel (kort)",
+   "a": "AP → Ca²⁺ inn i nerveenden → <b>acetylkolin</b> ut → binder reseptorer → Na⁺ inn, AP i muskelen → <b>Ca²⁺</b> fra SR → myosin drar aktin (ATP) → <b>AKE</b> spalter AK."
+  },
+  {
+   "q": "Hva skjer når Ca²⁺ frigjøres i muskelcellen?",
+   "a": "<b>Kontraksjon.</b> Myosin binder aktin."
+  },
+  {
+   "q": "Glidefilament",
+   "a": "Myosinhodene binder <b>aktin</b> og trekker det inn, trådene glir forbi hverandre. Krever <b>ATP</b>."
+  },
+  {
+   "q": "Energikilder i muskelen",
+   "a": "<b>Kreatinfosfat</b> (sekunder), <b>glykogen</b>, <b>blodglukose</b>, <b>fettsyrer</b> (langvarig)."
+  },
+  {
+   "q": "Motorisk enhet",
+   "a": "<b>Én motorisk nervecelle og alle muskelfibrene den styrer.</b>"
+  },
+  {
+   "q": "Styrke- og utholdenhetstrening",
+   "a": "<b>Styrke:</b> mer aktin og myosin, tykkere fibrer. <b>Utholdenhet:</b> flere mitokondrier og kapillærer."
+  },
+  {
+   "q": "Har en skjelettmuskelcelle én kjerne?",
+   "a": "Nei, <b>mange</b>."
+  }
+ ],
+ "deep": [
+  {
+   "title": "Nevromuskulær overføring",
+   "fig": "endeplate",
+   "body": "<ol><li>AP når nerveenden, Ca²⁺-kanaler åpnes.</li><li>Ca²⁺ gir <b>eksocytose</b> av acetylkolin.</li><li>AK <b>diffunderer</b> og binder reseptorer på sarkolemma.</li><li>Na⁺ inn, <b>depolarisering</b>, AP i muskelcellen.</li><li><b>Ca²⁺</b> fra sarkoplasmatisk retikulum.</li><li>Myosin trekker aktin (ATP), muskelen forkortes.</li><li><b>AKE</b> spalter AK, Ca²⁺ pumpes tilbake, avslapning.</li></ol>"
+  },
+  {
+   "title": "Aktin og myosin",
+   "fig": "sarkomer",
+   "body": "<p>Myosinhodene binder aktin, vipper og trekker. Sarkomeret blir kortere, men trådene selv blir ikke kortere.</p>"
+  }
+ ],
+ "quiz": [
+  {
+   "q": "Hva er en motorisk enhet?",
+   "options": [
+    "En nervefiber og én muskelfiber",
+    "En nervefiber og muskelfibrene den sender signal til",
+    "Flere muskelfibre og nervefibrene de sender til",
+    "En muskelfiber og nervefibrene til den"
+   ],
+   "correct": 1,
+   "expl": "",
+   "src": "NOKUT aug. 2021; aug. 2018; aug. 2022"
+  },
+  {
+   "q": "Hvilket utsagn er riktig?",
+   "options": [
+    "Hver muskelfiber har forbindelse med flere nerver",
+    "Depolarisering gir reopptak av Ca²⁺",
+    "Frisetting av Ca²⁺ fra intracellulære lagre gir sammentrekning",
+    "AKE gjør at sammentrekningen fortsetter"
+   ],
+   "correct": 2,
+   "expl": "",
+   "src": "NOKUT des. 2020"
+  },
+  {
+   "q": "Hvilket utsagn om muskelvev er riktig?",
+   "options": [
+    "Hjertemuskel er glatt",
+    "Skjelettmuskelvev er tverrstripet",
+    "Glatt muskel har bare aktin",
+    "En skjelettmuskelcelle har én kjerne"
+   ],
+   "correct": 1,
+   "expl": "",
+   "src": "NOKUT des. 2025, oppg. 29"
+  },
+  {
+   "q": "Hvilket utsagn er riktig?",
+   "options": [
+    "Muskler med samme virkning kalles antagonister",
+    "Kontraksjon krever ikke ATP",
+    "Kontraksjon skjer med aktin og myosin",
+    "En motorisk enhet er en muskelgruppe"
+   ],
+   "correct": 2,
+   "expl": "",
+   "src": "NOKUT aug. 2017, oppg. 5.18"
+  }
+ ],
+ "open": [
+  {
+   "q": "Beskriv hvordan en skjelettmuskel forkortes.",
+   "a": "<b>Myosinhodene</b> binder <b>aktin</b>, vipper og trekker det inn mot midten av sarkomeret med energi fra <b>ATP</b> når <b>Ca²⁺</b> er til stede. Sarkomerene og muskelen blir kortere.",
+   "src": "NOKUT aug. 2018; des. 2018; des. 2022"
+  },
+  {
+   "q": "Nevn en energikilde skjelettmuskulatur kan bruke til å lage ATP.",
+   "a": "<b>Glukose/glykogen</b>, <b>fettsyrer</b> eller <b>kreatinfosfat</b>.",
+   "src": "NOKUT des. 2023, oppg. 53"
+  },
+  {
+   "q": "Skissen viser en motorisk enhet. Navngi de fem nummererte strukturene. (3 p)",
+   "src": "NOKUT aug. 2020, oppg. 3b",
+   "img": "img/eks_motorisk_aug20.jpg",
+   "a": "1 <b>dendritter</b>, 2 <b>Ranviers innsnøring</b>, 3 <b>myelinskjede</b> rundt aksonet, 4 <b>motoriske endeplater</b> (nerveender/synapser), 5 <b>muskelfibre</b> (skjelettmuskelceller)."
+  }
+ ]
+}

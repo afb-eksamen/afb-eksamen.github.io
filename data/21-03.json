@@ -191,12 +191,51 @@
      "På låret"
     ]
    ]
+  },
+  {
+   "q": "Koble musklene med riktig tall (1–6) på illustrasjonen. (3 p)",
+   "src": "NOKUT des. 2024, oppg. 39",
+   "img": "img/eks_muskler_des24.jpg",
+   "pairs": [
+    [
+     "M. pectoralis major",
+     "1"
+    ],
+    [
+     "M. biceps brachii",
+     "2"
+    ],
+    [
+     "M. triceps brachii",
+     "3"
+    ],
+    [
+     "M. deltoideus",
+     "4"
+    ],
+    [
+     "M. trapezius",
+     "5"
+    ],
+    [
+     "M. latissimus dorsi",
+     "6"
+    ]
+   ]
   }
  ],
  "fill": [
   {
    "src": "NOKUT des. 2020; apr. 2021; apr. 2022",
    "text": "M. triceps brachii gir [ekstensjon|fleksjon|adduksjon] i albuen. M. trapezius ligger [dorsalt|lateralt|kaudalt] for m. pectoralis major. M. rectus abdominis gir [fleksjon|ekstensjon|abduksjon] i columna. M. quadriceps femoris gir [ekstensjon|fleksjon|rotasjon] i kneet."
+  }
+ ],
+ "open": [
+  {
+   "q": "Navngi de seks nummererte musklene på figuren. (3 p)",
+   "src": "NOKUT des. 2017, oppg. 4a",
+   "img": "img/eks_muskler_des17.jpg",
+   "a": "1 <b>m. pectoralis major</b> (store brystmuskel), 2 <b>m. deltoideus</b>, 3 <b>m. biceps brachii</b>, 4 <b>m. latissimus dorsi</b>, 5 <b>m. trapezius</b>, 6 <b>m. triceps brachii</b>."
   }
  ]
 }

@@ -77,6 +77,19 @@
    "correct": 3,
    "expl": "",
    "src": "NOKUT apr. 2022, oppg. 27"
+  },
+  {
+   "q": "Se på hormonkurvene. Hvilke to utsagn er riktige? 1) FSH stiger fra dag 15 til dag 28. 2) Progesteron er lavt fra dag 1 til dag 10. 3) Østrogen er stabilt i hele syklusen. 4) LH er høyest rett før eggløsning. (1 p)",
+   "options": [
+    "1 og 3",
+    "2 og 3",
+    "1 og 4",
+    "2 og 4"
+   ],
+   "correct": 3,
+   "expl": "Progesteron er lavt til etter eggløsningen, og LH har en kraftig topp rett før eggløsningen. FSH synker etter eggløsningen, og østrogen svinger.",
+   "src": "NOKUT des. 2018, oppg. 7.9; aug. 2019, oppg. 7.9",
+   "img": "img/eks_mens.jpg"
   }
  ],
  "tf": [
@@ -126,6 +139,29 @@
     ],
     [
      "Corpus luteum lager lite progesteron",
+     false
+    ]
+   ]
+  },
+  {
+   "q": "Ta utgangspunkt i figuren",
+   "src": "NOKUT des. 2021, oppg. 41",
+   "img": "img/eks_mens.jpg",
+   "items": [
+    [
+     "Progesteron stiger fra dag 10 til dag 22",
+     true
+    ],
+    [
+     "FSH er stabilt lavt fra dag 1 til dag 14",
+     false
+    ],
+    [
+     "Østrogen er stabilt i hele syklusen",
+     false
+    ],
+    [
+     "LH er lavest rett før eggløsning",
      false
     ]
    ]

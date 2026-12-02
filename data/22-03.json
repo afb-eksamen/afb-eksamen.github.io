@@ -93,6 +93,21 @@
    "correct": 0,
    "expl": "",
    "src": "NOKUT apr. 2024, oppg. 34"
+  },
+  {
+   "q": "I hvilken anatomisk struktur (1–6) skal det befruktede egget normalt feste seg? (1 p)",
+   "options": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6"
+   ],
+   "correct": 2,
+   "expl": "3 er livmoren. Egget fester seg i slimhinnen innerst (endometriet).",
+   "src": "NOKUT des. 2025, oppg. 38",
+   "img": "img/eks_kvinne_des25.jpg"
   }
  ],
  "match": [
@@ -113,6 +128,14 @@
      "Livmoren"
     ]
    ]
+  }
+ ],
+ "open": [
+  {
+   "q": "Navngi de seks nummererte strukturene på figuren av kvinnens kjønnsorganer. (3 p)",
+   "src": "NOKUT apr. 2018, oppg. 4d",
+   "img": "img/eks_kvinne_apr18.jpg",
+   "a": "1 <b>eggstokken</b> (ovarium), 2 <b>egglederen</b> (tuba uterina), 3 <b>livmoren</b> (uterus), 4 <b>skjeden</b> (vagina), 5 <b>klitoris</b>, 6 <b>kjønnsleppene</b> (labia)."
   }
  ]
 }

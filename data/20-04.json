@@ -82,5 +82,38 @@
     ]
    ]
   }
+ ],
+ "match": [
+  {
+   "q": "Illustrasjonen viser en ryggvirvel med tilhørende mellomvirvelskive. Koble de nummererte strukturene (1–6) med riktig anatomisk navn. (3 p)",
+   "src": "NOKUT apr. 2024, oppg. 43",
+   "img": "img/eks_virvel_apr24.jpg",
+   "pairs": [
+    [
+     "1",
+     "Ryggtagg / processus spinosus"
+    ],
+    [
+     "2",
+     "Tverrtagg / processus transversus"
+    ],
+    [
+     "3",
+     "Virvelkanal / canalis vertebralis"
+    ],
+    [
+     "4",
+     "Bruskring / anulus fibrosus"
+    ],
+    [
+     "5",
+     "Bløt kjerne / nucleus pulposus"
+    ],
+    [
+     "6",
+     "Virvellegeme / corpus vertebralis"
+    ]
+   ]
+  }
  ]
 }

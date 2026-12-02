@@ -14,6 +14,6 @@ Selve nettsiden ligger i `site/` (`index.html`, `data.json`, `quizq.js`, fonter 
 Siden støtter egne brukere (e-post/passord eller Google) via Firebase. Per bruker lagres kortene man kan, stjerner, egne og redigerte kort og hvor man slapp.
 
 1. Lag et prosjekt på https://console.firebase.google.com
-2. **Build → Authentication → Get started**: slå på *Email/Password* og *Google*. Under *Settings → Authorized domains*, legg til `josefinereichgjer.github.io`.
+2. **Build → Authentication → Get started**: slå på *Email/Password* og *Google*. Under *Settings → Authorized domains*, legg til `afb-eksamen.github.io`.
 3. **Build → Firestore Database → Create database** (production mode). Lim inn reglene fra `firestore.rules` under *Rules* og publiser.
 4. **Prosjektinnstillinger → Dine apper → Web (</>)**: registrer en app og kopier `firebaseConfig` inn i `site/firebase-config.js`.

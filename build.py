@@ -1,4 +1,6 @@
 import json, glob, os, importlib.util, sys
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from poeng import points
 B = os.path.dirname(os.path.abspath(__file__))
 man = json.load(open(f"{B}/manifest.json"))
 defs = open(f"{B}/figs/_defs.txt").read().strip()
@@ -11,6 +13,10 @@ for c in man["chapters"]:
         if os.path.exists(p):
             s = json.load(open(p))
             s.setdefault("title", title)
+            for k in ("quiz", "match", "tf", "open", "fill"):
+                for it in s.get(k, []):
+                    pp = points(it.get("src", ""))
+                    if pp: it["pp"] = pp
             secs.append(s)
         else:
             missing.append(f"{c['n']:02d}-{i:02d} {title}")

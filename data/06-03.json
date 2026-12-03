@@ -78,7 +78,7 @@
  "open": [
   {
    "q": "Forklar hvordan en nerveimpuls ledes over en synapsespalte.",
-   "a": "1) Nevrotransmitter i <b>vesikler</b> frigjøres ved <b>eksocytose</b> når aksjonspotensialet kommer (Ca²⁺ inn). 2) Den <b>diffunderer</b> over spalten. 3) Den <b>binder seg til reseptorer</b> på den postsynaptiske membranen. 4) <b>Ionekanaler åpnes</b> (stimulerende: Na⁺ inn, depolarisering). Transmitteren fjernes ved nedbrytning eller gjenopptak.",
+   "a": "<b>1) Frigjøring:</b> Når aksjonspotensialet når nerveenden, strømmer Ca²⁺ inn. Det får <b>vesiklene</b> med nevrotransmitter til å smelte sammen med cellemembranen og tømme nevrotransmitteren ut i synapsespalten (<b>eksocytose</b>).<br><b>2) Diffusjon:</b> Nevrotransmitteren <b>diffunderer</b> over den smale synapsespalten.<br><b>3) Binding:</b> Nevrotransmitteren <b>binder seg til reseptorer</b> på den postsynaptiske membranen (cellen som skal ta imot signalet).<br><b>4) Ny impuls:</b> Bindingen <b>åpner ionekanaler</b>. Ved en stimulerende synapse strømmer Na⁺ inn, cellen depolariseres, og det kan oppstå et nytt aksjonspotensial.<br><b>5) Opprydding:</b> Nevrotransmitteren fjernes fra spalten ved at den brytes ned av enzymer (for eksempel acetylkolinesterase) eller tas opp igjen i nerveenden. Da stopper signalet.",
    "src": "NOKUT apr. 2026; des. 2025; des. 2022; des. 2018; apr. 2018; apr. 2024; des. 2016"
   },
   {

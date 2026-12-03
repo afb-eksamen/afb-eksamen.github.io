@@ -363,7 +363,11 @@ label.chk{display:flex!important;flex-direction:row;align-items:center;gap:8px;f
 #kaffe .kb{display:flex;align-items:center;justify-content:center;gap:8px;padding:13px 16px;border-radius:12px;background:#ffdd00;color:#0d0c22;font-weight:700;font-size:16px;text-decoration:none;box-shadow:0 2px 0 rgb(13 12 34/.12)}
 #kaffe .km{display:flex;align-items:center;justify-content:center;gap:8px;margin-top:10px;padding:11px 16px;border-radius:12px;border:1px solid var(--line);color:var(--ink);font-weight:600;font-size:15px;text-decoration:none}
 #kaffe .km:hover{background:var(--soft)}
-#kaffe .kb[hidden],#kaffe .km[hidden]{display:none}
+#kaffe .kb[hidden],#kaffe .km[hidden],#kaffe .kv[hidden]{display:none}
+#kaffe .kv{display:flex;flex-direction:column;align-items:center;gap:2px;width:100%;padding:12px 16px;border:0;border-radius:12px;background:#ff5b24;color:#fff;font:inherit;font-weight:700;font-size:16px;cursor:pointer}
+#kaffe .kv:hover{filter:brightness(1.06)}
+#kaffe .kv b{font-size:20px;letter-spacing:.04em}
+#kaffe .kv span{font-size:12.5px;font-weight:500;opacity:.92}
 #kaffe .kb:hover{filter:brightness(1.08)}
 #kaffe small{display:block;margin-top:12px;color:var(--mute);font-size:13px}
 @media (prefers-reduced-motion:reduce){#kaffe{transition:none}}
@@ -837,13 +841,16 @@ Promise.all([fetch('data.json').then(r=>r.json()),Promise.resolve({}),idb()]).th
 <div class="kc" aria-hidden="true">☕</div>
 <h3 id="kaffeT">Liker du flashcardsene?</h3>
 <p>Siden er gratis og laget av en medstudent. Vil du spandere en kaffe, blir jeg superglad! 💛</p>
+<button class="kv" type="button">Vipps en kaffe ☕<b></b><span>Trykk for å kopiere nummeret</span></button>
 <a class="kb" target="_blank" rel="noopener"><span aria-hidden="true">☕</span> Buy me a coffee</a>
 <a class="km"><span aria-hidden="true">✉️</span> Send meg en melding</a>
-<small>Har du forslag til noe som kan forbedres? Send meg gjerne en melding. Helt frivillig – lykke til på eksamen! 🍀</small>
+<small><span class="kmt">Har du forslag til noe som kan forbedres? Send meg gjerne en melding. </span>Helt frivillig – lykke til på eksamen! 🍀</small>
 </aside>
 <script>
 /* Kaffeknapp: sett inn betalingslenken din her (Ko-fi, Buy Me a Coffee e.l.). Tom = vises ikke. */
 const KAFFE_URL='';
+/* Vipps-nummer for kaffe. Tom = knappen skjules. */
+const VIPPS_NR='202 76 921';
 /* E-postadressen din for tilbakemeldinger. Tom = knappen skjules. */
 const KONTAKT_EPOST='';
 (()=>{const el=document.getElementById('kaffe');if(!el)return;const K='afb.kaffe',DAGER=14;
@@ -853,12 +860,13 @@ const KONTAKT_EPOST='';
  const q=new URLSearchParams(location.search),mail=KONTAKT_EPOST||q.get('eposttest')||'';
  const kb=el.querySelector('.kb'),km=el.querySelector('.km');
  if(url)kb.href=url;else kb.hidden=true;
- if(mail)km.href='mailto:'+mail+'?subject='+encodeURIComponent('Tilbakemelding på AFB-siden');else km.hidden=true;
+ const kv=el.querySelector('.kv');if(VIPPS_NR){kv.querySelector('b').textContent=VIPPS_NR;kv.onclick=async()=>{const n=VIPPS_NR.replace(/\s/g,'');let ok=false;try{await navigator.clipboard.writeText(n);ok=true}catch(e){}kv.querySelector('span').textContent=ok?'Nummeret er kopiert – åpne Vipps og lim inn 💛':'Åpne Vipps og send til '+VIPPS_NR+' 💛';merk()}}else kv.hidden=true;
+ if(mail)km.href='mailto:'+mail+'?subject='+encodeURIComponent('Tilbakemelding på AFB-siden');else{km.hidden=true;el.querySelector('.kmt').hidden=true}
  km.addEventListener('click',()=>{merk();setTimeout(skjul,300)});
  const skjul=()=>{el.classList.remove('vis');el.setAttribute('aria-hidden','true')};
  el.querySelector('.kx').onclick=()=>{merk();skjul()};
  el.querySelector('.kb').addEventListener('click',()=>{merk();setTimeout(skjul,300)});
- const sjekk=()=>{if(!(url||mail)||lukket()||['eksamen','skriv','statistikk'].includes(location.hash.slice(1))){skjul();return}
+ const sjekk=()=>{if(!(url||mail||VIPPS_NR)||lukket()||['eksamen','skriv','statistikk'].includes(location.hash.slice(1))){skjul();return}
   const d=document.documentElement,bunn=innerHeight+scrollY>=d.scrollHeight-60;
   if(bunn&&d.scrollHeight>innerHeight+200){el.classList.add('vis');el.setAttribute('aria-hidden','false')}};
  addEventListener('scroll',sjekk,{passive:true});addEventListener('hashchange',sjekk);

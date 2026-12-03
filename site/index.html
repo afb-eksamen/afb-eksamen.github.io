@@ -599,7 +599,7 @@ function qCount(s){return (s.quiz||[]).length+(s.match||[]).length+(s.tf||[]).le
 const QS={right:0,done:0};
 const MND={jan:1,feb:2,mar:3,apr:4,mai:5,jun:6,jul:7,aug:8,sep:9,okt:10,nov:11,des:12},MNAVN=['','januar','februar','mars','april','mai','juni','juli','august','september','oktober','november','desember'];
 let EX=null;
-function toItems(s,ch){const a=[];(s.quiz||[]).forEach(q=>a.push({k:'mc',...q}));(s.tf||[]).forEach(q=>a.push({k:'tf',...q}));(s.match||[]).forEach(q=>a.push({k:'match',...q}));(s.fill||[]).forEach(q=>a.push({k:'fill',...q}));(s.open||[]).forEach(q=>a.push({k:'open',...q}));return a.map(x=>({...x,s:ch.n+'. '+ch.title+' · '+s.title,ch:ch.n}))}
+function toItems(s,ch){const a=[];(s.quiz||[]).forEach(q=>a.push({k:'mc',...q}));(s.tf||[]).forEach(q=>a.push({k:'tf',...q}));(s.match||[]).forEach(q=>a.push({k:'match',...q}));(s.fill||[]).forEach(q=>a.push({k:'fill',...q}));(s.open||[]).forEach(q=>a.push({k:'open',...q}));return a.map(x=>({...x,s:ch.title+' · '+s.title,ch:ch.n}))}
 function examIndex(){if(EX)return EX;EX={};const re=/(jan|feb|apr|mai|jun|aug|sep|okt|nov|des)\.?\s+(20\d\d)(?:[^;]*?oppg\.\s*([\d.]+))?/g;
  D.chapters.forEach(c=>(c.sections||[]).forEach(s=>toItems(s,c).forEach(it=>{const seen=new Set();let m;re.lastIndex=0;
   while((m=re.exec(it.src||''))){const key=m[2]+'-'+String(MND[m[1]]).padStart(2,'0');if(seen.has(key))continue;seen.add(key);const nr=m[3]?parseFloat(m[3]):999;(EX[key]=EX[key]||[]).push({...it,nr,pts:it.pp&&it.pp[key]})}

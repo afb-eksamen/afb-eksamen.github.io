@@ -352,6 +352,7 @@ label.chk{display:flex!important;flex-direction:row;align-items:center;gap:8px;f
 .card{display:grid}.card>.face{position:relative;inset:auto;grid-area:1/1;padding-top:48px;padding-bottom:44px}
 .zcloze{font-size:18px;line-height:2.1;margin:14px 0 4px}.zgap{font:inherit;font-size:16px;padding:2px 8px;margin:0 2px;border:0;border-bottom:2px solid #bd0100;border-radius:6px 6px 0 0;background:#fff;color:inherit;max-width:100%;min-width:5ch}.zgap:focus{outline:2px solid #c5db00;outline-offset:1px}.zcloze .gok{color:#5f7000;background:#eef59c;padding:1px 6px;border-radius:5px}.zcloze .gbad{background:#fde3e0;padding:1px 6px;border-radius:5px}.zcloze .gbad s{color:#bd0100}.zcloze .gbad b{color:#3a0300}@media(max-width:560px){.zcloze{font-size:16px;line-height:2}}
 .card .fmore{margin-top:16px;border-top:1px solid rgba(189,1,0,.18);padding-top:10px}.card .fmore summary{cursor:pointer;list-style:none;font-weight:700;color:#bd0100;font-size:.92em}.card .fmore summary::-webkit-details-marker{display:none}.card .fmore summary::before{content:"↓ ";font-size:1.15em}.card .fmore[open] summary::before{content:"↑ "}.card .fmore[open]{font-size:.95em}.card .fmore[open] summary{margin-bottom:8px}
+.qa,.expl,.qq,.card{overflow-wrap:anywhere}
 </style>
 </head>
 <body>
@@ -650,8 +651,8 @@ function vQuiz(){
  app.querySelectorAll('[data-show]').forEach(b=>b.onclick=()=>{qaSet(b,r=>r.show=1);b.closest('.qa').querySelector('.expl').hidden=false;b.remove()});
  app.querySelectorAll('[data-self]').forEach(b=>b.onclick=()=>{const el=b.closest('.qa');if(el.dataset.done)return;el.dataset.done=1;qaSet(el,r=>r.self=b.dataset.self);el.querySelectorAll('[data-self]').forEach(x=>x.disabled=true);b.setAttribute('aria-pressed','true');b.style.borderColor=b.dataset.self=='1'?'var(--ok)':'var(--bad)';upd(b.dataset.self=='1',el)});
  app.querySelectorAll('[data-chk]').forEach(b=>b.onclick=()=>{const el=b.closest('.qa');if(el.dataset.done)return;let all=true;qaSet(el,r=>{r.v=[...el.querySelectorAll('select')].map(x=>x.value);r.done=1});
-  if(el.dataset.k=='match')el.querySelectorAll('.row').forEach(r=>{const v=r.querySelector('select').value,ok=v==r.dataset.r;r.classList.add(ok?'right':'wrong');if(!ok){all=false;r.insertAdjacentHTML('beforeend',`<span class="small" style="grid-column:1/-1">Riktig: ${esc(r.dataset.r)}</span>`)}});
-  else el.querySelectorAll('select').forEach(s=>{const ok=s.value==s.dataset.r;s.classList.add(ok?'right':'wrong');if(!ok){all=false;s.insertAdjacentHTML('afterend',` <span class="small">(${esc(s.dataset.r)})</span>`)}});
+  if(el.dataset.k=='match')el.querySelectorAll('.row').forEach(r=>{const v=r.querySelector('select').value,ok=v.replace(/\s+/g,' ').trim()==r.dataset.r.replace(/\s+/g,' ').trim();r.classList.add(ok?'right':'wrong');if(!ok){all=false;r.insertAdjacentHTML('beforeend',`<span class="small" style="grid-column:1/-1">Riktig: ${esc(r.dataset.r)}</span>`)}});
+  else el.querySelectorAll('select').forEach(s=>{const ok=s.value.replace(/\s+/g,' ').trim()==s.dataset.r.replace(/\s+/g,' ').trim();s.classList.add(ok?'right':'wrong');if(!ok){all=false;s.insertAdjacentHTML('afterend',` <span class="small">(${esc(s.dataset.r)})</span>`)}});
   el.dataset.done=1;b.disabled=true;b.textContent=all?'Alt riktig':'Rettet';upd(all,el)});
  app.querySelectorAll('#qlist .qa select').forEach(x=>x.addEventListener('change',()=>{const el=x.closest('.qa');if(el.dataset.done)return;qaSet(el,r=>r.v=[...el.querySelectorAll('select')].map(y=>y.value))}));
  app.querySelectorAll('#qlist textarea.oans').forEach(t=>t.addEventListener('input',()=>qaSet(t,r=>r.txt=t.value)));

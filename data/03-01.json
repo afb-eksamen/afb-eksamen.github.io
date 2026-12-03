@@ -232,21 +232,21 @@
  ],
  "open": [
   {
-   "q": "I hvilket område (1-7) foregår aerob metabolisme?\n1: Golgiapparatet\n2: Ribosomer\n3: DNA\n4: Cellemembran\n5: Lysosom\n6: Cytosol\n7: Mitokondrie",
+   "q": "I hvilket område (1-7) foregår aerob metabolisme?",
    "a": "<i>Sensorveiledning (NOKUT april 2024, oppgave 30, 1,0 poeng):</i><br><b>Riktig svar:</b><br>7: Mitokondrie<br><br>Automatisk rettet Riktig svar: 7 Tallene skal ikke randomiseres",
    "img": "img/eksx_2024-04_30.jpg",
    "src": "NOKUT apr. 2024, oppg. 30",
    "exonly": true
   },
   {
-   "q": "I hvilket område (1-7) foregår translasjon av mRNA?\n1: Golgiapparatet\n2: Ribosomer\n3: DNA\n4: Cellemembran\n5: Lysosom\n6: Cytosol\n7: Mitokondrie",
+   "q": "I hvilket område (1-7) foregår translasjon av mRNA?",
    "a": "<i>Sensorveiledning (NOKUT april 2024, oppgave 31, 1,0 poeng):</i><br><b>Riktig svar:</b><br>2: Ribosomer<br><br>Automatisk rettet Riktig svar: 2 Tallene skal ikke randomiseres.",
    "img": "img/eksx_2024-04_31.jpg",
    "src": "NOKUT apr. 2024, oppg. 31",
    "exonly": true
   },
   {
-   "q": "I hvilket område (1-7) foregår produksjon av proteiner?\n1: Golgiapparatet\n2: Ribosomer\n3: DNA\n4: Cellemembran\n5: Lysosom\n6: Cytosol\n7: Mitokondrie",
+   "q": "I hvilket område (1-7) foregår produksjon av proteiner?",
    "a": "<i>Sensorveiledning (NOKUT april 2024, oppgave 32, 1,0 poeng):</i><br><b>Riktig svar:</b><br>2: Ribosomer<br><br>Riktig svar: 2 Tallene skal ikke randomiseres.",
    "img": "img/eksx_2024-04_32.jpg",
    "src": "NOKUT apr. 2024, oppg. 32",

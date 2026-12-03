@@ -353,6 +353,17 @@ label.chk{display:flex!important;flex-direction:row;align-items:center;gap:8px;f
 .zcloze{font-size:18px;line-height:2.1;margin:14px 0 4px}.zgap{font:inherit;font-size:16px;padding:2px 8px;margin:0 2px;border:0;border-bottom:2px solid #bd0100;border-radius:6px 6px 0 0;background:#fff;color:inherit;max-width:100%;min-width:5ch}.zgap:focus{outline:2px solid #c5db00;outline-offset:1px}.zcloze .gok{color:#5f7000;background:#eef59c;padding:1px 6px;border-radius:5px}.zcloze .gbad{background:#fde3e0;padding:1px 6px;border-radius:5px}.zcloze .gbad s{color:#bd0100}.zcloze .gbad b{color:#3a0300}@media(max-width:560px){.zcloze{font-size:16px;line-height:2}}
 .card .fmore{margin-top:16px;border-top:1px solid rgba(189,1,0,.18);padding-top:10px}.card .fmore summary{cursor:pointer;list-style:none;font-weight:700;color:#bd0100;font-size:.92em}.card .fmore summary::-webkit-details-marker{display:none}.card .fmore summary::before{content:"↓ ";font-size:1.15em}.card .fmore[open] summary::before{content:"↑ "}.card .fmore[open]{font-size:.95em}.card .fmore[open] summary{margin-bottom:8px}
 .qa,.expl,.qq,.card{overflow-wrap:anywhere}
+#kaffe{position:fixed;right:16px;bottom:16px;z-index:60;width:min(340px,calc(100vw - 32px));background:var(--bg);color:var(--ink);border:1px solid var(--line);border-radius:20px;padding:26px 22px 18px;text-align:center;box-shadow:0 18px 50px rgb(58 3 0/.18);opacity:0;transform:translateY(24px) scale(.97);pointer-events:none;transition:opacity .35s ease,transform .35s cubic-bezier(.2,.9,.3,1.2)}
+#kaffe.vis{opacity:1;transform:none;pointer-events:auto}
+#kaffe .kx{position:absolute;top:10px;right:10px;width:34px;height:34px;border:0;border-radius:50%;background:none;color:var(--mute);font-size:22px;line-height:1;cursor:pointer}
+#kaffe .kx:hover{background:var(--soft);color:var(--ink)}
+#kaffe .kc{font-size:40px;line-height:1;margin-bottom:10px}
+#kaffe h3{margin:0 0 8px;font-size:20px;font-weight:800}
+#kaffe p{margin:0 0 16px;color:var(--mute);font-size:15px;line-height:1.45}
+#kaffe .kb{display:block;padding:13px 16px;border-radius:12px;background:var(--red);color:#fff;font-weight:700;font-size:16px;text-decoration:none}
+#kaffe .kb:hover{filter:brightness(1.08)}
+#kaffe small{display:block;margin-top:12px;color:var(--mute);font-size:13px}
+@media (prefers-reduced-motion:reduce){#kaffe{transition:none}}
 </style>
 </head>
 <body>
@@ -818,5 +829,30 @@ Promise.all([fetch('data.json').then(r=>r.json()),Promise.resolve({}),idb()]).th
 }
 </script>
 <script src="fb.js"></script>
+<aside id="kaffe" role="dialog" aria-labelledby="kaffeT" aria-hidden="true">
+<button class="kx" aria-label="Lukk">×</button>
+<div class="kc" aria-hidden="true">☕</div>
+<h3 id="kaffeT">Liker du flashcardsene?</h3>
+<p>Siden er gratis og laget av en medstudent. Vil du spandere en kaffe, blir jeg superglad! 💛</p>
+<a class="kb" target="_blank" rel="noopener">Spander en kaffe ☕</a>
+<small>Helt frivillig – lykke til på eksamen! 🍀</small>
+</aside>
+<script>
+/* Kaffeknapp: sett inn betalingslenken din her (Ko-fi, Buy Me a Coffee e.l.). Tom = vises ikke. */
+const KAFFE_URL='';
+(()=>{const el=document.getElementById('kaffe');if(!el)return;const K='afb.kaffe',DAGER=14;
+ const lukket=()=>{try{const t=+localStorage.getItem(K)||0;return Date.now()-t<DAGER*864e5}catch(e){return false}};
+ const merk=()=>{try{localStorage.setItem(K,Date.now())}catch(e){}};
+ const url=KAFFE_URL||new URLSearchParams(location.search).get('kaffetest')||'';
+ el.querySelector('.kb').href=url;
+ const skjul=()=>{el.classList.remove('vis');el.setAttribute('aria-hidden','true')};
+ el.querySelector('.kx').onclick=()=>{merk();skjul()};
+ el.querySelector('.kb').addEventListener('click',()=>{merk();setTimeout(skjul,300)});
+ const sjekk=()=>{if(!url||lukket()||['eksamen','skriv','statistikk'].includes(location.hash.slice(1))){skjul();return}
+  const d=document.documentElement,bunn=innerHeight+scrollY>=d.scrollHeight-60;
+  if(bunn&&d.scrollHeight>innerHeight+200){el.classList.add('vis');el.setAttribute('aria-hidden','false')}};
+ addEventListener('scroll',sjekk,{passive:true});addEventListener('hashchange',sjekk);
+ document.addEventListener('keydown',e=>{if(e.key=='Escape'&&el.classList.contains('vis')){merk();skjul()}});})();
+</script>
 </body>
 </html>

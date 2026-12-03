@@ -152,7 +152,7 @@
  "open": [
   {
    "q": "Beskriv fasene i hemostasen.",
-   "a": "1) <b>Karkontraksjon</b>. 2) <b>Blodplateplugg</b>: trombocytter fester seg til kollagen og aktiveres. 3) <b>Koagulasjon</b>: kaskade, trombin gjør fibrinogen til <b>fibrin</b>. Senere fibrinolyse.",
+   "a": "<b>1) Karkontraksjon</b>: den skadde åren trekker seg sammen, og blodstrømmen minker.<br><b>2) Blodplateplugg</b>: trombocyttene fester seg til blottlagt kollagen, aktiveres, skiller ut stoffer som trekker til flere blodplater, og danner en løs plugg.<br><b>3) Koagulasjon</b>: en kaskade av koagulasjonsfaktorer (krever Ca²⁺ og vitamin K) danner trombin. Trombin omdanner fibrinogen til fibrin, som lager et nett rundt pluggen, så det blir et fast koagel.<br>Til slutt trekker koagelet seg sammen, og når karet er reparert, løses det opp ved <b>fibrinolyse</b> (plasmin bryter ned fibrin).",
    "src": "NOKUT des. 2016; apr. 2018; des. 2018; des. 2023"
   },
   {

@@ -144,7 +144,7 @@
  "open": [
   {
    "q": "Hva utløser renin, og hva er funksjonen til renin?",
-   "a": "<b>Lavt blodtrykk</b> (1 p). Omdanner <b>angiotensinogen til angiotensin I</b> (1 p).",
+   "a": "<b>Lavt blodtrykk</b> (redusert blodgjennomstrømning i nyrene) utløser renin (1 p). Renin skilles ut fra de juxtaglomerulære cellene i den afferente arteriolen. Sympatisk stimulering og lavt Na⁺ gir også reninutskillelse.<br>Renin er et enzym som <b>omdanner angiotensinogen til angiotensin I</b> (1 p). ACE (fra lungene) gjør det videre om til angiotensin II, som trekker sammen arteriolene og gir aldosteronutskillelse, slik at blodtrykket stiger.",
    "src": "NOKUT apr. 2026, oppg. 32–33"
   },
   {
@@ -154,7 +154,7 @@
   },
   {
    "q": "Beskriv angiotensin IIs virkning på binyrer og arterioler.",
-   "a": "Binyrebarken skiller ut <b>aldosteron</b>. Arteriolene: <b>vasokonstriksjon</b>, TPM og blodtrykk øker.",
+   "a": "<b>Binyrene</b>: angiotensin II stimulerer binyrebarken til å skille ut <b>aldosteron</b>. Aldosteron øker reabsorpsjonen av Na⁺ i nyrene, vannet følger etter, og blodvolumet øker.<br><b>Arteriolene</b>: angiotensin II er en kraftig <b>vasokonstriktor</b>. Arteriolene trekker seg sammen, den totale perifere motstanden øker, og blodtrykket stiger.",
    "src": "NOKUT aug. 2022, oppg. 26"
   }
  ]

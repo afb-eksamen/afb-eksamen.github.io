@@ -132,12 +132,12 @@
  "open": [
   {
    "q": "Beskriv tre av ventrikkelens funksjoner.",
-   "a": "<b>Lager</b> maten, <b>elter</b> til kymus, <b>proteinfordøyelse</b> (pepsin), <b>dreper mikrober</b> (HCl), lager <b>intrinsisk faktor</b>, porsjonsvis tømming.",
+   "a": "<b>Lagrer maten</b> og slipper den porsjonsvis videre til tolvfingertarmen gjennom pylorus.<br><b>Blander og elter</b> maten med magesaft til en tyktflytende grøt (kymus).<br><b>Starter proteinfordøyelsen</b>: saltsyre denaturerer proteinene og aktiverer pepsinogen til pepsin, som spalter dem til peptider.<br><b>Dreper mikrober</b> med saltsyre (pH 1–2).<br><b>Lager intrinsisk faktor</b>, som trengs for å ta opp vitamin B12 i ileum.<br><b>Lager slim</b> som beskytter slimhinnen mot syre og pepsin.",
    "src": "NOKUT apr. 2017; aug. 2018"
   },
   {
    "q": "Nevn funksjonen til intrinsisk faktor.",
-   "a": "Binder <b>vitamin B12</b> og trengs for opptak i ileum.",
+   "a": "Intrinsisk faktor lages av parietalcellene i magesekken. Den <b>binder vitamin B12</b> og beskytter det, og komplekset tas opp i <b>terminale ileum</b>. Uten intrinsisk faktor blir det B12-mangel og pernisiøs anemi.",
    "src": "NOKUT des. 2018, oppg. 5e"
   }
  ]

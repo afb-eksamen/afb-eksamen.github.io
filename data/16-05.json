@@ -144,12 +144,12 @@
  "open": [
   {
    "q": "Nevn tre enzymer i bukspytt og deres funksjoner.",
-   "a": "<b>Amylase</b>: karbohydrater. <b>Proteaser</b> (trypsin): proteiner. <b>Lipase</b>: triglyserider.",
+   "a": "<b>Amylase</b>: spalter stivelse til disakkarider (maltose).<br><b>Proteaser</b> (trypsin, kymotrypsin): spalter proteiner til peptider. De skilles ut inaktive og aktiveres først i tarmen.<br><b>Lipase</b>: spalter triglyserider til fettsyrer og monoglyserider, etter at gallen har emulgert fettet.",
    "src": "NOKUT apr. 2026, oppg. 39; apr. 2017; des. 2017"
   },
   {
    "q": "Beskriv to (eller fire) av leverens funksjoner.",
-   "a": "Lager <b>galle</b>; lagrer <b>glykogen</b>; lager <b>plasmaproteiner</b>; <b>urea</b> fra ammoniakk; <b>avgifter</b> legemidler og hormoner; <b>konjugerer bilirubin</b>; lager kolesterol; lagrer vitaminer og jern.",
+   "a": "<b>Lager galle</b>, som emulgerer fett i tarmen og skiller ut bilirubin og kolesterol.<br><b>Regulerer blodglukosen</b>: lagrer glukose som glykogen og frigjør glukose (glykogenolyse, glukoneogenese) mellom måltidene.<br><b>Lager plasmaproteiner</b> som albumin og koagulasjonsfaktorer.<br><b>Omdanner ammoniakk til urea</b>, som skilles ut i nyrene.<br><b>Uskadeliggjør stoffer</b>: bryter ned legemidler, alkohol og hormoner.<br><b>Lagrer</b> jern og vitaminer (A, D, B12) og lager kolesterol og lipoproteiner.",
    "src": "NOKUT apr. 2026; apr. 2017; aug. 2018"
   },
   {

@@ -121,7 +121,7 @@
   },
   {
    "q": "Beskriv fire funksjoner som insulin har.",
-   "a": "Senker blodglukosen (glukoseopptak i muskel og fett), lagring som <b>glykogen</b> i lever og muskler, øker <b>proteinsyntesen</b>, øker syntese og lagring av <b>triglyserider</b>.",
+   "a": "<b>Senker blodglukosen</b>: øker opptaket av glukose i muskel- og fettceller (flere GLUT4-transportører i membranen).<br><b>Lagrer glukose som glykogen</b> i lever og muskler, og hemmer nedbrytning av glykogen og glukoneogenese.<br><b>Øker proteinsyntesen</b>: mer opptak av aminosyrer i cellene, særlig i musklene.<br><b>Øker fettlagringen</b>: mer syntese av triglyserider i fettvev og lever, og hemmer fettnedbrytning.<br>Insulin er altså et oppbyggende (anabolt) hormon som skilles ut fra betacellene når blodglukosen stiger etter et måltid.",
    "src": "NOKUT des. 2024; des. 2021"
   }
  ]

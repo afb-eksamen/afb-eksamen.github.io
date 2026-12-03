@@ -126,7 +126,7 @@
  "open": [
   {
    "q": "Beskriv en funksjon for arterier, arterioler, kapillærer og vener.",
-   "a": "Arterier: <b>holder trykket oppe</b>, leder blod fra hjertet. Arterioler: <b>regulerer blodstrømmen</b> og trykket. Kapillærer: <b>utveksler stoffer</b>. Vener: <b>returnerer blod</b> og er <b>reservoar</b>.",
+   "a": "<b>Arterier</b>: leder blod bort fra hjertet. Elastiske vegger strekkes ut i systolen og trekker seg sammen i diastolen, slik at trykket og blodstrømmen holdes jevn.<br><b>Arterioler</b>: har mye glatt muskulatur og regulerer blodstrømmen til hvert organ og den perifere motstanden, altså blodtrykket.<br><b>Kapillærer</b>: veggen er bare ett lag endotel, så O₂, CO₂, næringsstoffer og avfall kan utveksles mellom blodet og vevet.<br><b>Vener</b>: leder blodet tilbake til hjertet. Tynne, ettergivende vegger gjør at de rommer mye blod (ca. 2/3 av blodvolumet), så de fungerer som et blodreservoar.",
    "src": "NOKUT des. 2021, oppg. 5; aug. 2017"
   },
   {

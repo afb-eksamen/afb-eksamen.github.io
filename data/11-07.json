@@ -78,12 +78,12 @@
  "open": [
   {
    "q": "Hvilket plasmaprotein betyr mest for væskefordelingen, og hva skjer ved for lite av det?",
-   "a": "<b>Albumin</b>, som gir det kolloidosmotiske trykket. For lite gir lavere trykk, så væske blir i vevet: <b>ødem</b> og redusert blodvolum.",
+   "a": "<b>Albumin</b> betyr mest. Det lages i leveren og er det plasmaproteinet det finnes mest av, så det gir det meste av det <b>kolloidosmotiske trykket</b>, som trekker væske tilbake inn i kapillærene.<br>Ved for lite albumin blir det kolloidosmotiske trykket lavere. Mindre væske trekkes tilbake, væsken blir liggende i vevet (<b>ødem</b>), og blodvolumet blir mindre.",
    "src": "NOKUT apr. 2023, oppg. 6"
   },
   {
    "q": "Beskriv to funksjoner til lymfesystemet.",
-   "a": "<b>Drenerer vevsvæske</b> tilbake til blodet, <b>immunforsvar</b> (lymfeknuter), og <b>transporterer fett</b> fra tarmen.",
+   "a": "<b>Drenerer vevsvæske</b>: overskudd av væske og proteiner som lekker ut av kapillærene, føres tilbake til blodet. Uten lymfesystemet ville man fått ødem.<br><b>Immunforsvar</b>: lymfen filtreres i lymfeknutene, der lymfocytter og makrofager reagerer på mikrober og fremmedstoffer.<br><b>Fettransport</b>: fett fra tarmen tas opp i lymfekar (lakteale) i tarmtottene og føres via ductus thoracicus til blodet.",
    "src": "NOKUT des. 2018, oppg. 2c"
   }
  ]

@@ -1,8 +1,49 @@
-{"title":"Fysisk aktivitet, veneklaffer og muskelvenepumpen","flash":[
-{"q":"Sirkulasjonen ved fysisk aktivitet","a":"<b>Minuttvolumet øker</b>, mer blod til <b>skjelett- og hjertemuskulatur</b> og <b>huden</b> (varme), mindre til <b>tarm og nyrer</b>."},
-{"q":"Veneklaffene","a":"Åpner seg mot hjertet og <b>hindrer tilbakestrøm</b>."},
-{"q":"Muskelvenepumpen","a":"Når musklene kontraherer, <b>klemmes venene</b> og blodet <b>presses mot hjertet</b>."},
-{"q":"Hvorfor er bevegelse viktig for sengeliggende?","a":"Uten muskelvenepumpen samles blodet i beina, og faren for <b>blodpropp</b> øker."}],
-"deep":[{"title":"Muskelvenepumpen","fig":"venepumpe","body":"<p>Leggmusklene klemmer de dype venene sammen ved kontraksjon. Klaffene over åpnes, klaffene under lukkes, så blodet bare kan gå <b>mot hjertet</b>.</p>"}],
-"quiz":[{"q":"Hvilket utsagn om sirkulasjonen ved hardt fysisk arbeid er riktig?","options":["Blodstrømmen til nyrene reduseres","TPM økes","Blodtrykket reduseres","Blodstrømmen til hjernen reduseres"],"correct":0,"expl":"","src":"NOKUT des. 2020"}],
-"open":[{"q":"Beskriv funksjonen til muskelvenepumpen og veneklaffene i beina.","a":"Muskelvenepumpen: når musklene <b>kontraherer, presses blodet mot hjertet</b> (1 p). Veneklaffene: <b>hindrer tilbakestrøm</b> (1 p). Sammen øker de venøs retur.","src":"NOKUT des. 2021; des. 2017; aug. 2019; aug. 2020; apr. 2024"}]}
+{
+ "title": "Fysisk aktivitet, veneklaffer og muskelvenepumpen",
+ "flash": [
+  {
+   "q": "Sirkulasjonen ved fysisk aktivitet",
+   "a": "<b>Minuttvolumet øker</b>, mer blod til <b>skjelett- og hjertemuskulatur</b> og <b>huden</b> (varme), mindre til <b>tarm og nyrer</b>."
+  },
+  {
+   "q": "Veneklaffene",
+   "a": "Åpner seg mot hjertet og <b>hindrer tilbakestrøm</b>."
+  },
+  {
+   "q": "Muskelvenepumpen",
+   "a": "Når musklene kontraherer, <b>klemmes venene</b> og blodet <b>presses mot hjertet</b>."
+  },
+  {
+   "q": "Hvorfor er bevegelse viktig for sengeliggende?",
+   "a": "Uten muskelvenepumpen samles blodet i beina, og faren for <b>blodpropp</b> øker."
+  }
+ ],
+ "deep": [
+  {
+   "title": "Muskelvenepumpen",
+   "fig": "venepumpe",
+   "body": "<p>Leggmusklene klemmer de dype venene sammen ved kontraksjon. Klaffene over åpnes, klaffene under lukkes, så blodet bare kan gå <b>mot hjertet</b>.</p>"
+  }
+ ],
+ "quiz": [
+  {
+   "q": "Hvilket utsagn om sirkulasjonen ved hardt fysisk arbeid er riktig?",
+   "options": [
+    "Blodstrømmen til nyrene reduseres",
+    "TPM økes",
+    "Blodtrykket reduseres",
+    "Blodstrømmen til hjernen reduseres"
+   ],
+   "correct": 0,
+   "expl": "",
+   "src": "NOKUT des. 2020"
+  }
+ ],
+ "open": [
+  {
+   "q": "Beskriv funksjonen til muskelvenepumpen og veneklaffene i beina.",
+   "a": "<b>Muskelvenepumpen</b> (1 p): venene i beina ligger mellom musklene. Når musklene trekker seg sammen, klemmes venene, og blodet presses oppover mot hjertet.<br><b>Veneklaffene</b> (1 p): lommeformede klaffer i veneveggen åpner seg når blodet strømmer mot hjertet og lukker seg hvis det vil renne tilbake. Derfor kan blodet bare gå én vei.<br>Sammen øker de venøs tilbakestrøm og motvirker at blodet samler seg i beina når vi står.",
+   "src": "NOKUT des. 2021; des. 2017; aug. 2019; aug. 2020; apr. 2024"
+  }
+ ]
+}

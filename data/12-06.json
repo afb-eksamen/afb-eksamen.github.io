@@ -153,8 +153,8 @@
  "open": [
   {
    "q": "Forklar AB0-systemet med begrepene antigener og antistoffer, og hvorfor 0 er universalgiver av erytrocytter.",
-   "a": "<b>Antigener</b> på erytrocyttene: type A har A-antigen, type B har B-antigen, type AB har begge, og type 0 har ingen (2 p).<br><b>Antistoffer</b> i plasma finnes mot de antigenene man selv mangler (1 p).<br>Blod av type 0 har <b>ingen A- eller B-antigener</b>, så mottakerens antistoffer har ingenting å binde seg til (1 p).<br>Derfor kan type 0 <b>gis til alle blodtyper</b> (universalgiver av erytrocytter) (1 p).",
-   "src": "NOKUT des. 2024; des. 2021; aug. 2017; aug. 2018"
+   "a": "<i>Sensorveiledning (NOKUT desember 2024, oppgave 12, 5 poeng):</i><br>Oppgaven: «Forklar AB0-systemet. I din forklaring skal du inkludere begrepene antigener og antistoffer. Forklar også hvorfor de som har blodtype 0 kan kalles universalgivere av erytrocytter.»<br>I AB0-systemet har man antigen på overflaten av erytrocyttene som tilsvarer den blodtypen man har. De som har blodtype A har antigen A på overflaten, blodtype B har antigen B, blodtype AB har begge antigener og blodtype 0 har ingen antigener på overflaten av sine erytrocytter. (2 poeng) I AB0-systemet danner man antistoffer mot de antigenene man selv ikke har. (1 poeng) Siden blodgivere med blodtype 0 ikke har A eller B antigener på sine erytrocytter, vil mottakeren ikke kunne ha antistoffer mot blodet som er gitt. (1 poeng). Mottakeren vil dermed akseptere en blodoverføring gitt av en person med blodtype 0 uavhengig av om den har blodtype A, B, AB eller 0. (1 poeng)",
+   "src": "NOKUT des. 2024, oppg. 12; des. 2021; aug. 2017; aug. 2018"
   },
   {
    "q": "Forklar hvorfor Rh-negative ikke kan få Rh-positivt blod.",

@@ -166,12 +166,12 @@
   },
   {
    "q": "Beskriv aerob glukosemetabolisme i kroppens celler. (3 p)",
-   "a": "Aerob metabolisme skjer i <b>mitokondriene</b> (1 p).<br>Når oksygen er til stede, brytes pyruvat helt ned til <b>vann og karbondioksid</b> (1 p).<br>Det dannes <b>mye ATP</b> (ca. 30–38 ATP per glukose) (1 p).<br>Først spaltes glukose i glykolysen i cytosol til pyruvat. Pyruvatet brytes videre ned i sitronsyresyklusen og elektrontransportkjeden, der O₂ tar imot elektronene og danner vann.",
+   "a": "<i>Sensorveiledning (NOKUT august 2022, oppgave 49, 3 poeng):</i><br>Oppgaven: «Glukose er cellens viktigste kilde for dannelse av ATP. Beskriv aerob glukosemetabolisme i kroppens celler.»<br>Aerob metabolisme foregår i mitokondriene (1 poeng). Med oksygen til stede brytes pyruvat ned til endeproduktene vann og karbondioksid (1 poeng). Det dannes store mengder ATP (1 poeng)",
    "src": "NOKUT aug. 2022, oppg. 49"
   },
   {
    "q": "Beskriv glukosemetabolismen i en celle uten oksygen (anaerob metabolisme). (3 p)",
-   "a": "<b>Glykolysen</b> i cytosol bryter ned glukose til <b>pyruvat</b> (1 p).<br>Prosessen gir <b>2 ATP per glukosemolekyl</b> (1 p).<br>Uten oksygen <b>omdannes pyruvat til laktat</b> (melkesyre) (1 p).",
+   "a": "<i>Sensorveiledning (NOKUT april 2023, oppgave 50, 3 poeng):</i><br>Oppgaven: «Beskriv glukosemetabolisme i en celle ved fravær av oksygen (anaerob metabolisme).»<br>Ved glykolyse (i cytosol) brytes glukose ned til pyruvat/pyrodruesyre (1 poeng) Det dannes ATP (2 ATP per glukosemolekyl) (1 poeng) Ved fravær av oksygen brytes pyruvat/pyrodruesyre videre ned til melkesyre/laktat (1 poeng) Hud/histologi/vev (5 poeng)",
    "src": "NOKUT apr. 2023, oppg. 50"
   }
  ]

@@ -118,13 +118,13 @@
  "open": [
   {
    "q": "Beskriv hvor og hvordan karbohydrater brytes ned og tas opp til blodbanen.",
-   "a": "Nedbrytningen starter i <b>munnen</b> med <b>spyttamylase</b>, som spalter stivelse til disakkarider og andre mindre sukkerarter (1 p).<br>Den fortsetter i <b>tynntarmen</b>, der <b>amylase fra bukspyttet</b> kommer til (1 p).<br><b>Enzymer i tarmepitelet</b> (for eksempel maltase, laktase og sukrase) spalter dem videre til <b>monosakkarider</b> (1 p).<br>Monosakkaridene tas opp i tarmepitelet og går til blodet i kapillærene og via portvenen til leveren.",
-   "src": "NOKUT des. 2025; aug. 2018; apr. 2022; des. 2022; apr. 2024"
+   "a": "<i>Sensorveiledning (NOKUT april 2024, oppgave 37, 5 poeng):</i><br>Oppgaven: «Beskriv hvordan karbohydrater brytes ned og tas opp til blodbanen.»<br>De fleste karbohydrater brytes ned til korte karbohydrater (til disakkarider og andre små sukkermolekyler) ved hjelp av amylase fra spyttet i munnen (1 poeng) og fra bukspyttet i tynntarmen. (1 poeng) Enzymer i tynntarmsepitelet fortsetter nedbrytningen av karbohydratkjedene til monosakkarider (glukose, fruktose, galaktose). (1 poeng) Monosakkaridene transporteres over i cellene i tarmepitelet (1 poeng) og overføres videre til blodbanen (1 poeng).",
+   "src": "NOKUT des. 2025; aug. 2018; apr. 2022; des. 2022; apr. 2024, oppg. 37"
   },
   {
    "q": "Beskriv hvor og hvordan proteiner brytes ned (med saltsyre og enzymer).",
-   "a": "I <b>magesekken</b> denaturerer den lave pH-en (saltsyre) proteinene og aktiverer <b>pepsin</b>, som spalter dem til mindre peptider (1 p).<br>I <b>tynntarmen</b> bryter <b>proteaser fra bukspyttet</b> (for eksempel trypsin) peptidene videre ned (1 p).<br><b>Enzymer i tarmepitelet</b> bryter dem ned til små peptider og frie <b>aminosyrer</b> (1 p), som tas opp og går via portvenen til leveren.",
-   "src": "NOKUT des. 2024; des. 2018; aug. 2019; aug. 2022; apr. 2023"
+   "a": "<i>Sensorveiledning (NOKUT desember 2024, oppgave 27, 3 poeng):</i><br>Oppgaven: «Beskriv hvor og hvordan proteiner brytes ned i fordøyelsessystemet.»<br>Lav pH i magesaften i ventrikkelen påvirker strukturen til (denaturerer) proteinene og omdanner pepsinogen til pepsin. Pepsin spalter proteinene til mindre peptider (1 poeng) Proteiner og peptider brytes videre ned i tynntarmen av proteaser i bukspyttet. (1 poeng) Enzymer i tarmepitelet i tynntarmen fortsetter nedbrytingen til små peptider og frie aminosyrer. (1 poeng)",
+   "src": "NOKUT des. 2024, oppg. 27; des. 2018; aug. 2019; aug. 2022; apr. 2023"
   },
   {
    "q": "Forklar hvor og hvordan fett brytes ned, tas opp og transporteres videre.",

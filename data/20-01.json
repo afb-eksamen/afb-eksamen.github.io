@@ -320,8 +320,8 @@
  "open": [
   {
    "q": "Nevn fire av skjelettets funksjoner.",
-   "a": "Bare de fire første funksjonene teller, 0,5 p hver:<br><b>Reisverk</b> (støtteverk) for kroppen.<br><b>Beskyttelse</b> av indre organer.<br>Gjør <b>bevegelse</b> mulig.<br><b>Blodcelleproduksjon</b> i den røde beinmargen.<br>Godt svar også: lager av mineraler (kalsium og fosfat).",
-   "src": "NOKUT des. 2017; des. 2023"
+   "a": "<i>Sensorveiledning (NOKUT desember 2023, oppgave 48, 2 poeng):</i><br>Oppgaven: «Nevn fire av skjelettsystemets funksjoner.»<br>• Reisverk<br>• Beskytte viktige organer<br>• Muliggjør bevegelse<br>• Blodcelleproduksjon<br>• Lager for kalsium og fosfat 0.5 poeng per riktig funksjon, kun de fire første funksjoner som er listet opp skal vurderes.",
+   "src": "NOKUT des. 2017; des. 2023, oppg. 48"
   },
   {
    "q": "Navngi de 20 nummererte strukturene på figuren av skjelettet. (6 p)",
@@ -333,13 +333,13 @@
    "q": "Navngi de seks nummererte knoklene (1–6) på illustrasjonen som viser skjelettet sett forfra. Norske og/eller latinske navn. (3 p)",
    "src": "NOKUT apr. 2023, oppg. 15",
    "img": "img/eks_skjelett_apr23.jpg",
-   "a": "0,5 p per knokkel, norsk eller latin:<br>1 <b>Kraniet</b> (cranium)<br>2 <b>Brystbeinet</b> (sternum)<br>3 <b>Hoftebeinet</b> (os coxae)<br>4 <b>Håndrotsknokler</b> (ossa carpi)<br>5 <b>Kneskjellet</b> (patella)<br>6 <b>Skinnebeinet</b> (tibia)"
+   "a": "<i>Sensorveiledning (NOKUT april 2023, oppgave 15, 3 poeng):</i><br>Oppgaven: «Navngi de seks nummererte knoklene (1-6) på illustrasjonen som viser skjelettet sett forfra. Du kan velge om du vil bruke norske og/eller latinske navn.»<br>1. hodeskallen/cranium<br>2. brystbeinet/sternum<br>3. hoftebeinet/os coxae<br>4. håndrotsknokler/karpalknokler<br>5. kneskjellet/patella<br>6. skinnebeinet/tibia 0,5 poeng per riktig svar."
   },
   {
    "q": "Hva er det latinske navnet på rørknoklene mellom a) hoften og kneet, b) kneet og ankelen, c) håndleddet og albuen, d) albuen og skulderen? (3 p)",
    "src": "NOKUT des. 2023, oppg. 49; des. 2017, oppg. 4b",
    "img": "img/eks_skjelett_des23.jpg",
-   "a": "a) <b>femur</b> (0,5 p)<br>b) <b>tibia og fibula</b> (1 p)<br>c) <b>radius og ulna</b> (1 p)<br>d) <b>humerus</b> (0,5 p)"
+   "a": "<i>Sensorveiledning (NOKUT desember 2023, oppgave 49, 3 poeng):</i><br>Oppgaven: «Hva er det latinske navnet på rørknoklene mellom:»<br>a) femur (0.5 poeng)<br>b) tibia (0.5 poeng) og fibula (0.5 poeng)<br>c) radius (0.5 poeng) og ulna (0.5 poeng)<br>d) humerus (0.5 poeng)"
   }
  ]
 }

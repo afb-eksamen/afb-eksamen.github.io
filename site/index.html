@@ -360,7 +360,10 @@ label.chk{display:flex!important;flex-direction:row;align-items:center;gap:8px;f
 #kaffe .kc{font-size:40px;line-height:1;margin-bottom:10px}
 #kaffe h3{margin:0 0 8px;font-size:20px;font-weight:800}
 #kaffe p{margin:0 0 16px;color:var(--mute);font-size:15px;line-height:1.45}
-#kaffe .kb{display:block;padding:13px 16px;border-radius:12px;background:var(--red);color:#fff;font-weight:700;font-size:16px;text-decoration:none}
+#kaffe .kb{display:flex;align-items:center;justify-content:center;gap:8px;padding:13px 16px;border-radius:12px;background:#ffdd00;color:#0d0c22;font-weight:700;font-size:16px;text-decoration:none;box-shadow:0 2px 0 rgb(13 12 34/.12)}
+#kaffe .km{display:flex;align-items:center;justify-content:center;gap:8px;margin-top:10px;padding:11px 16px;border-radius:12px;border:1px solid var(--line);color:var(--ink);font-weight:600;font-size:15px;text-decoration:none}
+#kaffe .km:hover{background:var(--soft)}
+#kaffe .kb[hidden],#kaffe .km[hidden]{display:none}
 #kaffe .kb:hover{filter:brightness(1.08)}
 #kaffe small{display:block;margin-top:12px;color:var(--mute);font-size:13px}
 @media (prefers-reduced-motion:reduce){#kaffe{transition:none}}
@@ -834,21 +837,28 @@ Promise.all([fetch('data.json').then(r=>r.json()),Promise.resolve({}),idb()]).th
 <div class="kc" aria-hidden="true">☕</div>
 <h3 id="kaffeT">Liker du flashcardsene?</h3>
 <p>Siden er gratis og laget av en medstudent. Vil du spandere en kaffe, blir jeg superglad! 💛</p>
-<a class="kb" target="_blank" rel="noopener">Spander en kaffe ☕</a>
-<small>Helt frivillig – lykke til på eksamen! 🍀</small>
+<a class="kb" target="_blank" rel="noopener"><span aria-hidden="true">☕</span> Buy me a coffee</a>
+<a class="km"><span aria-hidden="true">✉️</span> Send meg en melding</a>
+<small>Har du forslag til noe som kan forbedres? Send meg gjerne en melding. Helt frivillig – lykke til på eksamen! 🍀</small>
 </aside>
 <script>
 /* Kaffeknapp: sett inn betalingslenken din her (Ko-fi, Buy Me a Coffee e.l.). Tom = vises ikke. */
 const KAFFE_URL='';
+/* E-postadressen din for tilbakemeldinger. Tom = knappen skjules. */
+const KONTAKT_EPOST='';
 (()=>{const el=document.getElementById('kaffe');if(!el)return;const K='afb.kaffe',DAGER=14;
  const lukket=()=>{try{const t=+localStorage.getItem(K)||0;return Date.now()-t<DAGER*864e5}catch(e){return false}};
  const merk=()=>{try{localStorage.setItem(K,Date.now())}catch(e){}};
  const url=KAFFE_URL||new URLSearchParams(location.search).get('kaffetest')||'';
- el.querySelector('.kb').href=url;
+ const q=new URLSearchParams(location.search),mail=KONTAKT_EPOST||q.get('eposttest')||'';
+ const kb=el.querySelector('.kb'),km=el.querySelector('.km');
+ if(url)kb.href=url;else kb.hidden=true;
+ if(mail)km.href='mailto:'+mail+'?subject='+encodeURIComponent('Tilbakemelding på AFB-siden');else km.hidden=true;
+ km.addEventListener('click',()=>{merk();setTimeout(skjul,300)});
  const skjul=()=>{el.classList.remove('vis');el.setAttribute('aria-hidden','true')};
  el.querySelector('.kx').onclick=()=>{merk();skjul()};
  el.querySelector('.kb').addEventListener('click',()=>{merk();setTimeout(skjul,300)});
- const sjekk=()=>{if(!url||lukket()||['eksamen','skriv','statistikk'].includes(location.hash.slice(1))){skjul();return}
+ const sjekk=()=>{if(!(url||mail)||lukket()||['eksamen','skriv','statistikk'].includes(location.hash.slice(1))){skjul();return}
   const d=document.documentElement,bunn=innerHeight+scrollY>=d.scrollHeight-60;
   if(bunn&&d.scrollHeight>innerHeight+200){el.classList.add('vis');el.setAttribute('aria-hidden','false')}};
  addEventListener('scroll',sjekk,{passive:true});addEventListener('hashchange',sjekk);

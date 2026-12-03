@@ -152,12 +152,12 @@
  "open": [
   {
    "q": "Beskriv fasene i hemostasen.",
-   "a": "<b>1) Karkontraksjon</b>: den skadde åren trekker seg sammen, og blodstrømmen minker.<br><b>2) Blodplateplugg</b>: trombocyttene fester seg til blottlagt kollagen, aktiveres, skiller ut stoffer som trekker til flere blodplater, og danner en løs plugg.<br><b>3) Koagulasjon</b>: en kaskade av koagulasjonsfaktorer (krever Ca²⁺ og vitamin K) danner trombin. Trombin omdanner fibrinogen til fibrin, som lager et nett rundt pluggen, så det blir et fast koagel.<br>Til slutt trekker koagelet seg sammen, og når karet er reparert, løses det opp ved <b>fibrinolyse</b> (plasmin bryter ned fibrin).",
+   "a": "<b>Karkontraksjon</b> (vasokonstriksjon) reduserer blodstrømmen (1 p).<br><b>Blodplateplugg</b>: blodplatene klistrer seg til skadestedet og til hverandre (1 p).<br><b>Koagulasjon</b>: fibrinogen omdannes til <b>fibrin</b> (0,5 p), og fibrinet forsterker og holder pluggen på plass (0,5 p).<br>Fibrinolyse trengs ikke for full uttelling.",
    "src": "NOKUT des. 2016; apr. 2018; des. 2018; des. 2023"
   },
   {
    "q": "Hva kalles prosessen der et koagel løses opp?",
-   "a": "<b>Fibrinolyse</b> (plasmin bryter ned fibrin).",
+   "a": "<b>Fibrinolyse</b> (1 p). Enzymet plasmin bryter ned fibrinet i koagelet.",
    "src": "NOKUT aug. 2019, oppg. 5f"
   }
  ]

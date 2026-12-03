@@ -124,7 +124,7 @@
  "open": [
   {
    "q": "Gjør rede for hvordan ventilasjonen reguleres.",
-   "a": "<b>Kjemoreseptorer</b> (2 p): perifere (aortabuen, a. carotis) og sentrale (hjernestammen) registrerer O₂, CO₂ og pH. <b>Respirasjonssenteret</b> (2 p) i medulla oblongata analyserer. <b>Nerveimpulser</b> (2 p) via somatisk-motoriske nerver (n. phrenicus, interkostalnervene) til pustemusklene, så ventilasjonen økes eller reduseres.",
+   "a": "1 p per punkt (6 p):<br><b>Sentrale kjemoreseptorer</b> i hjernestammen registrerer H⁺ i hjernens ekstracellulærvæske, som endres med pCO₂ i arterieblodet.<br><b>Perifere kjemoreseptorer</b> i aortabuen og a. carotis registrerer pO₂, pCO₂ og H⁺ i arterieblodet.<br><b>Respirasjonssenteret i forlengede marg</b> mottar og analyserer informasjonen fortløpende.<br>Under normale forhold er <b>pCO₂ i arterieblodet den viktigste faktoren</b>.<br>Respirasjonssenteret sender <b>impulser til respirasjonsmuskulaturen</b>.<br>Dette skjer via det <b>somatisk-motoriske nervesystemet</b>, og ventilasjonen økes eller reduseres.",
    "src": "NOKUT des. 2016; aug. 2018; apr. 2022"
   }
  ]

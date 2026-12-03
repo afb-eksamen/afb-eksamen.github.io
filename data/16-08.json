@@ -118,17 +118,17 @@
  "open": [
   {
    "q": "Beskriv hvor og hvordan karbohydrater brytes ned og tas opp til blodbanen.",
-   "a": "<b>Munnen:</b> spyttamylase (1 p). <b>Tynntarmen:</b> pankreasamylase (1 p). <b>Epitelenzymer</b> gir monosakkarider (1 p). Opptak ved <b>sekundær aktiv transport</b> med Na⁺, så kapillærer og <b>portvenen</b> til leveren.",
+   "a": "Nedbrytningen starter i <b>munnen</b> med <b>spyttamylase</b>, som spalter stivelse til disakkarider og andre mindre sukkerarter (1 p).<br>Den fortsetter i <b>tynntarmen</b>, der <b>amylase fra bukspyttet</b> kommer til (1 p).<br><b>Enzymer i tarmepitelet</b> (for eksempel maltase, laktase og sukrase) spalter dem videre til <b>monosakkarider</b> (1 p).<br>Monosakkaridene tas opp i tarmepitelet og går til blodet i kapillærene og via portvenen til leveren.",
    "src": "NOKUT des. 2025; aug. 2018; apr. 2022; des. 2022; apr. 2024"
   },
   {
    "q": "Beskriv hvor og hvordan proteiner brytes ned (med saltsyre og enzymer).",
-   "a": "<b>Magesekken:</b> HCl denaturerer og gjør pepsinogen til <b>pepsin</b>, som gir peptider (1 p). <b>Tynntarmen:</b> proteaser (trypsin) fra pankreas (1 p). <b>Epitelenzymer</b> gir aminosyrer (1 p), som tas opp aktivt og går til portvenen.",
+   "a": "I <b>magesekken</b> denaturerer den lave pH-en (saltsyre) proteinene og aktiverer <b>pepsin</b>, som spalter dem til mindre peptider (1 p).<br>I <b>tynntarmen</b> bryter <b>proteaser fra bukspyttet</b> (for eksempel trypsin) peptidene videre ned (1 p).<br><b>Enzymer i tarmepitelet</b> bryter dem ned til små peptider og frie <b>aminosyrer</b> (1 p), som tas opp og går via portvenen til leveren.",
    "src": "NOKUT des. 2024; des. 2018; aug. 2019; aug. 2022; apr. 2023"
   },
   {
    "q": "Forklar hvor og hvordan fett brytes ned, tas opp og transporteres videre.",
-   "a": "I <b>duodenum</b>: <b>galle</b> emulgerer, <b>lipase</b> spalter til monoglyserid og fettsyrer, som danner <b>miceller</b> og <b>diffunderer</b> inn i epitelet. Der blir de triglyserider igjen, pakkes i <b>kylomikroner</b> og går til <b>lymfekaret</b> og via ductus thoracicus til blodet.",
+   "a": "1 p per trinn (6 p):<br><b>1)</b> <b>Galle</b> frigjøres fra galleblæren når maten kommer til tolvfingertarmen.<br><b>2)</b> Gallen <b>emulgerer fettet</b> til mindre dråper med større overflate.<br><b>3)</b> <b>Lipase fra bukspyttet</b> spalter triglyseridene til <b>frie fettsyrer og monoglyserider</b>.<br><b>4)</b> Gallesaltene og spaltningsproduktene danner <b>miceller</b>, som frakter dem til tarmepitelet.<br><b>5)</b> Fettstoffene <b>diffunderer inn i tarmcellene</b>, der de settes sammen til triglyserider igjen.<br><b>6)</b> Triglyserider, kolesterol og proteiner danner <b>kylomikroner</b>, som går over i <b>lymfekarene</b> (lakteale) i tarmveggen.",
    "src": "NOKUT apr. 2017, oppg. 3e (6 p)"
   }
  ]

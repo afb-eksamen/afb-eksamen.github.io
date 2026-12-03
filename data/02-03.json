@@ -98,12 +98,12 @@
  "open": [
   {
    "q": "Nevn tre (3) enzymer som finnes i bukspytt, og beskriv deres funksjoner. (3 p)",
-   "a": "<b>Amylase</b> spalter stivelse (polysakkarider) til disakkarider som maltose.<br><b>Proteaser</b> (trypsin og kymotrypsin) spalter proteiner til kortere peptider.<br><b>Lipase</b> spalter triglyserider (fett) til frie fettsyrer og monoglyserider. Gallen må først emulgere fettet.<br>Enzymene lages i bukspyttkjertelen og tømmes i tolvfingertarmen. Proteasene lages i inaktiv form, slik at de ikke fordøyer kjertelen selv.",
+   "a": "Tre enzymer med funksjon, 1 p hver (0,5 for enzymet, 0,5 for funksjonen):<br><b>Amylase</b> spalter karbohydrater (stivelse).<br><b>Proteaser</b> (for eksempel trypsin) spalter proteiner.<br><b>Lipase</b> spalter triglyserider (fett).",
    "src": "NOKUT apr. 2026, oppg. 39"
   },
   {
    "q": "Beskriv enzymers funksjon i kjemiske prosesser i kroppen. (1 p)",
-   "a": "Enzymer er proteiner som <b>katalyserer</b> (øker farten på) kjemiske reaksjoner ved å senke aktiveringsenergien, uten selv å bli brukt opp.",
+   "a": "Enzymer <b>katalyserer kjemiske reaksjoner</b>, det vil si at de <b>øker reaksjonshastigheten</b> (1 p). De senker aktiveringsenergien uten selv å bli brukt opp.",
    "src": "NOKUT des. 2023, oppg. 39"
   }
  ]

@@ -132,12 +132,12 @@
  "open": [
   {
    "q": "Beskriv tre av ventrikkelens funksjoner.",
-   "a": "<b>Lagrer maten</b> og slipper den porsjonsvis videre til tolvfingertarmen gjennom pylorus.<br><b>Blander og elter</b> maten med magesaft til en tyktflytende grøt (kymus).<br><b>Starter proteinfordøyelsen</b>: saltsyre denaturerer proteinene og aktiverer pepsinogen til pepsin, som spalter dem til peptider.<br><b>Dreper mikrober</b> med saltsyre (pH 1–2).<br><b>Lager intrinsisk faktor</b>, som trengs for å ta opp vitamin B12 i ileum.<br><b>Lager slim</b> som beskytter slimhinnen mot syre og pepsin.",
+   "a": "1 p per riktig funksjon, maks 3 p:<br><b>Midlertidig lager</b> for maten.<br><b>Elter maten</b> mekanisk.<br><b>Hovedcellene</b> skiller ut pepsinogen, som blir til <b>pepsin</b> og bryter ned proteiner.<br><b>Parietalcellene</b> skiller ut <b>saltsyre</b>, som gir lav pH (1–2), dreper mikrober og aktiverer pepsinogen.<br><b>Slimceller</b> lager slim (og bikarbonat) som beskytter slimhinnen mot syren.<br>Parietalcellene skiller ut <b>intrinsisk faktor</b>, som trengs for opptak av vitamin B12.<br>Lager og skiller ut <b>gastrin</b> når magesekken fylles.",
    "src": "NOKUT apr. 2017; aug. 2018"
   },
   {
    "q": "Nevn funksjonen til intrinsisk faktor.",
-   "a": "Intrinsisk faktor lages av parietalcellene i magesekken. Den <b>binder vitamin B12</b> og beskytter det, og komplekset tas opp i <b>terminale ileum</b>. Uten intrinsisk faktor blir det B12-mangel og pernisiøs anemi.",
+   "a": "Intrinsisk faktor er <b>nødvendig for effektivt opptak av vitamin B12</b> (1 p). Den lages av parietalcellene i magesekken, og vitaminet tas opp i siste del av tynntarmen (ileum).",
    "src": "NOKUT des. 2018, oppg. 5e"
   }
  ]

@@ -130,7 +130,7 @@
  "open": [
   {
    "q": "Forklar hvordan ventilasjonen kan bidra til å regulere blodets pH.",
-   "a": "CO₂ + H₂O ⇌ H₂CO₃ ⇌ H⁺ + HCO₃⁻. Lav pH stimulerer kjemoreseptorer → <b>økt ventilasjon</b> → mer CO₂ ut → likevekten mot venstre → <b>pH stiger</b>. Ved alkalose reduseres ventilasjonen. Skjer i løpet av minutter.",
+   "a": "Utgangspunktet er likevekten <b>CO₂ + H₂O ⇌ H₂CO₃ ⇌ H⁺ + HCO₃⁻</b>.<br><b>Økt ventilasjon</b> fjerner mer CO₂. Likevekten forskyves mot venstre, <b>H⁺ synker og pH stiger</b>.<br><b>Redusert ventilasjon</b> holder tilbake CO₂. Likevekten forskyves mot høyre, <b>H⁺ øker og pH synker</b>.<br>Andre tilnærminger godtas, for eksempel å ta utgangspunkt i en metabolsk forstyrrelse og beskrive respiratorisk kompensasjon: ved acidose stimulerer H⁺ kjemoreseptorene, og ventilasjonen øker. (4 p)",
    "src": "NOKUT aug. 2017, oppg. 2g (4 p)"
   }
  ]

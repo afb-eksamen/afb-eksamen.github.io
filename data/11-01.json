@@ -94,12 +94,12 @@
  "open": [
   {
    "q": "Beskriv en rød blodcelles vei fra venstre ventrikkel til den er tilbake samme sted.",
-   "a": "Venstre ventrikkel → <b>aortaklaffen</b> → aorta → arterier → arterioler → <b>kapillærer</b> → venoler → vener → hulvenene → <b>høyre atrium</b> → <b>trikuspidal</b> → høyre ventrikkel → <b>pulmonal</b> → lungearterien → <b>lungekapillærer</b> → <b>lungevenene</b> → venstre atrium → <b>mitral</b> → venstre ventrikkel.",
+   "a": "Full uttelling krever at du nevner <b>hjertekamrene og klaffene i riktig rekkefølge</b>, og <b>blodårene i begge kretsløpene i riktig rekkefølge</b>. Latinske navn er ikke nødvendig. (4 p)<br>Venstre ventrikkel → <b>aortaklaffen</b> → aorta → <b>arterier → arterioler → kapillærer → venoler → vener</b> → hulvenene → høyre atrium → <b>trikuspidalklaffen</b> → høyre ventrikkel → <b>pulmonalklaffen</b> → <b>lungearterien → lungekapillærene → lungevenene</b> → venstre atrium → <b>mitralklaffen</b> → venstre ventrikkel.",
    "src": "NOKUT aug. 2017; aug. 2018; aug. 2019; des. 2023"
   },
   {
    "q": "Beskriv hvor i de to kretsløpene blodet er oksygenrikt.",
-   "a": "Lungekretsløpet: fra lungekapillærene via <b>venae pulmonales</b> til venstre atrium (1 p). Systemkretsløpet: fra venstre ventrikkel via <b>aorta, arterier og arterioler</b> til vevskapillærene (1 p).",
+   "a": "<b>Lungekretsløpet</b> (1 p): fra lungekapillærene, gjennom lungevenene (vv. pulmonales), til venstre atrium.<br><b>Systemkretsløpet</b> (1 p): fra venstre ventrikkel, gjennom aorta, arterier og arterioler, til vevskapillærene.",
    "src": "NOKUT des. 2025, oppg. 2"
   }
  ]

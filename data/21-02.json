@@ -103,19 +103,19 @@
  "open": [
   {
    "q": "Beskriv hvordan en skjelettmuskel forkortes.",
-   "a": "<b>Myosinhodene</b> binder <b>aktin</b>, vipper og trekker det inn mot midten av sarkomeret med energi fra <b>ATP</b> når <b>Ca²⁺</b> er til stede. Sarkomerene og muskelen blir kortere.",
+   "a": "<b>Myosin binder seg til aktin</b> og trekker aktin- og myosinfilamentene <b>forbi hverandre</b>, slik at muskelen forkortes (1 p).<br>Mer utfyllende: når Ca²⁺ frigjøres fra det sarkoplasmatiske retikulum, blir bindingsstedene på aktin ledige. Myosinhodene binder seg, vipper og trekker aktin mot midten av sarkomeret, og ATP gir energien. Sarkomerene, og dermed muskelen, blir kortere.",
    "src": "NOKUT aug. 2018; des. 2018; des. 2022"
   },
   {
    "q": "Nevn en energikilde skjelettmuskulatur kan bruke til å lage ATP.",
-   "a": "<b>Glukose/glykogen</b>, <b>fettsyrer</b> eller <b>kreatinfosfat</b>.",
+   "a": "<b>Kreatinfosfat</b>, <b>glukose</b> (fra blodet eller fra glykogen) eller <b>fettsyrer</b> (1 p).",
    "src": "NOKUT des. 2023, oppg. 53"
   },
   {
    "q": "Skissen viser en motorisk enhet. Navngi de fem nummererte strukturene. (3 p)",
    "src": "NOKUT aug. 2020, oppg. 3b",
    "img": "img/eks_motorisk_aug20.jpg",
-   "a": "1 <b>dendritter</b>, 2 <b>Ranviers innsnøring</b>, 3 <b>myelinskjede</b> rundt aksonet, 4 <b>motoriske endeplater</b> (nerveender/synapser), 5 <b>muskelfibre</b> (skjelettmuskelceller)."
+   "a": "3 p etter antall riktige (5 gir 3 p, 3–4 gir 2 p, 1–2 gir 1 p):<br>1 <b>Dendritter</b><br>2 <b>Akson</b>/nervefiber (Ranviers innsnøring godtas)<br>3 <b>Myelin</b><br>4 <b>Aksonterminal</b> (synapse eller motorisk endeplate godtas)<br>5 <b>Muskelcelle</b>/muskelfiber (sarkomer godtas)"
   }
  ]
 }

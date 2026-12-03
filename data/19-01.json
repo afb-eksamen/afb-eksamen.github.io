@@ -124,7 +124,7 @@
  "open": [
   {
    "q": "Beskriv hudens anatomiske oppbygning.",
-   "a": "<b>Epidermis:</b> flerlaget forhornet plateepitel uten blodårer, nye celler fra basallaget, melanocytter. <b>Dermis:</b> bindevev med kollagene og elastiske fibre, blodårer, nerver, reseptorer, hårsekker, talg- og svettekjertler. <b>Subcutis:</b> løst bindevev og fett.",
+   "a": "<b>Epidermis</b> (overhuden, 2 p): <b>flerlaget plateepitel</b> med keratinocytter, melanocytter og et <b>forhornet</b> ytterlag.<br><b>Dermis</b> (lærhuden, 2 p): <b>bindevev</b> med kollagene og elastiske fibre, blodårer og lymfekar, nerver, sansereseptorer, hårsekker, talgkjertler og svettekjertler.<br><b>Subcutis</b> (underhuden, 1 p): <b>fettvev</b> og løst bindevev.",
    "src": "NOKUT des. 2017, oppg. 3a (5 p)"
   }
  ]

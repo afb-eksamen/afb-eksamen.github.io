@@ -153,7 +153,7 @@
  "open": [
   {
    "q": "Forklar hvordan produksjonen av erytrocytter reguleres.",
-   "a": "Lavt O₂ registreres i <b>nyrene</b> (1 p) → økt <b>EPO</b> (1 p) → stimulerer <b>rød beinmarg</b> (1 p). Negativ tilbakekobling. Trenger jern, B12, folat.",
+   "a": "<b>Erytropoietin (EPO)</b> regulerer produksjonen:<br>EPO <b>produseres i nyrene</b> når de registrerer for lite oksygen i blodet (1 p).<br>EPO <b>stimulerer den røde beinmargen</b> til å lage flere røde blodceller (1 p).<br>Når O₂-tilførselen blir normal igjen, lages det mindre EPO (negativ tilbakekobling). Produksjonen krever også jern, vitamin B12 og folat.",
    "src": "NOKUT des. 2021; apr. 2017; aug. 2018; aug. 2019; apr. 2026, oppg. 21"
   }
  ]

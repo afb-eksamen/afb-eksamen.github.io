@@ -166,12 +166,12 @@
  "open": [
   {
    "q": "Gjør rede for gassutvekslingen mellom alveoler og lungekapillærer, med definisjon av diffusjon og forutsetninger.",
-   "a": "<b>Diffusjon:</b> passiv, uten ATP, fra høy til lav konsentrasjon til utjevning (1 p). <b>Partialtrykkforskjell</b> er forutsetningen (1 p). <b>O₂</b> fra alveolene til blodet (1 p). <b>CO₂</b> fra blodet til alveolene (1 p). <b>Kort diffusjonsavstand</b> (1 p). <b>Stor flate</b> (1 p).",
+   "a": "<b>Diffusjon</b>: passiv transport fra høy til lav konsentrasjon (partialtrykk) til likevekt (1 p).<br><b>O₂</b> diffunderer fra alveolene til blodet i lungekapillærene, fordi partialtrykket av O₂ er høyest i alveoleluften (1 p).<br><b>CO₂</b> diffunderer motsatt vei, fra blodet til alveolene (1 p).<br><b>Kort diffusjonsavstand</b>: alveoleveggen og kapillærveggen er bare ett tynt cellelag hver (1 p).<br><b>Stor diffusjonsflate</b>: de mange millioner alveolene gir en enorm overflate (1 p).",
    "src": "NOKUT apr. 2026, oppg. 9; prøveeksamen H-26; des. 2016; apr. 2017; des. 2017; aug. 2019; aug. 2022"
   },
   {
    "q": "Forklar gassutvekslingen mellom vevskapillærene i det store kretsløpet og kroppens celler.",
-   "a": "Forskjell i <b>partialtrykk</b> mellom blod og celler (1 p). <b>O₂</b> fra blodet til cellene til likevekt (1 p). <b>CO₂</b> fra cellene til blodet til likevekt (1 p). <b>Kort diffusjonsavstand</b> (1 p).",
+   "a": "<b>Forskjell i partialtrykk</b> (konsentrasjon) av O₂ og CO₂ mellom blodet og cellene er forutsetningen (1 p).<br><b>O₂</b> er høyere i blodet og diffunderer fra kapillærene inn i cellene til likevekt (1 p).<br><b>CO₂</b> er høyere i cellene og diffunderer fra cellene til kapillærblodet til likevekt (1 p).<br><b>Kort diffusjonsavstand</b> mellom blodet og cellene (1 p).",
    "src": "NOKUT des. 2025; des. 2018; des. 2022"
   }
  ]

@@ -190,12 +190,12 @@
  "open": [
   {
    "q": "Nevn de tre hovedgruppene blodceller (norsk og latin) og funksjonene deres.",
-   "a": "<b>Erytrocytter</b> (røde blodceller): frakter O₂ fra lungene til vevet og en del CO₂ tilbake, bundet til hemoglobin.<br><b>Leukocytter</b> (hvite blodceller): forsvarer kroppen mot mikrober og fremmedstoffer, for eksempel ved fagocytose og ved å lage antistoffer.<br><b>Trombocytter</b> (blodplater): stopper blødninger ved å danne blodplateplugg og delta i koagulasjonen.",
+   "a": "<b>Erytrocytter</b> (røde blodceller): frakter O₂, bundet til hemoglobin, og en del CO₂.<br><b>Leukocytter</b> (hvite blodceller): forsvarer kroppen mot mikrober og fremmedstoffer.<br><b>Trombocytter</b> (blodplater): stopper blødninger (hemostase).<br>NOKUT des. 2023 spurte om blodets bestanddeler og ga 0,5 p hver for røde blodceller, hvite blodceller, blodplater og <b>plasma</b>. Ta derfor med plasma som den fjerde bestanddelen.",
    "src": "NOKUT des. 2016; aug. 2022; des. 2022; des. 2023"
   },
   {
    "q": "Nevn åtte eksempler på hva blodet transporterer.",
-   "a": "O₂/CO₂, glukose, urea/kreatinin, erytrocytter, insulin, Na⁺/K⁺, albumin, LDL/HDL (også vitaminer, antistoffer, legemidler, varme).",
+   "a": "Ett riktig eksempel fra hver av åtte grupper (4 p: 7–8 riktige gir 4 p, 5–6 gir 3 p, 3–4 gir 2 p, 1–2 gir 1 p):<br><b>Gasser</b>: O₂, CO₂<br><b>Næringsstoffer</b>: glukose, aminosyrer<br><b>Avfallsstoffer</b>: urea, kreatinin (CO₂ godtas)<br><b>Blodceller</b>: erytrocytter, leukocytter<br><b>Hormoner</b>: insulin, adrenalin<br><b>Elektrolytter</b>: Na⁺, K⁺ (H⁺ godtas)<br><b>Plasmaproteiner</b>: albumin, antistoffer<br><b>Lipoproteiner</b>: LDL, HDL",
    "src": "NOKUT apr. 2018; des. 2018; aug. 2019"
   }
  ]

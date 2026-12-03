@@ -144,17 +144,17 @@
  "open": [
   {
    "q": "Nevn tre enzymer i bukspytt og deres funksjoner.",
-   "a": "<b>Amylase</b>: spalter stivelse til disakkarider (maltose).<br><b>Proteaser</b> (trypsin, kymotrypsin): spalter proteiner til peptider. De skilles ut inaktive og aktiveres først i tarmen.<br><b>Lipase</b>: spalter triglyserider til fettsyrer og monoglyserider, etter at gallen har emulgert fettet.",
+   "a": "Tre enzymer med funksjon, 1 p hver (0,5 for enzymet, 0,5 for funksjonen):<br><b>Amylase</b> spalter karbohydrater (stivelse).<br><b>Proteaser</b> (for eksempel trypsin) spalter proteiner.<br><b>Lipase</b> spalter triglyserider (fett).",
    "src": "NOKUT apr. 2026, oppg. 39; apr. 2017; des. 2017"
   },
   {
    "q": "Beskriv to (eller fire) av leverens funksjoner.",
-   "a": "<b>Lager galle</b>, som emulgerer fett i tarmen og skiller ut bilirubin og kolesterol.<br><b>Regulerer blodglukosen</b>: lagrer glukose som glykogen og frigjør glukose (glykogenolyse, glukoneogenese) mellom måltidene.<br><b>Lager plasmaproteiner</b> som albumin og koagulasjonsfaktorer.<br><b>Omdanner ammoniakk til urea</b>, som skilles ut i nyrene.<br><b>Uskadeliggjør stoffer</b>: bryter ned legemidler, alkohol og hormoner.<br><b>Lagrer</b> jern og vitaminer (A, D, B12) og lager kolesterol og lipoproteiner.",
+   "a": "Bare de to første funksjonene du beskriver, teller (1 p hver, maks 2 p). Godkjente svar:<br>Inneholder <b>enzymer som omformer (metaboliserer) og inaktiverer</b> mange stoffer, for eksempel hormoner, legemidler og giftstoffer.<br>Gjør <b>fettløselige stoffer vannløselige</b> (konjugering), for eksempel bilirubin, så de kan skilles ut i urin eller galle.<br><b>Produserer kolesterol</b>, som fraktes i blodet med lipoproteiner (LDL fra leveren til cellene, HDL fra cellene tilbake til leveren).<br><b>Produserer gallesalter</b> fra kolesterol.<br>Er et viktig <b>lager for glykogen</b>, og <b>frigjør glukose</b> ved behov for å holde blodglukosen stabil.<br>Danner <b>ketonlegemer</b> ved mangel på glukose, som nervecellene kan bruke til energi.<br>Kan omdanne aminosyrer til glukose (<b>glukoneogenese</b>).<br><b>Produserer galle</b>, som hjelper til med nedbrytning og opptak av fett.",
    "src": "NOKUT apr. 2026, oppg. 43; apr. 2017; aug. 2018"
   },
   {
    "q": "Nevn galleblærens funksjoner og beskriv gallens funksjoner.",
-   "a": "Galleblæren <b>lagrer og konsentrerer</b> galle og tømmer den ved CCK. Gallen <b>emulgerer fett</b>, hjelper absorpsjon av fett og A, D, E, K, og <b>skiller ut</b> bilirubin, kolesterol og legemidler.",
+   "a": "<b>Galleblærens funksjoner</b> (2 p):<br><b>Lagrer galle</b> (1 p).<br><b>Tømmer galle</b> ved fettrike måltider (1 p).<br><b>Gallens funksjoner</b> (2 p):<br>Gallesaltene <b>emulgerer fett</b>: store fettdråper deles i mindre dråper med større overflate (1 p).<br>Gallesaltene hjelper til med å danne <b>vannløselige miceller</b> i tynntarmen (1 p).",
    "src": "NOKUT apr. 2018, oppg. 6c–d"
   }
  ]

@@ -138,14 +138,14 @@
  "open": [
   {
    "q": "Sett navn på seks områder i storhjernebarken og beskriv hovedfunksjonen.",
-   "a": "<b>Motorisk bark</b> (frontallappen, foran sentralfuren): styrer viljestyrte bevegelser.<br><b>Brocas område</b> (frontallappen, vanligvis venstre side): planlegger talen, språkproduksjon.<br><b>Sensorisk bark</b> (parietallappen, bak sentralfuren): tar imot berøring, trykk, smerte, temperatur og leddsans.<br><b>Hørselsbarken</b> (temporallappen): bevisst hørsel.<br><b>Wernickes område</b> (temporallappen): språkforståelse.<br><b>Synsbarken</b> (occipitallappen): bevisst syn.",
+   "a": "Hvert område gir 1 p (0,5 for navn og 0,5 for funksjon):<br>1 <b>Motorisk bark</b>: setter i gang viljestyrte muskelsammentrekninger.<br>2 <b>Brocas område</b>: språkproduksjon.<br>3 <b>Hørselsbarken</b>: tolker lydsignaler.<br>4 <b>Sensorisk bark</b>: gir bevisste sanseopplevelser fra huden og bevegelsesapparatet.<br>5 <b>Wernickes område</b>: språkforståelse.<br>6 <b>Synsbarken</b>: bevisst synsopplevelse.",
    "src": "NOKUT des. 2023, oppg. 28"
   },
   {
    "q": "(Figur av hjernen) Navngi de åtte nummererte strukturene/områdene. (4 p)",
    "src": "NOKUT aug. 2017, oppg. 4a",
    "img": "img/eks_hjerne_aug17.jpg",
-   "a": "1 motorisk bark, 2 Brocas område, 3 hørselsbarken, 4 sensorisk bark, 5 Wernickes område, 6 synsbarken, 7 lillehjernen, 8 ryggmargen/hjernestammen."
+   "a": "0,5 p per struktur, norsk eller latin (4 p):<br>1 <b>Primær motorisk bark</b><br>2 <b>Brocas område</b><br>3 <b>Hørselsbarken</b><br>4 <b>Primær sensorisk bark</b><br>5 <b>Wernickes område</b><br>6 <b>Synsbarken</b><br>7 <b>Lillehjernen</b> (cerebellum)<br>8 <b>Ryggmargen</b>. Hjernestammen eller forlengede marg godtas også."
   }
  ]
 }

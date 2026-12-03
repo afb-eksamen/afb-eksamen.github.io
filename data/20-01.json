@@ -320,26 +320,26 @@
  "open": [
   {
    "q": "Nevn fire av skjelettets funksjoner.",
-   "a": "<b>Reisverk</b>: gir kroppen form og støtte.<br><b>Beskyttelse</b> av indre organer (kraniet beskytter hjernen, brystkassen hjertet og lungene).<br><b>Bevegelse</b>: knoklene er feste for musklene og fungerer som vektstenger i leddene.<br><b>Bloddannelse</b> i den røde beinmargen.<br><b>Minerallager</b> for kalsium og fosfat, som kan frigjøres til blodet ved behov.",
+   "a": "Bare de fire første funksjonene teller, 0,5 p hver:<br><b>Reisverk</b> (støtteverk) for kroppen.<br><b>Beskyttelse</b> av indre organer.<br>Gjør <b>bevegelse</b> mulig.<br><b>Blodcelleproduksjon</b> i den røde beinmargen.<br>Godt svar også: lager av mineraler (kalsium og fosfat).",
    "src": "NOKUT des. 2017; des. 2023"
   },
   {
    "q": "Navngi de 20 nummererte strukturene på figuren av skjelettet. (6 p)",
    "src": "NOKUT apr. 2017, oppg. 4a",
    "img": "img/eks_skjelett_apr17.jpg",
-   "a": "1 scapula, 2 costae (ribbein), 3 lendevirvler, 4 radius, 5 ulna, 6 fingerknokler (falanger), 7 patella, 8 fotrotsknokler (tarsalknokler), 9 tåknokler, 10 cranium, 11 clavicula, 12 sternum, 13 humerus, 14 os coxae (hoftebeinet), 15 håndrotsknokler (karpalknokler), 16 fingerknokler (falanger), 17 femur, 18 tibia, 19 fibula, 20 mellomfotsknokler (metatarser)."
+   "a": "6 p etter antall riktige (18–20 gir 6 p, 15–17 gir 5 p, 12–14 gir 4 p, 9–11 gir 3 p, 6–8 gir 2 p, 3–5 gir 1 p):<br>1 scapula, 2 costae (ribbein), 3 lendevirvler, 4 radius, 5 ulna, 6 mellomhåndsknokler (metacarpalia), 7 patella, 8 talus, 9 tåknokler (falanger), 10 cranium, 11 clavicula, 12 sternum, 13 humerus, 14 os coxae (os ilium godtas), 15 håndrotsknokler (karpalknokler), 16 fingerknokler (falanger), 17 femur, 18 tibia, 19 fibula, 20 mellomfotsknokler (metatarsalia)."
   },
   {
    "q": "Navngi de seks nummererte knoklene (1–6) på illustrasjonen som viser skjelettet sett forfra. Norske og/eller latinske navn. (3 p)",
    "src": "NOKUT apr. 2023, oppg. 15",
    "img": "img/eks_skjelett_apr23.jpg",
-   "a": "1 <b>kraniet</b> (cranium), 2 <b>brystbeinet</b> (sternum), 3 <b>hoftebeinet</b> (os coxae / os ilium), 4 <b>håndrotsknokler</b> (karpalknokler), 5 <b>kneskjellet</b> (patella), 6 <b>leggbeinet</b> (fibula)."
+   "a": "0,5 p per knokkel, norsk eller latin:<br>1 <b>Kraniet</b> (cranium)<br>2 <b>Brystbeinet</b> (sternum)<br>3 <b>Hoftebeinet</b> (os coxae)<br>4 <b>Håndrotsknokler</b> (ossa carpi)<br>5 <b>Kneskjellet</b> (patella)<br>6 <b>Skinnebeinet</b> (tibia)"
   },
   {
    "q": "Hva er det latinske navnet på rørknoklene mellom a) hoften og kneet, b) kneet og ankelen, c) håndleddet og albuen, d) albuen og skulderen? (3 p)",
    "src": "NOKUT des. 2023, oppg. 49; des. 2017, oppg. 4b",
    "img": "img/eks_skjelett_des23.jpg",
-   "a": "a) <b>femur</b>, b) <b>tibia og fibula</b>, c) <b>radius og ulna</b>, d) <b>humerus</b>."
+   "a": "a) <b>femur</b> (0,5 p)<br>b) <b>tibia og fibula</b> (1 p)<br>c) <b>radius og ulna</b> (1 p)<br>d) <b>humerus</b> (0,5 p)"
   }
  ]
 }

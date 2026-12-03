@@ -156,22 +156,22 @@
  "open": [
   {
    "q": "Forklar anaerob og aerob glukosemetabolisme i kroppens celler. (4 p)",
-   "a": "<b>Anaerob</b>: glykolysen i cytoplasma spalter glukose til pyruvat og gir <b>2 ATP</b> per glukose. Uten O₂ omdannes pyruvat til <b>melkesyre/laktat</b>. Rask, men lite effektiv. <b>Aerob</b>: med O₂ går pyruvat inn i <b>mitokondriene</b>, gjennom sitronsyresyklus og elektrontransportkjede, og glukose brytes helt ned til <b>CO₂ og H₂O</b>. Gir ca. <b>30–38 ATP</b> per glukose.",
+   "a": "<b>Anaerob</b> (2 p): <b>glykolysen</b> foregår i <b>cytosol</b> og bryter ned glukose til <b>pyruvat</b>. Uten oksygen omdannes pyruvat videre til <b>laktat</b>.<br><b>Aerob</b> (2 p): foregår i <b>mitokondriene</b>. Med oksygen brytes pyruvat ned til <b>vann og karbondioksid</b>, og det dannes <b>mye mer ATP</b> enn ved anaerob metabolisme.",
    "src": "NOKUT des. 2018, oppg. 1c"
   },
   {
    "q": "Beskriv cellens anaerobe metabolisme av glukose, og si hvor den aerobe metabolismen foregår. (3 p)",
-   "a": "Uten O₂ spaltes glukose i <b>glykolysen</b> i cytoplasma til pyruvat, som omdannes til <b>melkesyre (laktat)</b>. Bare <b>2 ATP</b> per glukose. Den aerobe metabolismen skjer i <b>mitokondriene</b>.",
+   "a": "<b>Anaerob metabolisme</b> (2 p):<br><b>Glykolysen</b> bryter ned glukose til <b>pyruvat</b> og gir netto <b>2 ATP</b> (1 p).<br>Når oksygen mangler, <b>omdannes pyruvat til laktat</b> (1 p).<br><b>Aerob metabolisme</b> foregår i <b>mitokondriene</b> (1 p).",
    "src": "NOKUT aug. 2020, oppg. 1f–g"
   },
   {
    "q": "Beskriv aerob glukosemetabolisme i kroppens celler. (3 p)",
-   "a": "<b>Glykolysen</b> i cytosol spalter glukose til 2 pyruvat (2 ATP). Med O₂ fraktes pyruvat inn i <b>mitokondriene</b>, blir acetyl-CoA og brytes ned i <b>sitronsyresyklusen</b> til CO₂. Elektronene går til <b>elektrontransportkjeden</b>, der O₂ tar imot dem og danner vann, og energien gir mye ATP (oksidativ fosforylering). Totalt ca. <b>30–38 ATP</b>; sluttprodukter <b>CO₂ og H₂O</b>.",
+   "a": "Aerob metabolisme skjer i <b>mitokondriene</b> (1 p).<br>Når oksygen er til stede, brytes pyruvat helt ned til <b>vann og karbondioksid</b> (1 p).<br>Det dannes <b>mye ATP</b> (ca. 30–38 ATP per glukose) (1 p).<br>Først spaltes glukose i glykolysen i cytosol til pyruvat. Pyruvatet brytes videre ned i sitronsyresyklusen og elektrontransportkjeden, der O₂ tar imot elektronene og danner vann.",
    "src": "NOKUT aug. 2022, oppg. 49"
   },
   {
    "q": "Beskriv glukosemetabolismen i en celle uten oksygen (anaerob metabolisme). (3 p)",
-   "a": "Glukose spaltes i <b>glykolysen</b> i cytosol til 2 pyruvat. Uten O₂ omdannes pyruvat til <b>laktat (melkesyre)</b>, slik at NAD⁺ gjenvinnes og glykolysen kan fortsette. Bare <b>2 ATP</b> per glukose, og laktat kan gi lavere pH.",
+   "a": "<b>Glykolysen</b> i cytosol bryter ned glukose til <b>pyruvat</b> (1 p).<br>Prosessen gir <b>2 ATP per glukosemolekyl</b> (1 p).<br>Uten oksygen <b>omdannes pyruvat til laktat</b> (melkesyre) (1 p).",
    "src": "NOKUT apr. 2023, oppg. 50"
   }
  ]

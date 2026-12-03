@@ -106,7 +106,7 @@
  "open": [
   {
    "q": "Beskriv fire måter kroppen kan utveksle varme med omgivelsene.",
-   "a": "<b>Stråling</b> (infrarødt, uten kontakt), <b>ledning</b> (direkte kontakt), <b>strømning</b> (luft/vann i bevegelse), <b>fordampning</b> (svette, krever energi).",
+   "a": "1 p per måte:<br><b>Varmestråling</b>: varme avgis som infrarød stråling uten direkte kontakt.<br><b>Varmeledning</b>: varme overføres ved direkte kontakt med kaldere gjenstander.<br><b>Varmestrømning</b> (konveksjon): luft eller vann som beveger seg langs huden, tar med seg varme.<br><b>Fordampning</b>: svette som fordamper fra huden og vann fra luftveiene bruker varmeenergi.<br>Du trenger ikke bruke fagbegrepene hvis eksemplene viser at du forstår det.",
    "src": "NOKUT aug. 2022; des. 2023"
   }
  ]

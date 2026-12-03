@@ -153,12 +153,12 @@
  "open": [
   {
    "q": "Forklar AB0-systemet med begrepene antigener og antistoffer, og hvorfor 0 er universalgiver av erytrocytter.",
-   "a": "Erytrocyttene har <b>antigener</b> etter blodtypen: A, B, begge eller ingen (2 p). <b>Antistoffer mot antigenene man mangler</b> (1 p). Type 0 har <b>ingen antigener</b>, så mottakerens antistoffer har ingenting å binde (1 p), og kan gis til alle (1 p).",
+   "a": "<b>Antigener</b> på erytrocyttene: type A har A-antigen, type B har B-antigen, type AB har begge, og type 0 har ingen (2 p).<br><b>Antistoffer</b> i plasma finnes mot de antigenene man selv mangler (1 p).<br>Blod av type 0 har <b>ingen A- eller B-antigener</b>, så mottakerens antistoffer har ingenting å binde seg til (1 p).<br>Derfor kan type 0 <b>gis til alle blodtyper</b> (universalgiver av erytrocytter) (1 p).",
    "src": "NOKUT des. 2024; des. 2021; aug. 2017; aug. 2018"
   },
   {
    "q": "Forklar hvorfor Rh-negative ikke kan få Rh-positivt blod.",
-   "a": "De mangler D-antigen. Første overføring gir <b>anti-D</b> (immunisering). Ved ny overføring angriper anti-D erytrocyttene: <b>agglutinasjon og hemolyse</b>.",
+   "a": "Rh-negative har <b>ikke naturlig forekommende antistoffer mot D-antigenet</b> (1 p).<br>Men hvis de får Rh-positivt blod, <b>lager de antistoffer (anti-D)</b>. Ved neste eksponering angriper antistoffene de Rh-positive erytrocyttene og <b>ødelegger dem</b> (agglutinasjon og hemolyse) (1 p).<br>En forklaring med utgangspunkt i graviditet (Rh-negativ mor med Rh-positivt foster) gir også full uttelling.",
    "src": "NOKUT aug. 2020, oppg. 4f"
   }
  ]

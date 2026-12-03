@@ -90,20 +90,20 @@
  "open": [
   {
    "q": "Beskriv hjertets oppbygning: kamre, klaffer, lagene i veggen, septum, anulus fibrosus, papillemuskler og chordae tendineae.",
-   "a": "<b>Fire kamre</b>: to atrier øverst, to ventrikler nederst. <b>Klaffer</b>: trikuspidal, mitral, pulmonal, aorta. <b>Vegg</b>: endokard, myokard, epikard. <b>Septum</b> skiller sidene. <b>Anulus fibrosus</b>: bindevevsring der klaffene sitter, isolerer elektrisk. <b>Papillemuskler</b> med <b>chordae tendineae</b> hindrer at AV-klaffene slår tilbake.",
+   "a": "1 p per punkt (5 p). Å bare nevne eller tegne strukturene gir ikke full uttelling, du må beskrive dem:<br><b>Fire kamre</b>: høyre og venstre atrium øverst, høyre og venstre ventrikkel nederst.<br><b>Fire klaffer</b>: trikuspidalklaffen (mellom høyre atrium og ventrikkel), pulmonalklaffen (til lungearterien), mitralklaffen/bikuspidalklaffen (mellom venstre atrium og ventrikkel) og aortaklaffen.<br><b>Tre lag i veggen</b>: epikard (indre lag av perikard), myokard (muskellaget) og endokard (innerst).<br><b>Septum</b> skiller høyre og venstre side. <b>Anulus fibrosus</b> er en bindevevsring der klaffene sitter, mellom atriene og ventriklene.<br><b>Papillemuskler</b> i ventrikkelveggen er festet til AV-klaffene med <b>chordae tendineae</b> og hindrer at klaffene slår tilbake.",
    "src": "NOKUT aug. 2020, oppg. 2a; apr. 2022, oppg. 6"
   },
   {
    "q": "(Figur av hjertet) Navngi de ti nummererte strukturene. (5 p)",
    "src": "NOKUT apr. 2017, oppg. 1a",
    "img": "img/eks_hjerte_apr17.jpg",
-   "a": "1 øvre hulvene (v. cava superior), 2 nedre hulvene (v. cava inferior), 3 lungearterien (truncus pulmonalis), 4 aorta, 5 lungevener, 6 skilleveggen mellom ventriklene (septum), 7 pulmonalklaffen, 8 aortaklaffen, 9 venstre ventrikkel, 10 høyre atrium."
+   "a": "0,5 p per riktig navn (5 p). Rimelige alternative navn godtas:<br>1 <b>Øvre hulvene</b> (v. cava superior)<br>2 <b>Nedre hulvene</b> (v. cava inferior)<br>3 <b>Lungearterien</b> (truncus pulmonalis)<br>4 <b>Aorta</b><br>5 <b>Lungevener</b><br>6 <b>Skilleveggen mellom ventriklene</b> (septum interventriculare)<br>7 <b>Pulmonalklaffen</b><br>8 <b>Aortaklaffen</b><br>9 <b>Venstre ventrikkel</b> (endokard godtas)<br>10 <b>Høyre atrium</b>"
   },
   {
    "q": "(Figur av hjertet) Navngi de seks nummererte strukturene. (3 p)",
    "src": "NOKUT des. 2018, oppg. 2a",
    "img": "img/eks_hjerte_des18.jpg",
-   "a": "1 høyre atrium, 2 øvre hulvene (v. cava superior), 3 lungearterien (truncus pulmonalis), 4 venstre ventrikkel, 5 aorta, 6 lungevenene (vv. pulmonales)."
+   "a": "Fulle navn på norsk eller latin (3 p: 6 riktige gir 3 p, 4–5 gir 2 p, 2–3 gir 1 p):<br>1 <b>Høyre atrium</b><br>2 <b>Øvre hulvene</b> (v. cava superior)<br>3 <b>Lungearterien</b> (truncus pulmonalis)<br>4 <b>Venstre ventrikkel</b><br>5 <b>Aorta</b><br>6 <b>Lungevenene</b> (vv. pulmonales)"
   }
  ],
  "match": [

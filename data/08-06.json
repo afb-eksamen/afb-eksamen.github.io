@@ -116,12 +116,12 @@
  "open": [
   {
    "q": "Forklar virkningen av glukagon.",
-   "a": "Nedbrytning av <b>glykogen til glukose i leveren</b> (1 p), <b>glukoneogenese</b> (1 p) og <b>fettnedbrytning</b> (1 p).",
+   "a": "<b>Stimulerer nedbrytning av glykogen til glukose</b> i leveren (1 p).<br><b>Stimulerer glukoneogenese</b>: leveren lager ny glukose fra aminosyrer, så blodglukosen stiger (1 p).<br><b>Stimulerer fettnedbrytning</b> (1 p).",
    "src": "NOKUT des. 2025, oppg. 22"
   },
   {
    "q": "Beskriv fire funksjoner som insulin har.",
-   "a": "<b>Senker blodglukosen</b>: øker opptaket av glukose i muskel- og fettceller (flere GLUT4-transportører i membranen).<br><b>Lagrer glukose som glykogen</b> i lever og muskler, og hemmer nedbrytning av glykogen og glukoneogenese.<br><b>Øker proteinsyntesen</b>: mer opptak av aminosyrer i cellene, særlig i musklene.<br><b>Øker fettlagringen</b>: mer syntese av triglyserider i fettvev og lever, og hemmer fettnedbrytning.<br>Insulin er altså et oppbyggende (anabolt) hormon som skilles ut fra betacellene når blodglukosen stiger etter et måltid.",
+   "a": "Fire funksjoner, 0,5 p hver (2 p):<br><b>Senker blodglukosen</b> ved at muskel- og fettceller tar opp glukose.<br><b>Stimulerer lagring av glukose som glykogen</b> i lever og muskler.<br><b>Stimulerer proteinsyntesen</b>.<br><b>Øker triglyseridlagrene</b> i fettcellene.<br>Godtas også: stimulerer syntese av triglyserider fra glukose i lever- og fettceller.",
    "src": "NOKUT des. 2024; des. 2021"
   }
  ]

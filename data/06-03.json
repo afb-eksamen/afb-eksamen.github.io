@@ -78,12 +78,12 @@
  "open": [
   {
    "q": "Forklar hvordan en nerveimpuls ledes over en synapsespalte.",
-   "a": "<b>1) Frigjøring:</b> Når aksjonspotensialet når nerveenden (den presynaptiske membranen), åpnes <b>spenningsstyrte Ca²⁺-kanaler</b>, og Ca²⁺ strømmer inn. Det får <b>vesiklene</b> med nevrotransmitter til å smelte sammen med cellemembranen og tømme nevrotransmitteren ut i synapsespalten (<b>eksocytose</b>).<br><b>2) Diffusjon:</b> Nevrotransmitteren <b>diffunderer</b> over den smale synapsespalten.<br><b>3) Binding:</b> Nevrotransmitteren <b>binder seg til reseptorer</b> på den postsynaptiske membranen (cellen som skal ta imot signalet).<br><b>4) Ionekanaler åpnes:</b> Bindingen åpner <b>ligandstyrte (kjemisk styrte) ionekanaler</b>, og membranpotensialet endres:<br>– <b>Stimulerende synapse</b>: Na⁺ strømmer inn, og membranen depolariseres. Det kalles et <b>EPSP</b> (eksitatorisk postsynaptisk potensial). Blir summen av EPSP-er stor nok til å nå terskelverdien, åpnes <b>spenningsstyrte Na⁺-kanaler</b>, og det oppstår et nytt aksjonspotensial.<br>– <b>Hemmende synapse</b>: Cl⁻ strømmer inn (eller K⁺ ut), og membranen hyperpolariseres. Det kalles et <b>IPSP</b> (inhibitorisk postsynaptisk potensial), og det gjør det vanskeligere å nå terskelverdien.<br><b>5) Opprydding:</b> Nevrotransmitteren fjernes fra spalten ved at den brytes ned av enzymer (for eksempel acetylkolinesterase) eller tas opp igjen i nerveenden. Da stopper signalet.",
+   "a": "Poeng gis for fire trinn (1 p hver):<br><b>1) Frigjøring:</b> Aksjonspotensialet når nerveenden og åpner <b>spenningsstyrte Ca²⁺-kanaler</b>. Ca²⁺ strømmer inn, og nevrotransmitteren frigjøres fra <b>vesiklene</b> ved <b>eksocytose</b>.<br><b>2) Diffusjon:</b> Nevrotransmitteren <b>diffunderer</b> over synapsespalten.<br><b>3) Binding:</b> Nevrotransmitteren <b>binder seg til reseptorer</b> på den postsynaptiske membranen.<br><b>4) Ionekanaler åpnes</b> i den postsynaptiske membranen (ligandstyrte kanaler).<br><br>Ikke nødvendig for full uttelling, men godt å kunne: Ved en stimulerende synapse strømmer Na⁺ inn og gir depolarisering (<b>EPSP</b>). Når terskelverdien nås, åpnes <b>spenningsstyrte Na⁺-kanaler</b>, og det oppstår et nytt aksjonspotensial. Ved en hemmende synapse strømmer Cl⁻ inn (eller K⁺ ut) og gir hyperpolarisering (<b>IPSP</b>). Til slutt brytes nevrotransmitteren ned av enzymer eller tas opp igjen.",
    "src": "NOKUT apr. 2026, oppg. 13; des. 2025; des. 2022; des. 2018; apr. 2018; apr. 2024; des. 2016"
   },
   {
    "q": "Nevn fire eksempler på nevrotransmittere.",
-   "a": "Acetylkolin, noradrenalin, dopamin, serotonin (også GABA, glutamat, endorfiner).",
+   "a": "0,5 p per riktig eksempel, fire gir full uttelling (2 p):<br><b>Acetylkolin</b>, <b>noradrenalin</b>, <b>dopamin</b>, <b>serotonin</b>, <b>endorfiner</b>. Andre riktige, for eksempel GABA og glutamat, godtas også.",
    "src": "NOKUT des. 2016, oppg. 3c"
   }
  ]

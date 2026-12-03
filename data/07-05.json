@@ -115,26 +115,26 @@
  "open": [
   {
    "q": "Forklar hvordan lydbølger ledes fra omgivelsene og omformes til nerveimpulser som ledes inn til hjernen.",
-   "a": "Øremuslingen samler lyden → øregangen → <b>trommehinnen</b> svinger → <b>øreknoklene</b> overfører og forsterker → <b>det ovale vinduet</b> → bølger i væsken i <b>sneglehuset</b> → basilarmembranen svinger → <b>hårcellene</b> lager nerveimpulser → <b>n. vestibulocochlearis</b> → <b>hørselsbarken</b> i temporallappen.",
+   "a": "Lydbølgene ledes gjennom <b>ytre øregang</b> og setter <b>trommehinnen</b> i svingninger.<br>Svingningene føres via <b>øreknoklene</b> (hammer, ambolt og stigbøyle) til det <b>ovale vinduet</b>.<br><b>Væsken i sneglehuset</b> settes i bevegelse.<br><b>Hårcellene på basilarmembranen</b> stimuleres og lager nerveimpulser, som ledes via <b>hørselsnerven</b> (n. vestibulocochlearis) til <b>hørselsbarken</b> i tinninglappen. (4 p)",
    "src": "NOKUT des. 2022; apr. 2022; aug. 2017; apr. 2018"
   },
   {
    "q": "(Figur av øret) Navngi de seks nummererte strukturene. (3 p)",
    "src": "NOKUT apr. 2018, oppg. 3d",
    "img": "img/eks_ore_apr18.jpg",
-   "a": "1 ytre øregang, 2 trommehinnen, 3 hammeren (malleus), 4 ambolten/stigbøylen (øreknoklene), 5 hørsels- og likevektsnerven (n. vestibulocochlearis), 6 sneglehuset (cochlea)."
+   "a": "0,5 p per struktur:<br>1 <b>Ytre øregang</b> (meatus acusticus externus)<br>2 <b>Trommehinnen</b> (membrana tympani)<br>3 <b>Hammeren</b> (malleus)<br>4 <b>Ambolten</b> (incus)<br>5 <b>Hørsels- og likevektsnerven</b> (hjernenerve VIII). «Hørselsnerven» godtas.<br>6 <b>Sneglehuset</b> (cochlea)"
   },
   {
    "q": "(Figur av øret) Navngi de seks nummererte strukturene, og beskriv funksjonen til hårcellene på basilarmembranen. (5 p)",
    "src": "NOKUT aug. 2020, oppg. 6a",
    "img": "img/eks_ore_aug20.jpg",
-   "a": "1 ytre øregang, 2 trommehinnen, 3 øreknoklene (hammer, ambolt, stigbøyle), 4 hørsels- og likevektsnerven (n. vestibulocochlearis), 5 sneglehuset (cochlea), 6 øretrompeten (tuba auditiva). Hårcellene er sanseceller: når basilarmembranen svinger, bøyes hårene, og hårcellene omdanner bevegelsen til nerveimpulser i hørselsnerven. Ulike deler av membranen svarer på ulike frekvenser."
+   "a": "<b>Strukturene</b> (3 p: 6 riktige gir 3 p, 4–5 gir 2 p, 2–3 gir 1 p), norsk eller latin:<br>1 <b>Ytre øregang</b><br>2 <b>Trommehinnen</b><br>3 <b>Ambolten</b> (incus)<br>4 <b>Hørsels- og likevektsnerven</b> (n. vestibulocochlearis, hjernenerve VIII)<br>5 <b>Sneglehuset</b> (cochlea)<br>6 <b>Øretrompeten</b> (tuba auditiva)<br><b>Hårcellene</b> (2 p): de <b>registrerer lydbølgene</b> (1 p) og <b>omformer dem til nervesignaler</b> i de sensoriske nervefibrene (1 p)."
   },
   {
    "q": "(Figur av øret) Sett navn på de seks nummererte strukturene. (3 p)",
    "src": "NOKUT apr. 2024, oppg. 22",
    "img": "img/eks_ore_apr24.jpg",
-   "a": "1 ytre øregang, 2 trommehinnen, 3 hammeren, 4 ambolten/stigbøylen, 5 hørsels- og likevektsnerven (n. vestibulocochlearis), 6 sneglehuset (cochlea)."
+   "a": "0,5 p per struktur, norsk eller latin:<br>1 <b>Ytre øregang</b><br>2 <b>Trommehinnen</b><br>3 <b>Hammeren</b> (malleus)<br>4 <b>Ambolten</b> (incus)<br>5 <b>Hørsels- og likevektsnerven</b> (n. vestibulocochlearis). «Hørselsnerven» godtas.<br>6 <b>Sneglehuset</b> (cochlea)"
   }
  ],
  "match": [

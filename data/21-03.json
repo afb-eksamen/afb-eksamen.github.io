@@ -137,6 +137,19 @@
    "correct": 1,
    "expl": "",
    "src": "NOKUT aug. 2022, oppg. 41"
+  },
+  {
+   "q": "Hvor er musculus deltoideus plassert?",
+   "options": [
+    "På baksiden av låret",
+    "På nedre del av magen",
+    "På yttersiden av skulderleddet",
+    "På ytre og øvre del av setet"
+   ],
+   "correct": 2,
+   "expl": "Riktig svar ifølge sensorveiledningen: På yttersiden av skulderleddet.",
+   "src": "NOKUT apr. 2023, oppg. 18",
+   "exonly": true
   }
  ],
  "match": [
@@ -236,6 +249,12 @@
    "src": "NOKUT des. 2017, oppg. 4a",
    "img": "img/eks_muskler_des17.jpg",
    "a": "<i>Sensorveiledning (NOKUT desember 2017, oppgave 4a, 3 poeng):</i><br>Oppgaven: «Navngi de seks nummererte musklene på illustrasjonen. Du kan velge å bruke norske og/eller latinske benevnelser. Svarene skrives i nummerert listeform på innleveringspapir.»<br>0,5 poeng pr riktig svar<br>1) m. pectoralis major / den store brystmuskelen<br>2) m. deltoideus / deltamuskelen<br>3) m. biceps brachii / den tohodete armbøyeren<br>4) m. latissimus dorsi / den brede ryggmuskelen<br>5) m. trapezius / kappemuskelen<br>6) m. triceps brachii / den trehodete armstrekkeren"
+  },
+  {
+   "q": "Nevn en av funksjonene til musculus biceps brachii.",
+   "a": "<i>Sensorveiledning (NOKUT april 2017, oppgave 4b, 1,0 poeng):</i><br>Enten fleksjon i albuleddet eller supinasjon av underarm eller fleksjon i skulderledd",
+   "src": "NOKUT apr. 2017, oppg. 4b",
+   "exonly": true
   }
  ]
 }

@@ -97,6 +97,32 @@
    "correct": 0,
    "expl": "",
    "src": "NOKUT apr. 2023, oppg. 35"
+  },
+  {
+   "q": "Hvilke deler består tynntarmen av?",
+   "options": [
+    "Øsofagus og pylorus",
+    "Duodenum, jejunum og ileum",
+    "Cøkum, colon og sigmoideum",
+    "Rektum og anus"
+   ],
+   "correct": 1,
+   "expl": "Riktig svar ifølge sensorveiledningen: B.",
+   "src": "NOKUT des. 2016, oppg. 5.9",
+   "exonly": true
+  },
+  {
+   "q": "Hvilke deler består tynntarmen av?",
+   "options": [
+    "Øsofagus og pylorus",
+    "Duodenum, jejunum og ileum",
+    "Cøkum, colon og sigmoideum",
+    "Rektum og anus"
+   ],
+   "correct": 1,
+   "expl": "Riktig svar ifølge sensorveiledningen: Duodenum, jejunum og ileum.",
+   "src": "NOKUT des. 2025, oppg. 41",
+   "exonly": true
   }
  ],
  "open": [
@@ -117,6 +143,53 @@
    "src": "NOKUT apr. 2017, oppg. 3a; apr. 2018, oppg. 6a",
    "img": "img/eks_fordoy_apr17.jpg",
    "a": "<i>Sensorveiledning (NOKUT april 2018, oppgave 6a, 6 poeng):</i><br>Oppgaven: «Navngi de 18 nummererte strukturene på illustrasjonen av fordøyelsessystemet. Du kan velge å bruke norske og/eller latinske benevnelser. Svarene skrives i nummerert listeform på innleveringspapir.»<br>1. Munnhulen / cavum oris<br>2. Leveren / hepar<br>3. Galleblæren / vesica fellea<br>4. Tolvfingertarmen / duodenum<br>5. Tversgående tykktarm / colon transversum<br>6. Oppadstigende tykktarm / colon ascendens<br>7. Blindtarmen / cøkum<br>8. Blindtarmsvedhenget / appendix<br>9. Endetarmen / rektum<br>10. Spyttkjertler<br>11. Svelget / farynks<br>12. Spiserøret / øsofagus<br>13. Magesekken / ventrikkelen<br>14. Bukspyttkjertelen / pankreas<br>15. Jejunum<br>16. Nedadstigende tykktarm / colon descendens<br>17. Ileum<br>18. S-formet del av tykktarm / colon sigmoideum<br>0 - 1 gir 0 poeng 11 - 13 gir 4 poeng<br>2 - 4 gir 1 poeng 14 - 16 gir 5 poeng<br>5 - 7 gir 2 poeng 17 - 18 gir 6 poeng<br>8 - 10 gir 3 poeng<br>Merk at det for noen av pilene kan være alternative benevnelser som er rimelige å honorere. Eksempelvis kan anus eller sfinkter ani være fornuftig svaralternativ på punkt 9."
+  },
+  {
+   "q": "Hvilke funksjoner (1-14) passer til de ulike organene i fordøyelsessystemet (A-D). Skriv svarene i listeform ved at bokstavene (A-D) kombineres med tallene (1-14). Alle de 14 funksjonene skal plasseres. Hvert av organene (A-D) har flere funksjoner, men hver av funksjonene (1-14) skal bare plasseres en gang.\n\nA. Magesekk\nB. Bukspyttkjertel\nC. Tynntarm\nD. Tykktarm\n\n1. Her absorberes monosakkarider, aminosyrer og fettsyrer\n2. Her skiller kjertelceller ut intrinsisk faktor, som er nødvendig for opptak av vitamin B12\n3. Her foregår mesteparten av syntesen av K-vitaminer\n4. Her skiller parietalceller ut HCl (saltsyre), som gir lav pH\n5. Her absorberes noe Na+ og vann, slik at avføringen får en passelig konsistens\n6. Skiller ut HCO3- (hydrogenkarbonat/bikarbonat), som nøytraliserer HCl (saltsyre)\n7. Skiller ut lipase, som spalter triglyserider\n8. Her lagres avføring\n9. Skiller ut amylase, som spalter polysakkarider\n10. Her dannes miceller av monoglyserider, frie fettsyrer og gallesalter\n11. Her skiller kjertelceller ut pepsinogen, som omdannes til pepsin, som spalter proteiner\n12. Her emulgeres fett ved hjelp av gallesalter\n13. Skiller ut trypsinogen, som omdannes til proteasen trypsin, som spalter proteiner\n14. Her absorberes vitamin B12, ved hjelp av intrinsisk faktor",
+   "a": "<i>Sensorveiledning (NOKUT desember 2019, oppgave 6a, 5 poeng):</i><br>Riktige svar: A. Magesekk: A2 - A4 - A11 B. Bukspyttkjertel: B6 - B7 - B9 - B13 C. Tynntarm: C1 - C10 - C12 - C14 D. Tykktarm: D3 - D5 - D8<br>Alternativt kan studenten skrive: 1C – 2A – 3D – 4A- 5D – 6B – 7B – 8D – 9B - 10C - 11A - 12C - 13B – 14C<br>Alternativt: A. Magesekk:<br>2. Her skiller kjertelceller ut intrinsisk faktor, som er nødvendig for opptak av vitamin B12<br>4. Her skiller parietalceller ut HCl (saltsyre), som gir lav pH<br>11. Her skiller kjertelceller ut pepsinogen, som omdannes til pepsin, som spalter proteiner<br>B. Bukspyttkjertel:<br>6. Skiller ut HCO3- (hydrogenkarbonat/bikarbonat), som nøytraliserer HCl (saltsyre)<br>7. Skiller ut lipase, som spalter triglyserider<br>9. Skiller ut amylase, som bryter ned polysakkarider<br>13. Skiller ut trypsinogen, som omdannes til proteasen trypsin, som spalter proteiner<br>C. Tynntarm:<br>1. Her absorberes monosakkarider, aminosyrer og fettsyrer<br>10. Her dannes miceller av monoglyserider, frie fettsyrer og gallesalter<br>12. Her emulgeres fett ved hjelp av gallesalter<br>14. Her absorberes vitamin B12, ved hjelp av intrinsisk faktor<br>D. Tykktarm:<br>3. Her foregår mesteparten av syntesen av K-vitaminer<br>5. Her absorberes noe Na+ og vann, slik at avføringen får en passelig konsistens<br>8. Her lagres avføring<br>0 - 3 riktige gir 0 poeng<br>4 - 5 riktige gir 1 poeng<br>6 - 7 riktige gir 2 poeng<br>8 - 10 riktige gir 3 poeng<br>11 - 12 riktige gir 4 poeng<br>13 - 14 riktige gir 5 poeng",
+   "src": "NOKUT des. 2019, oppg. 6a"
+  },
+  {
+   "q": "Velg riktig anatomisk struktur som passer med beskrivelsene.\nMagesekk Bukspyttkjertel Tynntarm Lever\nSkiller ut lipase, som spalter\ntriglyserider\nHer emulgeres fett ved hjelp av\ngallesalter\nLagrer glykogen og fettstoffer\nSkiller ut HCO₃⁻, som\nnøytraliserer saltsyre fra\nventrikkelen",
+   "a": "<i>Sensorveiledning (NOKUT desember 2024, oppgave 26, 2,0 poeng):</i><br><b>Riktig svar:</b><br>Skiller ut lipase, som spalter triglyserider – Bukspyttkjertel<br>Her emulgeres fett ved hjelp av gallesalter – Tynntarm<br>Lagrer glykogen og fettstoffer – Lever<br>Skiller ut HCO₃⁻, som nøytraliserer saltsyre fra ventrikkelen – Bukspyttkjertel<br><br>Automatisk rettet. 0.5 poeng per riktig svar.",
+   "src": "NOKUT des. 2024, oppg. 26",
+   "exonly": true
+  }
+ ],
+ "match": [
+  {
+   "q": "Koble sammen stoffene i fordøyelsen med hvilket organ de skilles ut fra.",
+   "pairs": [
+    [
+     "Pepsinogen",
+     "Ventrikkel"
+    ],
+    [
+     "Gallesalter",
+     "Hepar og galleblære"
+    ],
+    [
+     "Bukspytt",
+     "Pankreas"
+    ],
+    [
+     "Intrinsisk faktor",
+     "Ventrikkel"
+    ],
+    [
+     "Bilirubin",
+     "Hepar og galleblære"
+    ],
+    [
+     "Saltsyre",
+     "Ventrikkel"
+    ]
+   ],
+   "extra": [
+    "Tynntarm",
+    "Tykktarm"
+   ],
+   "src": "NOKUT apr. 2025, oppg. 30"
   }
  ]
 }

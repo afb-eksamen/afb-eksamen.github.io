@@ -93,6 +93,56 @@
    "correct": 0,
    "expl": "",
    "src": "NOKUT des. 2023, oppg. 19"
+  },
+  {
+   "q": "Hva er definisjonen på diurese?",
+   "options": [
+    "Mengden preurin som filtreres i nefronet",
+    "Mengden urin i blæra",
+    "Mengden urin som produseres per tidsenhet",
+    "Mengden vann som reabsorberes i nyrene per døgn"
+   ],
+   "correct": 2,
+   "expl": "Diurese er urinmengden som produseres per tidsenhet, vanligvis per døgn.",
+   "src": "NOKUT apr. 2025, oppg. 38"
+  },
+  {
+   "q": "Hva skjer når konsentrasjonen av glukose i blodet er lavere enn nyreterskelen for glukose?",
+   "options": [
+    "All filtrert glukose reabsorberes til blodet",
+    "Filtrering av glukose i glomeruli øker",
+    "Glukose sekreres fra blod til samlerør",
+    "Nyrenes kapasitet for reabsorpsjon av glukose overskrides"
+   ],
+   "correct": 0,
+   "expl": "Under nyreterskelen klarer transportproteinene å ta tilbake all filtrert glukose, så urinen er glukosefri.",
+   "src": "NOKUT apr. 2025, oppg. 39"
+  },
+  {
+   "q": "Hvilken definisjon av diurese er riktig?",
+   "options": [
+    "Mengden urin per tidsenhet",
+    "Mengden vann som reabsorberes i nyrene per døgn",
+    "Mengden urin som fører til vannlatingstrang",
+    "Mengden preurin som filtreres i nefronet"
+   ],
+   "correct": 0,
+   "expl": "Riktig svar ifølge sensorveiledningen: Mengden urin per tidsenhet.",
+   "src": "NOKUT aug. 2022, oppg. 25",
+   "exonly": true
+  },
+  {
+   "q": "Hva er definisjonen på diurese?",
+   "options": [
+    "Mengden urin som produseres per tidsenhet",
+    "Mengden vann som reabsorberes i nyrene per døgn",
+    "Mengden urin i blæra",
+    "Mengden preurin som filtreres i nefronet"
+   ],
+   "correct": 0,
+   "expl": "Riktig svar ifølge sensorveiledningen: Mengden urin som produseres per tidsenhet.",
+   "src": "NOKUT des. 2023, oppg. 23",
+   "exonly": true
   }
  ],
  "tf": [
@@ -148,6 +198,39 @@
    "q": "Definer filtrasjon, nyreterskelen for glukose, sekresjon og diurese.",
    "a": "<i>Sensorveiledning (NOKUT april 2026, oppgave 38, 2 poeng):</i> «Filtrert glukose reabsorberes normalt i nyrene. Beskriv hva som menes med nyreterskelen for glukose.»<br>Studentene må beskrive:<br>Enten: Nyreterskelen for glukose er den laveste glukosekonsentrasjonen i plasma der glukose kan påvises i urinen. (2 poeng)<br>Eller: Dersom glukosekonsentrasjonen i plasma blir for høy, overbelastes transportmekanismen for reabsorpsjon og glukose forblir i tubulusvæsken og fortsetter ut med urinen. (2 poeng)<br>Dersom studenten kun svarer at nyreterskelen for glukose er ca. 10 mmol/l eller ca. det dobbelte av normal p-glukose, gir dette 1 poeng.<br><br><i>Sensorveiledning (NOKUT april 2026, oppgave 35, 1 poeng):</i> «Gi en definisjon av diurese.»<br>Diurese er definert som mengden urin som produseres av nyrene i løpet av et bestemt tidsrom, vanligvis målt i løpet av ett døgn.<br><br>Filtrasjon og sekresjon var ikke med i april 2026. De kommer fra NOKUT april 2024, oppgave 14.",
    "src": "NOKUT apr. 2024, oppg. 14; apr. 2026, oppg. 38"
+  },
+  {
+   "q": "Gi en definisjon av begrepet diurese.",
+   "a": "<i>Sensorveiledning (NOKUT april 2019, oppgave 4b, 1 poeng):</i><br>Betegnelse på urinmengde målt i løpet av et visst tidsrom (for eksempel pr time eller døgn). (1 poeng)",
+   "src": "NOKUT apr. 2019, oppg. 4b"
+  },
+  {
+   "q": "Reabsorpsjon av glukose skjer i nyrene. Beskriv hva som menes med nyreterskelen for glukose.",
+   "a": "<i>Sensorveiledning (NOKUT desember 2019, oppgave 5c, 2 poeng):</i><br>Studentene må beskrive: Enten: Nyreterskelen for glukose er den laveste glukosekonsentrasjonen i plasma der glukose kan påvises i urinen. (2 poeng) Eller: Dersom glukosekonsentrasjonen i plasma blir for høy, overbelastes transportmekanismen for reabsorpsjon og glukose forblir i tubulusvæsken og fortsetter ut med urinen. (2 poeng)<br>Dersom studenten kun svarer at nyreterskelen for glukose er ca. 10 mmol/l eller ca. det dobbelte av normal p-glukose, gir dette 1 poeng.",
+   "src": "NOKUT des. 2019, oppg. 5c"
+  },
+  {
+   "q": "Hva er normal urinutskillelse/diurese per døgn hos voksne?",
+   "a": "<i>Sensorveiledning (NOKUT desember 2019, oppgave 5f, 1 poeng):</i><br>Diuresen er normalt ca. 1,5 L per døgn hos voksne. Verdier mellom 1 – 2 liter godtas.",
+   "src": "NOKUT des. 2019, oppg. 5f"
+  },
+  {
+   "q": "Hvilke tre av de følgende komponentene skal normalt IKKE finnes i urinen? (Velg tre\nalternativer)\nleukocytter\nkreatinin\nNa+\nurea\nvann\nglukose\nK+\nerytrocytter\nH+",
+   "a": "<i>Sensorveiledning (NOKUT desember 2021, oppgave 24, 3,0 poeng):</i><br><b>Riktig svar:</b><br>leukocytter<br>glukose<br>erytrocytter<br><br>Automatisk rettet. 1 poeng pr riktig.",
+   "src": "NOKUT des. 2021, oppg. 24",
+   "exonly": true
+  },
+  {
+   "q": "Finnes følgende stoff normalt i urinen?\nJa Nei\nKreatinin\nNa\nUrea\nH⁺ ",
+   "a": "<i>Sensorveiledning (NOKUT desember 2023, oppgave 22, 2,0 poeng):</i><br><b>Riktig svar:</b><br>Kreatinin – Ja<br>Na⁺ – Ja<br>Urea – Ja<br>H⁺ – Ja<br><br>Automatisk rettet 0.5 per riktig.",
+   "src": "NOKUT des. 2023, oppg. 22",
+   "exonly": true
+  },
+  {
+   "q": "Finnes følgende stoff normalt i urinen?\nJa Nei\nUrea\nNa\nGlukose\nH⁺ ",
+   "a": "<i>Sensorveiledning (NOKUT desember 2025, oppgave 31, 2,0 poeng):</i><br><b>Riktig svar:</b><br>Urea – Ja<br>Na⁺ – Ja<br>Glukose – Nei<br>H⁺ – Ja<br><br>Automatisk rettet. 0,5 per riktig svar.",
+   "src": "NOKUT des. 2025, oppg. 31",
+   "exonly": true
   }
  ]
 }

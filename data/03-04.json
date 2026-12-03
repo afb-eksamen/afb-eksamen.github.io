@@ -162,12 +162,120 @@
    "correct": 2,
    "expl": "Vann følger de løste stoffene.",
    "src": "NOKUT aug. 2022, oppg. 43"
+  },
+  {
+   "q": "Hvilket utsagn er riktig?",
+   "options": [
+    "Diffusjon er transport av stoffer fra områder med lav konsentrasjon til områder med høy konsentrasjon",
+    "Osmose er transport av vann fra områder med høy osmolaritet til områder med lav osmolaritet",
+    "O2 og CO2 kan diffundere uhindret gjennom cellemembranen fra områder med lav konsentrasjon til områder med høy konsentrasjon",
+    "Aktiv transport er energikrevende transport av stoffer fra områder med lav konsentrasjon til områder med høy konsentrasjon"
+   ],
+   "correct": 3,
+   "expl": "Aktiv transport bruker energi (ATP) for å flytte stoffer mot konsentrasjonsgradienten. Diffusjon går fra høy til lav konsentrasjon, og osmose går mot høy osmolaritet.",
+   "src": "NOKUT apr. 2019, oppg. 7.1"
+  },
+  {
+   "q": "Hva skjer med en celle som legges i en løsning med lav osmolaritet?",
+   "options": [
+    "Cellens osmolaritet øker",
+    "Cellen skrumper (blir mindre)",
+    "Cellen påvirkes ikke",
+    "Cellen sveller (blir større)"
+   ],
+   "correct": 3,
+   "expl": "Vann går ved osmose inn i cellen (mot høyest osmolaritet), så cellen sveller.",
+   "src": "NOKUT apr. 2019, oppg. 7.6"
+  },
+  {
+   "q": "Hva skjer med en celle som legges i en løsning med høy osmolaritet?",
+   "options": [
+    "Cellens osmolaritet blir lavere",
+    "Cellen skrumper (blir mindre)",
+    "Cellen sveller (blir større)",
+    "Cellens osmolaritet påvirkes ikke"
+   ],
+   "correct": 1,
+   "expl": "Vann går ut av cellen ved osmose mot den høye osmolariteten utenfor, så cellen skrumper.",
+   "src": "NOKUT des. 2019, oppg. 7.1"
+  },
+  {
+   "q": "Hvilken av følgende transportformer over cellemembranen krever energi?",
+   "options": [
+    "Passiv transport",
+    "Osmose",
+    "Diffusjon",
+    "Endocytose"
+   ],
+   "correct": 3,
+   "expl": "Endocytose er aktiv transport og krever energi.",
+   "src": "NOKUT des. 2019, oppg. 7.2"
+  },
+  {
+   "q": "Hvilket utsagn er riktig?",
+   "options": [
+    "Røde blodceller har evne til fagocytose",
+    "Fagocytose er et eksempel på eksocytose",
+    "Endocytose innebærer at stoffer transporteres fra ekstracellulærvæsken og inn i cellen",
+    "Ved eksocytose transporteres stoffer fra utsiden til innsiden av en celle"
+   ],
+   "correct": 2,
+   "expl": "Riktig svar ifølge sensorveiledningen: C.",
+   "src": "NOKUT apr. 2018, oppg. 7.2",
+   "exonly": true
+  },
+  {
+   "q": "Hvilken av følgende transportformer over cellemembranen krever energi?",
+   "options": [
+    "Passiv transport",
+    "Osmose",
+    "Diffusjon",
+    "Endocytose"
+   ],
+   "correct": 3,
+   "expl": "Riktig svar ifølge sensorveiledningen: D.",
+   "src": "NOKUT aug. 2020, oppg. 7.1",
+   "exonly": true
+  },
+  {
+   "q": "Hvilken av disse transportformene over cellemembranen krever ikke energi?",
+   "options": [
+    "Endocytose",
+    "Eksocytose",
+    "Osmose",
+    "Transport ved hjelp av natrium-kalium-pumpen"
+   ],
+   "correct": 2,
+   "expl": "Riktig svar ifølge sensorveiledningen: Osmose.",
+   "src": "NOKUT des. 2022, oppg. 49",
+   "exonly": true
+  },
+  {
+   "q": "Hvilket utsagn om transport over cellemembranen er riktig?",
+   "options": [
+    "Røde blodceller har evne til fagocytose",
+    "Fagocytose er et eksempel på eksocytose",
+    "Endocytose innebærer at stoffer transporteres fra ekstracellulærvæsken og inn i cellen",
+    "Ved eksocytose transporteres stoffer fra utsiden til innsiden av en celle"
+   ],
+   "correct": 2,
+   "expl": "Riktig svar ifølge sensorveiledningen: Endocytose innebærer at stoffer transporteres fra ekstracellulærvæsken og inn i cellen.",
+   "src": "NOKUT des. 2022, oppg. 51",
+   "exonly": true
   }
  ],
  "fill": [
   {
    "src": "NOKUT des. 2020",
    "text": "Diffusjon er en form for [passiv|aktiv] transport. Det innebærer at cellen [ikke bruker|bruker] energi. Forskjeller i [partialtrykk|metning] av CO₂ og O₂ er en forutsetning, og gassene går fra [høyt|lavt] til lavt inntil likevekt. Forutsetninger for optimal diffusjon er [kort|stor] avstand, [stort|lite] areal og [forskjell|likevekt] i partialtrykk."
+  }
+ ],
+ "open": [
+  {
+   "q": "Beskriv hva som menes med aktiv og passiv transport over cellemembranen, og nevn ett eksempel på hver av dem.",
+   "a": "<i>Sensorveiledning (NOKUT desember 2025, oppgave 45, 2,0 poeng):</i><br>Aktiv transport er en energikrevende transport (0,5 poeng) Passiv transport krever ikke energi (0,5 poeng)<br>0,5 poeng for riktig eksempel på aktiv transport 0,5 poeng for riktig eksempel på passiv transport Hud og vev (3 poeng)",
+   "src": "NOKUT des. 2025, oppg. 45",
+   "exonly": true
   }
  ]
 }

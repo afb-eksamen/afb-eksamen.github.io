@@ -128,5 +128,30 @@
     ]
    ]
   }
+ ],
+ "open": [
+  {
+   "q": "Det ytre medfødte immunforsvaret (barriereforsvaret) omfatter flere prosesser og egenskaper som skal hindre infeksjon med sykdomsfremkallende (patogene) mikroorganismer. Beskriv fem av disse prosessene eller egenskapene.",
+   "a": "<i>Sensorveiledning (NOKUT desember 2019, oppgave 4a, 5 poeng):</i><br>Studenten skal beskrive fem av følgende:<br>• Hel hud og slimhinner danner en barriere mot mikroorganismer<br>• Normal, tørr hudoverflate reduserer vekstvilkår for mikroorganismer<br>• Normalflora (blant annet på huden, i tarmen og vagina) utkonkurrerer sykdomsfremkallende mikroorganismer<br>• Avskalling av celler på huden og i tarmepitelet vil medføre at mikroorganismer på overflaten av disse cellene samtidig fjernes<br>• Lav pH (surt miljø) på huden (pH ca. 5,5) og i vagina (pH ca. 3,5) reduserer vekstvilkår for mikroorganismer<br>• Svært lav pH (svært surt miljø) i magesekken (pH ca. 1-2) ødelegger mikroorganismer<br>• Enzymer i slim, svette, tårer hindrer vekst av mikroorganismer<br>• Flimmerhår (cilier) i luftveiene bidrar til å fjerne inhalerte mikroorganismer<br>• Slim i luftveiene fanger opp mikroorganismer<br>• Urinstrøm og jevnlig tømning av urinblæren skyller ut mikrober som har kommet seg inn i urinveiene<br>Hver riktig prosess eller egenskap gir ett poeng.",
+   "src": "NOKUT des. 2019, oppg. 4a"
+  },
+  {
+   "q": "Det ytre medfødte immunforsvaret (barriereforsvaret) omfatter flere prosesser og egenskaper som skal hindre infeksjon med sykdomsfremkallende (patogene) mikroorganismer. Beskriv seks av disse prosessene eller egenskapene.",
+   "a": "<i>Sensorveiledning (NOKUT desember 2017, oppgave 3b, 6,0 poeng):</i><br>Seks av følgende prosesser eller egenskaper skal beskrives - 1 poeng pr rett svar:<br>- hel hud og slimhinner danner en barriere mot mikroorganismer<br>- normal, tørr hudoverflate reduserer vekstvilkår for mikroorganismer<br>- lav pH (5,5) på huden og lav pH (3,5) i vagina reduserer vekstvilkår for mikroorganismer<br>- svært lav pH (1-2) i magesaft ødelegger mikroorganismer<br>- enzymer i slim, svette, tårer hindrer vekst av mikroorganismer<br>- ciliefunksjon fjerner mikroorganismer fra luftveiene<br>- urinstrøm og jevnlig tømning av urinblæren vasker ut mikrober som har kommet seg inn i urinveiene<br>- normalflora utkonkurrerer mikroorganismer (etableres kort tid etter fødsel)",
+   "src": "NOKUT des. 2017, oppg. 3b",
+   "exonly": true
+  },
+  {
+   "q": "Det ytre medfødte immunforsvaret (barriereforsvaret) omfatter flere prosesser og egenskaper som skal hindre infeksjon med sykdomsfremkallende (patogene) mikroorganismer. Beskriv fem av disse prosessene eller egenskapene.",
+   "a": "<i>Sensorveiledning (NOKUT april 2018, oppgave 5d, 5,0 poeng):</i><br>Fem av følgende prosesser eller egenskaper skal beskrives - 1 poeng for hvert riktige svar:<br>• hel hud og slimhinner danner en barriere mot mikroorganismer<br>• normal, tørr hudoverflate reduserer vekstvilkår for mikroorganismer<br>• normalflora (blant annet på huden, i tarmen og i vagina) utkonkurrerer mikroorganismer<br>• lav pH (5,5) på huden og lav pH (3,5) i vagina reduserer vekstvilkår for mikroorganismer<br>• svært lav pH (1-2) i magesaft ødelegger mikroorganismer<br>• enzymer i slim, svette, tårer hindrer vekst av mikroorganismer<br>• ciliefunksjon fjerner mikroorganismer fra luftveiene<br>• urinstrøm og jevnlig tømning av urinblæren vasker ut mikrober som har kommet seg inn",
+   "src": "NOKUT apr. 2018, oppg. 5d",
+   "exonly": true
+  },
+  {
+   "q": "Beskriv hovedoppgavene til immunsystemet.",
+   "a": "<i>Sensorveiledning (NOKUT april 2023, oppgave 44, 3,0 poeng):</i><br>Immunsystemets hovedoppgaver:<br>• Hindre inntrenging av og bekjempe sykdomsfremkallende/patogene mikroorganismer. (1 poeng)<br>• Fjerne skadete eller døde celler/vev. (1 poeng)<br>• Fjerne unormale celler, slik som kreftceller. (1 poeng)",
+   "src": "NOKUT apr. 2023, oppg. 44",
+   "exonly": true
+  }
  ]
 }

@@ -120,6 +120,19 @@
    "expl": "2 er trikuspidalklaffen (AV-klaffen mellom høyre atrium og høyre ventrikkel). I systolen er AV-klaffene lukket og hindrer at blodet presses tilbake til atriene.",
    "src": "NOKUT apr. 2023, oppg. 8",
    "img": "img/eks_hjerte_apr23.jpg"
+  },
+  {
+   "q": "Hvilke klaffer er åpne når ventriklene kontraherer og pumper blod ut i kretsløpene?",
+   "options": [
+    "Pulmonalklaffen og trikuspidalklaffen",
+    "Aortaklaffen og trikuspidalklaffen",
+    "Aortaklaffen og bikuspidalklaffen",
+    "Pulmonalklaffen og aortaklaffen"
+   ],
+   "correct": 3,
+   "expl": "Riktig svar ifølge sensorveiledningen: Pulmonalklaffen og aortaklaffen.",
+   "src": "NOKUT apr. 2024, oppg. 10",
+   "exonly": true
   }
  ],
  "open": [
@@ -127,6 +140,42 @@
    "q": "Beskriv hensikten med at trikuspidalklaffen lukker seg i systolen.",
    "a": "<i>Sensorveiledning (NOKUT desember 2023, oppgave 12, 1 poeng):</i><br>Oppgaven: «Beskriv hensikten med at tricuspidalklaffen lukker seg i systolen.»<br>Tricuspidalklaffen lukker seg i systolen for å hindre at blodet i høyre ventrikkel skal lekke tilbake til høyre atrium. (1 poeng)",
    "src": "NOKUT des. 2023, oppg. 12"
+  },
+  {
+   "q": "Navngi de fire hjerteklaffene, og beskriv hvor hver av disse hjerteklaffene er plassert.",
+   "a": "<i>Sensorveiledning (NOKUT desember 2016, oppgave 1c, 6,0 poeng):</i><br>- Tricuspidalklaffen / høyre AV-klaff: mellom høyre atrium og høyre ventrikkel<br>- Pulmonalklaffen / lungeklaffen: mellom høyre ventrikkel og truncus pulmonalis / arteria pulmonalis / lungepulsåren<br>- Bicuspidalklaffen / mitralklaffen / venstre AV-klaff: mellom venstre atrium og venstre ventrikkel<br>- Aortaklaffen: mellom venstre ventrikkel og aorta/hovedpulsåren<br>Det gis 0,5 poeng per navngitte klaff (maksimalt 2 poeng). Det er tilstrekkelig at det nevnes én benevnelse på hver av klaffene for full uttelling.<br>Det gis 1 poeng for hver klaff som er riktig plassert (maksimalt 4 poeng). I beskrivelsen her kan man velge om man vil bruke norske eller latinske benevnelser (f.eks. forkammer eller atrium).",
+   "src": "NOKUT des. 2016, oppg. 1c",
+   "exonly": true
+  },
+  {
+   "q": "Hvilke to blodårer som går ut fra aorta, forsyner hjertemuskelen (myokard) med blod?\n\nSide 6 av 24",
+   "a": "<i>Sensorveiledning (NOKUT august 2020, oppgave 2b, 2,0 poeng):</i><br>Hjertemuskelen får sin blodforsyning fra høyre koronararterie/kransarterie (a. coronaria dextra) (1 poeng) og venstre koronararterie/kransarterie (a. coronaria sinistra). (1 poeng)<br>Dersom studenten velger å bruke begrepene RCA og LCA er dette fullgodt svar. Dersom studenten svarer kun koronararteriene eller kransårene gir dette kun 1 poeng.",
+   "src": "NOKUT aug. 2020, oppg. 2b",
+   "exonly": true
+  },
+  {
+   "q": "Sett inn riktig begrep om blodforsyningen til myokard.\nMyokard får hovedsakelig sin blodforsyning i ( diastolen – systolen) via (a. carotis –\nkoronararteriene – a. radialis – pulmonalarterien).",
+   "a": "<i>Sensorveiledning (NOKUT april 2022, oppgave 5, 1,0 poeng):</i><br><b>Riktig svar:</b><br>Myokard får hovedsakelig sin blodforsyning i <b>diastolen</b> via <b>koronararteriene</b>.<br><br>Automatisk rettet. Begge begrepene må være rett plassert for å få 1 poeng .",
+   "src": "NOKUT apr. 2022, oppg. 5",
+   "exonly": true
+  },
+  {
+   "q": "Sett inn riktig ord i teksten om blodforsyningen til myokard i ventriklene.\nMyokard i ventriklene får hovedsakelig sin blodforsyning i ( diastolen , systolen) via (a.\nradialis, pulmonalarterien, a. carotis, a. coronariae ).",
+   "a": "<i>Sensorveiledning (NOKUT desember 2022, oppgave 3, 1,0 poeng):</i><br><b>Riktig svar:</b><br>Myokard i ventriklene får hovedsakelig sin blodforsyning i <b>diastolen</b> via <b>a. coronariae</b>.<br><br>Sensorveiledning: Automatisk rettet, begge må være riktig for å få 1 poeng.",
+   "src": "NOKUT des. 2022, oppg. 3",
+   "exonly": true
+  },
+  {
+   "q": "Når i hjertesyklusen får myokard i ventriklene sin blodforsyning?",
+   "a": "<i>Sensorveiledning (NOKUT april 2023, oppgave 1, 1,0 poeng):</i><br>Myokard i ventriklene får sin blodforsyning hovedsakelig i diastolen.",
+   "src": "NOKUT apr. 2023, oppg. 1",
+   "exonly": true
+  },
+  {
+   "q": "Nevn hvilke to klaffer som er åpne når ventriklene kontraherer og pumper blod ut i kretsløpene.",
+   "a": "<i>Sensorveiledning (NOKUT desember 2024, oppgave 6, 1,0 poeng):</i><br>Pulmonalklaffen (0.5 poeng) og aortaklaffen (0.5 poeng)",
+   "src": "NOKUT des. 2024, oppg. 6",
+   "exonly": true
   }
  ]
 }

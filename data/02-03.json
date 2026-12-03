@@ -105,6 +105,12 @@
    "q": "Beskriv enzymers funksjon i kjemiske prosesser i kroppen. (1 p)",
    "a": "<i>Sensorveiledning (NOKUT desember 2023, oppgave 39, 1 poeng):</i><br>Oppgaven: «Beskriv enzymers funksjon i kjemiske prosesser i kroppen.»<br>Enzymer har som oppgave å katalysere (øke reaksjonshastigheten til) kjemiske reaksjoner i kroppen. Andre riktig svar kan gi poeng.",
    "src": "NOKUT des. 2023, oppg. 39"
+  },
+  {
+   "q": "Nevn to av enzymene som produseres og frisettes fra pankreas.",
+   "a": "<i>Sensorveiledning (NOKUT april 2017, oppgave 3d, 1,0 poeng):</i><br>Eksempler på enzymer: amylase, proteaser, lipase, nukleaser (spesifikke proteaser som trypsin / chymotrypsin / karboksypeptidase og spesifikke nukleaser som DNAase / RNAase gir også uttelling). Hvert riktig svar gir 0,5 poeng (maksimalt 1 poeng).",
+   "src": "NOKUT apr. 2017, oppg. 3d",
+   "exonly": true
   }
  ]
 }

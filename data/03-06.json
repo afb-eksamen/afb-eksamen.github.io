@@ -77,6 +77,70 @@
    "correct": 0,
    "expl": "Transkripsjonen skjer i kjernen. mRNA avleses på ribosomene.",
    "src": "NOKUT aug. 2021, oppg. 98–101"
+  },
+  {
+   "q": "Hva er et gen?",
+   "options": [
+    "En liten del av DNA som er oppskriften på et protein",
+    "Alle nukleotidene i hele DNA-molekylet",
+    "Alt DNA i kjønnskromosomene",
+    "Den delen av DNA som er oppskriften på karbohydrater"
+   ],
+   "correct": 0,
+   "expl": "Et gen er en del av DNA som koder for et protein.",
+   "src": "NOKUT apr. 2019, oppg. 7.8"
+  },
+  {
+   "q": "Hva er et gen?",
+   "options": [
+    "Et område av DNA som koder for et protein",
+    "Hele DNA-molekylet",
+    "Det samme som et kromosom",
+    "Et arvestoff som koder for et karbohydrat"
+   ],
+   "correct": 0,
+   "expl": "Riktig svar ifølge sensorveiledningen: A.",
+   "src": "NOKUT apr. 2017, oppg. 5.1",
+   "exonly": true
+  },
+  {
+   "q": "Hvor i cellen produseres proteiner?",
+   "options": [
+    "På ribosomene",
+    "I mitokondriene",
+    "I lysosomene",
+    "I golgiapparatet"
+   ],
+   "correct": 0,
+   "expl": "Riktig svar ifølge sensorveiledningen: På ribosomene.",
+   "src": "NOKUT des. 2021, oppg. 37",
+   "exonly": true
+  },
+  {
+   "q": "Hvor i cellen produseres proteiner?",
+   "options": [
+    "På ribosomene",
+    "I mitokondriene",
+    "I lysosomene",
+    "I golgiapparatet"
+   ],
+   "correct": 0,
+   "expl": "Riktig svar ifølge sensorveiledningen: På ribosomene.",
+   "src": "NOKUT aug. 2022, oppg. 47",
+   "exonly": true
+  },
+  {
+   "q": "Hva er et gen?",
+   "options": [
+    "Et område av DNA som koder for et protein",
+    "Hele DNA-molekylet",
+    "Det samme som et kromosom",
+    "Et arvestoff som koder for et karbohydrat"
+   ],
+   "correct": 0,
+   "expl": "Riktig svar ifølge sensorveiledningen: Et område av DNA som koder for et protein.",
+   "src": "NOKUT des. 2022, oppg. 47",
+   "exonly": true
   }
  ],
  "match": [

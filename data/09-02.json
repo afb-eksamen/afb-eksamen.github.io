@@ -119,6 +119,28 @@
      true
     ]
    ]
+  },
+  {
+   "q": "Utsagn om alveolene",
+   "items": [
+    [
+     "Surfaktant holder alveolene utspilt ved å øke overflatespenningen",
+     false
+    ],
+    [
+     "Diffusjonsavstanden mellom luften i alveolene og blodet i lungekapillærene er lang",
+     false
+    ],
+    [
+     "Diffusjon av O₂ foregår fra alveolene til blodet i lungekapillærene",
+     true
+    ],
+    [
+     "Alveolene er bygd opp av enlaget plateepitel",
+     true
+    ]
+   ],
+   "src": "NOKUT apr. 2025, oppg. 8"
   }
  ],
  "open": [
@@ -131,6 +153,30 @@
    "q": "Beskriv oppbygningen av alveolene.",
    "a": "<i>Sensorveiledning (NOKUT april 2018, oppgave 2b, 2 poeng):</i><br>Oppgaven: «Beskriv oppbygningen av alveolene.»<br>Skal kunne beskrive at alveolene er blæreformede tynnveggede utposninger som består av enlaget epitel med en tynn væskefilm med surfaktant.",
    "src": "NOKUT des. 2017; apr. 2018, oppg. 2b; aug. 2019"
+  },
+  {
+   "q": "Beskriv oppbygningen av veggen i bronkiene.",
+   "a": "<i>Sensorveiledning (NOKUT april 2017, oppgave 2b, 2,0 poeng):</i><br>Dette skal være med: respiratorisk epitel, glatt muskulatur og brusk.<br>Respiratorisk epitel/sylinderepitel med flimmerhår (0,5 poeng) og slimproduserende celler (0,5 poeng) (maksimalt 1 poeng)<br>Glatt muskulatur (0,5 poeng)<br>Brusk (0,5 poeng)<br>Noen vil også nevne bindevev, blodårer og at den glatte muskulaturen får nerveforsyning fra det sympatiske og det parasympatiske nervesystemet, men dette forventes ikke.",
+   "src": "NOKUT apr. 2017, oppg. 2b",
+   "exonly": true
+  },
+  {
+   "q": "Nevn hvilken funksjon surfaktant har i lungene.",
+   "a": "<i>Sensorveiledning (NOKUT april 2017, oppgave 2c, 1,0 poeng):</i><br>Surfaktant er et stoff/lipoprotein som legger seg som en film inni alveolene og nedsetter overflatespenningen i alveolene, slik at lungene lett kan utvide seg under ventilasjonsbevegelsene og ikke klapper sammen under ekspirasjon (1 poeng)",
+   "src": "NOKUT apr. 2017, oppg. 2c",
+   "exonly": true
+  },
+  {
+   "q": "Beskriv oppbygningen av alveolene.",
+   "a": "<i>Sensorveiledning (NOKUT desember 2017, oppgave 2a, 2,0 poeng):</i><br>Skal kunne beskrive at alveolene er blæreformede tynnveggede utposninger som består av enlaget epitel med en tynn væskefilm med surfaktant. (2 poeng)",
+   "src": "NOKUT des. 2017, oppg. 2a",
+   "exonly": true
+  },
+  {
+   "q": "Beskriv oppbygningen av veggen i bronkier.",
+   "a": "<i>Sensorveiledning (NOKUT april 2022, oppgave 1, 3,0 poeng):</i><br>På innsiden har bronkier slimhinne bestående av respiratorisk epitel med flimmerhår/cilier og slimproduserende celler. (1 poeng) Under slimhinnen er det glatt muskulatur (1 poeng) og brusk. (1 poeng)",
+   "src": "NOKUT apr. 2022, oppg. 1",
+   "exonly": true
   }
  ]
 }

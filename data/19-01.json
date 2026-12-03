@@ -65,6 +65,57 @@
    "correct": 1,
    "expl": "",
    "src": "NOKUT aug. 2017, oppg. 5.6"
+  },
+  {
+   "q": "Hvilken beskrivelse er riktig om oppbygningen av epidermis?",
+   "options": [
+    "Flerlaget plateepitel (keratinocytter), melanocytter og hornlag med keratin",
+    "Bindevev, blod- og lymfeårer, nervefibrer, sansereseptorer, hårsekker og talg- og svettekjertler",
+    "Fettvev og løst fibret bindevev",
+    "Hyalinbrusk dekket med en synovialhinne"
+   ],
+   "correct": 0,
+   "expl": "Alternativ 2 beskriver dermis, alternativ 3 subcutis.",
+   "src": "NOKUT apr. 2025, oppg. 24"
+  },
+  {
+   "q": "Hvilken av de følgende strukturene eller celletypene finnes i epidermis?",
+   "options": [
+    "Talgkjertler",
+    "Flerlaget plateepitel",
+    "Sanseceller",
+    "Blodårer"
+   ],
+   "correct": 1,
+   "expl": "Riktig svar ifølge sensorveiledningen: B.",
+   "src": "NOKUT des. 2018, oppg. 7.4",
+   "exonly": true
+  },
+  {
+   "q": "Hvilket av disse vevene finnes i subcutis?",
+   "options": [
+    "Bruskvev",
+    "Fast fibret bindevev",
+    "Flerlaget plateepitel",
+    "Fettvev"
+   ],
+   "correct": 3,
+   "expl": "Riktig svar ifølge sensorveiledningen: D.",
+   "src": "NOKUT aug. 2020, oppg. 7.4",
+   "exonly": true
+  },
+  {
+   "q": "Hvilken beskrivelse er riktig for overhud/epidermis?",
+   "options": [
+    "Er bygget opp av flerlaget plateepitel (som består av keratinocytter), melanocytter og hornlag (med keratin)",
+    "Er bygget opp av bindevev (kollagene fibrer, elastiske fibrer), blodårer, lymfeårer, nervefibrer, sansereseptorer, hårsekker, talgkjertler og svettekjertler",
+    "Er bygget opp av fettvev og løst fibret bindevev",
+    "Er bygget opp av hyalin brusk dekket med en synovialhinne"
+   ],
+   "correct": 0,
+   "expl": "Riktig svar ifølge sensorveiledningen: Er bygget opp av flerlaget plateepitel (som består av keratinocytter), melanocytter og hornlag (med keratin).",
+   "src": "NOKUT aug. 2022, oppg. 19",
+   "exonly": true
   }
  ],
  "match": [
@@ -126,6 +177,40 @@
    "q": "Beskriv hudens anatomiske oppbygning.",
    "a": "<i>Sensorveiledning (NOKUT desember 2017, oppgave 3a, 5 poeng):</i><br>Oppgaven: «Beskriv hudens anatomiske oppbygning.»<br>- overhud/epidermis med flerlaget plateepitel (bestående av keratinocytter), melanocytter og hornlag (med keratin) (2 poeng)<br>- lærhud/dermis med bindevev (kollagene fibrer, elastiske fibrer), blodårer, lymfeårer, nervefibrer, sansereseptorer, hårsekker, talgkjertler og svettekjertler (2 poeng)<br>- underhud/subcutis med fettvev og løst fibret bindevev (1 poeng)<br>Huden kan også betraktes som bestående av to lag, epidermis og dermis, med subcutis som et lag under huden. I tråd med læringsutbyttebeskrivelse og faginnhold velger en her å regne subcutis som en del av huden.",
    "src": "NOKUT des. 2017, oppg. 3a (5 p)"
+  },
+  {
+   "q": "Huden består av tre lag. Nevn de tre lagene i riktig rekkefølge fra ytterst til innerst.",
+   "a": "<i>Sensorveiledning (NOKUT desember 2019, oppgave 6b, 1 poeng):</i><br>Skal nevne at huden består av overhud/epidermis, lærhud/dermis og underhud/subcutis/hypodermis.",
+   "src": "NOKUT des. 2019, oppg. 6b"
+  },
+  {
+   "q": "Beskriv den anatomiske oppbygningen av de tre lagene i huden.",
+   "a": "<i>Sensorveiledning (NOKUT desember 2019, oppgave 6c, 5 poeng):</i><br>• Overhud/epidermis med flerlaget plateepitel (bestående av keratinocytter) (1 poeng). Om en av følgende tas med: melanocytter og hornlag (med keratin) (1poeng)<br>• Lærhud/dermis med bindevev (kollagene fibrer, elastiske fibrer) (1 poeng). Om tre av følgende tas med: blodårer, lymfeårer, nervefibrer, sansereseptorer, hårsekker, talgkjertler og svettekjertler (1 poeng)<br>• Underhud/subcutis/hypodermis med fettvev og løst fibret bindevev (1 poeng)<br>Huden kan også betraktes som bestående av to lag, epidermis og dermis, med subcutis som et lag under huden. I tråd med læringsutbyttebeskrivelse og faginnhold velger en her å regne subcutis som en del av huden.",
+   "src": "NOKUT des. 2019, oppg. 6c"
+  },
+  {
+   "q": "Finn riktig beskrivelse av de ulike lagene i huden.\nOverhud Lærhud (dermis) Underhud\n(epidermis) (subcutis)\nBestår av flerlaget plateepitel\nbestående av blant annet keratinocytter\nBestår av bindevev som inneholder\nkollagene og elastiske fibre\nInneholder blant annet melanocytter\nInneholder blant annet\nsansereseptorer, talgkjertler og\nsvettekjertler\nBestår av fettvev og løst fibret bindevev\nInneholder ikke blodårer",
+   "a": "<i>Sensorveiledning (NOKUT desember 2021, oppgave 26, 3,0 poeng):</i><br><b>Riktig svar:</b><br>Består av flerlaget plateepitel bestående av blant annet keratinocytter – Overhud (epidermis)<br>Består av bindevev som inneholder kollagene og elastiske fibre – Lærhud (dermis)<br>Inneholder blant annet melanocytter – Overhud (epidermis)<br>Inneholder blant annet sansereseptorer, talgkjertler og svettekjertler – Lærhud (dermis)<br>Består av fettvev og løst fibret bindevev – Underhud (subcutis)<br>Inneholder ikke blodårer – Overhud (epidermis)<br><br>Automatisk rettet. 0,5 poeng pr riktig.",
+   "src": "NOKUT des. 2021, oppg. 26",
+   "exonly": true
+  },
+  {
+   "q": "Koble de ulike strukturene med det riktige hudlaget.\nEpidermis Dermis Subcutis\nFettvev\nSansereseptorer\nHornlag\nTalgkjertler\nMelanocytter\nKeratinocytter",
+   "a": "<i>Sensorveiledning (NOKUT april 2023, oppgave 53, 3,0 poeng):</i><br><b>Riktig svar:</b><br>Fettvev – Subcutis<br>Sansereseptorer – Dermis<br>Hornlag – Epidermis<br>Talgkjertler – Dermis<br>Melanocytter – Epidermis<br>Keratinocytter – Epidermis<br><br>Automatisk rettet: 0,5 poeng per riktig svar",
+   "src": "NOKUT apr. 2023, oppg. 53",
+   "exonly": true
+  },
+  {
+   "q": "Koble riktig struktur til de forskjellige lagene i huden\nEpidermis Dermis Subcutis\nKeratinocytter\nSansereseptore\nr\nSvettekjertler\nFettceller",
+   "a": "<i>Sensorveiledning (NOKUT desember 2023, oppgave 55, 2,0 poeng):</i><br><b>Riktig svar:</b><br>Keratinocytter – Epidermis<br>Sansereseptorer – Dermis<br>Svettekjertler – Dermis<br>Fettceller – Subcutis<br><br>Automatisk rettet. (0.5 poeng for hvert riktig svar)",
+   "src": "NOKUT des. 2023, oppg. 55",
+   "exonly": true
+  },
+  {
+   "q": "Koble de ulike strukturene i huden med det riktige hudlaget.\nEpidermis Dermis Subcutis\nFettvev\nSansereseptorer\nHornlag\nTalgkjertler\nMelanocytter\nKeratinocytter",
+   "a": "<i>Sensorveiledning (NOKUT april 2024, oppgave 45, 3,0 poeng):</i><br><b>Riktig svar:</b><br>Fettvev – Subcutis<br>Sansereseptorer – Dermis<br>Hornlag – Epidermis<br>Talgkjertler – Dermis<br>Melanocytter – Epidermis<br>Keratinocytter – Epidermis<br><br>Automatisk rettet: 0,5 poeng per riktig svar",
+   "src": "NOKUT apr. 2024, oppg. 45",
+   "exonly": true
   }
  ]
 }

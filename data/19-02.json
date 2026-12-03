@@ -61,6 +61,31 @@
    "correct": 2,
    "expl": "",
    "src": "NOKUT des. 2024; aug. 2022"
+  },
+  {
+   "q": "Hvilket utsagn om hudens barrierefunksjon er riktig?",
+   "options": [
+    "Hudens normalflora utkonkurrerer patogene mikroorganismer",
+    "Hudoverflaten har høy pH, noe som beskytter mot de fleste patogene mikroorganismer",
+    "Subcutis består av enlaget sylinderepitel som danner et slitesterkt ytre lag",
+    "Hudens talgproduksjon svekker barrierefunksjonen"
+   ],
+   "correct": 0,
+   "expl": "Riktig svar ifølge sensorveiledningen: Hudens normalflora utkonkurrerer patogene mikroorganismer.",
+   "src": "NOKUT aug. 2022, oppg. 20",
+   "exonly": true
+  },
+  {
+   "q": "Hvilket utsagn om hudens barrierefunksjon er riktig?",
+   "options": [
+    "Hudens normalflora utkonkurrerer patogene mikroorganismer",
+    "Hudoverflaten har høy pH, som beskytter mot de fleste patogene mikroorganismer",
+    "Subcutis består av enlaget sylinderepitel som danner et slitesterkt ytre lag"
+   ],
+   "correct": 0,
+   "expl": "Riktig svar ifølge sensorveiledningen: Hudens normalflora utkonkurrerer patogene mikroorganismer.",
+   "src": "NOKUT des. 2024, oppg. 15",
+   "exonly": true
   }
  ],
  "open": [
@@ -73,6 +98,18 @@
    "q": "Nevn seks av hudens funksjoner.",
    "a": "<i>Sensorveiledning (NOKUT april 2017, oppgave 4d, 3 poeng):</i><br>Oppgaven: «Nevn seks av hudens funksjoner.»<br>Skal nevne seks av følgende punkter (0,5 poeng pr riktig funksjon, maksimalt 3 poeng):<br>• hindrer at væske og salter fra kroppsvæskene tapes<br>• barrierefunksjon - slitesterkt og vannavstøtende ytre lag - talgproduksjon forsterker<br>• hindrer fremmede stoffer og mikroorganismer i å trenge inn igjennom huden<br>• lav pH på hudoverflaten har en beskyttende effekt i forhold til de fleste patogene mikroorganismer<br>• epidermis inneholder melanocytter som produserer pigmentet melanin<br>• danner vitamin D ved soling<br>• registrerer sanseinformasjon<br>• rolle i temperaturreguleringen<br>Dersom studenten tar med at fettlaget isolerer, tar av for støt og beskytter mot trykk, kan det gi uttelling (siden dette er nevnt i læringsutbyttebeskrivelsen 2016-2017).",
    "src": "NOKUT apr. 2017, oppg. 4d"
+  },
+  {
+   "q": "Beskriv tre av hudens barrierefunksjoner.",
+   "a": "<i>Sensorveiledning (NOKUT desember 2022, oppgave 45, 3,0 poeng):</i><br>Tre av hudens barrierefunksjoner skal beskrives, 1 poeng per riktig funksjon :<br>• Epidermis består av flerlaget plateepitel med et hornlag som danner et slitesterkt og vannavstøtende ytre lag.<br>• Hindrer fremmede stoffer og mikroorganismer i å trenge gjennom huden.<br>• Avskalling av epidermis medfører at mikroorganismer fjernes.<br>• Barrierefunksjonen forsterkes av hudens talgproduksjon.<br>• Hudoverflaten har lav pH, noe som beskytter mot de fleste patogene mikroorganismer.<br>• Hudens normalflora utkonkurrerer patogene mikroorganismer.<br>• Normal tørr hud reduserer vekstvilkår for mikroorganismer.<br>• Enzymer i svette hindrer vekst av mikroorganismer. Andre riktige funksjoner skal også gi poeng.<br>Kun de tre første beskrivelsene skal vurderes om kandidaten har skrevet flere punkter.",
+   "src": "NOKUT des. 2022, oppg. 45",
+   "exonly": true
+  },
+  {
+   "q": "Beskriv hvordan normalfloraen bidrar til å beskytte oss mot sykdomsframkallende bakterier.",
+   "a": "<i>Sensorveiledning (NOKUT desember 2025, oppgave 27, 1,0 poeng):</i><br>Normalfloraen blant annet på huden, i tarmen og vagina, utkonkurrerer sykdomsfremkallende mikroorganismer. (1 poeng) Andre riktige beskrivelser kan også gi poeng.",
+   "src": "NOKUT des. 2025, oppg. 27",
+   "exonly": true
   }
  ]
 }

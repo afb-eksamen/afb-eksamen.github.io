@@ -73,6 +73,25 @@
    "correct": 1,
    "expl": "Omvendt av hjernen.",
    "src": "Øvingsoppgave"
+  },
+  {
+   "q": "Hva består grå substans av?",
+   "options": [
+    "Myeliniserte aksoner",
+    "Avfall fra nervecellene",
+    "Fettvev og bindevev",
+    "Cellekropper og synapser"
+   ],
+   "correct": 3,
+   "expl": "Grå substans består av cellekropper, dendritter og synapser. Hvit substans består av myeliniserte aksoner.",
+   "src": "NOKUT apr. 2025, oppg. 18"
+  }
+ ],
+ "open": [
+  {
+   "q": "Nevn to av gliacellenes funksjoner.",
+   "a": "<i>Sensorveiledning (NOKUT april 2019, oppgave 6b, 2 poeng):</i><br>Følgende momenter forventes:<br>• Produserer myelin (isolerer aksonet og øker hastigheten på nervesignalene).<br>• Inngår i blod-hjerne-barrieren (utløpere fra gliaceller omgir kapillærveggen og bidrar til å beskytte hjernevevet og spinalvæsken mot overføring av uønskede stoffer fra blodet).<br>Hvis studenten nevner andre funksjoner som er riktige må det også godkjennes. Det som står i parentes trenger ikke være med for å få full uttelling.",
+   "src": "NOKUT apr. 2019, oppg. 6b"
   }
  ]
 }

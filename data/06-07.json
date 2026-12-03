@@ -93,6 +93,32 @@
    "correct": 1,
    "expl": "",
    "src": "NOKUT apr. 2017; apr. 2021, oppg. 98"
+  },
+  {
+   "q": "Hva er cerebellums (lillehjernens) funksjoner?",
+   "options": [
+    "Hørsel og luktesans",
+    "Koordinasjon og balanse",
+    "Språkforståelse og tale",
+    "Regulering av puls og blodtrykk"
+   ],
+   "correct": 1,
+   "expl": "Riktig svar ifølge sensorveiledningen: B.",
+   "src": "NOKUT apr. 2017, oppg. 5.9",
+   "exonly": true
+  },
+  {
+   "q": "Hvor i hjernen er kroppens temperatursenter?",
+   "options": [
+    "I hjernestammen",
+    "I hypotalamus",
+    "I storhjernebarken",
+    "I talamus"
+   ],
+   "correct": 1,
+   "expl": "Riktig svar ifølge sensorveiledningen: B.",
+   "src": "NOKUT aug. 2020, oppg. 7.7",
+   "exonly": true
   }
  ],
  "tf": [
@@ -171,6 +197,34 @@
      "Blodtrykk og hjertefrekvens"
     ]
    ]
+  },
+  {
+   "q": "Koble funksjonene med riktig anatomisk struktur.",
+   "pairs": [
+    [
+     "Her finnes synapser for mange sensoriske nervebaner («koblingsstasjon»)",
+     "Talamus"
+    ],
+    [
+     "Talesenter/språksenter",
+     "Brocas område"
+    ],
+    [
+     "Planlegging av viljestyrte bevegelser i samarbeid med motorisk bark",
+     "Basalgangliene"
+    ],
+    [
+     "Balanse og koordinering av bevegelser",
+     "Cerebellum"
+    ]
+   ],
+   "extra": [
+    "Hypotalamus",
+    "Wernickes område",
+    "Limbiske strukturer",
+    "Hjernestammen"
+   ],
+   "src": "NOKUT apr. 2025, oppg. 16"
   }
  ]
 }

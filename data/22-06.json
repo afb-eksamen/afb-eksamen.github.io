@@ -113,6 +113,19 @@
    "correct": 3,
    "expl": "Fasiten er lest ut fra faget.",
    "src": "NOKUT des. 2020"
+  },
+  {
+   "q": "Hvilket utsagn om hormoners virkning er riktig?",
+   "options": [
+    "Prolaktin fremmer produksjon av brystmelk i melkekjertlene",
+    "Oksytocin produseres i epitelet i melkekjertlene",
+    "Oksytocin hemmer kontraksjon av uterus under fødsel",
+    "Progesteron fremmer at melk drives ut av brystet under amming"
+   ],
+   "correct": 0,
+   "expl": "Riktig svar ifølge sensorveiledningen: Prolaktin fremmer produksjon av brystmelk i melkekjertlene.",
+   "src": "NOKUT apr. 2022, oppg. 28",
+   "exonly": true
   }
  ],
  "match": [
@@ -196,6 +209,28 @@
    "q": "Beskriv funksjonene til oksytocin.",
    "a": "<i>Sensorveiledning (NOKUT april 2026, oppgave 20, 2 poeng):</i><br>Oksytocin stimulerer sammentrekning av livmor (fødsel) (1 poeng) og stimulerer sekresjon av brystmelk (amming) (1 poeng).",
    "src": "NOKUT apr. 2026, oppg. 20"
+  },
+  {
+   "q": "Nevn tre av funksjonene til morkaken/placenta.",
+   "a": "<i>Sensorveiledning (NOKUT april 2019, oppgave 4d, 3 poeng):</i><br>Studenten skal nevne tre av de følgende funksjonene:<br>1. gassutveksling mellom morens og fosterets blod<br>2. opptak av næring og andre stoffer fra morens blod<br>3. utskillelse av avfallsstoffer fra fosterets blod til morens blod<br>4. produksjon av hormoner (hCG og østrogener)<br>5. blokkere for giftige stoffer<br>6. blokkere for smittebærende organismer<br>Det er ikke nødvendig å navngi hormonene som er nevnt i parentesen i punkt 4 for å få full uttelling.",
+   "src": "NOKUT apr. 2019, oppg. 4d"
+  },
+  {
+   "q": "Nevn én virkning av hormonet oksytocin.",
+   "a": "<i>Sensorveiledning (NOKUT april 2019, oppgave 4e, 1 poeng):</i><br>Studenten kan nevne én av de følgende virkningene:<br>• Stimulere sammentrekning av livmor under fødsel.<br>• Stimulere sekresjon av brystmelk ved amming.<br>Andre riktige virkninger av oksytocin må kunne godtas.",
+   "src": "NOKUT apr. 2019, oppg. 4e"
+  },
+  {
+   "q": "En normal fødsel består av tre faser; åpningstiden (åpningsfasen), utdrivningstiden (utdrivningsfasen) og etterbyrdstiden (etterbyrdsfasen). Beskriv hva som skjer i hver av disse tre fasene.",
+   "a": "<i>Sensorveiledning (NOKUT august 2020, oppgave 4e, 3,0 poeng):</i><br>Her forventes følgende:<br>• I løpet av åpningstiden (åpningsfasen) utvides livmorhalsen maksimalt (1 poeng)<br>• Utdrivningstiden (utdrivningsfasen) er tiden fra livmorhalsen er helt utvidet til barnet er født (1 poeng)<br>• Etterbyrdstiden (etterbyrdsfasen) er tiden fra barnet er født til etterbyrden (morkaken med fosterhinnene og navlestrengen) er presset ut (1 poeng)",
+   "src": "NOKUT aug. 2020, oppg. 4e",
+   "exonly": true
+  },
+  {
+   "q": "Nevn én av funksjonene til morkaken/placenta",
+   "a": "<i>Sensorveiledning (NOKUT april 2024, oppgave 35, 1,0 poeng):</i><br>En av følgende funksjoner:<br>• Fungerer som fosterets lunger/ gassutveksling mellom morens og fosterets blod.<br>• Fungerer som fosterets mage-tarmkanal/ opptak av næringsstoffer og andre stoffer (f.eks. antistoffer) fra morens blod.<br>• Fungerer som fosterets nyrer/ utskillelse/overføring av avfallsstoffer fra fosterets blod til morens blod.<br>• Er en viktig endokrin kjertel/ produksjon av hormoner (hCG og østrogener).",
+   "src": "NOKUT apr. 2024, oppg. 35",
+   "exonly": true
   }
  ]
 }

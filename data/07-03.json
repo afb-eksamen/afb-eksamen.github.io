@@ -65,6 +65,18 @@
    "correct": 3,
    "expl": "",
    "src": "NOKUT apr. 2023, oppg. 25"
+  },
+  {
+   "q": "Hva menes med overført (referert) smerte?",
+   "options": [
+    "Smerte som skyldes stimulering av smertereseptorer i indre organer, men oppfattes å komme fra et hudområde",
+    "Smerte som skyldes nerveimpulser som utløses andre steder i smertebanene enn i smertereseptoren",
+    "Smerte som oppfattes sterkere enn det stimuleringen av smertereseptoren skulle tilsi",
+    "Smerte som skyldes at nerveimpulser ledes fra sensorisk bark til andre områder i hjernen"
+   ],
+   "correct": 0,
+   "expl": "Ved overført smerte oppleves smerte fra et indre organ som om den kommer fra et hudområde.",
+   "src": "NOKUT des. 2019, oppg. 7.5"
   }
  ],
  "tf": [
@@ -96,6 +108,18 @@
    "q": "Forklar hvorfor en pasient med hjerteinfarkt kan få smerter i venstre arm.",
    "a": "Det er <b>overført smerte</b>. Fibrer fra hjertet og huden på venstre arm går inn i <b>samme ryggmargssegment</b> og deler nervebane, så hjernen tolker smerten som om den kommer fra armen.",
    "src": "Øvingsoppgave"
+  },
+  {
+   "q": "Hva er betegnelsen på smerte som utløses andre steder i smertebanene enn i smertereseptorer/nociseptorer?",
+   "a": "<i>Sensorveiledning (NOKUT august 2020, oppgave 6d, 1,0 poeng):</i><br>Nevrogen/nevropatisk smerte. (1 poeng)",
+   "src": "NOKUT aug. 2020, oppg. 6d",
+   "exonly": true
+  },
+  {
+   "q": "Beskriv hva som menes med begrepet overført smerte (referred pain).",
+   "a": "<i>Sensorveiledning (NOKUT august 2020, oppgave 6e, 2,0 poeng):</i><br>Smerte som skyldes stimulering av smertereseptorer et sted (oftest indre organer) men som oppfattes å komme fra et annet område (oftest fra hud eller muskler). (2 poeng)<br>Dersom studenten kun gir et konkret eksempel gir dette 1 poeng.",
+   "src": "NOKUT aug. 2020, oppg. 6e",
+   "exonly": true
   }
  ]
 }

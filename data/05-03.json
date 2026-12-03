@@ -90,6 +90,58 @@
    "correct": 2,
    "expl": "Sener og leddbånd er fast bindevev.",
    "src": "NOKUT des. 2016; aug. 2020"
+  },
+  {
+   "q": "Hvilket utsagn om vev er riktig?",
+   "options": [
+    "Bruskvev inneholder rikelig med blodårer",
+    "Løst bindevev gir mekanisk styrke til sener og leddbånd",
+    "Bruskvev er slitesterkt og har stor mekanisk styrke",
+    "Fettvev består av fast bindevev"
+   ],
+   "correct": 2,
+   "expl": "Riktig svar ifølge sensorveiledningen: C.",
+   "src": "NOKUT des. 2016, oppg. 5.5",
+   "exonly": true
+  },
+  {
+   "q": "Hvilket utsagn om vev er riktig?",
+   "options": [
+    "Bruskvev inneholder rikelig med blodårer",
+    "Løst bindevev gir mekanisk styrke til sener og leddbånd",
+    "Bruskvev er slitesterkt og har stor mekanisk styrke",
+    "Fettvev består av fast bindevev"
+   ],
+   "correct": 2,
+   "expl": "Riktig svar ifølge sensorveiledningen: C.",
+   "src": "NOKUT aug. 2020, oppg. 7.3",
+   "exonly": true
+  },
+  {
+   "q": "Hvilket utsagn om vev er riktig?",
+   "options": [
+    "Fettvev gir mekanisk styrke og sammenbinding",
+    "Løst bindevev gir friksjonsfri bevegelse i synovialledd",
+    "Bruskvev forsterker slimhinnene",
+    "Fast bindevev finnes særlig i sener og leddbånd"
+   ],
+   "correct": 3,
+   "expl": "Riktig svar ifølge sensorveiledningen: Fast bindevev finnes særlig i sener og leddbånd.",
+   "src": "NOKUT des. 2021, oppg. 39",
+   "exonly": true
+  },
+  {
+   "q": "Hvilket utsagn om vev er riktig?",
+   "options": [
+    "Fettvev gir mekanisk styrke og sammenbinding",
+    "Løst bindevev gir friksjonsfri bevegelse i synovialledd",
+    "Glatt muskulatur får knokler til å bevege seg",
+    "Fast bindevev finnes særlig i sener og leddbånd"
+   ],
+   "correct": 3,
+   "expl": "Riktig svar ifølge sensorveiledningen: Fast bindevev finnes særlig i sener og leddbånd.",
+   "src": "NOKUT des. 2024, oppg. 16",
+   "exonly": true
   }
  ],
  "fill": [
@@ -140,6 +192,19 @@
      "Inneholder adipocytter"
     ]
    ]
+  }
+ ],
+ "open": [
+  {
+   "q": "Beskriv kjennetegnene ved bruskvev, og nevn to (2) anatomiske strukturer som består av bruskvev.",
+   "a": "<i>Sensorveiledning (NOKUT april 2025, oppgave 34, 2 poeng):</i><br>Bruskvev er slitesterkt, elastisk og har stor mekanisk styrke (0,5 poeng) og mangler blodårer. (0,5 poeng)<br>Bruskvev finnes i mange ulike anatomiske strukturer f.eks. mellomvirvelskiver, nese og menisker i knærne. Andre alternativer må også godkjennes. (0,5 poeng pr eksempel. Bare de to førstnevnte",
+   "src": "NOKUT apr. 2025, oppg. 34"
+  },
+  {
+   "q": "Beskriv funksjonen til osteoblaster.",
+   "a": "<i>Sensorveiledning (NOKUT desember 2024, oppgave 40, 1,0 poeng):</i><br>Osteoblaster er ansvarlig for nydannelse av beinvev. (1 poeng)",
+   "src": "NOKUT des. 2024, oppg. 40",
+   "exonly": true
   }
  ]
 }

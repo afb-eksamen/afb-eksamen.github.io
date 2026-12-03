@@ -117,6 +117,54 @@
    "q": "Nevn det latinske navnet på tre arterier der puls kan palperes, og hvor.",
    "a": "<i>Sensorveiledning (NOKUT april 2026, oppgave 1, 3 poeng):</i><br>Eksempler på arterier der puls kan palperes:<br>• a. radialis - på håndleddet<br>• a. carotis (communis) - på halsen<br>• a. femoralis - i lysken/på låret<br>• a. temporalis (superficialis) - i tinningen<br>• a. brachialis - i albuen<br>• a. poplitea - i knehasen/på baksiden av kneet<br>• a. tibialis posterior - på ankelen<br>• a. dorsalis pedis - på fotryggen<br>1 poeng pr riktig arterie og tilhørende plassering. For at det skal gis poeng må både arterie og plassering være riktig.",
    "src": "NOKUT apr. 2026, oppg. 1; des. 2024; aug. 2022; des. 2023"
+  },
+  {
+   "q": "Beskriv hva som menes med puls, og nevn normalverdier for puls i hvile hos voksne.",
+   "a": "<i>Sensorveiledning (NOKUT desember 2017, oppgave 1b, 2,0 poeng):</i><br>Puls er en trykkbølge som brer seg langs arterien som følge av hjertets kontraksjon. Normalverdi for hvilepuls hos voksne er ca. 50 – 80 slag/minutt (det bør utvises et visst skjønn når det gjelder svarene på normalverdier for puls).",
+   "src": "NOKUT des. 2017, oppg. 1b",
+   "exonly": true
+  },
+  {
+   "q": "Gi en definisjon av blodtrykk.",
+   "a": "<i>Sensorveiledning (NOKUT april 2018, oppgave 1a, 1,0 poeng):</i><br>Blodtrykk er det trykket som oppstår når blodet presser mot blodåreveggen (og når blodåreveggen presser mot blodet).<br>Dersom noen svarer at blodtrykk er minuttvolum x total perifer motstand, godtas også dette. (BT = MV x TPM)",
+   "src": "NOKUT apr. 2018, oppg. 1a",
+   "exonly": true
+  },
+  {
+   "q": "Beskriv begrepene systolisk og diastolisk blodtrykk.",
+   "a": "<i>Sensorveiledning (NOKUT april 2018, oppgave 1b, 2,0 poeng):</i><br>Systolisk blodtrykk: Blodtrykket i arteriene under ventriklenes kontraksjonsfase / sammentrekningsfase. (1 poeng) Diastolisk blodtrykk: Blodtrykket i arteriene i hjertets hvilefase / fyllingsfase; ventriklene er avslappet. (1 poeng)<br>Dersom noen studenter skriver at systolisk blodtrykk er det høyeste trykket i arteriene i løpet av hjertesyklus, og at diastolisk blodtrykk er det laveste trykket i løpet av hjertesyklus, må dette også godkjennes.",
+   "src": "NOKUT apr. 2018, oppg. 1b",
+   "exonly": true
+  },
+  {
+   "q": "Forklar hvilken betydning arteriolene sin diameter har for regulering av det arterielle blodtrykket.",
+   "a": "<i>Sensorveiledning (NOKUT april 2022, oppgave 7, 3,0 poeng):</i><br>• Arteriolenes diameter påvirker total perifer motstand og dermed blodtrykket. (1 poeng)<br>• Blodtrykket øker når arteriolene trekker sammen/får mindre diameter/ (konstriksjon). Blodtrykket synker når arteriolene utvides/får større diameter (dilatasjon). (1 poeng)<br>• Det er den glatte muskulaturen i arteriolene som endrer diameteren på arteriolene. (1 poeng)<br>BT= TPM x MV alene gir ikke uttelling.",
+   "src": "NOKUT apr. 2022, oppg. 7",
+   "exonly": true
+  },
+  {
+   "q": "Velg riktig tall.\nNormalverdi for systolisk blodtrykk hos voksne er: (80, 90, 120 , 145) mmHg\nNormalverdi for diastolisk blodtrykk hos voksne er: (50, 80 , 100, 120) mmHg",
+   "a": "<i>Sensorveiledning (NOKUT august 2022, oppgave 8, 1,0 poeng):</i><br><b>Riktig svar:</b><br>Normalverdi for systolisk blodtrykk hos voksne er: <b>120</b> mmHg Normalverdi for diastolisk blodtrykk hos voksne er: <b>80</b> mmHg<br><br>Automatisk rettet. 0.5 poeng per riktig svar, begge må være riktig for å få poeng.",
+   "src": "NOKUT aug. 2022, oppg. 8",
+   "exonly": true
+  },
+  {
+   "q": "Forklar arteriolenes betydning for regulering av det arterielle blodtrykket.",
+   "a": "<i>Sensorveiledning (NOKUT desember 2022, oppgave 4, 3,0 poeng):</i><br>• Arteriolenes diameter påvirker total perifer motstand og dermed blodtrykket. (1 poeng)<br>• Kandidaten forklarer enten at blodtrykket øker når arteriolene trekkes sammen/får mindre diameter/ (konstriksjon), eller at blodtrykket synker når arteriolene utvides/får større diameter (dilatasjon). (1 poeng)<br>• Det er den glatte muskulaturen i arteriolene som endrer diameteren på arteriolene. (1 poeng) BT= TPM x MV alene gir ikke uttelling.",
+   "src": "NOKUT des. 2022, oppg. 4",
+   "exonly": true
+  },
+  {
+   "q": "Forklar arteriolenes betydning for regulering av det arterielle blodtrykket.",
+   "a": "<i>Sensorveiledning (NOKUT april 2023, oppgave 7, 3,0 poeng):</i><br>Arteriolenes diameter påvirker total perifer motstand og dermed blodtrykket. (1 poeng) Kandidaten forklarer enten at blodtrykket øker når arteriolene trekkes sammen/får mindre diameter/ (konstriksjon), eller at blodtrykket synker når arteriolene utvides/får større diameter (dilatasjon). (1 poeng) Det er den glatte muskulaturen i arteriolene som endrer diameteren på arteriolene. (1 poeng) BT= TPM x MV alene gir ikke uttelling.",
+   "src": "NOKUT apr. 2023, oppg. 7",
+   "exonly": true
+  },
+  {
+   "q": "Nevn det latinske navnet på en arterie hvor man kan palpere (føle med fingrene) puls, og hvor på kroppen denne arterien er plassert.",
+   "a": "<i>Sensorveiledning (NOKUT desember 2024, oppgave 11, 1,0 poeng):</i><br>0.5 poeng for riktig navn på arterie hvor puls kan palperes<br>0.5 poeng for riktig anatomisk plassering av nevnt arterie hvor puls kan palperes<br>Nevnes flere arterier er det kun første nevnte arterie og plassering som skal vurderes.",
+   "src": "NOKUT des. 2024, oppg. 11",
+   "exonly": true
   }
  ]
 }

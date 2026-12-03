@@ -162,6 +162,44 @@
    "expl": "Translasjon, altså oversettelse av mRNA til protein, skjer på ribosomene (2), enten frie i cytosol eller på ru endoplasmatisk retikulum. Transkripsjonen (DNA til mRNA) skjer i kjernen (3).",
    "src": "NOKUT apr. 2022, oppg. 33",
    "img": "img/eks_celle.jpg"
+  },
+  {
+   "q": "Hvilken funksjon har mitokondriene i en celle?",
+   "options": [
+    "Danner ATP",
+    "Danner laktat/melkesyre",
+    "Danner pyruvat/pyrodruesyre",
+    "Danner proteiner"
+   ],
+   "correct": 0,
+   "expl": "Mitokondriene danner mesteparten av cellens ATP.",
+   "src": "NOKUT des. 2019, oppg. 7.3"
+  },
+  {
+   "q": "Hvilken celleorganelle er ansvarlig for aerob energiomsetning?",
+   "options": [
+    "Ribosom",
+    "Endoplasmatisk retikulum",
+    "Mitokondrie",
+    "Golgiapparat"
+   ],
+   "correct": 2,
+   "expl": "Riktig svar ifølge sensorveiledningen: C.",
+   "src": "NOKUT apr. 2017, oppg. 5.3",
+   "exonly": true
+  },
+  {
+   "q": "Hvor i cellen produseres proteiner?",
+   "options": [
+    "På ribosomene",
+    "I celleskjelettet",
+    "I lysosomene",
+    "I golgiapparatet"
+   ],
+   "correct": 0,
+   "expl": "Riktig svar ifølge sensorveiledningen: På ribosomene.",
+   "src": "NOKUT des. 2023, oppg. 35",
+   "exonly": true
   }
  ],
  "match": [
@@ -190,6 +228,29 @@
      "Pakker og sorterer proteiner"
     ]
    ]
+  }
+ ],
+ "open": [
+  {
+   "q": "I hvilket område (1-7) foregår aerob metabolisme?\n1: Golgiapparatet\n2: Ribosomer\n3: DNA\n4: Cellemembran\n5: Lysosom\n6: Cytosol\n7: Mitokondrie",
+   "a": "<i>Sensorveiledning (NOKUT april 2024, oppgave 30, 1,0 poeng):</i><br><b>Riktig svar:</b><br>7: Mitokondrie<br><br>Automatisk rettet Riktig svar: 7 Tallene skal ikke randomiseres",
+   "img": "img/eksx_2024-04_30.jpg",
+   "src": "NOKUT apr. 2024, oppg. 30",
+   "exonly": true
+  },
+  {
+   "q": "I hvilket område (1-7) foregår translasjon av mRNA?\n1: Golgiapparatet\n2: Ribosomer\n3: DNA\n4: Cellemembran\n5: Lysosom\n6: Cytosol\n7: Mitokondrie",
+   "a": "<i>Sensorveiledning (NOKUT april 2024, oppgave 31, 1,0 poeng):</i><br><b>Riktig svar:</b><br>2: Ribosomer<br><br>Automatisk rettet Riktig svar: 2 Tallene skal ikke randomiseres.",
+   "img": "img/eksx_2024-04_31.jpg",
+   "src": "NOKUT apr. 2024, oppg. 31",
+   "exonly": true
+  },
+  {
+   "q": "I hvilket område (1-7) foregår produksjon av proteiner?\n1: Golgiapparatet\n2: Ribosomer\n3: DNA\n4: Cellemembran\n5: Lysosom\n6: Cytosol\n7: Mitokondrie",
+   "a": "<i>Sensorveiledning (NOKUT april 2024, oppgave 32, 1,0 poeng):</i><br><b>Riktig svar:</b><br>2: Ribosomer<br><br>Riktig svar: 2 Tallene skal ikke randomiseres.",
+   "img": "img/eksx_2024-04_32.jpg",
+   "src": "NOKUT apr. 2024, oppg. 32",
+   "exonly": true
   }
  ]
 }

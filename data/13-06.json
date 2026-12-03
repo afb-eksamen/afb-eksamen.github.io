@@ -73,5 +73,18 @@
    "src": "NOKUT aug. 2021, oppg. 34, og apr. 2022, oppg. 10",
    "text": "En vaksine gjør at immunforsvaret eksponeres for [antigen|antistoff] fra patogene mikrober. Hensikten er at immunsystemet ved senere eksponering raskt vil hindre [sykdom|smitte] hos den vaksinerte. Den forsterkede responsen kommer fordi det ble dannet [hukommelsesceller|histamin]. Disse reagerer raskt på mikrobens [antigen|antistoff] ved ny smitte. Responsen skyldes aktivering av det [spesifikke|uspesifikke] immunforsvaret, ved at det raskt mobiliseres [antistoff|antigen] som virker [ekstracellulært|intracellulært], og [T-lymfocytter|B-lymfocytter] som angriper infiserte celler ved intracellulære infeksjoner."
   }
+ ],
+ "open": [
+  {
+   "q": "Beskriv hva som skjer i immunsystemet som følge av vaksinering.",
+   "a": "<i>Sensorveiledning (NOKUT desember 2019, oppgave 4b, 3 poeng):</i><br>• Ved en vaksinering dannes det mange lymfocytter, hukommelsesceller. (1 poeng)<br>• Disse hukommelsescellene vil reagere raskt dersom personen utsettes for samme antigen som i vaksinen. (1 poeng)<br>• Denne responsen kalles immunisering, og kan forhindre at infeksjonssykdom utvikler seg dersom en senere smittes av mikroorganismer med samme antigen som i vaksinen. (1 poeng)",
+   "src": "NOKUT des. 2019, oppg. 4b"
+  },
+  {
+   "q": "Beskriv hva som skjer i immunsystemet ved vaksinering, og hva en ønsker å oppnå med vaksinering.",
+   "a": "<i>Sensorveiledning (NOKUT desember 2024, oppgave 13, 3,0 poeng):</i><br>Ved en vaksinering dannes det mange hukommelsesceller gjennom igangsetting av den spesifikke immunreaksjonen. (1 poeng) Disse hukommelsescellene vil reagere raskt dersom personen utsettes for samme antigen som i vaksinen. (1 poeng) Dette kan forhindre/begrense infeksjonssykdom. (1 poeng)",
+   "src": "NOKUT des. 2024, oppg. 13",
+   "exonly": true
+  }
  ]
 }

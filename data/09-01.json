@@ -173,6 +173,42 @@
    "src": "NOKUT apr. 2023, oppg. 10",
    "img": "img/eks_luft_apr23.jpg",
    "a": "<i>Sensorveiledning (NOKUT april 2023, oppgave 10, 2 poeng):</i><br>Oppgaven: «Sett navn på anatomiske strukturer i respirasjonsorganene.»<br>1. strupelokket/epiglottis<br>2. pleurahinnen<br>3. (venstre) hovedbronkie/bronkie/hovedbronkus/bronchus<br>4. mellomgulvet/diafragma 0.5 poeng per riktig svar"
+  },
+  {
+   "q": "Navngi de åtte nummererte strukturene på illustrasjonen av luftveiene. Du kan bruke norske og/eller latinske benevnelser. Svarene skrives i nummerert listeform på innleveringspapir.",
+   "a": "<i>Sensorveiledning (NOKUT april 2019, oppgave 2a, 4 poeng):</i><br>Det forventes fullstendige benevnelser på latin eller norsk. Godkjenner også at noen benevnelser er skrevet på norsk og noen på latin.<br>1. Nesehule/cavum nasii<br>2. Strupehodet/larynks/larynx<br>3. Luftrør/trakea/trachea<br>4. Høyre lunge/lungevev/alveoler/høyre øvre lungelapp<br>5. Svelget/farynx/pharynx<br>6. Ytre lag av pleura/pleura parietale<br>7. Indre lag av pleura/pleura viscerale<br>8. Venstre hovedluftrørsgrein/venstre hovedbronkus<br>(Andre forslag til benevnelser vurderes skjønnsmessig).<br>Det gis følgende poengfordeling:<br>0 – 1 riktige gir 0 poeng<br>2 – 3 riktige gir 1 poeng<br>4 – 5 riktige gir 2 poeng<br>6 – 7 riktige gir 3 poeng<br>8 riktige gir 4 poeng",
+   "src": "NOKUT apr. 2019, oppg. 2a",
+   "img": "img/eks19a_2a.jpg"
+  },
+  {
+   "q": "Nevn de norske navnene på følgende anatomiske strukturer i luftveiene:\ni. cavum nasi\nii. farynx / pharynx\niii. larynx\niv. trakea / trachea\nv. bronkus / bronchus\nvi. pulmones",
+   "a": "<i>Sensorveiledning (NOKUT desember 2016, oppgave 2a, 3,0 poeng):</i><br>i. Nesehule<br>ii. Svelg<br>iii. Strupehode/strupe<br>iv. Luftrør<br>v. Luftrørsgrein / bronkie<br>vi. Lunger<br>Hvert riktig svar gir 0,5 poeng (maksimalt 3 poeng)",
+   "src": "NOKUT des. 2016, oppg. 2a",
+   "exonly": true
+  },
+  {
+   "q": "Navngi de anatomiske strukturene i de øvre luftveiene.",
+   "a": "<i>Sensorveiledning (NOKUT april 2017, oppgave 2a, 2,0 poeng):</i><br>• Bihulene / sinusene<br>• Nesehule / cavum nasi<br>• Munnhule /cavum oris<br>• Svelg / farynx / pharynx<br>• Strupehodet/larynx må også godtas på grunn av forskjeller i beskrivelsen av hvorvidt larynx tilhører øvre eller nedre luftveier.<br>Fire riktige strukturer gir maks poenguttelling.",
+   "src": "NOKUT apr. 2017, oppg. 2a",
+   "exonly": true
+  },
+  {
+   "q": "Navngi de anatomiske strukturene i de øvre luftveiene. Du velger selv om du vil bruke norske og/eller latinske benevnelser.",
+   "a": "<i>Sensorveiledning (NOKUT april 2018, oppgave 2a, 3,0 poeng):</i><br>Studenten skal navngi følgende strukturer:<br>• bihuler / sinuser<br>• nesehulen / cavum nasi<br>• munnhulen / cavum oris<br>• svelget / farynx / pharynx<br>• strupelokket / epiglottis<br>• strupehodet / larynx<br>Larynx kan også betraktes som del av de nedre luftveiene. I følge fagbeskrivelsen regnes larynx som del av de øvre luftveiene.",
+   "src": "NOKUT apr. 2018, oppg. 2a",
+   "exonly": true
+  },
+  {
+   "q": "Nevn fire av strukturene som inngår i de øvre luftveiene. Du velger om du vil bruke norske og/eller latinske navn på strukturene.",
+   "a": "<i>Sensorveiledning (NOKUT desember 2023, oppgave 1, 2,0 poeng):</i><br>Fire av følgende strukturer:<br>• bihuler/sinuser (kjevebihule/sinus maxillaris og pannebihule/sinus frontalis)<br>• nesehulen/cavum nasi<br>• munnhulen/cavum oris<br>• svelget/farynx/pharynx<br>• strupehodet/larynx (med strupelokket/epiglottis og stemmebånd)<br>0,5 p per riktig svar.",
+   "src": "NOKUT des. 2023, oppg. 1",
+   "exonly": true
+  },
+  {
+   "q": "I hvilken rekkefølge fra farynx og videre nedover i luftveiene kommer de ulike anatomiske\nstrukturene (2 - 6)?\n1. Farynx (står i oppgaven)\n2. Larynx\n3. Trakea\n4. Hovedbronkier\n5. Bronkier\n6. Bronkioler\n7. Alveoler",
+   "a": "<i>Sensorveiledning (NOKUT april 2024, oppgave 1, 1,0 poeng):</i><br><b>Riktig svar:</b><br>1. Farynx (står i oppgaven) 2. Larynx 3. Trakea 4. Hovedbronkier 5. Bronkier 6. Bronkioler 7. Alveoler<br><br>Automatisk rettet. Nedtrekk. Alle må være plassert i riktig rekkefølge for å gi poenguttelling.",
+   "src": "NOKUT apr. 2024, oppg. 1",
+   "exonly": true
   }
  ]
 }

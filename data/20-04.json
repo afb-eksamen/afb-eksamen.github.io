@@ -115,5 +115,23 @@
     ]
    ]
   }
+ ],
+ "open": [
+  {
+   "q": "Nevn hvilken type leddforbindelse mellomvirvelskivene i ryggsøylen er.",
+   "a": "<i>Sensorveiledning (NOKUT april 2025, oppgave 45, 1 poeng):</i><br>Mellomvirvelskivene er bruskforbindelser (1 poeng). Dersom studenten skriver uekte ledd godtas dette også.",
+   "src": "NOKUT apr. 2025, oppg. 45"
+  },
+  {
+   "q": "Illustrasjonen nedenfor viser en ryggvirvel (vertebra) med tilhørende mellomvirvelskive (discus intervertebralis). Navngi strukturene på figuren. Skriv svaret på listeform ved å kombinere hvert tall (1-6) med en bokstav (A-G). Merk at en av bokstavene (A-G) ikke skal brukes.\n\nA. Virvellegeme/corpus vertebralis\nB. Ryggtagg/processus spinosus\nC. Bruskring/fiberbrusk/anulus fibrosus/annulus fibrosus\nD. Virvelhull/virvelkanalen /spinalkanalen/foramen vertebrale/canalis vertebralis\nE. Tverrtagg/processus transversus\nF. Geleaktig, bløt kjerne/nucleus pulposus\nG. Leddtagg/processus articularis",
+   "a": "<i>Sensorveiledning (NOKUT desember 2019, oppgave 4c, 3 poeng):</i><br>Riktig svar er: 1B – 2E – 3D – 4C – 5F – 6A Beskrivelse G skal ikke brukes.<br>0 - 1 riktig gir 0 poeng<br>2 - 3 riktige gir 1 poeng<br>4 - 5 riktige gir 2 poeng<br>6 riktige gir 3 poeng",
+   "src": "NOKUT des. 2019, oppg. 4c",
+   "img": "img/eks19d_4c.jpg"
+  },
+  {
+   "q": "Beskriv en av funksjonene til mellomvirvelskivene.",
+   "a": "<i>Sensorveiledning (NOKUT desember 2019, oppgave 4d, 1 poeng):</i><br>Studenten skal beskrive ett av følgende punkter:<br>• Sørger for bevegelsesutslag i form av rotasjon, fleksjon og ekstensjon. Det godtas også at studenten svarer at mellomvirvelskivene gjør det mulig for ryggvirvlene å bevege seg i forhold til hverandre.<br>• Sørger for at bevegelsesutslagene begrenses slik at ryggmargen ikke kommer i klem<br>• De gir en viss fjæring og støtdemping. Trykket som forplanter seg oppover ryggen når vi trår ned på et hardt underlag, dempes ved at mellomvirvelskivene presses sammen.",
+   "src": "NOKUT des. 2019, oppg. 4d"
+  }
  ]
 }

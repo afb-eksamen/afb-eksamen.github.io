@@ -114,6 +114,70 @@
    "correct": 3,
    "expl": "",
    "src": "NOKUT apr. 2023, oppg. 17"
+  },
+  {
+   "q": "Hvilken type vev omdannes epifyseskivene til etter puberteten?",
+   "options": [
+    "Bruskvev",
+    "Beinvev",
+    "Bindevev",
+    "Epitelvev"
+   ],
+   "correct": 1,
+   "expl": "Når lengdeveksten stopper, forbeines epifyseskivene (bruskvevet erstattes av beinvev).",
+   "src": "NOKUT apr. 2025, oppg. 35"
+  },
+  {
+   "q": "Hvilket utsagn er riktig?",
+   "options": [
+    "Lengdeveksten i en rørknokkel skjer i diafysen",
+    "Rørknokler består av kompakt, men ikke spongiøst beinvev",
+    "Rørknokler har epifyser, diafyse og marghule",
+    "Hos voksne finnes rød beinmarg først og fremst i rørknoklene"
+   ],
+   "correct": 2,
+   "expl": "Riktig svar ifølge sensorveiledningen: C.",
+   "src": "NOKUT apr. 2018, oppg. 7.6",
+   "exonly": true
+  },
+  {
+   "q": "Hvilket utsagn om rørknokler er riktig?",
+   "options": [
+    "Lengdeveksten i en rørknokkel skjer i diafysen",
+    "Rørknokler inneholder ikke spongiøst beinvev",
+    "Rørknokler har epifyser, diafyse og marghule",
+    "Hos voksne finnes rød beinmarg først og fremst i rørknoklene"
+   ],
+   "correct": 2,
+   "expl": "Riktig svar ifølge sensorveiledningen: C.",
+   "src": "NOKUT aug. 2020, oppg. 7.5",
+   "exonly": true
+  },
+  {
+   "q": "Hvor i rørknoklene foregår lengdeveksten?",
+   "options": [
+    "Epifyseskivene",
+    "Diafysen",
+    "Periost",
+    "Beinmargen"
+   ],
+   "correct": 0,
+   "expl": "Riktig svar ifølge sensorveiledningen: Epifyseskivene.",
+   "src": "NOKUT des. 2023, oppg. 52",
+   "exonly": true
+  },
+  {
+   "q": "Hvilket utsagn om knokler er riktig?",
+   "options": [
+    "Periost inneholder ikke smertereseptorer",
+    "Rørknoklenes lengdevekst skjer i epifyseskivene helt til de forbeines («lukkes»)",
+    "Epifyseskivene består av epitelvev og beinvev",
+    "Blodcelleproduserende beinmarg er plassert i rørknokkelens kompakte bein"
+   ],
+   "correct": 1,
+   "expl": "Riktig svar ifølge sensorveiledningen: Rørknoklenes lengdevekst skjer i epifyseskivene helt til de forbeines («lukkes»).",
+   "src": "NOKUT apr. 2024, oppg. 40",
+   "exonly": true
   }
  ],
  "tf": [
@@ -193,6 +257,29 @@
    "q": "Beskriv hvordan en rørknokkel er bygd opp, og nevn fire rørknokler.",
    "a": "<b>Oppbygning</b> (4 p: 7–8 riktige trekk gir 4 p, 5–6 gir 3 p, 3–4 gir 2 p, 1–2 gir 1 p):<br><b>Epifyser</b> i hver ende.<br><b>Vekstskive</b> (epifyseskive) mellom epifyse og diafyse.<br><b>Diafysen</b> (skaftet).<br><b>Kompakt bein</b> ytterst.<br><b>Spongiøst bein</b> innerst (i epifysene).<br><b>Marghule</b>.<br><b>Beinhinne</b> (periost) utenpå.<br><b>Leddbrusk</b> på leddflatene.<br><b>Fire rørknokler</b> (2 p: 4 riktige gir 2 p, 2–3 gir 1 p): for eksempel humerus, radius, ulna, femur, tibia og fibula. Mellomhåndsknokler, fingerknokler, mellomfotsknokler og tåknokler godtas også.",
    "src": "NOKUT aug. 2018; aug. 2019"
+  },
+  {
+   "q": "Nevn i hvilken type knokler det hovedsakelig finnes rød beinmarg hos voksne.",
+   "a": "<i>Sensorveiledning (NOKUT april 2025, oppgave 44, 1 poeng):</i><br>Hos voksne er rød beinmarg hovedsakelig i flate knokler.",
+   "src": "NOKUT apr. 2025, oppg. 44"
+  },
+  {
+   "q": "Beskriv hvilken funksjon epifyseskivene i rørknoklene har før puberteten.",
+   "a": "<i>Sensorveiledning (NOKUT desember 2017, oppgave 4d, 2,0 poeng):</i><br>Rørknoklenes lengdevekst skjer i epifyseskivene til epifyseskivene forbeines («lukkes») etter puberteten. (2 poeng)",
+   "src": "NOKUT des. 2017, oppg. 4d",
+   "exonly": true
+  },
+  {
+   "q": "Sett inn riktig ord i teksten under.\nNavnet på bindevevshinnen som dekker utsiden av knoklene er ( periost - osteocyttene –\nperitoneum - osteoner)\nDu får et spark mot skinnebeinet i leggen som kjennes smertefullt.\nNerveendene som registrerer smertestimuli, er plassert i ( periost - osteocyttene – peritoneum -\nosteoner).",
+   "a": "<i>Sensorveiledning (NOKUT desember 2021, oppgave 30, 2,0 poeng):</i><br><b>Riktig svar:</b><br>Navnet på bindevevshinnen som dekker utsiden av knoklene er <b>periost</b> Du får et spark mot skinnebeinet i leggen som kjennes smertefullt. Nerveendene som registrerer smertestimuli, er plassert i <b>periost</b>.<br><br>Automatisk rettet. 1 poeng pr riktig svar.",
+   "src": "NOKUT des. 2021, oppg. 30",
+   "exonly": true
+  },
+  {
+   "q": "Sett inn riktig ord.\nBindevevshinna som dekker utsiden av knoklene kalles ( periost , perikard, perineum,\nperitoneum).",
+   "a": "<i>Sensorveiledning (NOKUT april 2022, oppgave 45, 1,0 poeng):</i><br><b>Riktig svar:</b><br>Bindevevshinna som dekker utsiden av knoklene kalles <b>periost</b>.",
+   "src": "NOKUT apr. 2022, oppg. 45",
+   "exonly": true
   }
  ]
 }

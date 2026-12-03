@@ -86,6 +86,27 @@
    "correct": 2,
    "expl": "Enzymer øker hastigheten. ATP frakter energi.",
    "src": "NOKUT des. 2023, oppg. 38"
+  },
+  {
+   "q": "Hva er et gen?",
+   "options": [
+    "Alt DNA i kjønnskromosomene",
+    "Deler av DNA som er oppskriften på et bestemt karbohydrat",
+    "Et område av DNA som koder for et bestemt protein",
+    "Alle nukleotidene i hele DNA-molekylet"
+   ],
+   "correct": 2,
+   "expl": "Riktig svar ifølge sensorveiledningen: C.",
+   "src": "NOKUT aug. 2020, oppg. 7.2",
+   "exonly": true
+  }
+ ],
+ "open": [
+  {
+   "q": "Nevn hvor i cellen gener finnes, og nevn hva et gen er oppskrift på.",
+   "a": "<i>Sensorveiledning (NOKUT desember 2024, oppgave 44, 2,0 poeng):</i><br>Gener finnes i cellekjernen. (1 poeng) Et gen er oppskriften på et bestemt protein. (1 poeng) Dersom studenten også i tillegg svarer at gener finnes i mitokondriene, er dette riktig, men er ikke nødvendig for full poengsum.",
+   "src": "NOKUT des. 2024, oppg. 44",
+   "exonly": true
   }
  ]
 }

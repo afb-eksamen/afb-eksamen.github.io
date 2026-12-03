@@ -97,5 +97,25 @@
    "a": "Insulin gjør at glukose lagres som <b>glykogen</b> i lever og muskler. Fulle lagre → <b>fett</b> i lever og fettvev (lipogenese).",
    "src": "Øvingsoppgave"
   }
+ ],
+ "match": [
+  {
+   "q": "Øker eller reduserer prosessene i leveren glukosemengden i blodet?",
+   "pairs": [
+    [
+     "Glukoneogenese",
+     "Øker blodglukosen"
+    ],
+    [
+     "Glykogennedbrytning",
+     "Øker blodglukosen"
+    ],
+    [
+     "Glykogensyntese",
+     "Reduserer blodglukosen"
+    ]
+   ],
+   "src": "NOKUT apr. 2025, oppg. 32"
+  }
  ]
 }

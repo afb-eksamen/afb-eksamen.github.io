@@ -93,6 +93,36 @@
      "Glatt   "
     ]
    ]
+  },
+  {
+   "q": "Koble de nevnte strukturene med riktig type muskulatur.",
+   "pairs": [
+    [
+     "Tarmveggen",
+     "Glatt muskulatur"
+    ],
+    [
+     "Atriene",
+     "Hjertemuskulatur"
+    ],
+    [
+     "Bronkiolene",
+     "Glatt muskulatur"
+    ],
+    [
+     "Respirasjonsmusklene",
+     "Skjelettmuskulatur"
+    ],
+    [
+     "m. quadriceps femoris",
+     "Skjelettmuskulatur"
+    ],
+    [
+     "Aorta",
+     "Glatt muskulatur"
+    ]
+   ],
+   "src": "NOKUT apr. 2025, oppg. 46"
   }
  ],
  "open": [
@@ -105,6 +135,56 @@
    "q": "Beskriv to funksjoner til glatt muskulatur.",
    "a": "<i>Sensorveiledning (NOKUT april 2026, oppgave 30, 2 poeng):</i><br>• Kontrollerer kroppsåpninger/sfinktere, som for eksempel tømning av tarm og urinblære.<br>• Sørger for peristaltiske bevegelser i for eksempel ureter, øsofagus, tarm og eggledere.<br>• Regulerer blodårenes diameter ved kontraksjon eller relaksasjon for å påvirke blodstrøm og blodtrykk.<br>• Regulerer luftrørenes diameter ved kontraksjon eller relaksasjon for å påvirke luftstrøm.<br>Bare de første to funksjonene kandidaten beskriver sensureres. Max 2 poeng. Andre riktige svar skal også gi poeng.<br>1 poeng per riktig svar",
    "src": "NOKUT apr. 2026, oppg. 30"
+  },
+  {
+   "q": "Nevn fire av musklenes funksjoner.",
+   "a": "<i>Sensorveiledning (NOKUT april 2019, oppgave 5a, 2 poeng):</i><br>Studenten kan nevne fire av følgende funksjoner:<br>• bevegelse<br>• kontroll av kroppsstilling<br>• støtte og beskyttelse av indre organer<br>• kontroll av kroppsåpninger<br>• peristaltikk<br>• regulering av blodstrøm<br>• bidrar til jevn kroppstemperatur<br>• ventilasjon<br>Andre forslag til formuleringer må kunne godtas, for eksempel bevegelse av tarmene i stedet for peristaltikk osv.<br>Det gis følgende poengfordeling:<br>0 – 1 riktige gir 0 poeng<br>2 – 3 riktige gir 1 poeng<br>4 riktige gir 2 poeng",
+   "src": "NOKUT apr. 2019, oppg. 5a"
+  },
+  {
+   "q": "Kroppen har tre hovedtyper muskulatur (muskelvev), hvorav den ene er hjertemuskulatur (hjertemuskelvev). Nevn de to andre hovedtypene muskulatur (muskelvev) og gi et eksempel på hvor hver av disse finnes i kroppen.",
+   "a": "<i>Sensorveiledning (NOKUT april 2019, oppgave 5b, 3 poeng):</i><br>Skjelettmuskulatur/skjelettmuskelvev:<br>- Finnes i bevegelsesapparatet.<br>Glatt muskulatur/glatt muskelvev:<br>- Finnes hovedsakelig i indre organer og blodårer (det er tilstrekkelig at studenten nevner en av disse)<br>Dersom studenten i stedet gir konkrete eksempler på skjelettmuskler (f. eks. musculus biceps) eller konkrete eksempler på hvor glatt muskulatur finnes (f. eks. i luftveiene), må dette godtas.<br>Det gis 1 poeng for å nevne begge typene muskulatur (muskelvev) og 1 poeng for hvert eksempel. Maks 3 poeng.",
+   "src": "NOKUT apr. 2019, oppg. 5b"
+  },
+  {
+   "q": "Nevn hvilken del av nervesystemet som påvirker hver av de tre typene muskulatur (muskelvev).",
+   "a": "<i>Sensorveiledning (NOKUT april 2019, oppgave 5c, 3 poeng):</i><br>Skjelettmuskulatur/skjelettmuskelvev:<br>- Påvirkes av det (somatisk) motoriske nervesystemet. (1 poeng)<br>Glatt muskulatur/glatt muskelvev:<br>- Påvirkes av det autonome nervesystemet. (1 poeng)<br>Hjertemuskulatur/hjertemuskelvev:<br>- Påvirkes av det autonome nervesystemet. (1 poeng)",
+   "src": "NOKUT apr. 2019, oppg. 5c"
+  },
+  {
+   "q": "Nevn de tre hovedtypene muskulatur (muskelvev) og gi ett eksempel på hvor i kroppen vi finner hver av de tre muskeltypene.",
+   "a": "<i>Sensorveiledning (NOKUT desember 2019, oppgave 4e, 3 poeng):</i><br>• Skjelettmuskulatur/tverrstripet muskulatur: Finnes i bevegelsesapparatet. (1 poeng)<br>• Glatt muskulatur: Finnes hovedsakelig i indre organer (som blære, tarm, bronkier) og blodårer. (1 poeng)<br>• Hjertemuskulatur: Finnes kun i hjertet. (1 poeng)<br>Hvis studenten kun nevner de tre muskeltypene, gis det kun 1 poeng.",
+   "src": "NOKUT des. 2019, oppg. 4e"
+  },
+  {
+   "q": "Beskriv hvor de tre hovedtypene av muskulatur finnes i kroppen, og hvordan hver av dem påvirkes av nervesystemet.",
+   "a": "<i>Sensorveiledning (NOKUT desember 2017, oppgave 4c, 6,0 poeng):</i><br>Skjelettmuskulatur:<br>- Finnes i bevegelsesapparatet.<br>- Utfører viljestyrte muskelsammentrekninger og påvirkes av det somatisk-motoriske nervesystemet. (2 poeng)<br>Glatt muskulatur:<br>- Finnes hovedsakelig i indre organer og blodårer.<br>- Utfører ikke-viljestyrte muskelsammentrekninger og påvirkes av det autonome nervesystemet. (2 poeng)<br>Hjertemuskulatur:<br>- Finnes bare i hjertet.<br>- Utfører ikke-viljestyrte muskelsammentrekninger og påvirkes av det autonome nervesystemet. (2 poeng)",
+   "src": "NOKUT des. 2017, oppg. 4c",
+   "exonly": true
+  },
+  {
+   "q": "Nevn de tre hovedtypene av muskulatur, og nevn hvilken del av nervesystemet som påvirker hver av disse hovedtypene av muskulatur.",
+   "a": "<i>Sensorveiledning (NOKUT august 2020, oppgave 3c, 4,0 poeng):</i><br>Studenten skal nevne skjelettmuskulatur, glatt muskulatur og hjertemuskulatur. Alle tre må nevnes for å få ett poeng. (1 poeng)<br>Skjelettmuskulatur påvirkes av det motoriske (somatisk-motoriske) nervesystemet (1 poeng) Glatt muskulatur påvirkes av det autonome nervesystemet. (1 poeng) Hjertemuskulatur påvirkes av det autonome nervesystemet. (1 poeng)",
+   "src": "NOKUT aug. 2020, oppg. 3c",
+   "exonly": true
+  },
+  {
+   "q": "Nevn fire av musklenes funksjoner.",
+   "a": "<i>Sensorveiledning (NOKUT august 2020, oppgave 3d, 2,0 poeng):</i><br>• Bevegelse<br>• Kontroll av kroppsstilling<br>• Støtte og beskytte indre organer<br>• Kontroll av kroppsåpninger<br>• Peristaltikk<br>• Regulering av blodstrøm<br>• Bidrar til å opprettholde kroppstemperatur<br>• Ventilasjon<br>• Pumpe blod (hjertemuskel, muskel-vene-pumpe)<br>1- 2 rett gir 1 poeng<br>3- 4 rett 2 poeng<br>Dersom studenten nevner andre riktige momenter enn dem som er nevnt over, må det også tas hensyn til i poengberegningen.<br>Dersom studenten velger å nevne flere enn fire momenter vurderes kun de fire først nevnte.",
+   "src": "NOKUT aug. 2020, oppg. 3d",
+   "exonly": true
+  },
+  {
+   "q": "Nevn tre typer kontraktilt vev. Beskriv hvor de ulike typene kontraktilt vev finnes i kroppen.",
+   "a": "<i>Sensorveiledning (NOKUT april 2022, oppgave 16, 3,0 poeng):</i><br>1. Glatt muskelvev (0,5 poeng). Finnes hovedsakelig i indre organer og blodårer (0,5 poeng).<br>2. Hjertemuskelvev (0,5 poeng). Finnes kun i hjertet (0,5 poeng).<br>3. Skjelettmuskelvev (0,5 poeng). Finnes hovedsakelig i bevegelsesapparatet og er oftest festet til skjelettet (0,5 poeng).<br>Ett poeng per riktig vev med tilhørende beskrivelse. Maksimalt 3 poeng. Væske-, elektrolytt- og syre-base regulering (3",
+   "src": "NOKUT apr. 2022, oppg. 16",
+   "exonly": true
+  },
+  {
+   "q": "Nevn hvor temperaturreguleringssenteret er plassert.",
+   "a": "<i>Sensorveiledning (NOKUT april 2026, oppgave 44, 1,0 poeng):</i><br>",
+   "src": "NOKUT apr. 2026, oppg. 44",
+   "exonly": true
   }
  ]
 }

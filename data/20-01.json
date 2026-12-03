@@ -289,6 +289,61 @@
     "11",
     "7"
    ]
+  },
+  {
+   "q": "Koble navnene på de utvalgte knoklene til riktig nummer (1–20) på illustrasjonen.",
+   "pairs": [
+    [
+     "clavicula",
+     "11"
+    ],
+    [
+     "tibia",
+     "18"
+    ],
+    [
+     "humerus",
+     "13"
+    ],
+    [
+     "radius",
+     "4"
+    ],
+    [
+     "femur",
+     "17"
+    ],
+    [
+     "patella",
+     "7"
+    ],
+    [
+     "costae",
+     "2"
+    ],
+    [
+     "sternum",
+     "12"
+    ],
+    [
+     "scapula",
+     "1"
+    ],
+    [
+     "ulna",
+     "5"
+    ],
+    [
+     "metakarpalknokler",
+     "6"
+    ],
+    [
+     "os coxae",
+     "14"
+    ]
+   ],
+   "img": "img/eks25a_43.jpg",
+   "src": "NOKUT apr. 2025, oppg. 43"
   }
  ],
  "tf": [
@@ -340,6 +395,32 @@
    "src": "NOKUT des. 2023, oppg. 49; des. 2017, oppg. 4b",
    "img": "img/eks_skjelett_des23.jpg",
    "a": "<i>Sensorveiledning (NOKUT desember 2023, oppgave 49, 3 poeng):</i><br>Oppgaven: «Hva er det latinske navnet på rørknoklene mellom:»<br>a) femur (0.5 poeng)<br>b) tibia (0.5 poeng) og fibula (0.5 poeng)<br>c) radius (0.5 poeng) og ulna (0.5 poeng)<br>d) humerus (0.5 poeng)"
+  },
+  {
+   "q": "Beskriv fire av skjelettets funksjoner.",
+   "a": "<i>Sensorveiledning (NOKUT april 2019, oppgave 5d, 4 poeng):</i><br>Fire av følgende funksjoner skal beskrives – 1 poeng pr rett svar:<br>- Knoklene er kroppens reisverk som gjør det mulig å holde kroppen i oppreist stilling. Gir feste for sener og muskler.<br>- Skjelettet gir beskyttelse for indre organer (som for eksempel hjernen, hjertet og lungene).<br>- Skjelettet muliggjør bevegelse gjennom samspill mellom knokler, ledd og muskler.<br>- Blodceller dannes i den røde beinmargen.<br>- Skjelettet er kroppens største minerallager og er særlig viktig for omsetningen av kalsium og fosfat.",
+   "src": "NOKUT apr. 2019, oppg. 5d"
+  },
+  {
+   "q": "Hva heter følgende skjelettstrukturer på latin?\n\n1. Lårbeinet\n2. Ribbein\n3. Skulderbladet\n4. Spolebeinet\n5. Albubeinet\n6. Overarmsbeinet\n7. Brystbeinet\n8. Kragebeinet\n9. Bekkenet\n10. Lårhalsen",
+   "a": "<i>Sensorveiledning (NOKUT desember 2018, oppgave 6a, 5,0 poeng):</i><br>1. Lårbeinet - femur<br>2. Ribbein – costa/costae<br>3. Skulderbladet - scapula<br>4. Spolebeinet - radius<br>5. Albubeinet - ulna<br>6. Overarmsbeinet - humerus<br>7. Brystbeinet - sternum<br>8. Kragebeinet - clavicula<br>9. Bekkenet - pelvis<br>10. Lårhalsen - collum femoris<br>Det gis følgende poengfordeling:<br>1 - 2 riktig gir 1 poeng<br>3 - 4 riktige gir 2 poeng<br>5 - 6 riktige gir 3 poeng<br>7 - 8 riktige gir 4 poeng<br>9 - 10 riktige gir 5 poeng",
+   "src": "NOKUT des. 2018, oppg. 6a",
+   "exonly": true
+  }
+ ],
+ "quiz": [
+  {
+   "q": "Hva er den norske benevnelsen for femur?",
+   "options": [
+    "Overarmsbeinet",
+    "Kragebeinet",
+    "Lårbeinet",
+    "Leggbeinet"
+   ],
+   "correct": 2,
+   "expl": "Riktig svar ifølge sensorveiledningen: C.",
+   "src": "NOKUT des. 2016, oppg. 5.15",
+   "exonly": true
   }
  ]
 }

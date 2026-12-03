@@ -53,6 +53,44 @@
    "correct": 0,
    "expl": "",
    "src": "NOKUT des. 2016; apr. 2024"
+  },
+  {
+   "q": "Når urinblæren er tom, er den indre lukkemuskelen i urinrøret kontrahert for å hindre urin i å renne ut av blæren. Hva stimulerer til kontraksjon av den indre lukkemuskelen?",
+   "options": [
+    "Økt aktivitet i det sensoriske nervesystemet",
+    "Økt aktivitet i det somatisk-motoriske nervesystemet",
+    "Økt aktivitet i det parasympatiske nervesystemet",
+    "Økt aktivitet i det sympatiske nervesystemet"
+   ],
+   "correct": 3,
+   "expl": "Sympatikus holder den indre lukkemuskelen kontrahert. Ved vannlating hemmes sympatikus, og parasympatikus trekker sammen blæreveggen.",
+   "src": "NOKUT apr. 2025, oppg. 41"
+  },
+  {
+   "q": "Hvilket utsagn er riktig?",
+   "options": [
+    "Ved strekk i blæreveggen sendes sensoriske nerveimpulser til ryggmargen",
+    "Parasympatiske nerveimpulser hindrer blæretømming",
+    "Lukkemuskelen/sfinkteren i urinrøret kontraherer (trekker seg sammen) under vannlatning",
+    "Den viljestyrte lukkemuskelen/sfinkteren er styrt av det autonome nervesystemet"
+   ],
+   "correct": 0,
+   "expl": "Riktig svar ifølge sensorveiledningen: A.",
+   "src": "NOKUT des. 2016, oppg. 5.13",
+   "exonly": true
+  },
+  {
+   "q": "Hvilket utsagn om vannlatingsrefleksen er riktig?",
+   "options": [
+    "Den viljestyrte lukkemuskelen er styrt av det autonome nervesystemet",
+    "Lukkemuskelen i urinrøret kontraherer under vannlating",
+    "Nerveimpulser i parasympatiske nerveceller hindrer blæretømming",
+    "Nerveimpulser i sensoriske nerveceller informerer om strekk i blæreveggen"
+   ],
+   "correct": 3,
+   "expl": "Riktig svar ifølge sensorveiledningen: Nerveimpulser i sensoriske nerveceller informerer om strekk i blæreveggen.",
+   "src": "NOKUT apr. 2024, oppg. 16",
+   "exonly": true
   }
  ],
  "match": [
@@ -95,6 +133,41 @@
    "q": "Forklar vannlating hos voksne, også hvordan tømmingen påvirkes via nervesystemet.",
    "a": "<i>Sensorveiledning (NOKUT april 2018, oppgave 4c, 6 poeng):</i><br>Oppgaven: «Forklar vannlating (urinlating) hos voksne. Forklaringen skal inkludere hvordan tømmingen av urinblæren kan påvirkes via nervesystemet.»<br>1) Økt urinvolum medfører strekk i blæreveggen, dermed sendes sensoriske nerveimpulser til vannlatingssenteret i ryggmargen. (2 poeng)<br>2) Parasympatiske nerveimpulser til muskulaturen i blæreveggen gjør at urinblæra trekker seg sammen, samtidig som den indre lukkemuskulaturen i urinrøret slapper av og urinrøret åpnes slik at urinen renner fritt. (2 poeng)<br>3) Kontrollsentre i hjernen kan overstyre vannlatingen bevisst ved at det sendes motoriske nerveimpulser fra hjernen til den viljestyrte lukkemuskelen i urinrøret som kontraherer, og dermed hindres vannlating. (2 poeng)<br>Det forventes ikke at studenten nevner viljestyrt hemning av aktiviteten i de parasympatiske fibrene til blæremuskulaturen.",
    "src": "NOKUT apr. 2018, oppg. 4c (6 p)"
+  },
+  {
+   "q": "Forklar vannlating (urinlating) hos voksne. Forklaringen skal inkludere hvordan tømmingen av urinblæren kan påvirkes via nervesystemet.",
+   "a": "<i>Sensorveiledning (NOKUT desember 2019, oppgave 5e, 5 poeng):</i><br>• Økt urinvolum medfører strekk i blæreveggen, dermed sendes sensoriske nerveimpulser til vannlatingssenteret i ryggmargen. (1 poeng)<br>• Parasympatiske nerveimpulser til muskulaturen i blæreveggen gjør at urinblæra trekker seg sammen, samtidig som den indre lukkemuskulaturen i urinrøret slapper av og urinrøret åpnes slik at urinen renner fritt. (2 poeng)<br>• Kontrollsentre i hjernen kan overstyre vannlatingen bevisst ved at det sendes motoriske nerveimpulser fra hjernen til den viljestyrte lukkemuskelen i urinrøret som kontraherer, og dermed hindres vannlating. (2 poeng)<br>Det forventes ikke at studenten nevner viljestyrt hemning av aktiviteten i de parasympatiske fibrene til blæremuskulaturen.",
+   "src": "NOKUT des. 2019, oppg. 5e"
+  },
+  {
+   "q": "Hvilken virkning har de ulike delene av nervesystemet ved regulering av vannlating?\nSomatisk- Parasympatisk Sensorisk Sympatisk\nmotorisk\nSender informasjon om økt\nstrekk i urinblæra\nStimulerer til sammentrekning\nav blæremuskulaturen\nKontraherer indre\nlukkemuskel\nKontraherer ytre lukkemuskel",
+   "a": "<i>Sensorveiledning (NOKUT april 2022, oppgave 25, 2,0 poeng):</i><br><b>Riktig svar:</b><br>Sender informasjon om økt strekk i urinblæra – Sensorisk<br>Stimulerer til sammentrekning av blæremuskulaturen – Parasympatisk<br>Kontraherer indre lukkemuskel – Sympatisk<br>Kontraherer ytre lukkemuskel – Somatisk-motorisk<br><br>Automatisk rettet. 0,5 poeng pr riktig svar.",
+   "src": "NOKUT apr. 2022, oppg. 25",
+   "exonly": true
+  },
+  {
+   "q": "Hvilken virkning har nervesignaler i de ulike delene av nervesystemet?\nSomatisk- Parasympatisk Sensorisk Sympatisk\nmotorisk\nSender informasjon om økt\nstrekk i urinblæra\nStimulerer til sammentrekning\nav blæremuskulaturen\nKontraherer ikke-viljestyrt\nindre lukkemuskel i urinrøret\nKontraherer viljestyrt ytre\nlukkemuskel i urinrøret",
+   "a": "<i>Sensorveiledning (NOKUT desember 2022, oppgave 38, 2,0 poeng):</i><br><b>Riktig svar:</b><br>Sender informasjon om økt strekk i urinblæra – Sensorisk<br>Stimulerer til sammentrekning av blæremuskulaturen – Parasympatisk<br>Kontraherer ikke-viljestyrt indre lukkemuskel i urinrøret – Sympatisk<br>Kontraherer viljestyrt ytre lukkemuskel i urinrøret – Somatisk-motorisk<br><br>Automatisk rettet. 0,5 poeng pr riktig svar.",
+   "src": "NOKUT des. 2022, oppg. 38",
+   "exonly": true
+  },
+  {
+   "q": "Hvilken virkning har nervesignaler i de ulike delene av nervesystemet når det gjelder\nvannlatning?\nSomatisk- Parasympatisk Sensorisk Sympatisk\nmotorisk\nSender informasjon om økt\nstrekk i urinblæra\nStimulerer til sammentrekning\nav blæremuskulaturen\nKontraherer ikke-viljestyrt\nindre lukkemuskel i urinrøret\nKontraherer viljestyrt ytre\nlukkemuskel i urinrøret",
+   "a": "<i>Sensorveiledning (NOKUT desember 2023, oppgave 24, 2,0 poeng):</i><br><b>Riktig svar:</b><br>Sender informasjon om økt strekk i urinblæra – Sensorisk<br>Stimulerer til sammentrekning av blæremuskulaturen – Parasympatisk<br>Kontraherer ikke-viljestyrt indre lukkemuskel i urinrøret – Sympatisk<br>Kontraherer viljestyrt ytre lukkemuskel i urinrøret – Somatisk-motorisk<br><br>Automatisk rettet 0.5 per riktig.",
+   "src": "NOKUT des. 2023, oppg. 24",
+   "exonly": true
+  },
+  {
+   "q": "Forklar hvordan nervesystemet bidrar til å regulere kroppens blodtrykk.",
+   "a": "<i>Sensorveiledning (NOKUT april 2024, oppgave 8, 6,0 poeng):</i><br>Baroreseptorer i aortabuen og arteria carotis registrerer endringer i kroppens blodtrykk. Nerveimpulser sendes i sensoriske nerveceller til sirkulasjonssenteret i hjernestammen for bearbeiding (1 poeng). Nerveimpulser i det parasympatiske nervesystemet senker hjertefrekvensen. (1 poeng) Nerveimpulser i det sympatiske nervesystemet øker hjertefrekvensen og hjertets kontraktilitet (1 poeng) og gir sammentrekning av blodårer (vasokonstriksjon). (1 poeng) I tillegg stimulerer det sympatiske nervesystemet binyremargens utskillelse av adrenalin som har samme virkning på hjertet og blodårer som sympatiske nerveimpulser. (1 poeng)",
+   "src": "NOKUT apr. 2024, oppg. 8",
+   "exonly": true
+  },
+  {
+   "q": "Forklar hvordan nervesignaler i det viljestyrte nervesystemet påvirker ytre lukkemuskel dersom vannlatning skal utsettes.",
+   "a": "<i>Sensorveiledning (NOKUT desember 2024, oppgave 37, 1,0 poeng):</i><br>Nerveimpulser i motoriske nervefibre fra hjernen til den viljestyrte ytre lukkemuskelen i urinrøret bidrar til at muskelen kontraherer, og dermed hindres vannlating. (1 poeng)",
+   "src": "NOKUT des. 2024, oppg. 37",
+   "exonly": true
   }
  ]
 }

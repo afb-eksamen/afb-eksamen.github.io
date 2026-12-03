@@ -117,6 +117,18 @@
    "correct": 3,
    "expl": "",
    "src": "NOKUT apr. 2021, oppg. 89"
+  },
+  {
+   "q": "Nedenfor er det fire utsagn om hemostasen:\n1. Hemostasen starter med sammentrekning av blodårer (vasokonstriksjon)\n2. Under hemostasen dannes fibrinogen av aktiverte blodplater\n3. Under hemostasen reagerer koagulasjonsfaktorer med hverandre, og det dannes fibrin\n4. Hemostasen er fullført når blodplatepluggen er dannet\nHvilke to utsagn er riktige?",
+   "options": [
+    "Utsagn 1 og 3",
+    "Utsagn 2 og 3",
+    "Utsagn 1 og 4",
+    "Utsagn 2 og 4"
+   ],
+   "correct": 0,
+   "expl": "Hemostasen starter med vasokonstriksjon, og koagulasjonsfaktorene danner fibrin. Fibrinogen lages i leveren, og prosessen er ikke ferdig ved blodplatepluggen.",
+   "src": "NOKUT apr. 2019, oppg. 7.10"
   }
  ],
  "tf": [
@@ -159,6 +171,41 @@
    "q": "Hva kalles prosessen der et koagel løses opp?",
    "a": "<b>Fibrinolyse</b> (1 p). Enzymet plasmin bryter ned fibrinet i koagelet.",
    "src": "NOKUT aug. 2019, oppg. 5f"
+  },
+  {
+   "q": "Beskriv hvordan kroppen stanser en blødning (hemostase).",
+   "a": "<i>Sensorveiledning (NOKUT april 2025, oppgave 13, 3 poeng):</i><br>• Vasokonstriksjon/åresammentrekking slik at blodstrømmen til området reduseres (1 poeng)<br>• Dannelse av blodplateplugg ved at blodplatene kleber seg sammen i skadeområdet og stopper blødningen midlertidig (1 poeng)<br>• Koagulasjon/dannelse av koagel ved at fibrinogen blir aktivert til fibrin, som forsterker blodplatepluggen og holder den på plass. (1 poeng)<br>Noen studenter vil ta med fibrinolysen. Det er fint, men trenger ikke tas med for å gi full poengskår.",
+   "src": "NOKUT apr. 2025, oppg. 13"
+  },
+  {
+   "q": "Når en blodåre skades, igangsettes prosesser som leder til at blødningen stanser. Dette kalles hemostase. Beskriv de tre hovedtrinnene i hemostasen.",
+   "a": "<i>Sensorveiledning (NOKUT desember 2016, oppgave 1e, 4,0 poeng):</i><br>i. Vasokonstriksjon / åresammentrekning. (1 poeng)<br>ii. Dannelse av blodplateplugg: Trombocytter aktiveres og klebes til hverandre (1 poeng)<br>iii. Koagulasjon (dannelse av blodkoagel): Koagulasjonsfaktorene reagerer med hverandre i en bestemt rekkefølge (kaskadereaksjon), og fra plasmaproteinet fibrinogen dannes sluttproduktet fibrin. Fibrintrådene forsterker blodplatepluggen og fanger opp erytrocytter i et koagel. (2 poeng)<br>Noen studenter kan velge å slå sammen noen av punktene ovenfor og ta med fibrinolysen som ett punkt. Så lenge momentene ovenfor er med i tilstrekkelig grad, gir dette full uttelling.",
+   "src": "NOKUT des. 2016, oppg. 1e",
+   "exonly": true
+  },
+  {
+   "q": "Når en blodåre skades, igangsettes prosesser som leder til at blødningen stanser. Dette kalles hemostase. Beskriv hovedtrinnene i hemostasen.",
+   "a": "<i>Sensorveiledning (NOKUT april 2018, oppgave 5b, 4,0 poeng):</i><br>Studenten skal beskrive følgende:<br>• Vasokonstriksjon / åresammentrekning: Glatte muskelceller i åreveggen kontraherer (1 poeng)<br>• Danning av blodplateplugg: Trombocytter aktiveres og klebes til hverandre (1 poeng)<br>• Koagulasjon (danning av blodkoagel): Koagulasjonsfaktorene reagerer med hverandre i en bestemt rekkefølge (kaskadereaksjon), og fra plasmaproteinet fibrinogen dannes sluttproduktet fibrin. Fibrintrådene forsterker blodplatepluggen og fanger opp erytrocytter i et koagel. (2 poeng)<br>Noen studenter kan også velge å i tillegg beskrive fibrinolyse. Dette forventes ikke i svaret.",
+   "src": "NOKUT apr. 2018, oppg. 5b",
+   "exonly": true
+  },
+  {
+   "q": "Når en blodåre skades, starter prosesser som fører til at blødningen stanser. Dette kalles hemostase. Forklar hovedtrinnene i hemostasen.",
+   "a": "<i>Sensorveiledning (NOKUT desember 2018, oppgave 3b, 4,0 poeng):</i><br>Studenten skal beskrive følgende:<br>• Vasokonstriksjon/åresammentrekning: Glatte muskelceller i åreveggen trekker seg sammen, slik at blodstrømmen til skadestedet reduseres. (1 poeng)<br>• Danning av blodplateplugg: Trombocytter aktiveres og klebes til hverandre. (1 poeng)<br>• Koagulasjon: Koagulasjonsfaktorene reagerer med hverandre i en bestemt rekkefølge (kaskadereaksjon). (1 poeng) Fra plasmaproteinet fibrinogen dannes sluttproduktet fibrin. Fibrintrådene forsterker blodplatepluggen og fanger opp erytrocytter i et koagel. (1 poeng)<br>Dersom studenten bare nevner alle de tre trinnene uten nærmere forklaring gir dette maksimalt 2 poeng. For øvrig gis poeng som angitt ovenfor.",
+   "src": "NOKUT des. 2018, oppg. 3b",
+   "exonly": true
+  },
+  {
+   "q": "Sett inn begrepene som mangler i teksten om hemostase.\nEn skadet blodåre vil spontant ( kontrahere ) (dilatere) forutsatt at den har ( glatt muskulatur )\n(trombin) (nitrogenoksid) i blodåreveggen. Dette er med på å redusere akutt blødning.\nTrombocytter som kommer i kontakt med ( kollagen ) (albumin) (erytrocytter) vil bli aktivert\nog danne ( blodplateplugg ) (koagulasjonsfaktorer) (albumin).\nDeretter begynner koagulasjonen. Koagulasjon er en prosess som ( forsterker ) (oppløser)\n(hemmer) blodplatepluggen ved hjelp av ( fibrin ) (plasmin) (trypsin).",
+   "a": "<i>Sensorveiledning (NOKUT april 2022, oppgave 8, 3,0 poeng):</i><br><b>Riktig svar:</b><br>En skadet blodåre vil spontant <b>kontrahere</b> (dilatere) forutsatt at den har <b>glatt muskulatur</b> (trombin) (nitrogenoksid) i blodåreveggen. Dette er med på å redusere akutt blødning. Trombocytter som kommer i kontakt med <b>kollagen</b> (albumin) (erytrocytter) vil bli aktivert og danne <b>blodplateplugg</b> (koagulasjonsfaktorer) (albumin). Deretter begynner koagulasjonen. Koagulasjon er en prosess som <b>forsterker</b> (oppløser) (hemmer) blodplatepluggen ved hjelp av <b>fibrin</b> (plasmin) (trypsin).<br><br>Automatisk rettet. 0,5 poeng per riktig svar . Maksimalt 3 poeng.",
+   "src": "NOKUT apr. 2022, oppg. 8",
+   "exonly": true
+  },
+  {
+   "q": "Beskriv funksjonen trombocytter har i hemostasen.",
+   "a": "<i>Sensorveiledning (NOKUT april 2024, oppgave 6, 1,0 poeng):</i><br>Ved en skade på endotelet i en blodåre aktiveres trombocyttene (ved kontakt med kollagen til å få fangarmer) slik at de klebes til hverandre (0,5 poeng) og danner en blodplateplugg for å stoppe en blødning. (0,5 poeng)",
+   "src": "NOKUT apr. 2024, oppg. 6",
+   "exonly": true
   }
  ]
 }

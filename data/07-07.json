@@ -39,6 +39,56 @@
    "correct": 0,
    "expl": "Direkte og konsensuell lysrefleks.",
    "src": "NOKUT apr. 2021; apr. 2023; apr. 2024"
+  },
+  {
+   "q": "Hva skjer dersom du lyser på pupillen i høyre øye med en lykt?",
+   "options": [
+    "Den høyre pupillen blir mindre, og den venstre pupillen forblir uendret",
+    "Den høyre pupillen blir større, og den venstre pupillen forblir uendret",
+    "Den høyre pupillen blir mindre, og den venstre pupillen blir mindre",
+    "Den høyre pupillen blir større, og den venstre pupillen blir større"
+   ],
+   "correct": 2,
+   "expl": "Pupillrefleksen er konsensuell: lys i ett øye gjør begge pupillene mindre.",
+   "src": "NOKUT apr. 2025, oppg. 21"
+  },
+  {
+   "q": "Hva skjer dersom du lyser på pupillen i høyre øye med en lykt?",
+   "options": [
+    "Den høyre pupillen blir mindre, og den venstre pupillen forblir uendret",
+    "Den høyre pupillen blir større, og den venstre pupillen forblir uendret",
+    "Den høyre pupillen blir mindre, og den venstre pupillen blir mindre",
+    "Den høyre pupillen blir større, og den venstre pupillen blir større"
+   ],
+   "correct": 2,
+   "expl": "Pupillrefleksen er konsensuell: begge pupillene blir mindre.",
+   "src": "NOKUT des. 2019, oppg. 7.6"
+  },
+  {
+   "q": "Hva skjer dersom du lyser på pupillen i høyre øye med en lykt?",
+   "options": [
+    "Den høyre pupillen blir mindre, og den venstre pupillen forblir uendret",
+    "Den høyre pupillen blir større, og den venstre pupillen forblir uendret",
+    "Den høyre pupillen blir mindre, og den venstre pupillen blir mindre",
+    "Den høyre pupillen blir større, og den venstre pupillen blir større"
+   ],
+   "correct": 2,
+   "expl": "Riktig svar ifølge sensorveiledningen: Den høyre pupillen blir mindre, og den venstre pupillen blir mindre.",
+   "src": "NOKUT apr. 2023, oppg. 24",
+   "exonly": true
+  },
+  {
+   "q": "Hva skjer dersom du lyser på pupillen i høyre øye med en lykt?",
+   "options": [
+    "Den høyre pupillen blir mindre, og den venstre pupillen forblir uendret",
+    "Den høyre pupillen blir større, og den venstre pupillen forblir uendret",
+    "Den høyre pupillen blir mindre, og den venstre pupillen blir mindre",
+    "Den høyre pupillen blir større, og den venstre pupillen blir større"
+   ],
+   "correct": 2,
+   "expl": "Riktig svar ifølge sensorveiledningen: Den høyre pupillen blir mindre, og den venstre pupillen blir mindre.",
+   "src": "NOKUT apr. 2024, oppg. 23",
+   "exonly": true
   }
  ],
  "open": [
@@ -46,6 +96,18 @@
    "q": "Hvilke sanser og hvilken del av hjernen samarbeider for å holde balansen?",
    "a": "Leddsans (og muskelspoler), likevektssansen og synet. <b>Lillehjernen</b> koordinerer.",
    "src": "Øvingsoppgave"
+  },
+  {
+   "q": "Nevn det sympatiske nervesystemets innvirkning på:\ni. pupillene\nii. hjertet\niii. luftveiene",
+   "a": "<i>Sensorveiledning (NOKUT desember 2016, oppgave 3e, 2,0 poeng):</i><br>i. Utvidelse av pupillen (0,5 poeng)<br>ii. Økt hjertefrekvens og økt kontraktilitet (1 poeng)<br>iii. Bronkiedilatasjon/utvidelse av luftveiene (0,5 poeng)",
+   "src": "NOKUT des. 2016, oppg. 3e",
+   "exonly": true
+  },
+  {
+   "q": "Hvor blir hormonene som blir frigjort fra hypofysebaklappen produsert?",
+   "a": "<i>Sensorveiledning (NOKUT april 2026, oppgave 18, 1,0 poeng):</i><br>",
+   "src": "NOKUT apr. 2026, oppg. 18",
+   "exonly": true
   }
  ]
 }

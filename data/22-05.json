@@ -90,6 +90,19 @@
    "expl": "Progesteron er lavt til etter eggløsningen, og LH har en kraftig topp rett før eggløsningen. FSH synker etter eggløsningen, og østrogen svinger.",
    "src": "NOKUT des. 2018, oppg. 7.9; aug. 2019, oppg. 7.9",
    "img": "img/eks_mens.jpg"
+  },
+  {
+   "q": "Nedenfor er det fire utsagn om menstruasjonssyklusen:\n1. I follikkelfasen produserer follikkelen store mengder progesteron\n2. Kraftig økning av LH stimulerer eggløsning\n3. FSH stimulerer modning av follikler i eggstokken\n4. Corpus luteum (det gule legemet) produserer lite progesteron\nHvilke to utsagn er riktige?",
+   "options": [
+    "Utsagn 1 og utsagn 3",
+    "Utsagn 2 og utsagn 4",
+    "Utsagn 1 og utsagn 4",
+    "Utsagn 2 og utsagn 3"
+   ],
+   "correct": 3,
+   "expl": "Riktig svar ifølge sensorveiledningen: D.",
+   "src": "NOKUT des. 2018, oppg. 7.10",
+   "exonly": true
   }
  ],
  "tf": [

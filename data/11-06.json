@@ -44,6 +44,24 @@
    "q": "Beskriv funksjonen til muskelvenepumpen og veneklaffene i beina.",
    "a": "<i>Sensorveiledning (NOKUT april 2024, oppgave 7, 3 poeng):</i><br>Oppgaven: «Beskriv funksjonen til veneklaffene og muskel-vene-pumpen i beina.»<br>I beina ligger venene klemt mellom kraftig skjelettmuskulatur. (0.5 poeng) Kontraksjon av skjelettmuskler i bena presser på venene (0.5 poeng), veneklaffer hindrer at blodet strømmer i feil retning i venene (1 poeng), slik at blodstrømmen i venene øker i retning mot hjertet. (1 poeng)",
    "src": "NOKUT des. 2021; des. 2017; aug. 2019; aug. 2020; apr. 2024, oppg. 7"
+  },
+  {
+   "q": "Beskriv funksjonen til muskel-venepumpen og veneklaffene i bena.",
+   "a": "<i>Sensorveiledning (NOKUT desember 2017, oppgave 1c, 2,0 poeng):</i><br>Muskel-venepumpen innebærer at kontraksjon av skjelettmuskler i bena presser på venene, og dette bidrar til at blodstrømmen i venene øker i retning mot hjertet. Veneklaffene gjør at blodet ikke strømmer feil retning i venene.",
+   "src": "NOKUT des. 2017, oppg. 1c",
+   "exonly": true
+  },
+  {
+   "q": "Beskriv funksjonen til muskel-venepumpen og veneklaffene i bena.",
+   "a": "<i>Sensorveiledning (NOKUT august 2020, oppgave 2c, 2,0 poeng):</i><br>Muskel-venepumpen innebærer at kontraksjon av skjelettmuskler i bena presser på venene, og dette bidrar til at blodstrømmen i venene øker i retning mot hjertet. (1 poeng) Veneklaffene gjør at blodet ikke strømmer feil retning i venene. (1 poeng)",
+   "src": "NOKUT aug. 2020, oppg. 2c",
+   "exonly": true
+  },
+  {
+   "q": "Beskriv funksjonene til muskel-venepumpen og veneklaffene i bena.",
+   "a": "<i>Sensorveiledning (NOKUT desember 2021, oppgave 7, 2,0 poeng):</i><br>Muskel-venepumpen innebærer at kontraksjon av skjelettmuskler i bena presser på venene, og dette bidrar til at blodstrømmen i venene øker i retning mot hjertet. (1 poeng) Veneklaffene gjør at blodet ikke strømmer feil retning i venene. (1 poeng)",
+   "src": "NOKUT des. 2021, oppg. 7",
+   "exonly": true
   }
  ]
 }

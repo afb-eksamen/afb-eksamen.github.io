@@ -98,6 +98,31 @@
    "correct": 2,
    "expl": "",
    "src": "NOKUT aug. 2017, oppg. 5.18"
+  },
+  {
+   "q": "Hva er en motorisk enhet?",
+   "options": [
+    "En motorisk nervecelle og alle muskelfibrene denne nervecellen kontrollerer",
+    "En muskelfiber og alle nervecellene som kontrollerer denne muskelfiberen",
+    "To muskler som sammen gir fleksjon og ekstensjon",
+    "En muskel og muskelfascien som hører til denne muskelen"
+   ],
+   "correct": 0,
+   "expl": "En motorisk enhet er ett motonevron og alle muskelfibrene det innerverer.",
+   "src": "NOKUT apr. 2025, oppg. 47"
+  },
+  {
+   "q": "Hva er en motorisk enhet?",
+   "options": [
+    "Flere nerveceller som kontrollerer en muskelfiber",
+    "To muskler som sammen gir fleksjon og ekstensjon",
+    "En motorisk nervecelle og de muskelfibrene nervecellen kontrollerer",
+    "En gruppe muskelfibrer omgitt av en bindevevshinne"
+   ],
+   "correct": 2,
+   "expl": "Riktig svar ifølge sensorveiledningen: En motorisk nervecelle og de muskelfibrene nervecellen kontrollerer.",
+   "src": "NOKUT aug. 2022, oppg. 39",
+   "exonly": true
   }
  ],
  "open": [
@@ -116,6 +141,24 @@
    "src": "NOKUT aug. 2020, oppg. 3b",
    "img": "img/eks_motorisk_aug20.jpg",
    "a": "<i>Sensorveiledning (NOKUT august 2020, oppgave 3b, 3 poeng):</i><br>Oppgaven: «Navngi de fem strukturene på skissen av den motoriske enheten. Du kan velge å bruke norske og/eller latinske navn. Skriv svarene i nummerert listeform.»<br>1. Dendritter<br>2. Akson/nervefiber, eventuelt ranviersk innsnøring/innsnevring i myelinskjeden<br>3. Myelin<br>4. Nerveende/ aksonende (synapser/synapsepunkter/motorisk endeplate godtas)<br>5. Muskelcelle/ muskelfiber (sarkomer godtas)<br>1- 2 rett gir 1 poeng<br>3- 4 rett 2 poeng 5 rett gir 3 poeng"
+  },
+  {
+   "q": "Muskelceller inneholder proteinene aktin og myosin. Beskriv hvordan disse proteinene samvirker ved muskelkontraksjon.",
+   "a": "<i>Sensorveiledning (NOKUT desember 2018, oppgave 4d, 1,0 poeng):</i><br>Myosin «griper tak» i aktin slik at aktin og myosin forskyves i forhold til hverandre og derved forkortes muskelen. (1 poeng)",
+   "src": "NOKUT des. 2018, oppg. 4d",
+   "exonly": true
+  },
+  {
+   "q": "Nevn to endringer som skjer i skjelettmuskulatur som følge av utholdenhetstrening.",
+   "a": "<i>Sensorveiledning (NOKUT desember 2018, oppgave 4e, 2,0 poeng):</i><br>Som følge av utholdenhetstrening øker kapillærnettet rundt muskelfibrene (1 poeng) og antall mitokondrier i muskelfibrene øker (1 poeng)",
+   "src": "NOKUT des. 2018, oppg. 4e",
+   "exonly": true
+  },
+  {
+   "q": "Nevn hvilken nevrotransmitter som overfører nerveimpulser fra motorisk nervecelle til skjelettmuskelcelle.",
+   "a": "<i>Sensorveiledning (NOKUT april 2026, oppgave 14, 1,0 poeng):</i><br>",
+   "src": "NOKUT apr. 2026, oppg. 14",
+   "exonly": true
   }
  ]
 }

@@ -81,6 +81,33 @@
    "correct": 2,
    "expl": "Tarmens eget nervesystem.",
    "src": "NOKUT apr. 2021, oppg. 107"
+  },
+  {
+   "q": "Hvilken del av nervesystemet regulerer tømmingen av ventrikkelinnholdet til tynntarmen?",
+   "options": [
+    "Det autonome nervesystemet",
+    "Det sentrale nervesystemet",
+    "Det sensoriske nervesystemet",
+    "Det somatisk-motoriske nervesystemet"
+   ],
+   "correct": 0,
+   "expl": "Riktig svar ifølge sensorveiledningen: Det autonome nervesystemet.",
+   "src": "NOKUT des. 2023, oppg. 44",
+   "exonly": true
+  }
+ ],
+ "open": [
+  {
+   "q": "Hvilken del av nervesystemet regulerer følgende vev eller organer?\nBare det Bare det Både det Bare det\nsympatiske parasympatiske sympatiske og somatisk-\nnervesystemet nervesystemet det motoriske\nparasympatiske nervesystemet\nnervesystemet\nMyokard i\nventriklene\nSinusknuten\nArterioler i huden\nTarmveggens\nmuskulatur\nInterkostalmuskler\nSvettekjertler",
+   "a": "<i>Sensorveiledning (NOKUT desember 2024, oppgave 19, 3,0 poeng):</i><br><b>Riktig svar:</b><br>Myokard i ventriklene – nervesystemet<br>Sinusknuten – det parasympatiske nervesystemet<br>Arterioler i huden – nervesystemet<br>Tarmveggens muskulatur – det parasympatiske nervesystemet<br>Interkostalmuskler – motoriske nervesystemet<br>Svettekjertler – nervesystemet<br><br>Automatisk rettet. 0.5 poeng per riktig svar.",
+   "src": "NOKUT des. 2024, oppg. 19",
+   "exonly": true
+  },
+  {
+   "q": "Hvilken del av nervesystemet formidler nervesignaler fra sentralnervesystemet til kjertler, glatt muskulatur og hjertemuskulatur?",
+   "a": "<i>Sensorveiledning (NOKUT april 2026, oppgave 16, 1,0 poeng):</i><br>Det autonome nervesystemet. (1 poeng) (Det sympatiske + det parasympatiske nervesystemet er likeverdig riktig svar)",
+   "src": "NOKUT apr. 2026, oppg. 16",
+   "exonly": true
   }
  ]
 }

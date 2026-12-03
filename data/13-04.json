@@ -58,6 +58,26 @@
    "correct": 1,
    "expl": "Primære: rød beinmarg og thymus. Resten er sekundære.",
    "src": "Øvingsoppgave"
+  },
+  {
+   "q": "Hvilket av disse organene er et lymfatisk organ?",
+   "options": [
+    "Lever",
+    "Bukspyttkjertel",
+    "Nyre",
+    "Milt"
+   ],
+   "correct": 3,
+   "expl": "Milten er et lymfatisk organ.",
+   "src": "NOKUT apr. 2019, oppg. 7.5"
+  }
+ ],
+ "open": [
+  {
+   "q": "Navngi fire lymfatiske organer og/eller vev.",
+   "a": "<i>Sensorveiledning (NOKUT desember 2018, oppgave 3d, 2,0 poeng):</i><br>Studenten skal nevne fire av følgende:<br>• rød beinmarg (kun beinmarg godtas også)<br>• thymus<br>• lymfeknuter<br>• svelgmandler (tonsiller)<br>• milten<br>• lymfatisk vev i fordøyelseskanalen<br>• lymfatisk vev i luftveiene (i slimhinnene)<br>• lymfatisk vev i urinveiene (i slimhinnene)<br>Det gis følgende poengfordeling:<br>1 - 2 riktige svar gir 1 poeng<br>3 - 4 riktige svar gir 2 poeng",
+   "src": "NOKUT des. 2018, oppg. 3d",
+   "exonly": true
   }
  ]
 }

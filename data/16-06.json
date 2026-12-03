@@ -73,6 +73,32 @@
    "correct": 0,
    "expl": "",
    "src": "NOKUT apr. 2021, oppg. 69"
+  },
+  {
+   "q": "Hvor i fordøyelseskanalen forgår det meste av absorpsjonen av næringsstoffer?",
+   "options": [
+    "I magesekken",
+    "I tynntarmen",
+    "I tykktarmen",
+    "I endetarmen"
+   ],
+   "correct": 1,
+   "expl": "Riktig svar ifølge sensorveiledningen: I tynntarmen.",
+   "src": "NOKUT des. 2021, oppg. 32",
+   "exonly": true
+  },
+  {
+   "q": "Hvor i fordøyelseskanalen skjer mesteparten av absorpsjonen av næringsstoffer?",
+   "options": [
+    "I magesekken",
+    "I tynntarmen",
+    "I tykktarmen",
+    "I endetarmen"
+   ],
+   "correct": 1,
+   "expl": "Riktig svar ifølge sensorveiledningen: I tynntarmen.",
+   "src": "NOKUT des. 2023, oppg. 45",
+   "exonly": true
   }
  ],
  "match": [
@@ -116,6 +142,17 @@
    "q": "Beskriv forskjeller i slimhinnen i tynntarmen og tykktarmen.",
    "a": "<i>Sensorveiledning (NOKUT desember 2021, oppgave 33, 2 poeng):</i><br>Oppgaven: «Beskriv ulikheter når det gjelder den anatomiske oppbygningen av slimhinnen i tynntarmen (duodenum, jejunum og ileum) og tykktarmen (colon).»<br>Slimhinnen i tynntarmen har tarmtotter og mikrovilli (1 poeng), mens tykktarmen ikke har tarmtotter eller mikrovilli, men inneholder mange slimproduserende celler. (1 poeng)",
    "src": "NOKUT des. 2021, oppg. 33"
+  },
+  {
+   "q": "Nevn de tre avsnittene av tynntarmen i riktig rekkefølge, fra magesekken til tykktarmen.",
+   "a": "<i>Sensorveiledning (NOKUT april 2019, oppgave 3a, 1 poeng):</i><br>Duodenum/tolvfingertarmen, jejunum og ileum. (1 poeng)<br>Alle de tre avsnittene må nevnes for å få 1 poeng.",
+   "src": "NOKUT apr. 2019, oppg. 3a"
+  },
+  {
+   "q": "Beskriv tykktarmens funksjoner.",
+   "a": "<i>Sensorveiledning (NOKUT april 2018, oppgave 6b, 2,0 poeng):</i><br>Tykktarmen (colon) absorberer Na+ og mesteparten av vannet som ikke er tatt opp i tynntarmen (1 poeng)",
+   "src": "NOKUT apr. 2018, oppg. 6b",
+   "exonly": true
   }
  ]
 }

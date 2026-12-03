@@ -73,12 +73,63 @@
    "correct": 1,
    "expl": "",
    "src": "NOKUT aug. 2021, oppg. 52"
+  },
+  {
+   "q": "Hvilket utsagn om pleura er riktig?",
+   "options": [
+    "Hulen mellom de to pleurahinnene er fylt av små mengder luft",
+    "Pleura er en glatt hinne som omgir hver lunge samt utsiden av thorax",
+    "Pleura gjør at gassdiffusjonen i lungene foregår effektivt",
+    "Pleura bidrar til at lungene utvides ved inspirasjon"
+   ],
+   "correct": 3,
+   "expl": "Det indre pleurabladet henger fast i lungen og følger brystveggen ut ved inspirasjon (adhesjon), slik at lungene utvides.",
+   "src": "NOKUT apr. 2025, oppg. 7"
+  },
+  {
+   "q": "Velg riktig plassering for skjoldkjertelen (glandula thyreoidea).",
+   "options": [
+    "I halsregionen",
+    "I hjernen",
+    "I abdomen (bukhulen)",
+    "I thorax (brystkassen)"
+   ],
+   "correct": 0,
+   "expl": "Riktig svar ifølge sensorveiledningen: I halsregionen.",
+   "src": "NOKUT apr. 2024, oppg. 27",
+   "exonly": true
   }
  ],
  "fill": [
   {
    "src": "NOKUT des. 2020, oppg. 3",
    "text": "Når diafragma trekker seg sammen, [øker|minsker] volumet i brysthulen, og trykket i luftveiene blir [lavere|høyere]. Dette kalles [inspirasjon|ekspirasjon]. Luftvolumet som passerer i hvile per syklus kalles [tidevolum|dødvolum|vitalkapasitet]. Pleuras indre lag er festet til [lungeoverflaten|alveoleflaten|bronkialtreet], det ytre til [brystveggen og diafragma|lungeoverflaten|bronkialtreet]. Når brysthulen [utvides|trekkes sammen], følger indre lag med på grunn av [adhesjonskrefter|reduksjonskrefter|kompresjonskrefter]."
+  }
+ ],
+ "open": [
+  {
+   "q": "Beskriv pleurahinnens plassering.",
+   "a": "<i>Sensorveiledning (NOKUT april 2018, oppgave 2e, 3,0 poeng):</i><br>Pleura er en hinne som omgir hver lunge. (1 poeng) Indre lag / blad av pleura er festet til lungenes overflate, mens ytre lag / blad er festet til brystveggen og diafragma. (2 poeng)",
+   "src": "NOKUT apr. 2018, oppg. 2e",
+   "exonly": true
+  },
+  {
+   "q": "Forklar pleurahinnens funksjon ved ventilasjon.",
+   "a": "<i>Sensorveiledning (NOKUT april 2018, oppgave 2f, 3,0 poeng):</i><br>Når brysthulen utvides, vil det ytre laget av pleura trekke med seg det indre laget. (1 poeng) Dette skjer pga. adhesjonskrefter mellom de to bladene. (1 poeng) Da trekkes lungene utover og nedover slik at lungevolumet øker. (1 poeng)",
+   "src": "NOKUT apr. 2018, oppg. 2f",
+   "exonly": true
+  },
+  {
+   "q": "Nevn fire strukturer som avgrenser brystkassen/thorax.",
+   "a": "<i>Sensorveiledning (NOKUT april 2023, oppgave 9, 2,0 poeng):</i><br>• ribbeina/costae<br>• virvelsøylen/ryggsøylen/columna<br>• brystbeinet/sternum<br>• mellomgulvet/diafragma<br>• interkostalmuskulatur<br>0,5 poeng pr rett svar.",
+   "src": "NOKUT apr. 2023, oppg. 9",
+   "exonly": true
+  },
+  {
+   "q": "Beskriv pleurahinnen og funksjonen til pleurahinnen og pleurahulen ved inspirasjon.",
+   "a": "<i>Sensorveiledning (NOKUT april 2024, oppgave 2, 4,0 poeng):</i><br>Pleurahinnen har to lag. Det ytre laget er festet til brystveggen og diafragma, det indre er festet til lungenes overflate. (1 poeng) I pleurahulen mellom pleuralagene et det et tynt væskesjikt. (0,5 poeng) Væsken gir adhesjonskrefter mellom pleurahinnene, slik at de henger tett sammen. (0,5 poeng) Derfor følger lungene med og utvides når brysthulen utvides ved inspirasjon. (1 poeng) Pleuravæsken gir også friksjonsfri bevegelse av lungene. (1 poeng)",
+   "src": "NOKUT apr. 2024, oppg. 2",
+   "exonly": true
   }
  ]
 }

@@ -197,6 +197,53 @@
    "q": "Nevn åtte eksempler på hva blodet transporterer.",
    "a": "<i>Sensorveiledning (NOKUT desember 2018, oppgave 3a, 4 poeng):</i><br>Oppgaven: «Blodets hovedfunksjon er transport. Det som transporteres kan plasseres i ulike kategorier: 1. Gasser 2. Næringsstoffer 3. Avfallsstoffer 4. Blodceller 5. Hormoner 6. Elektrolytter 7. Plasmaproteiner 8. Lipoproteiner Nevn ett eksempel på hva blodet transporterer for hver av disse åtte kategoriene.»<br>Eksempler på hva blodet transporterer kan være:<br>• Gasser: oksygen (O2), karbondioksid (CO2)<br>• Næringsstoffer: glukose, aminosyrer, fettstoffer<br>• Avfallsstoffer: blant annet bilirubin, urinstoff og kreatinin<br>• Blodceller: røde blodceller/erytrocytter, hvite blodceller/leukocytter, blodplater/trombocytter<br>• Hormoner: T3, T4, kortisol, adrenalin, insulin, østrogen mfl.<br>• Elektrolytter: Na+, K+, Ca2+, Mg2+, Cl- mfl.<br>• Plasmaproteiner: albumin, antistoffer, koagulasjonsfaktorer mfl.<br>• Lipoproteiner: kylomikroner, VLDL, LDL, HDL<br>Andre korrekte eksempler innenfor hver gruppe må også godkjennes.<br>Det gis følgende poengfordeling:<br>1 – 2 riktige eksempler gir 1 poeng<br>3 – 4 riktige eksempler gir 2 poeng<br>5 – 6 riktige eksempler gir 3 poeng<br>7 – 8 riktige eksempler gir 4 poeng",
    "src": "NOKUT apr. 2018; des. 2018, oppg. 3a; aug. 2019"
+  },
+  {
+   "q": "Nevn de tre (3) hovedtypene av blodceller og beskriv hovedfunksjonen til hver av dem.",
+   "a": "<i>Sensorveiledning (NOKUT april 2025, oppgave 12, 3 poeng):</i><br>• Erytrocytter (0,5 poeng): transporterer respirasjonsgassene (oksygen og karbondioksid) i blodet. (0,5 poeng)<br>• Leukocytter (0,5 poeng): deltar i immunforsvaret (ved å bekjempe mikroorganismer og fjerne unormale og døde celler). (0,5 poeng)<br>• Trombocytter (0,5 poeng): danner blodplateplugg (som stanser en blødning midlertidig ved blodkarskade). (0,5 poeng)",
+   "src": "NOKUT apr. 2025, oppg. 12"
+  },
+  {
+   "q": "Blodet består av blodceller og plasma. Nevn de tre hovedgruppene av blodceller med både norske og latinske benevnelser.",
+   "a": "<i>Sensorveiledning (NOKUT desember 2016, oppgave 1a, 1,5 poeng):</i><br>- Erytrocytter (røde blodceller)<br>- Leukocytter/levkocytter (hvite blodceller)<br>- Trombocytter (blodplater).<br>0,5 poeng pr riktig (maksimalt 1,5 poeng). Dersom cellebenevnelsene kun er nevnt på norsk, gir det halv uttelling. Det samme gjelder dersom cellebenevnelsene kun er nevnt på latin.",
+   "src": "NOKUT des. 2016, oppg. 1a",
+   "exonly": true
+  },
+  {
+   "q": "Nevn hva plasma består av.",
+   "a": "<i>Sensorveiledning (NOKUT desember 2016, oppgave 1b, 2,5 poeng):</i><br>Plasma består av:<br>- vann<br>- albumin<br>- lipoproteiner (VLDL, LDL, HDL)<br>- koagulasjonsfaktorer<br>- antistoffer (immunglobuliner)<br>- elektrolytter (bl.a. Na+, K+, Cl-, Ca2+)<br>- næringsstoffer (bl.a. glukose, aminosyrer)<br>- avfallsstoffer (bl.a. kreatinin, urea)<br>- hormoner<br>- gasser (oksygen, karbondioksid)<br>- mm.<br>Det gis 0,5 poeng pr punkt av de nevnte punktene. Det er tilstrekkelig at en nevner fem punkter for full uttelling (2,5 poeng).<br>Det er ikke nødvendig å gi eksempler på hvert av punktene for å få full uttelling, men dersom en kun nevner eksempler (for eksempel eksemplene nevnt i parentes) uten å nevne det tilhørende overordnede punktet, gir det noe uttelling. Det må også gjøres en skjønnsmessig vurdering dersom noen nevner andre punkter enn dem som er tatt med i ovennevnte liste.",
+   "src": "NOKUT des. 2016, oppg. 1b",
+   "exonly": true
+  },
+  {
+   "q": "Hvilke fire av de følgende komponentene skal normalt IKKE finnes i urin?\n\n   H+    erytrocytter    glukose    albumin    Na+    kreatinin    urea\n\nSide 13 av 17    leukocytter",
+   "a": "<i>Sensorveiledning (NOKUT desember 2017, oppgave 6d, 2,0 poeng):</i><br>Erytrocytter, leukocytter, glukose, albumin. (2 poeng) Det gis 0,5 poeng for hvert riktig svar. Dersom man nevner flere enn fire komponenter, skal bare de fire førstnevnte vurderes.",
+   "src": "NOKUT des. 2017, oppg. 6d",
+   "exonly": true
+  },
+  {
+   "q": "Hvilke fire av de følgende komponentene skal normalt IKKE finnes i urinen?  leukocytter                                     glukose  kreatinin                                       K+  Na    +  albumin  urea                                            erytrocytter  vann                                            H+",
+   "a": "<i>Sensorveiledning (NOKUT april 2018, oppgave 4a, 2,0 poeng):</i><br>Leukocytter, erytrocytter, albumin, glukose (2 poeng). Det gis 0,5 poeng for hvert riktig svar. Dersom man nevner flere enn fire komponenter, skal bare de fire første vurderes.",
+   "src": "NOKUT apr. 2018, oppg. 4a",
+   "exonly": true
+  },
+  {
+   "q": "Nevn åtte eksempler på hva blodet transporterer.",
+   "a": "<i>Sensorveiledning (NOKUT april 2018, oppgave 5a, 4,0 poeng):</i><br>Eksempler på hva blodet transporterer kan være:<br>• gasser (oksygen (O2), karbondioksid (CO2))<br>• næringsstoffer (glukose, aminosyrer, fettstoffer)<br>• avfallsstoffer (blant annet bilirubin, urinstoff og kreatinin)<br>• blodceller (erytrocytter, leukocytter, trombocytter)<br>• hormoner (T3, T4, kortisol, adrenalin, insulin, østrogen mfl.)<br>• elektrolytter (Na+, K+, Ca2+, Mg2+, Cl- mfl.)<br>• plasmaproteiner (albumin, antistoffer, koagulasjonsfaktorer mfl.)<br>• lipoproteiner (kylomikroner, VLDL, LDL, HDL)<br>• signalstoffer (cytokiner mfl.)<br>• varme<br>Det er tilstrekkelig med åtte eksempler for full uttelling. Dersom man nevner underpunkter innenfor samme kategori (for eksempel glukose, aminosyrer, fettsyrer som er punkter under næringsstoffer), gir hvert av underpunktene uttelling.",
+   "src": "NOKUT apr. 2018, oppg. 5a",
+   "exonly": true
+  },
+  {
+   "q": "Beskriv funksjoner til hver av de tre (3) hovedtypene av blodceller.",
+   "a": "<i>Sensorveiledning (NOKUT desember 2022, oppgave 5, 3,0 poeng):</i><br>Erytrocytter: transporterer oksygen fra lungene til kroppens celler (0,5 poeng) og karbondioksid fra cellene tilbake til lungealveolene. (0,5 poeng) Leukocytter: deltar i immunforsvaret (0,5 poeng) ved å bekjempe mikroorganismer og fjerne unormale og døde celler. (0,5 poeng) Trombocytter: danner blodplateplugg (0, 5 poeng) som stanser en blødning midlertidig ved blodkarskade. (0,5 poeng)",
+   "src": "NOKUT des. 2022, oppg. 5",
+   "exonly": true
+  },
+  {
+   "q": "Hva heter cellene og væsken blodet består av?",
+   "a": "<i>Sensorveiledning (NOKUT desember 2023, oppgave 16, 2,0 poeng):</i><br>Blodet er sammensatt av:<br>• røde blodceller/erytrocytter (0,5 poeng)<br>• hvite blodceller/leukocytter (0,5 poeng)<br>• blodplater/trombocytter (0,5 poeng)<br>• plasma (0,5 poeng)",
+   "src": "NOKUT des. 2023, oppg. 16",
+   "exonly": true
   }
  ]
 }

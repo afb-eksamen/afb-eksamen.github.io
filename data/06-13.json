@@ -77,6 +77,18 @@
    "correct": 0,
    "expl": "",
    "src": "NOKUT apr. 2017, oppg. 5.8"
+  },
+  {
+   "q": "Hvilken hjernenerve innerverer de mimiske musklene i ansiktet?",
+   "options": [
+    "Nervus facialis",
+    "Nervus trigeminus",
+    "Nervus vagus",
+    "Nervus phrenicus"
+   ],
+   "correct": 0,
+   "expl": "N. facialis (hjernenerve VII) styrer de mimiske musklene.",
+   "src": "NOKUT apr. 2025, oppg. 20"
   }
  ],
  "match": [
@@ -125,6 +137,14 @@
      true
     ]
    ]
+  }
+ ],
+ "open": [
+  {
+   "q": "Hvilke av disse anatomiske strukturene tilhører sentralnervesystemet, og hvilke tilhører\ndet perifere nervesystemet?\nSentralnervesystemet Det perifere nervesystem\nHjernenerve V og VII\nRyggmargen\nSpinalnervene\nLillehjernen",
+   "a": "<i>Sensorveiledning (NOKUT april 2026, oppgave 10, 2,0 poeng):</i><br><b>Riktig svar:</b><br>Hjernenerve V og VII – Det perifere nervesystem<br>Ryggmargen – Sentralnervesystemet<br>Spinalnervene – Det perifere nervesystem<br>Lillehjernen – Sentralnervesystemet<br><br>Automatisk rettet. 0,5 poeng pr riktig.",
+   "src": "NOKUT apr. 2026, oppg. 10",
+   "exonly": true
   }
  ]
 }

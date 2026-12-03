@@ -110,6 +110,18 @@
    "correct": 0,
    "expl": "",
    "src": "NOKUT des. 2018, oppg. 7.2"
+  },
+  {
+   "q": "Hvilket utsagn om hørselssansen (hørselen) er riktig?",
+   "options": [
+    "Trommehinnen reflekterer lydbølgene tilbake til omgivelsene",
+    "Øretrompeten leder lydbølgene gjennom mellomøret",
+    "Hårcellene på basilarmembranen registrerer lydbølger med forskjellige frekvenser",
+    "Hørselsbarken i bakhodelappen (occipitallappen) mottar lydbølger"
+   ],
+   "correct": 2,
+   "expl": "Hårcellene på basilarmembranen registrerer ulike frekvenser. Hørselsbarken ligger i tinninglappen.",
+   "src": "NOKUT des. 2019, oppg. 7.7"
   }
  ],
  "open": [
@@ -135,6 +147,29 @@
    "src": "NOKUT apr. 2024, oppg. 22",
    "img": "img/eks_ore_apr24.jpg",
    "a": "<i>Sensorveiledning (NOKUT april 2024, oppgave 22, 3 poeng):</i><br>Oppgaven: «Sett navn på de seks nummererte strukturene (1-6) på illustrasjonen av øret. Du kan velge å bruke norske og/eller latinske benevnelser.»<br>1. Ytre øregang / meatus acusticus externus<br>2. Trommehinnen / membrana tympani<br>3. Hammeren / malleus<br>4. Ambolten / incus<br>5. Hørsels- og likevektsnerven / nervus vestibulocochlearis / hjernenerve VIII/ (her godtas hørselsnerven)<br>6. Sneglehuset / cochlea"
+  },
+  {
+   "q": "Du hører på musikk. Beskriv hvordan lyden ledes gjennom øret og omformes til nervesignaler som ledes til hørselsbarken.",
+   "a": "<i>Sensorveiledning (NOKUT april 2019, oppgave 6d, 3 poeng):</i><br>Følgende momenter bør være med:<br>- Lydbølger ledes inn gjennom ytre øregang og skaper vibrasjoner i trommehinnen. (1 poeng)<br>- Vibrasjonene forplanter seg via mellomøreknoklene (hammeren, ambolten og stigbøylen) til det ovale vinduet. (1 poeng)<br>- Vibrasjonene skaper bevegelse i væsken i sneglehuset. Dette stimulerer sanseceller (hårceller) på basilarmembranen, noe som medfører at det ledes nervesignaler gjennom hørselsnerven og videre til hørselsbarken i hjernen. (1 poeng)",
+   "src": "NOKUT apr. 2019, oppg. 6d"
+  },
+  {
+   "q": "Du hører på radioen. Beskriv hvordan lyden fra radioen ledes gjennom øret og omformes til nerveimpulser som ledes til hørselsbarken.",
+   "a": "<i>Sensorveiledning (NOKUT april 2018, oppgave 3e, 3,5 poeng):</i><br>Følgende momenter bør være med:<br>• Lydbølger ledes inn gjennom ytre øregang og skaper vibrasjoner i trommehinnen (1 poeng)<br>• Vibrasjonene forplanter seg via mellomøreknoklene (hammeren, ambolten og stigbøylen) til det ovale vinduet (1 poeng)<br>• Vibrasjonene skaper bevegelse i væsken i sneglehuset. Dette stimulerer sanseceller (hårceller) på basilarmembranen, noe som medfører at det ledes nerveimpulser gjennom hørselsnerven og videre til hørselsbarken i hjernen (1,5 poeng)",
+   "src": "NOKUT apr. 2018, oppg. 3e",
+   "exonly": true
+  },
+  {
+   "q": "Beskriv funksjonen til hårcellene på basilarmembranen i det indre øret.",
+   "a": "<i>Sensorveiledning (NOKUT august 2020, oppgave 6b, 2,0 poeng):</i><br>Hårcellene på basilarmembranen registrerer lydbølger (1 poeng), og gjør at lydbølger kan omformes til nervesignal i sensoriske nervefibrer. (1 poeng)",
+   "src": "NOKUT aug. 2020, oppg. 6b",
+   "exonly": true
+  },
+  {
+   "q": "Du hører på en podcast. Forklar hvordan lyden ledes gjennom øret og omformes til nerveimpulser som ledes til hørselsbarken.",
+   "a": "<i>Sensorveiledning (NOKUT april 2022, oppgave 41, 4,0 poeng):</i><br>Følgende momenter bør være med:<br>• Lydbølger ledes inn gjennom ytre øregang og skaper vibrasjoner i trommehinnen (1 poeng)<br>• Vibrasjonene forplanter seg via mellomøreknoklene (hammeren, ambolten og stigbøylen) til det ovale vinduet (1 poeng)<br>• Vibrasjonene skaper bevegelse i væsken i sneglehuset. Dette stimulerer sanseceller (hårceller) på basilarmembranen (1 poeng),<br>• noe som medfører at det ledes nerveimpulser gjennom hørselsnerven og videre til hørselsbarken i hjernen (1 poeng)",
+   "src": "NOKUT apr. 2022, oppg. 41",
+   "exonly": true
   }
  ],
  "match": [
@@ -166,6 +201,43 @@
     "Øretrompeten",
     "Hammeren"
    ]
+  },
+  {
+   "q": "Koble navn på strukturene i øret til riktig tall.",
+   "pairs": [
+    [
+     "1",
+     "Ytre øregang"
+    ],
+    [
+     "2",
+     "Trommehinnen"
+    ],
+    [
+     "3",
+     "Hammeren"
+    ],
+    [
+     "4",
+     "Ambolten"
+    ],
+    [
+     "5",
+     "n. vestibulocochlearis"
+    ],
+    [
+     "6",
+     "Cochlea"
+    ]
+   ],
+   "extra": [
+    "Tuba auditiva",
+    "Det ovale vinduet",
+    "n. facialis",
+    "Stigbøylen"
+   ],
+   "img": "img/eks25a_26.jpg",
+   "src": "NOKUT apr. 2025, oppg. 26"
   }
  ]
 }

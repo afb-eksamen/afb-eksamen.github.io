@@ -69,6 +69,18 @@
    "correct": 0,
    "expl": "",
    "src": "NOKUT aug. 2022, oppg. 24"
+  },
+  {
+   "q": "Hva er effekten av ADH (antidiuretisk hormon)?",
+   "options": [
+    "ADH reduserer konsentrasjonen av stoffer i urinen",
+    "ADH reduserer osmolariteten i blodet",
+    "ADH reduserer reabsorpsjonen av vann i nyrene",
+    "ADH øker produksjonen av urin ved blodtrykksfall"
+   ],
+   "correct": 1,
+   "expl": "ADH øker reabsorpsjonen av vann, så blodet blir mindre konsentrert (lavere osmolaritet).",
+   "src": "NOKUT apr. 2025, oppg. 40"
   }
  ],
  "match": [
@@ -137,6 +149,42 @@
    "q": "Beskriv virkningen ADH har på nefronets behandling av vann.",
    "a": "<i>Sensorveiledning (NOKUT desember 2024, oppgave 34, 1 poeng):</i><br>Oppgaven: «Beskriv virkningen ADH (antidiuretisk hormon) har på nefronets behandling av vann.»<br>ADH gjør epitelcellene i distale tubuli og samlerør mer gjennomtrengelige for vann (0.5 poeng), slik at vann reabsorberes ved osmose (0.5 poeng)",
    "src": "NOKUT des. 2024, oppg. 34"
+  },
+  {
+   "q": "ADH (antidiuretisk hormon) deltar i reguleringen av kroppens væskebalanse. Beskriv sammenhengen mellom osmolaritet, ADH og diurese.",
+   "a": "<i>Sensorveiledning (NOKUT desember 2016, oppgave 4d, 4,0 poeng):</i><br>Osmolariteten i blodet påvirker utskillingen av ADH fra hypofysen. Ved økt osmolaritet stimuleres ADH-sekresjonen til blodet. (2 poeng) ADH gjør epitelcellene i distale tubuli og samlerør mer gjennomtrengelige for vann. Resultatet er økt reabsorbsjon av vann og dermed redusert diurese. (2 poeng) Det forventes ikke at studenten forklarer osmolaritetsendringene i plasma og urin. Dersom man nevner at ADH produseres i hypotalamus, er dette riktig, men ikke nødvendig for å full uttelling på oppgaven.",
+   "src": "NOKUT des. 2016, oppg. 4d",
+   "exonly": true
+  },
+  {
+   "q": "Beskriv hvordan ADH (antidiuretisk hormon) regulerer nyrenes reabsorpsjon av vann.",
+   "a": "<i>Sensorveiledning (NOKUT desember 2017, oppgave 6f, 2,0 poeng):</i><br>Det må være rom for noe forskjellige måter å besvare denne oppgaven på. Det gir full uttelling hvis man i besvarelsen har med at ADH gjør veggene i distale tubuli og samlerør mer gjennomtrengelige for vann, slik at mer vann reabsorberes til blodet.<br>Hvis man i stedet velger å besvare oppgaven ved på en tilfredsstillende måte å beskrive at ADH regulerer reabsorpsjonen av vann i nyrene med utgangspunkt i osmolariteten i plasma, må dette også godtas som fullgodt svar. (2 poeng)",
+   "src": "NOKUT des. 2017, oppg. 6f",
+   "exonly": true
+  },
+  {
+   "q": "ADH (antidiuretisk hormon) deltar i reguleringen av kroppens væskebalanse. Forklar sammenhengen mellom blodets osmolaritet, ADH og diurese.",
+   "a": "<i>Sensorveiledning (NOKUT april 2018, oppgave 4b, 4,0 poeng):</i><br>Osmolariteten i blodet påvirker utskillingen av ADH fra hypofysen. Ved økt osmolaritet stimuleres utskillelsen / frigjøringen av ADH til blodet. (2 poeng) ADH gjør epitelcellene i distale tubuli og samlerør mer gjennomtrengelige for vann. Resultatet er økt reabsorbsjon av vann, og dermed redusert diurese. (2 poeng)<br>Det forventes ikke at studenten forklarer osmolaritetsendringene i urin. Dersom man nevner at ADH produseres i hypotalamus, er dette riktig, men ikke nødvendig for å full uttelling på oppgaven.",
+   "src": "NOKUT apr. 2018, oppg. 4b",
+   "exonly": true
+  },
+  {
+   "q": "Beskriv hvordan osmolariteten i plasma og vevsvæske påvirkes av å drikke rent vann.",
+   "a": "<i>Sensorveiledning (NOKUT april 2023, oppgave 29, 1,0 poeng):</i><br>Vann reduserer osmolariteten i plasma og vevsvæske. (1 poeng)",
+   "src": "NOKUT apr. 2023, oppg. 29",
+   "exonly": true
+  },
+  {
+   "q": "Koble sammen beskrivelsene med tilhørende hormon.\nADH: antidiuretisk hormon\nANP/ANF: Atrialt-natriuretisk peptid/atrial natriuretisk faktor\nADH Aldosteron ANP/ANF\nØker reabsorpsjonen av vann og ikke av\nnatrium\nØker reabsorpsjonen av natrium og vann\nReduserer reabsorpsjon av natrium og vann\nSkilles ut fra hypofysebaklappen\nSkilles ut fra binyrebarken\nProduseres i hypotalamus",
+   "a": "<i>Sensorveiledning (NOKUT desember 2023, oppgave 21, 3,0 poeng):</i><br><b>Riktig svar:</b><br>Øker reabsorpsjonen av vann og ikke av natrium – ADH<br>Øker reabsorpsjonen av natrium og vann – Aldosteron<br>Reduserer reabsorpsjon av natrium og vann – ANP/ANF<br>Skilles ut fra hypofysebaklappen – ADH<br>Skilles ut fra binyrebarken – Aldosteron<br>Produseres i hypotalamus – ADH<br><br>Automatisk rettet 0.5 poeng per riktig",
+   "src": "NOKUT des. 2023, oppg. 21",
+   "exonly": true
+  },
+  {
+   "q": "Beskriv virkningen aldosteron har på nefronets behandling av natrium og vann.",
+   "a": "<i>Sensorveiledning (NOKUT desember 2024, oppgave 33, 1,0 poeng):</i><br>Aldosteron stimulerer til økt reabsorpsjon av natrium til blodet (0.5 poeng), og vann reabsorberes dermed også ved osmose (0.5 poeng)",
+   "src": "NOKUT des. 2024, oppg. 33",
+   "exonly": true
   }
  ]
 }

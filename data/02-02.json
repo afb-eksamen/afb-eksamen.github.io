@@ -93,6 +93,18 @@
    "correct": 1,
    "expl": "",
    "src": "NOKUT des. 2017, oppg. 7.2"
+  },
+  {
+   "q": "Hva er proteiner satt sammen av?",
+   "options": [
+    "Nukleotider",
+    "Aminosyrer",
+    "Monosakkarider",
+    "Triglyserider"
+   ],
+   "correct": 1,
+   "expl": "Proteiner er kjeder av aminosyrer bundet sammen med peptidbindinger.",
+   "src": "NOKUT apr. 2025, oppg. 25"
   }
  ]
 }

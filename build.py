@@ -27,6 +27,15 @@ for f in sorted(glob.glob(f"{B}/figs/ch*.py")):
     m = importlib.util.module_from_spec(spec); spec.loader.exec_module(m)
     for k, v in m.FIGS.items():
         figs[k] = v.replace(">", ">" + defs, 1) if "url(#ah)" in v else v
+from poeng import RE, MND, expand, P as PT
+have = {}
+for c in out["chapters"]:
+    for s_ in c["sections"]:
+        for k in ("quiz", "match", "tf", "open", "fill"):
+            for it in s_.get(k, []):
+                for m in RE.finditer(it.get("src", "")):
+                    if m[3]: have.setdefault(f"{m[2]}-{MND[m[1]]:02d}", set()).update(expand(m[3]))
+out["full"] = sorted(k for k, t in PT.items() if t and all(l in have.get(k, ()) for l in t))
 os.makedirs(f"{B}/site", exist_ok=True)
 json.dump(out, open(f"{B}/site/data.json", "w"), ensure_ascii=False, separators=(",", ":"))
 json.dump(figs, open(f"{B}/site/figs.json", "w"), ensure_ascii=False, separators=(",", ":"))

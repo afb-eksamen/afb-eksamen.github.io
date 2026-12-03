@@ -117,6 +117,58 @@
    "correct": 2,
    "expl": "",
    "src": "NOKUT aug. 2018, oppg. 7.8"
+  },
+  {
+   "q": "Hvilket utsagn om kortisol er riktig?",
+   "options": [
+    "Kortisol reduserer glukosenivået i blodet",
+    "Kortisol stimulerer nedbryting av proteiner",
+    "Kortisol reduserer blodtrykket",
+    "Kortisol stimulerer betennelsesprosessen"
+   ],
+   "correct": 1,
+   "expl": "Riktig svar ifølge sensorveiledningen: B.",
+   "src": "NOKUT apr. 2017, oppg. 5.12",
+   "exonly": true
+  },
+  {
+   "q": "Hvilket utsagn er riktig?",
+   "options": [
+    "Adrenalin forsterker effekten av det parasympatiske nervesystemet",
+    "Adrenalin reduserer blodglukosen",
+    "Adrenalin øker hjertefrekvensen og hjertets slagvolum",
+    "Adrenalin reduserer fettsyrekonsentrasjonen i blodet"
+   ],
+   "correct": 2,
+   "expl": "Riktig svar ifølge sensorveiledningen: C.",
+   "src": "NOKUT apr. 2018, oppg. 7.9",
+   "exonly": true
+  },
+  {
+   "q": "Hvilket utsagn om binyrebarkhormonet kortisol sine funksjoner er riktig?",
+   "options": [
+    "Senker blodglukose (blodsukker) ved å stimulere nedbryting av glykogen",
+    "Stimulerer oppbyggingen av proteiner i cytosol",
+    "Stimulerer til DNA-syntese og vekst",
+    "Hemmer immunsystemet"
+   ],
+   "correct": 3,
+   "expl": "Riktig svar ifølge sensorveiledningen: Hemmer immunsystemet.",
+   "src": "NOKUT des. 2022, oppg. 21",
+   "exonly": true
+  },
+  {
+   "q": "Hvilket utsagn om adrenalin er riktig?",
+   "options": [
+    "Adrenalin forsterker effekten av det parasympatiske nervesystemet",
+    "Adrenalin reduserer blodglukosen",
+    "Adrenalin øker hjertefrekvensen og hjertets slagvolum",
+    "Adrenalin reduserer fettsyrekonsentrasjonen i blodet"
+   ],
+   "correct": 2,
+   "expl": "Riktig svar ifølge sensorveiledningen: Adrenalin øker hjertefrekvensen og hjertets slagvolum.",
+   "src": "NOKUT apr. 2023, oppg. 38",
+   "exonly": true
   }
  ],
  "tf": [
@@ -170,6 +222,46 @@
    "q": "Nevn hvilken virkning adrenalin har på hjertet, blodårer i huden og blodtrykket.",
    "a": "<b>Hjertet</b>: <b>raskere og kraftigere sammentrekninger</b>, så minuttvolumet øker.<br><b>Blodårer i huden</b>: <b>trekker seg sammen</b> (vasokonstriksjon).<br><b>Blodtrykket</b>: <b>øker</b>. (3 p)",
    "src": "NOKUT aug. 2018, oppg. 1d"
+  },
+  {
+   "q": "Nevn hvor hormonet kortisol produseres.",
+   "a": "<i>Sensorveiledning (NOKUT april 2019, oppgave 3c, 1 poeng):</i><br>Binyrebarken (binyrene godkjennes også). (1 poeng)",
+   "src": "NOKUT apr. 2019, oppg. 3c"
+  },
+  {
+   "q": "Nevn tre effekter av hormonet kortisol.",
+   "a": "<i>Sensorveiledning (NOKUT april 2019, oppgave 3d, 3 poeng):</i><br>Studenten kan velge tre av følgende effekter:<br>• øker blodglukose (blodsukker)<br>• stimulerer nedbryting av proteiner<br>• hemmer DNA-syntese<br>• stimulerer nedbryting av fett<br>• hemmer immunsystemet",
+   "src": "NOKUT apr. 2019, oppg. 3d"
+  },
+  {
+   "q": "Beskriv tre av funksjonene til binyrebarkhormonet kortisol.",
+   "a": "<i>Sensorveiledning (NOKUT april 2018, oppgave 6e, 3,0 poeng):</i><br>Studenten skal ha med tre av følgende funksjoner for full uttelling (maks 3 poeng):<br>• øker blodglukose (blodsukker) ved å stimulere nedbryting av glykogen i lever og muskler<br>• øker blodglukose ved å stimulere nydanning av glukose i lever (glukoneogenese)<br>• stimulerer nedbryting av proteiner<br>• stimulerer nedbryting av fett<br>• demper betennelsesreaksjoner (flere komponenter i immunforsvaret hemmes, men dette",
+   "src": "NOKUT apr. 2018, oppg. 6e",
+   "exonly": true
+  },
+  {
+   "q": "Hormonet adrenalin forsterker effekten av det sympatiske nervesystemet. Beskriv hvilken virkning adrenalin har på luftveiene.",
+   "a": "<i>Sensorveiledning (NOKUT august 2020, oppgave 1c, 2,0 poeng):</i><br>• Adrenalin fører til at luftveiene utvides/dilateres. (1 poeng)<br>• Det skyldes at adrenalin gir avslapning/relaksasjon av glatt muskulatur i bronkieveggen. (1 poeng)",
+   "src": "NOKUT aug. 2020, oppg. 1c",
+   "exonly": true
+  },
+  {
+   "q": "Nevn to hormoner som øker blodglukose.",
+   "a": "<i>Sensorveiledning (NOKUT august 2020, oppgave 4b, 2,0 poeng):</i><br>To av følgende skal nevnes: Glukagon, adrenalin, kortisol og veksthormon (1 poeng per riktig hormon)<br>Dersom studenten velger å nevne flere enn to hormoner vurderes kun de to førstnevnte.",
+   "src": "NOKUT aug. 2020, oppg. 4b",
+   "exonly": true
+  },
+  {
+   "q": "Merk av om utsagnene om blodglukose er riktige eller gale.\nRiktig Galt\nKortisol bidrar til å redusere blodglukosen\nAdrenalin og glukagon har samme effekt på blodglukosen\nInsulin bidrar til å redusere blodglukosen\nGlukagon bidrar til å øke blodglukosen",
+   "a": "<i>Sensorveiledning (NOKUT april 2023, oppgave 37, 2,0 poeng):</i><br><b>Riktig svar:</b><br>Kortisol bidrar til å redusere blodglukosen – Galt<br>Adrenalin og glukagon har samme effekt på blodglukosen – Riktig<br>Insulin bidrar til å redusere blodglukosen – Riktig<br>Glukagon bidrar til å øke blodglukosen – Riktig",
+   "src": "NOKUT apr. 2023, oppg. 37",
+   "exonly": true
+  },
+  {
+   "q": "Merk av om hormonene bidrar til å øke eller redusere blodglukose.\nØker Reduserer\nblodglukose blodglukose\nKortisol\nAdrenalin\nInsulin\nGlukagon",
+   "a": "<i>Sensorveiledning (NOKUT desember 2023, oppgave 31, 2,0 poeng):</i><br><b>Riktig svar:</b><br>Kortisol – Øker blodglukose<br>Adrenalin – Øker blodglukose<br>Insulin – Reduserer blodglukose<br>Glukagon – Øker blodglukose<br><br>Automatisk rettet 0.5 per riktig",
+   "src": "NOKUT des. 2023, oppg. 31",
+   "exonly": true
   }
  ]
 }

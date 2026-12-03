@@ -86,6 +86,32 @@
    "correct": 2,
    "expl": "Lite negativ feedback, hypofysen «roper».",
    "src": "NOKUT apr. 2021, oppg. 79"
+  },
+  {
+   "q": "Hvilket hormon stimulerer til økt produksjon av brystmelk?",
+   "options": [
+    "Prolaktin",
+    "Aldosteron",
+    "ACTH (adrenokortikotropt hormon)",
+    "FSH (follikkelstimulerende hormon)"
+   ],
+   "correct": 0,
+   "expl": "Riktig svar ifølge sensorveiledningen: A.",
+   "src": "NOKUT apr. 2017, oppg. 5.11",
+   "exonly": true
+  },
+  {
+   "q": "Hvilket hormon stimulerer til økt produksjon av brystmelk?",
+   "options": [
+    "Prolaktin",
+    "Oksytocin",
+    "LH (luteiniserende hormon)",
+    "FSH (follikkelstimulerende hormon)"
+   ],
+   "correct": 0,
+   "expl": "Riktig svar ifølge sensorveiledningen: A.",
+   "src": "NOKUT apr. 2018, oppg. 7.10",
+   "exonly": true
   }
  ],
  "fill": [
@@ -171,6 +197,11 @@
    "q": "Beskriv funksjonen til ADH og til oksytocin.",
    "a": "<i>Sensorveiledning (NOKUT april 2026, oppgave 19, 1 poeng):</i><br>ADH (antidiuretisk hormon) øker reabsorpsjon av vann i distale tubuli (0,5 poeng) og samlerør i nyrene (0,5 poeng).<br><br><i>Sensorveiledning (NOKUT april 2026, oppgave 20, 2 poeng):</i><br>Oksytocin stimulerer sammentrekning av livmor (fødsel) (1 poeng) og stimulerer sekresjon av brystmelk (amming) (1 poeng).",
    "src": "NOKUT apr. 2026, oppg. 19–20"
+  },
+  {
+   "q": "Beskriv to (2) funksjoner som hypotalamus har.",
+   "a": "<i>Sensorveiledning (NOKUT april 2025, oppgave 19, 2 poeng):</i><br>Bare de første to funksjonene kandidaten nevner sensureres. 1 poeng per riktig svar.<br>• Hypotalamus er kontrollsenter for det autonome nervesystemet (1 poeng)<br>• Hypotalamus produserer hormoner («releasing hormones») som stimulerer frisetting av hormoner (ACTH, FSH, LH, Prolaktin, TSH og veksthormon (GH)) fra hypofysens forlapp (1 poeng)<br>• Hypotalamus produserer hormonene (ADH og oksytocin) som skilles ut fra hypofysens baklapp (1 poeng)<br>• I hypotalamus ligger senter for temperaturregulering. Dette fungerer som en termostat (har betydning for feberreaksjonen) (1 poeng)<br>• Hypotalamus regulerer væskebalansen i kroppen (registrerer osmolaritet og regulerer tørstefølelse og produksjon av ADH) (1 poeng)<br>• Hypotalamus regulerer sultfølelse og appetitt (1 poeng)<br>• Hypotalamus påvirker seksualadferd (1 poeng)",
+   "src": "NOKUT apr. 2025, oppg. 19"
   }
  ]
 }

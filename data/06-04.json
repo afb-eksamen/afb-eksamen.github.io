@@ -114,6 +114,29 @@
    "q": "Nevn to funksjoner til cerebrospinalvæsken.",
    "a": "<i>Sensorveiledning (NOKUT august 2022, oppgave 35, 2 poeng):</i><br>Oppgaven: «Nevn to av funksjonene til cerebrospinalvæsken.»<br>Studenten skal nevne to av følgende: Støtdemping; beskytter mot mekanisk skade Ernæring av hjernevevet<br>Volumbuffer<br>1 poeng per punkt, maksimalt 2 poeng.",
    "src": "NOKUT aug. 2022, oppg. 35; aug. 2018"
+  },
+  {
+   "q": "Navngi de tre hjernehinnene i riktig rekkefølge fra hjernens overflate og utover mot kraniet.",
+   "a": "<i>Sensorveiledning (NOKUT april 2019, oppgave 6a, 2 poeng):</i><br>Studenten skal navngi hjernehinnene i følgende rekkefølge:<br>1. pia mater (årehinnen)<br>2. araknoidea (spindelvevshinnen)<br>3. dura mater (senehinnen)<br>Det gis følgende poengfordeling:<br>1 - 2 riktig gir 1 poeng<br>3 riktige gir 2 poeng",
+   "src": "NOKUT apr. 2019, oppg. 6a"
+  },
+  {
+   "q": "Navngi de tre hjernehinnene i riktig rekkefølge fra hjernens overflate og utover mot kraniet.",
+   "a": "<i>Sensorveiledning (NOKUT april 2018, oppgave 3a, 1,5 poeng):</i><br>Studenten skal navngi hjernehinnene i følgende rekkefølge: pia mater (årehinnen), araknoidea (spindelvevshinnen), dura mater (senehinnen). Studenten kan velge å bruke norske og / eller latinske benevnelser.",
+   "src": "NOKUT apr. 2018, oppg. 3a",
+   "exonly": true
+  },
+  {
+   "q": "Hvor finnes cerebrospinalvæsken?",
+   "a": "<i>Sensorveiledning (NOKUT april 2018, oppgave 3b, 2,0 poeng):</i><br>I hjernens ventrikler (1 poeng) og subaraknoidalrommet (rommet mellom pia mater og araknoidea) (1 poeng). Dersom studenten i stedet for å skrive subaraknoidalrommet, nevner at cerebrospinalvæsken omgir hjernen og ryggmargen, må det også godtas.",
+   "src": "NOKUT apr. 2018, oppg. 3b",
+   "exonly": true
+  },
+  {
+   "q": "Beskriv blod-hjernebarrierens funksjon.",
+   "a": "<i>Sensorveiledning (NOKUT desember 2021, oppgave 17, 3,0 poeng):</i><br>Blod-hjernebarrieren er en barriere som hindrer uønskede stoffer å passere fra blodet i kapillærene i hjernen og over til hjernevevet og spinalvæsken. (1 poeng) Vannløselige stoffer kan ikke diffundere over barrieren. (1 poeng) Fettløselige stoffer diffunderer over barrieren. (1 poeng)",
+   "src": "NOKUT des. 2021, oppg. 17",
+   "exonly": true
   }
  ]
 }

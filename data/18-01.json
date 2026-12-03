@@ -77,6 +77,30 @@
    "correct": 3,
    "expl": "",
    "src": "NOKUT apr. 2022, oppg. 12"
+  },
+  {
+   "q": "Nedenfor er det fire utsagn om temperaturreguleringen:\n1. Når vi svetter, øker kroppstemperaturen\n2. Når vi svetter, minsker fordampingen fra huden\n3. Når blodårer i huden utvider seg, øker varmetapet\n4. Når blodårer i huden utvider seg, reduseres kroppstemperaturen\nHvilke to utsagn er riktige?",
+   "options": [
+    "Utsagn 1 og 2",
+    "Utsagn 2 og 3",
+    "Utsagn 1 og 4",
+    "Utsagn 3 og 4"
+   ],
+   "correct": 3,
+   "expl": "Utvidede hudårer gir økt varmetap og senker kroppstemperaturen. Svette senker temperaturen ved fordamping.",
+   "src": "NOKUT apr. 2019, oppg. 7.9"
+  },
+  {
+   "q": "Nedenfor er det fire utsagn om temperaturreguleringen:\n1. Når vi svetter, vil kroppstemperaturen øke\n2. Når vi svetter, vil fordampingen fra huden reduseres\n3. Når blodårer i huden utvider seg, vil varmetapet øke\n4. Når blodårer i huden utvider seg, vil kroppstemperaturen reduseres\nHvilke to utsagn er riktige?",
+   "options": [
+    "Utsagn 1 og 2",
+    "Utsagn 2 og 3",
+    "Utsagn 1 og 4",
+    "Utsagn 3 og 4"
+   ],
+   "correct": 3,
+   "expl": "Utvidede hudårer gir økt varmetap og senker kroppstemperaturen.",
+   "src": "NOKUT des. 2019, oppg. 7.9"
   }
  ],
  "tf": [
@@ -108,6 +132,32 @@
    "q": "Beskriv fire måter kroppen kan utveksle varme med omgivelsene.",
    "a": "<i>Sensorveiledning (NOKUT desember 2023, oppgave 27, 4 poeng):</i><br>Oppgaven: «Beskriv fire forskjellige måter kroppen kan utveksle varme med omgivelsene på.»<br>Studenten får ett poeng ved å beskrive: varmestråling, varmeledning, varmestrømning og fordampning. Det kreves ikke at disse fire begrepene benyttes om studenten gjennom eksempler viser forståelse for hvordan varmeutvekslingen foregår.",
    "src": "NOKUT aug. 2022; des. 2023, oppg. 27"
+  },
+  {
+   "q": "Kroppen kan utveksle varme med omgivelsene på fire ulike måter. Beskriv en av måtene kroppen kan utveksle varme med omgivelsene på.",
+   "a": "<i>Sensorveiledning (NOKUT august 2022, oppgave 18, 2,0 poeng):</i><br>Studenten skal beskrive en av følgende:<br>Varmestråling: Utsendelse av varmeenergi i form av elektromagnetiske bølger/stråler fra hudoverflaten eller mot hudoverflaten.<br>Varmeledning: Utveksling av varme mellom kroppen og gjenstander som den er i fysisk kontakt med.<br>Varmestrømning: Utveksling av varme fra hudoverflaten ved hjelp av bevegelse av luft eller vann. Fordampning: Energikrevende overføring av vannmolekyler fra væsketilstand til gasstilstand fra hudoverflaten.<br>Studentene trenger ikke å bruke rett begrep på varmeutvekslingsprosessen hvis de viser forståelse for prosessene som skjer.<br>Dersom studenten kun nevner, gis 1 poeng.",
+   "src": "NOKUT aug. 2022, oppg. 18",
+   "exonly": true
+  }
+ ],
+ "match": [
+  {
+   "q": "Koble beskrivelsene om kroppens varmetap til omgivelsene med riktig begrep.",
+   "pairs": [
+    [
+     "Varmetap til omgivelsene uten direkte kontakt",
+     "Varmestråling"
+    ],
+    [
+     "Varmetap som skyldes direkte kontakt med gjenstander",
+     "Varmeledning"
+    ],
+    [
+     "Varmetap som følge av luft- eller vannbevegelser",
+     "Varmestrømming"
+    ]
+   ],
+   "src": "NOKUT apr. 2025, oppg. 28"
   }
  ]
 }

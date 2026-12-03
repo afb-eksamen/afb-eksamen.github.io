@@ -108,6 +108,32 @@
    "expl": "3 er livmoren. Egget fester seg i slimhinnen innerst (endometriet).",
    "src": "NOKUT des. 2025, oppg. 38",
    "img": "img/eks_kvinne_des25.jpg"
+  },
+  {
+   "q": "Hvilket utsagn er riktig?",
+   "options": [
+    "Egglederne binder sammen uterus og vagina",
+    "Uterus og vagina er plassert ventralt for urinblæren og urethra",
+    "Befruktning av eggcellen skjer i cervix uteri",
+    "Livmortappen er den nederste delen av cervix uteri"
+   ],
+   "correct": 3,
+   "expl": "Riktig svar ifølge sensorveiledningen: Livmortappen er den nederste delen av cervix uteri.",
+   "src": "NOKUT aug. 2022, oppg. 30",
+   "exonly": true
+  },
+  {
+   "q": "I hvilken anatomisk struktur lagres og modnes eggceller?",
+   "options": [
+    "I uterus",
+    "I ovariene",
+    "I egglederne",
+    "I vagina"
+   ],
+   "correct": 1,
+   "expl": "Riktig svar ifølge sensorveiledningen: I ovariene.",
+   "src": "NOKUT des. 2023, oppg. 41",
+   "exonly": true
   }
  ],
  "match": [
@@ -136,6 +162,19 @@
    "src": "NOKUT apr. 2018, oppg. 4d",
    "img": "img/eks_kvinne_apr18.jpg",
    "a": "<i>Sensorveiledning (NOKUT april 2018, oppgave 4d, 3 poeng):</i><br>Oppgaven: «Navngi de seks nummererte strukturene på illustrasjonen av kvinnens forplantningsorganer. Du kan velge å bruke norske og/eller latinske benevnelser. Svarene skrives i nummerert listeform på innleveringspapir.»<br>1. Eggstokk / ovarium<br>2. Eggleder / salpinx / tuba uterina<br>3. Livmor / uterus<br>4. Skjede / vagina<br>5. Klitoris / clitoris<br>6. De store kjønnsleppene / labia majora (her godtas også kjønnslepper)"
+  },
+  {
+   "q": "Navngi de de seks nummererte strukturene på illustrasjonen av kvinnens forplantningsorganer. Du kan bruke norske og/eller latinske benevnelser. Svarene skrives i nummerert listeform på innleveringspapir.\n\n2 1\n\n3\n\n4\n\n5\n\n6",
+   "a": "<i>Sensorveiledning (NOKUT april 2019, oppgave 4c, 3 poeng):</i><br>Det forventes fullstendige benevnelser på latin eller norsk. Godkjenner også at noen benevnelser er skrevet på norsk og noen på latin.<br>1. Eggstokk/ovarium<br>2. Eggleder/salpinx/tuba uterina<br>3. Livmor/uterus/livmorkroppen/corpus uteri<br>4. Skjede/vagina<br>5. Klitoris/clitoris<br>6. De store/ytre kjønnsleppene/labia majora (her godtas også kjønnslepper)<br>På nummer 3 kan også myometriet godkjennes. På nummer 6 kan også vulva godkjennes.<br>Det gis følgende poengfordeling:<br>0 – 1 riktige gir 0 poeng<br>2 – 3 riktige gir 1 poeng<br>4 – 5 riktige gir 2 poeng<br>6 riktige gir 3 poeng",
+   "src": "NOKUT apr. 2019, oppg. 4c",
+   "img": "img/eks19a_4c.jpg"
+  },
+  {
+   "q": "Koble de nummererte strukturene (1, 3, 4, 6) på illustrasjonen med riktig anatomisk navn.\nIllustrasjonen viser kvinnens kjønnsorganer.\nOvarium Uterus Vagina Labia majora Tuba uterina\n1\n3\n4\n6",
+   "a": "<i>Sensorveiledning (NOKUT april 2024, oppgave 33, 2,0 poeng):</i><br><b>Riktig svar:</b><br>1 – Ovarium<br>3 – Uterus<br>4 – Vagina<br>6 – Labia majora<br><br>Automatisk rettet 0.5 poeng per riktig.",
+   "img": "img/eksx_2024-04_33.jpg",
+   "src": "NOKUT apr. 2024, oppg. 33",
+   "exonly": true
   }
  ]
 }

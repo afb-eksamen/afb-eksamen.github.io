@@ -117,6 +117,18 @@
    "correct": 0,
    "expl": "",
    "src": "NOKUT aug. 2021, oppg. 78"
+  },
+  {
+   "q": "Økt sympatisk stimulering av hjertet fører blant annet til økt slagvolum. Hva skyldes dette?",
+   "options": [
+    "Økt endesystolisk trykk i ventriklene",
+    "Redusert endediastolisk trykk i ventriklene",
+    "Langsommere diastolisk fylling av ventriklene",
+    "Økt kontraksjonskraft i hjertemuskulaturen"
+   ],
+   "correct": 3,
+   "expl": "Sympatikus øker hjertemuskulaturens kontraksjonskraft (kontraktilitet), så mer blod pumpes ut per slag.",
+   "src": "NOKUT apr. 2025, oppg. 3"
   }
  ],
  "tf": [

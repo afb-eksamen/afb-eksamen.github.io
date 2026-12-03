@@ -165,5 +165,37 @@
     ]
    ]
   }
+ ],
+ "open": [
+  {
+   "q": "Nevn fire symptomer og tegn i det betente området ved en lokal inflammasjon. Du kan velge å bruke norske og/eller latinske benevnelser.",
+   "a": "<i>Sensorveiledning (NOKUT april 2018, oppgave 5c, 2,0 poeng):</i><br>Studenten skal ha med fire av følgende punkter for full uttelling:<br>• varme (calor)<br>• rødme (rubor)<br>• hevelse (tumor)<br>• smerte (dolor)<br>• nedsatt funksjon (functio laesa)<br>Det er tilstrekkelig at man nevner punktene enten på norsk eller på latin.",
+   "src": "NOKUT apr. 2018, oppg. 5c",
+   "exonly": true
+  },
+  {
+   "q": "Beskriv funksjonen til mastceller ved en lokal inflammasjon.",
+   "a": "<i>Sensorveiledning (NOKUT april 2022, oppgave 9, 4,0 poeng):</i><br>Mastceller skiller ut histamin (1 poeng), som fører til dilatasjon av arterioler og dermed økt blodstrøm. (1 poeng) Histamin gjør endotelet i kapillærene mer gjennomtrengelig (kapillærlekkasje) (1 poeng) for væske, monocytter, nøytrofile granulocytter og plasmaproteiner. (1 poeng)",
+   "src": "NOKUT apr. 2022, oppg. 9",
+   "exonly": true
+  },
+  {
+   "q": "Hvilken celletype skiller ut histamin?",
+   "a": "<i>Sensorveiledning (NOKUT desember 2022, oppgave 24, 1,0 poeng):</i><br><b>Riktig svar:</b><br>Mastceller",
+   "src": "NOKUT des. 2022, oppg. 24",
+   "exonly": true
+  },
+  {
+   "q": "Beskriv funksjonen til mastceller ved en lokal inflammasjon.",
+   "a": "<i>Sensorveiledning (NOKUT april 2024, oppgave 39, 3,0 poeng):</i><br>Mastceller skiller ut histamin som fører til dilatasjon av arterioler og dermed økt blodstrøm. Histamin gjør endotelet i kapillærene mer gjennomtrengelig (kapillærlekkasje) (1 poeng) slik at væske, monocytter, nøytrofile granulocytter og plasmaproteiner lekker ut i vevet. (1",
+   "src": "NOKUT apr. 2024, oppg. 39",
+   "exonly": true
+  },
+  {
+   "q": "Forklar de fysiologiske mekanismene bak symptomer og tegn i det betente området ved en lokal inflammasjon.",
+   "a": "<i>Sensorveiledning (NOKUT april 2026, oppgave 23, 4,0 poeng):</i><br>Histaminutslipp fra mastcellene fører til dilatasjon av arterioler og økt blodstrøm (1 poeng), det forklarer lokal rødme og varme. (0,5 poeng)<br>Histamin gjør endotelet mer gjennomtrengelig for væske, som skaper hevelse. (1 poeng) Smerte skyldes frigjøring av stoffer (som prostaglandiner) som stimulerer smertereseptorer. Kombinasjon av smerte og hevelse kan føre til nedsatt funksjon (0,5 poeng)",
+   "src": "NOKUT apr. 2026, oppg. 23",
+   "exonly": true
+  }
  ]
 }

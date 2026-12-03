@@ -1,11 +1,80 @@
-{"title":"Nervevev","flash":[
-{"q":"Hva består nervevev av?","a":"<b>Nerveceller</b> (nevroner) og <b>gliaceller</b>."},
-{"q":"Nervecellens deler","a":"<b>Dendritter</b> tar imot, <b>cellekroppen</b> behandler, <b>aksonet</b> sender videre."},
-{"q":"Hva gjør gliacellene?","a":"<b>Støtter</b> og beskytter nervecellene: stillas, næring, myelin, forsvar og blod-hjerne-barrieren."},
-{"q":"Hva gjør myelin?","a":"<b>Isolerer aksonet</b> og øker ledningshastigheten (fra ca. 2 til ca. 100 m/s)."},
-{"q":"Hvem lager myelin?","a":"<b>Oligodendrocytter</b> i CNS, <b>Schwanns celler</b> i PNS."},
-{"q":"Astrocytter","a":"Næring, stabile ionekonsentrasjoner, del av <b>blod-hjerne-barrieren</b>."},
-{"q":"Mikroglia","a":"<b>Forsvar</b>: fjerner mikrober og døde nerveceller."}],
-"deep":[{"title":"Nerveceller og gliaceller","fig":"nevron","body":"<p>Nervecellen mottar og sender impulser. Gliacellene er hjelperne: <b>astrocytter</b> (næring, barriere), <b>oligodendrocytter/Schwanns celler</b> (myelin) og <b>mikroglia</b> (forsvar).</p>"}],
-"quiz":[{"q":"Hvilke funksjoner har myelin?","options":["Beskytter hjernevevet mot uønskede stoffer i blodet","Øker styrken og frekvensen på nervesignal","Isolerer aksonet og øker nerveledningshastigheten","Produserer cerebrospinalvæske"],"correct":2,"expl":"","src":"NOKUT apr. 2021, oppg. 99"},
-{"q":"Hva kalles cellene som har en viktig støttefunksjon for nervecellene?","options":["Myocytter","Adipocytter","Gliaceller","Stamceller"],"correct":2,"expl":"","src":"NOKUT apr. 2023, oppg. 51"}]}
+{
+ "title": "Nervevev",
+ "flash": [
+  {
+   "q": "Hva består nervevev av?",
+   "a": "<b>Nerveceller</b> (nevroner) og <b>gliaceller</b>."
+  },
+  {
+   "q": "Nervecellens deler",
+   "a": "<b>Dendritter</b> tar imot, <b>cellekroppen</b> behandler, <b>aksonet</b> sender videre."
+  },
+  {
+   "q": "Hva gjør gliacellene?",
+   "a": "<b>Støtter</b> og beskytter nervecellene: stillas, næring, myelin, forsvar og blod-hjerne-barrieren."
+  },
+  {
+   "q": "Hva gjør myelin?",
+   "a": "<b>Isolerer aksonet</b> og øker ledningshastigheten (fra ca. 2 til ca. 100 m/s)."
+  },
+  {
+   "q": "Hvem lager myelin?",
+   "a": "<b>Oligodendrocytter</b> i CNS, <b>Schwanns celler</b> i PNS."
+  },
+  {
+   "q": "Astrocytter",
+   "a": "Næring, stabile ionekonsentrasjoner, del av <b>blod-hjerne-barrieren</b>."
+  },
+  {
+   "q": "Mikroglia",
+   "a": "<b>Forsvar</b>: fjerner mikrober og døde nerveceller."
+  }
+ ],
+ "deep": [
+  {
+   "title": "Nerveceller og gliaceller",
+   "fig": "nevron",
+   "body": "<p>Nervecellen mottar og sender impulser. Gliacellene er hjelperne: <b>astrocytter</b> (næring, barriere), <b>oligodendrocytter/Schwanns celler</b> (myelin) og <b>mikroglia</b> (forsvar).</p>"
+  }
+ ],
+ "quiz": [
+  {
+   "q": "Hvilke funksjoner har myelin?",
+   "options": [
+    "Beskytter hjernevevet mot uønskede stoffer i blodet",
+    "Øker styrken og frekvensen på nervesignal",
+    "Isolerer aksonet og øker nerveledningshastigheten",
+    "Produserer cerebrospinalvæske"
+   ],
+   "correct": 2,
+   "expl": "",
+   "src": "NOKUT apr. 2021, oppg. 99"
+  },
+  {
+   "q": "Hva kalles cellene som har en viktig støttefunksjon for nervecellene?",
+   "options": [
+    "Myocytter",
+    "Adipocytter",
+    "Gliaceller",
+    "Stamceller"
+   ],
+   "correct": 2,
+   "expl": "",
+   "src": "NOKUT apr. 2023, oppg. 51"
+  }
+ ],
+ "open": [
+  {
+   "q": "Beskriv myelinets funksjon.",
+   "a": "<i>Sensorveiledning (NOKUT desember 2017, oppgave 5a, 2,0 poeng):</i><br>Myelin «isolerer» aksonet og gir økt nerveledningshastighet. (2 poeng)",
+   "src": "NOKUT des. 2017, oppg. 5a",
+   "exonly": true
+  },
+  {
+   "q": "Beskriv én av funksjonene til myelin.",
+   "a": "<i>Sensorveiledning (NOKUT desember 2022, oppgave 15, 1,0 poeng):</i><br>Manuelt rettet:<br>• Myelin isolerer aksonet mot ionelekkasje<br>• Myelin bidrar til å øke nerveledningshastigheten",
+   "src": "NOKUT des. 2022, oppg. 15",
+   "exonly": true
+  }
+ ]
+}

@@ -85,6 +85,32 @@
    "correct": 0,
    "expl": "",
    "src": "NOKUT des. 2016, oppg. 5.10"
+  },
+  {
+   "q": "Hvilket utsagn om fordøyelsesenzymer er riktig?",
+   "options": [
+    "Lipase og amylase produseres i leveren",
+    "Pepsin produseres i leveren",
+    "Lipase, amylase og proteaser produseres i pankreas",
+    "Pepsin produseres i pankreas"
+   ],
+   "correct": 2,
+   "expl": "Riktig svar ifølge sensorveiledningen: C.",
+   "src": "NOKUT des. 2016, oppg. 5.8",
+   "exonly": true
+  },
+  {
+   "q": "Hvor i fordøyelseskanalen tilføres galle og bukspytt?",
+   "options": [
+    "I ventrikkelen",
+    "I duodenum",
+    "I jejunum",
+    "I ileum"
+   ],
+   "correct": 1,
+   "expl": "Riktig svar ifølge sensorveiledningen: I duodenum.",
+   "src": "NOKUT des. 2021, oppg. 35",
+   "exonly": true
   }
  ],
  "match": [
@@ -156,6 +182,23 @@
    "q": "Nevn galleblærens funksjoner og beskriv gallens funksjoner.",
    "a": "<i>Sensorveiledning (NOKUT april 2018, oppgave 6c, 2 poeng):</i><br>Oppgaven: «Nevn galleblærens funksjoner.»<br>Galleblæren lagrer galle. (1 poeng) Galleblæren tømmer ut galle ved fettrike måltider. (1 poeng)<br><br><i>Sensorveiledning (NOKUT april 2018, oppgave 6d, 2 poeng):</i><br>Oppgaven: «Beskriv gallens funksjoner.»<br>Gallen inneholder blant annet gallesalter. Gallesaltene emulgerer fett, slik at fettdråpene (klumpene) blir mindre og får større overflate (1 poeng)",
    "src": "NOKUT apr. 2018, oppg. 6c–d"
+  },
+  {
+   "q": "Nevn hva bukspytt inneholder, og beskriv funksjonen til bestanddelene i bukspyttet.",
+   "a": "<i>Sensorveiledning (NOKUT april 2025, oppgave 31, 4 poeng):</i><br>Bukspytt består av:<br>• enzymet amylase som spalter karbohydrater (unntatt fiber)<br>• enzymene proteaser (blant annet trypsin) som spalter proteiner<br>• enzymet lipase som spalter triglyserider<br>• HCO3- (hydrogenkarbonat/bikarbonat) som nøytraliserer saltsyre fra ventrikkelen<br>0,5 poeng per nevnte bestanddel, 0,5 poeng per beskrivelse.<br>Dersom studenten svarer nukleaser (DNAse og RNAse) gir det også poeng.",
+   "src": "NOKUT apr. 2025, oppg. 31"
+  },
+  {
+   "q": "Nevn åtte av leveren sine funksjoner.",
+   "a": "<i>Sensorveiledning (NOKUT april 2017, oppgave 3c, 4,0 poeng):</i><br>Skal nevne åtte av følgende – 0,5 pr riktig svar (maksimalt 4 poeng):<br>• produserer plasmaproteiner<br>• produserer koagulasjonsfaktorer<br>• metaboliserer og inaktiverer mange stoffer (alkohol, medikamenter)<br>• ammoniakk omdannes til urinstoff<br>• gjør fettløselige stoffer vannløselige (konjugering)<br>• produserer kolesterol<br>• produserer gallesalter<br>• lager for glykogen<br>• lager for fettstoffer<br>• lager for de fettløselige vitaminene (A-, D-, E- og K)<br>• frigjør glukose fra glykogenlagrene ved behov<br>• danner ketonlegemer ved glukosemangel<br>• kan omdanne aminosyrer til glukose (glukoneogenese)<br>• produserer galle<br>Sensor må bruke skjønn og vurdere eventuelt andre funksjoner.",
+   "src": "NOKUT apr. 2017, oppg. 3c",
+   "exonly": true
+  },
+  {
+   "q": "Pankreas sin eksokrine funksjon er å produsere og skille ut bukspytt. Nevn hva bukspytt inneholder, og hvilke funksjoner de ulike komponentene i bukspyttet har.",
+   "a": "<i>Sensorveiledning (NOKUT desember 2017, oppgave 6c, 4,0 poeng):</i><br>- amylase - spalter karbohydrater (1 poeng)<br>- proteaser (blant annet trypsin) - spalter proteiner (1 poeng)<br>- lipase - spalter fett (1 poeng)<br>- hydrogenkarbonat (HCO3-)/bikarbonat - nøytraliserer saltsyre fra ventrikkelen (1 poeng)<br>Det forventes ikke at nukleaser er med i svaret.",
+   "src": "NOKUT des. 2017, oppg. 6c",
+   "exonly": true
   }
  ]
 }

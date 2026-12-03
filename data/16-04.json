@@ -81,6 +81,45 @@
    "correct": 0,
    "expl": "",
    "src": "NOKUT des. 2016; aug. 2017"
+  },
+  {
+   "q": "Hvilket utsagn om sekresjon i ventrikkelen er riktig?",
+   "options": [
+    "Parietalcellene skiller ut saltsyre som gir lav pH",
+    "Parietalcellene skiller ut mucin",
+    "Hovedcellene skiller ut lipase som gir lav pH",
+    "Hovedcellene skiller ut bikarbonat (HCO3–) for å senke høy pH"
+   ],
+   "correct": 0,
+   "expl": "Riktig svar ifølge sensorveiledningen: A.",
+   "src": "NOKUT des. 2016, oppg. 5.7",
+   "exonly": true
+  },
+  {
+   "q": "Hvilket utsagn om fordøyelse er riktig?",
+   "options": [
+    "Parietalceller skiller ut pepsinogen i ventrikkelen",
+    "Intrinsisk faktor er viktig for opptaket av vitamin B12 i tynntarmen",
+    "Nedbrytning av proteiner starter i munnhulen",
+    "Gastrin skilles ut fra vevet i tykktarmen"
+   ],
+   "correct": 1,
+   "expl": "Riktig svar ifølge sensorveiledningen: Intrinsisk faktor er viktig for opptaket av vitamin B12 i tynntarmen.",
+   "src": "NOKUT des. 2021, oppg. 34",
+   "exonly": true
+  },
+  {
+   "q": "Hvilket utsagn om fordøyelse er riktig?",
+   "options": [
+    "Parietalceller skiller ut pepsinogen i ventrikkelen",
+    "Intrinsisk faktor er viktig for opptaket av vitamin B12 i tynntarmen",
+    "Nedbrytning av proteiner starter i munnhulen",
+    "Gastrin skilles ut fra vevet i tykktarmen"
+   ],
+   "correct": 1,
+   "expl": "Riktig svar ifølge sensorveiledningen: Intrinsisk faktor er viktig for opptaket av vitamin B12 i tynntarmen.",
+   "src": "NOKUT des. 2023, oppg. 43",
+   "exonly": true
   }
  ],
  "match": [

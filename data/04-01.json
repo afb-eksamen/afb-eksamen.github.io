@@ -69,6 +69,44 @@
    "correct": 2,
    "expl": "",
    "src": "NOKUT apr. 2022, oppg. 31"
+  },
+  {
+   "q": "Hvilket utsagn om celledeling er riktig?",
+   "options": [
+    "Meiose skjer i alle kroppens celler",
+    "Ved mitose dannes to datterceller med 46 kromosomer hver",
+    "Ved mitose dannes haploide celler",
+    "En zygote har 23 kromosomer og deler seg ved meiose"
+   ],
+   "correct": 1,
+   "expl": "Mitose gir to identiske, diploide datterceller med 46 kromosomer.",
+   "src": "NOKUT des. 2019, oppg. 7.4"
+  },
+  {
+   "q": "Hvilket utsagn er riktig?",
+   "options": [
+    "Meiose foregår i alle kroppens celler",
+    "Ved mitose dannes to datterceller med identisk DNA og 46 kromosomer i hver dattercelle",
+    "Ved mitose dannes haploide celler",
+    "En zygote inneholder 23 kromosomer og deler seg ved meiose"
+   ],
+   "correct": 1,
+   "expl": "Riktig svar ifølge sensorveiledningen: B.",
+   "src": "NOKUT apr. 2018, oppg. 7.5",
+   "exonly": true
+  },
+  {
+   "q": "Hvilket utsagn er riktig?",
+   "options": [
+    "Meiose foregår i alle kroppens celler",
+    "Ved mitose dannes to datterceller med identisk DNA og 46 kromosomer i hver",
+    "Kjønnskromosomene X og Z inneholder gener som styrer kjønnsutvikling",
+    "En zygote inneholder 23 kromosomer"
+   ],
+   "correct": 1,
+   "expl": "Riktig svar ifølge sensorveiledningen: Ved mitose dannes to datterceller med identisk DNA og 46 kromosomer i hver.",
+   "src": "NOKUT des. 2021, oppg. 40",
+   "exonly": true
   }
  ],
  "tf": [

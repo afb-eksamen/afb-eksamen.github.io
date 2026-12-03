@@ -97,6 +97,21 @@
    "correct": 1,
    "expl": "",
    "src": "NOKUT des. 2022, oppg. 33"
+  },
+  {
+   "q": "Mellom hvilke to områder (1-8) på tegningen foregår filtrasjon av blod for å danne preurin?",
+   "options": [
+    "Fra 1 til 2",
+    "Fra 6 til 5",
+    "Fra 7 til 4",
+    "Fra 1 til 3",
+    "Fra 4 til 3"
+   ],
+   "correct": 1,
+   "expl": "Riktig svar ifølge sensorveiledningen: Fra 6 til 5.",
+   "img": "img/eksx_2021-12_23.jpg",
+   "src": "NOKUT des. 2021, oppg. 23",
+   "exonly": true
   }
  ],
  "tf": [
@@ -191,6 +206,34 @@
    "q": "Gjør rede for filtrasjonen i glomeruli.",
    "a": "<i>Sensorveiledning (NOKUT august 2022, oppgave 23, 3 poeng):</i><br>Oppgaven: «Nyrenes produksjon av urin skjer ved filtrasjon, reabsorpsjon og sekresjon. Gjør rede for filtrasjonen i nyrene.»<br>Studenten viser generell kunnskap om hvor filtrasjonsprosessen foregår (fra glomerulus til Bowmans rom) og hva det innebærer (både nyttestoffer og avfallsstoffer filtreres til tubulus). (1 poeng)<br>Studenten har med detaljer om stoffer som holdes tilbake og eksempler på stoffer som filtreres over: Filtratet kalles råurin/preurin og inneholder svært lite proteiner og ikke blodceller. Filtratet inneholder både næringsstoff og elektrolytter (nyttestoffer) og for eksempel urea og kreatinin (avfallsstoffer). (1 poeng)<br>Studenten viser forståelse av hvordan filtrasjonen foregår: Blod kommer via tilførende arteriol til glomerulus. Høyt hydrostatisk trykk fører til filtrasjon fra kapillærene i glomerulus over til Bowmans rom. (1 poeng)",
    "src": "NOKUT des. 2018; aug. 2019; aug. 2022, oppg. 23"
+  },
+  {
+   "q": "Nyrenes produksjon av urin foregår ved hjelp av prosessene filtrasjon, reabsorpsjon og sekresjon. Gjør rede for filtrasjonen i nyrene. Du skal også gi eksempler på ulike stoffer som finnes i filtratet.",
+   "a": "<i>Sensorveiledning (NOKUT april 2025, oppgave 37, 4 poeng):</i><br>Studenten viser generell kunnskap om hvor filtrasjonsprosessen foregår (fra glomerulus til Bowmans rom) og hva det innebærer (både nyttestoffer og avfallsstoffer filtreres til tubulus). (1 poeng)<br>Studenten har med detaljer om stoffer som holdes tilbake og eksempler på stoffer som filtreres over: Filtratet kalles råurin/preurin og inneholder svært lite proteiner og ikke blodceller. (1 poeng) Filtratet inneholder både næringsstoffer, som glukose og aminosyrer, elektrolytter, som Na+, K+ og avfallsstoffer, som urea og kreatinin. (1 poeng)<br>Studenten må nevne minst ett eksempel på hvert av følgende:<br>• Næringsstoffer<br>• Elektrolytter<br>• Avfallsstoffer<br>Studenten viser forståelse av hvordan filtrasjonen foregår: Blod kommer via tilførende arteriol til glomerulus. Høyt hydrostatisk trykk fører til filtrasjon fra kapillærene i glomerulus over til Bowmans rom. (1 poeng)",
+   "src": "NOKUT apr. 2025, oppg. 37"
+  },
+  {
+   "q": "Nyrenes produksjon av urin skjer ved filtrasjon, reabsorpsjon og sekresjon. Gjør rede for produksjonen av urin i nyrene ved disse tre prosessene. Redegjørelsen skal også inkludere hvordan hormonene ADH og aldosteron påvirker urinproduksjonen.",
+   "a": "<i>Sensorveiledning (NOKUT april 2019, oppgave 4a, 7 poeng):</i><br>Dette er en oppgave der studenten skal gjøre rede for og det forventes utdypende kunnskaper.<br>Filtrasjon (2 poeng): Blod kommer via tilførende arteriol til glomerulus. Høyt hydrostatisk trykk fører til filtrasjon fra kapillærene i glomerulus over til Bowmans rom. Filtratet kalles råurin/preurin og inneholder svært lite proteiner og ikke blodceller. Filtratet inneholder både nyttestoffer (næringsstoff og elektrolytter) og avfallsstoffer (som urea og kreatinin).<br>Reabsorpsjon (3 poeng): Reabsorpsjon foregår i proksimale tubulus, Henles sløyfe, distale tubulus og samlerør. De fleste nyttestoffene og mesteparten av vannet blir tatt tilbake (reabsorbert) til blodet. Avfallsstoffene blir med den ferdige urinen til nyrebekkenet. Urinens innhold av salter og vann finreguleres i distale tubulus og samlerør under påvirkning av hormonene aldosteron og ADH (antidiuretisk hormon). Aldosteron påvirker innholdet av salt og vann bidrar til at mer Na+ reabsorberes til blodet, og vann følger passivt med ved osmose. ADH (antidiuretisk hormon) gjør veggene i distale tubuli og samlerør mer gjennomtrengelige for vann, slik at mer vann reabsorberes til blodet.<br>Sekresjon (2 poeng): Overskudd av syrer, baser og kaliumioner (K+) kan skilles ut (sekreres) direkte fra blodbanen og over til tubulus. En del legemidler kan skilles ut (sekreres) direkte fra blodbanen og over til tubulus.",
+   "src": "NOKUT apr. 2019, oppg. 4a"
+  },
+  {
+   "q": "Forklar nyrenes tre ulike prosesser ved dannelsen av urin; filtrasjon, reabsorbsjon og sekresjon.",
+   "a": "<i>Sensorveiledning (NOKUT april 2017, oppgave 2f, 5,0 poeng):</i><br>Filtrasjon: blodet kommer via tilførende arterioler til karnøstene (glomeruli) der kapillærveggene er gjennomtrengelige for blodvæske med unntak av blodceller og proteiner. Et høyt hydrostatisk trykk i disse kapillærene medfører at plasma filtreres over i Bowmans rom.<br>Reabsorpsjon: i proksimale tubulus, Henles sløyfe og distale tubulus blir de fleste nyttestoffer (som glukose, aminosyrer, Na+ og Cl-) samt mesteparten av vannet tatt tilbake (reabsorbert) til blodet. (2 poeng)<br>Sekresjon: Overskudd av syrer, baser og kaliumioner (K+) kan skilles ut (sekreres) direkte fra blodbanen og over til tubulus. (1 poeng)",
+   "src": "NOKUT apr. 2017, oppg. 2f",
+   "exonly": true
+  },
+  {
+   "q": "Beskriv hvordan hormonet aldosteron regulerer nyrenes reabsorpsjon av Na+ og vann.",
+   "a": "<i>Sensorveiledning (NOKUT desember 2017, oppgave 6e, 2,0 poeng):</i><br>Det må være rom for noe forskjellige måter å besvare denne oppgaven på. Det gir full uttelling hvis man i besvarelsen har med at aldosteron stimulerer til økt reabsorpsjon av Na+ til blodet fra distale tubulus og samlerør, og at dette gjør at også vann reabsorberes til blodet ved osmose.<br>Hvis man i stedet velger å besvare oppgaven ved på en tilfredsstillende måte å beskrive at aldosteron regulerer nyrenes reabsorpsjon av Na+ (og dermed også av vann) med utgangspunkt i renin-angiotensin-aldosteron-systemet (RAAS), må dette også godtas som fullgodt svar. (2 poeng)",
+   "src": "NOKUT des. 2017, oppg. 6e",
+   "exonly": true
+  },
+  {
+   "q": "Filtrasjon er en viktig prosess i nyrene. Beskriv filtrasjonen i glomeruli.",
+   "a": "<i>Sensorveiledning (NOKUT desember 2018, oppgave 5b, 3,0 poeng):</i><br>Blodet kommer via tilførende arterioler til karnøstene (glomeruli) der kapillærveggene er gjennomtrengelige for væske og små molekyler. (1 poeng) Et høyt hydrostatisk trykk i disse kapillærene medfører at væske og små molekyler i plasma filtreres over i Bowmans rom. (1 poeng) Blodceller og (store) proteiner filtreres ikke, og blir værende i blodbanen. (1 poeng)",
+   "src": "NOKUT des. 2018, oppg. 5b",
+   "exonly": true
   }
  ]
 }

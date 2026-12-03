@@ -168,6 +168,20 @@
    "expl": "2 er vitalkapasiteten: fra maksimal innånding (6000 ml) til maksimal utånding (1000 ml), altså ca. 5 liter.",
    "src": "NOKUT des. 2023, oppg. 2",
    "img": "img/eks_spiro_des23.jpg"
+  },
+  {
+   "q": "Figuren illustrerer lungevolumene som man kan måle ved hjelp av spirometri (lungefunksjonsundersøkelse) Hvilket utsagn om lungevolum er riktig?",
+   "options": [
+    "Tidevolumet, nr. 4 i figuren, utgjør 5000 ml",
+    "Vitalkapasiteten tilsvarer volum nr. 2 i figuren",
+    "Dødrommet tilsvarer nr. 3 i figuren",
+    "Volum nr. 3 utgjør 2000 ml"
+   ],
+   "correct": 1,
+   "expl": "Riktig svar ifølge sensorveiledningen: Vitalkapasiteten tilsvarer volum nr. 2 i figuren.",
+   "img": "img/eksx_2024-04_5.jpg",
+   "src": "NOKUT apr. 2024, oppg. 5",
+   "exonly": true
   }
  ],
  "open": [
@@ -176,6 +190,24 @@
    "src": "NOKUT aug. 2022, oppg. 1",
    "img": "img/eks_spiro_aug22.jpg",
    "a": "<i>Sensorveiledning (NOKUT august 2022, oppgave 1, 2 poeng):</i><br>Oppgaven: «Figuren illustrerer lungevolumene som kan måles ved hjelp av spirometri (lungefunksjonsundersøkelse). Nevn hvilke lungevolumer som er merket på figuren med tallene 2 og 4.»<br>2: Vitalkapasitet<br>4: Tidevolum<br>1 poeng pr riktig svar."
+  },
+  {
+   "q": "Beskriv hva som menes med lungenes vitalkapasitet.",
+   "a": "<i>Sensorveiledning (NOKUT april 2018, oppgave 2d, 2,0 poeng):</i><br>Det regnes som fullgodt svar dersom studenten skriver at lungenes vitalkapasitet er det volumet man kan puste ut etter først å ha pustet maksimalt inn.<br>Alternativt kan studenten svare at vitalkapasiteten er summen av de tre målbare lungevolumene: inspiratorisk reservevolum + tidevolum + ekspiratorisk reservevolum.",
+   "src": "NOKUT apr. 2018, oppg. 2d",
+   "exonly": true
+  },
+  {
+   "q": "Gi en definisjon av begrepet FEV1.",
+   "a": "<i>Sensorveiledning (NOKUT august 2020, oppgave 1d, 1,0 poeng):</i><br>Forsert ekspiratorisk volum 1 er volumet av luften man puster ut i løpet av det første sekundet av en kraftig, fremprovosert utånding etter å ha fylt lungene helt med luft. (1 poeng)",
+   "src": "NOKUT aug. 2020, oppg. 1d",
+   "exonly": true
+  },
+  {
+   "q": "Beskriv hva som menes med hypoventilering.",
+   "a": "<i>Sensorveiledning (NOKUT april 2023, oppgave 14, 1,0 poeng):</i><br>Når man puster for svakt, sakte eller for lite (volum) til å opprettholde normal konsentrasjon av O2 og CO2 i organismen. (1 poeng)",
+   "src": "NOKUT apr. 2023, oppg. 14",
+   "exonly": true
   }
  ]
 }

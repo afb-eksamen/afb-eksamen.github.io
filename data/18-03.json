@@ -65,6 +65,18 @@
    "correct": 0,
    "expl": "",
    "src": "NOKUT aug. 2020, oppg. 7.8"
+  },
+  {
+   "q": "Hvilket utsagn om temperaturregulering ved feber er riktig?",
+   "options": [
+    "Når feberen stiger, blir huden blek fordi blodstrømmen til huden reduseres",
+    "Når feberen stiger, øker kjernetemperaturen ved hjelp av svetting",
+    "Når feberen går ned, øker pyrogener sin påvirkning på temperatursenteret i hypotalamus",
+    "Når feberen går ned, er det typisk å få muskelskjelvinger"
+   ],
+   "correct": 0,
+   "expl": "Når feberen stiger, trekker hudårene seg sammen for å spare varme, så huden blir blek.",
+   "src": "NOKUT des. 2019, oppg. 7.8"
   }
  ],
  "match": [

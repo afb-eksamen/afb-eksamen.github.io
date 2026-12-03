@@ -146,6 +146,31 @@
    "correct": 1,
    "expl": "Antistoffer skilles ut fra plasmaceller (B-lymfocytter).",
    "src": "NOKUT apr. 2023, oppg. 41"
+  },
+  {
+   "q": "Hvilken funksjon har antistoffer?",
+   "options": [
+    "Antistoffer øker produksjonen av antigener i kroppen",
+    "Antistoffer binder seg spesifikt til antigener",
+    "Antistoffer har samme funksjon som antigener",
+    "Antistoffer hindrer B-lymfocyttene i å produsere antigener"
+   ],
+   "correct": 1,
+   "expl": "Antistoffer binder seg spesifikt til antigenet de er laget mot.",
+   "src": "NOKUT apr. 2019, oppg. 7.4"
+  },
+  {
+   "q": "Hvilket utsagn om lymfocytter er riktig?",
+   "options": [
+    "Lymfocytter tilhører det ytre immunforsvaret (barriereforsvaret)",
+    "B-lymfocytter produserer antistoffer",
+    "T-lymfocytter produserer antigener",
+    "Lymfocytter er ikke involvert i immuniseringen som oppstår som resultat av vaksinering"
+   ],
+   "correct": 1,
+   "expl": "Riktig svar ifølge sensorveiledningen: B.",
+   "src": "NOKUT des. 2016, oppg. 5.20",
+   "exonly": true
   }
  ],
  "match": [

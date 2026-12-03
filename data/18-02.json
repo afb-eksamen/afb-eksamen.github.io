@@ -57,6 +57,19 @@
    "correct": 3,
    "expl": "",
    "src": "NOKUT aug. 2017; aug. 2018"
+  },
+  {
+   "q": "Hvilket utsagn om temperaturregulering hos friske individer er riktig?",
+   "options": [
+    "Svetting gjør at kroppstemperaturen øker",
+    "Når vi svetter, minsker fordampingen fra huden",
+    "Når blodårer i huden utvider seg, reduseres varmetapet",
+    "Kroppstemperaturen reduseres ved at blodårer i huden utvider seg"
+   ],
+   "correct": 3,
+   "expl": "Riktig svar ifølge sensorveiledningen: D.",
+   "src": "NOKUT des. 2018, oppg. 7.3",
+   "exonly": true
   }
  ],
  "tf": [
@@ -144,6 +157,36 @@
    "q": "Forklar hvordan blodårer og svettekjertler deltar når det blir varmere.",
    "a": "<i>Sensorveiledning (NOKUT april 2024, oppgave 19, 2 poeng):</i><br>Oppgaven: «Forklar hvordan blodårer og svettekjertler deltar i reguleringen av kroppstemperaturen når omgivelsene blir varmere.»<br>Når omgivelsene blir varmere, kan varmetapet økes ved utvidelse av arteriolene slik at det varme blodet kommer i kontakt med kroppsoverflaten og vil avgi varme. (1 poeng)<br>Videre vil svettekjertlene skille ut mer væske / svette slik at fordampningen fra huden øker (som krever bruk av kroppsvarme). (1 poeng)",
    "src": "NOKUT des. 2017; apr. 2024, oppg. 19"
+  },
+  {
+   "q": "Gjør rede for hvordan hypotalamus bidrar til å regulere kroppstemperaturen.",
+   "a": "<i>Sensorveiledning (NOKUT april 2017, oppgave 4e, 6,0 poeng):</i><br>Hypotalamus mottar informasjon fra temperaturfølsomme reseptorer i kroppen. (1 poeng) Hypotalamus har et temperaturregulerende senter («termostat») som kan påvirke varmetap og varmeproduksjon ved å sende signaler til muskulatur og til blodkar og svettekjertler i huden. (1 poeng) Ved for lav kroppstemperatur trekkes blodkarene i huden sammen og skjelettmuskulaturen kan eventuelt begynne å trekke seg sammen (skjelvinger). (2 poeng) Ved for høy temperatur utvides blodkar i huden og svettekjertlene avgir svette som fordamper og tar med seg varme. (2 poeng)<br>Den foreslåtte poengsettingen er kun veiledende siden dette er en «gjør rede for» oppgave.",
+   "src": "NOKUT apr. 2017, oppg. 4e",
+   "exonly": true
+  },
+  {
+   "q": "Forklar hvordan blodårer og skjelettmuskulatur deltar i reguleringen av kroppstemperaturen når omgivelsene blir kaldere.",
+   "a": "<i>Sensorveiledning (NOKUT desember 2017, oppgave 3c, 2,0 poeng):</i><br>Når omgivelsene blir kaldere, kan varmetapet reduseres ved konstriksjon av arteriolene i huden slik at det varme blodet ikke kommer i kontakt med kroppsoverflaten. (1 poeng) Kroppen kan også øke produksjonen av varme ved at energiomsetningen i skjelettmuskulaturen øker som følge av ufrivillige muskelsammentrekninger (skjelvinger). (1 poeng)",
+   "src": "NOKUT des. 2017, oppg. 3c",
+   "exonly": true
+  },
+  {
+   "q": "Forklar hvordan blodårer og svettekjertler deltar i reguleringen av kroppstemperaturen når omgivelsene blir varmere.",
+   "a": "<i>Sensorveiledning (NOKUT desember 2017, oppgave 3d, 2,0 poeng):</i><br>Når omgivelsene blir varmere, kan varmetapet økes ved utvidelse av arteriolene slik at det varme blodet kommer i kontakt med kroppsoverflaten og vil avgi varme. (1 poeng) Videre vil svettekjertlene skille ut mer væske / svette slik at fordampningen fra huden øker. (1 poeng)",
+   "src": "NOKUT des. 2017, oppg. 3d",
+   "exonly": true
+  },
+  {
+   "q": "Forklar hvordan blodårer og skjelettmuskulatur deltar i reguleringen av kroppstemperaturen når omgivelsene blir kaldere.",
+   "a": "<i>Sensorveiledning (NOKUT april 2024, oppgave 18, 3,0 poeng):</i><br>Når omgivelsene blir kaldere, kan varmetapet reduseres ved konstriksjon/sammentrekning av arteriolene i huden slik at det varme blodet ikke kommer i kontakt med kroppsoverflaten. (1 poeng).<br>Kroppen kan også øke produksjonen av varme ved at energiomsetningen i skjelettmuskulaturen øker som følge av viljestyrte (1 poeng) og ufrivillige muskelsammentrekninger (skjelvinger) (1 poeng).",
+   "src": "NOKUT apr. 2024, oppg. 18",
+   "exonly": true
+  },
+  {
+   "q": "Nevn den anatomiske plasseringen til temperatursenteret.",
+   "a": "<i>Sensorveiledning (NOKUT desember 2024, oppgave 24, 1,0 poeng):</i><br>Det gis ikke poeng for svar som: Hjernen eller CNS.",
+   "src": "NOKUT des. 2024, oppg. 24",
+   "exonly": true
   }
  ]
 }

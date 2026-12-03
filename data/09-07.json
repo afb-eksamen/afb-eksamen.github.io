@@ -113,6 +113,32 @@
    "correct": 3,
    "expl": "",
    "src": "NOKUT des. 2023, oppg. 6"
+  },
+  {
+   "q": "Hvor i hjernen er respirasjonssenteret?",
+   "options": [
+    "I frontallappen",
+    "I parietallappen",
+    "I hjernestammen",
+    "I talamus"
+   ],
+   "correct": 2,
+   "expl": "Riktig svar ifølge sensorveiledningen: C.",
+   "src": "NOKUT apr. 2017, oppg. 5.10",
+   "exonly": true
+  },
+  {
+   "q": "Hvor ligger respirasjonssenteret?",
+   "options": [
+    "I medulla oblongata",
+    "I hypotalamus",
+    "I hjernebarken",
+    "I Wernickes område"
+   ],
+   "correct": 0,
+   "expl": "Riktig svar ifølge sensorveiledningen: I medulla oblongata.",
+   "src": "NOKUT aug. 2022, oppg. 5",
+   "exonly": true
   }
  ],
  "fill": [
@@ -126,6 +152,50 @@
    "q": "Gjør rede for hvordan ventilasjonen reguleres.",
    "a": "<i>Sensorveiledning (NOKUT april 2022, oppgave 2, 6 poeng):</i><br>Oppgaven: «Gjør rede for hvordan respirasjonen reguleres. Svaret skal omfatte kjemoreseptorer, respirasjonssenteret og hvilken del av nervesystemet som styrer respirasjonsmuskulaturen.»<br>Svaret skal vise forståelse for sammenhengen mellom de ulike punktene i sensorveiledningen.<br>• Sentrale kjemoreseptorer i hjernestammen registrerer H+ i ekstracellulærvæsken i hjernen, som endres som følge av endring i pCO2 i arterieblodet. (1 poeng)<br>• Perifere kjemoreseptorer i aortabuen og a. carotis registrerer pO2, pCO2 og H+ i arterieblodet. (1 poeng)<br>• Respirasjonssenteret i den forlengede marg/medulla oblongata i hjernestammen mottar og analyserer kontinuerlig informasjon fra kjemoreseptorene. (1 poeng)<br>• Under normale omstendigheter er det nivået av CO2/pCO2 i arterieblodet som er viktigst for respirasjonsreguleringen. (1 poeng)<br>• Respirasjonssenteret sender nerveimpulser som styrer respirasjonsmuskulatur (1 poeng) via somatisk-motoriske nerveceller/ motonevroner slik at ventilasjonen økes eller reduseres. (1 poeng)",
    "src": "NOKUT des. 2016; aug. 2018; apr. 2022, oppg. 2"
+  },
+  {
+   "q": "Forklar hvordan respirasjonen reguleres. Forklaringen skal inkludere kjemoreseptorer, respirasjonssenter og nerveimpulser til respirasjonsmuskulatur.",
+   "a": "<i>Sensorveiledning (NOKUT april 2025, oppgave 10, 4 poeng):</i><br>Svaret skal vise forståelse for sammenhengen mellom de ulike punktene i sensorveiledningen.<br>• Perifere kjemoreseptorer i aortabuen og a. carotis registrerer pO2 og pCO2 og H+ i arterieblodet. (1 poeng)<br>• Sentrale kjemoreseptorer i hjernestammen registrerer H+ i ekstracellulærvæsken i hjernen, som endres som følge av endring i pCO2 i arterieblodet. (1 poeng)<br>• Respirasjonssenteret i den forlengede marg/medulla oblongata i hjernestammen mottar og analyserer kontinuerlig informasjon fra kjemoreseptorene. (1 poeng)<br>• Respirasjonssenteret sender nerveimpulser som styrer respirasjonsmuskulatur (0,5 poeng) via somatisk-motoriske nerveceller i ryggmargen. (0,5 poeng)",
+   "src": "NOKUT apr. 2025, oppg. 10"
+  },
+  {
+   "q": "Nevn hvilken kjemisk stimulus som er viktigst for respirasjonsregulering ved normale forhold.",
+   "a": "<i>Sensorveiledning (NOKUT april 2025, oppgave 11, 1 poeng):</i><br>Ved normale forhold er pCO2 viktigst for respirasjonsreguleringen.",
+   "src": "NOKUT apr. 2025, oppg. 11"
+  },
+  {
+   "q": "Hvor ligger senteret som regulerer respirasjonen?",
+   "a": "<i>Sensorveiledning (NOKUT desember 2019, oppgave 2c, 1 poeng):</i><br>I den forlengede marg/medulla oblongata. Her godtas også hjernestammen. Dersom studenten kun svarer hjernen, gis det ikke poeng.",
+   "src": "NOKUT des. 2019, oppg. 2c"
+  },
+  {
+   "q": "Respirasjonssenteret mottar blant annet informasjon fra kjemoreseptorer. Nevn hvilke faktorer i blodet disse kjemoreseptorene registrerer.",
+   "a": "<i>Sensorveiledning (NOKUT desember 2019, oppgave 2d, 2 poeng):</i><br>Kjemoreseptorene registrerer konsentrasjonen av CO2 (pCO2) og H+ (pH), samt O2 (pO2).<br>Dersom CO2 (pCO2) ikke er med i svaret, gis det 0 poeng totalt. Dersom studenten svarer CO2 (pCO2) gir dette 1 poeng. For å få 2 poeng må studenten i tillegg ha med H+ (pH) og O2 (pO2). Begge må med for å få dette poenget.",
+   "src": "NOKUT des. 2019, oppg. 2d"
+  },
+  {
+   "q": "Forklar hvordan ventilasjonen reguleres ved hjelp av følgende momenter:\n- kjemoreseptorer\n- respirasjonssenteret\n- nerveimpulser fra respirasjonssenteret til respirasjonsmuskulatur",
+   "a": "<i>Sensorveiledning (NOKUT desember 2016, oppgave 2d, 6,0 poeng):</i><br>Kjemoreseptorer registrerer O2, CO2 og pH, og informasjonen sendes til respirasjonssenteret i hjernestammen. (2 poeng)<br>Respirasjonssenteret analyserer kontinuerlig informasjonen om O2, CO2 og pH- verdier. (2 poeng)<br>Respirasjonssenteret sender motoriske nerveimpulser til respirasjonsmuskulatur slik at ventilasjonen tilpasses behovet (ventilasjonen økes eller reduseres) (2 poeng)",
+   "src": "NOKUT des. 2016, oppg. 2d",
+   "exonly": true
+  },
+  {
+   "q": "Hvor ligger respirasjonssenteret?",
+   "a": "<i>Sensorveiledning (NOKUT april 2018, oppgave 2g, 1,0 poeng):</i><br>Respirasjonssenteret ligger plassert i den forlengede marg/medulla oblongata. Dersom studenten skriver at respirasjonssenteret ligger i hjernestammen, godtas dette også.",
+   "src": "NOKUT apr. 2018, oppg. 2g",
+   "exonly": true
+  },
+  {
+   "q": "Nevn hvilke stimuli som registreres av kjemoreseptorene ved regulering av ventilasjon. Beskriv hvilke stimuli som fører til økt ventilasjon.",
+   "a": "<i>Sensorveiledning (NOKUT april 2024, oppgave 3, 3,0 poeng):</i><br>Kjemoreseptorene registrerer pCO2, pH/H+-konsentrasjon og pO2. (1 poeng) Stimuli som fører til økt ventilasjon:<br>• Økt pCO2 (0.5 poeng)<br>• Redusert pH / økt H+-konsentrasjon (0.5 poeng)<br>• Redusert pO2 (0.5 poeng), men normalt først når pO2 er vesentlig redusert. (0.5",
+   "src": "NOKUT apr. 2024, oppg. 3",
+   "exonly": true
+  },
+  {
+   "q": "Nevn hvilken kjemisk stimulus som er viktigst for respirasjonsregulering ved normale forhold.",
+   "a": "<i>Sensorveiledning (NOKUT desember 2024, oppgave 4, 1,0 poeng):</i><br>Ved normale forhold er pCO2 viktigst for respirasjonsreguleringen.",
+   "src": "NOKUT des. 2024, oppg. 4",
+   "exonly": true
   }
  ]
 }

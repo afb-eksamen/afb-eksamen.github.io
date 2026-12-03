@@ -132,6 +132,11 @@
    "q": "Forklar hvordan ventilasjonen kan bidra til å regulere blodets pH.",
    "a": "Utgangspunktet er likevekten <b>CO₂ + H₂O ⇌ H₂CO₃ ⇌ H⁺ + HCO₃⁻</b>.<br><b>Økt ventilasjon</b> fjerner mer CO₂. Likevekten forskyves mot venstre, <b>H⁺ synker og pH stiger</b>.<br><b>Redusert ventilasjon</b> holder tilbake CO₂. Likevekten forskyves mot høyre, <b>H⁺ øker og pH synker</b>.<br>Andre tilnærminger godtas, for eksempel å ta utgangspunkt i en metabolsk forstyrrelse og beskrive respiratorisk kompensasjon: ved acidose stimulerer H⁺ kjemoreseptorene, og ventilasjonen øker. (4 p)",
    "src": "NOKUT aug. 2017, oppg. 2g (4 p)"
+  },
+  {
+   "q": "Buffersystemer i blodet bidrar til å opprettholde stabil pH i blodet. Nevn to organer som også er sentrale for å opprettholde stabil pH i blodet.",
+   "a": "<i>Sensorveiledning (NOKUT desember 2019, oppgave 2f, 1 poeng):</i><br>Lunger og nyrer. (1 poeng)",
+   "src": "NOKUT des. 2019, oppg. 2f"
   }
  ]
 }

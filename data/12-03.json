@@ -155,6 +155,40 @@
    "q": "Forklar hvordan produksjonen av erytrocytter reguleres.",
    "a": "<i>Sensorveiledning (NOKUT april 2026, oppgave 21, 2 poeng):</i><br>Oppgaven: «Nevn hvor EPO (erytropoietin) produseres, og beskriv funksjonen til hormonet.»<br>EPO produseres i nyrene (1 poeng). Hormonet stimulerer til økt produksjon av røde blodceller/erytrocytter i rød beinmarg. (1 poeng).",
    "src": "NOKUT des. 2021; apr. 2017; aug. 2018; aug. 2019; apr. 2026, oppg. 21"
+  },
+  {
+   "q": "Nevn funksjonen til hormonet erytropoietin (EPO).",
+   "a": "<i>Sensorveiledning (NOKUT april 2019, oppgave 2d, 1 poeng):</i><br>Erytropoietin stimulerer produksjon av erytrocytter (røde blodceller). (1 poeng)",
+   "src": "NOKUT apr. 2019, oppg. 2d"
+  },
+  {
+   "q": "Erytrocytter har levetid på ca. 120 dager. Nevn det viktigste organet hvor «gamle» erytrocytter ødelegges og brytes ned.",
+   "a": "<i>Sensorveiledning (NOKUT desember 2019, oppgave 2h, 1 poeng):</i><br>Milten er det viktigste organet hvor «gamle» erytrocytter ødelegges og brytes ned.<br>i) Nevn et avfallsprodukt som følge av nedbrytningen av hemoglobin. (1 poeng)<br>Bilirubin er avfallsprodukt som følge av nedbrytning av hemoglobin.<br>Dersom studenten nevner andre riktige avfallsprodukter må dette godkjennes. Jern og protein godtas ikke som riktig svar fordi dette resirkuleres.",
+   "src": "NOKUT des. 2019, oppg. 2h"
+  },
+  {
+   "q": "Nevn hvor røde blodceller produseres.",
+   "a": "<i>Sensorveiledning (NOKUT april 2017, oppgave 1b, 1,0 poeng):</i><br>Røde blodceller/erytrocytter produseres i (rød) beinmarg.",
+   "src": "NOKUT apr. 2017, oppg. 1b",
+   "exonly": true
+  },
+  {
+   "q": "Beskriv hvordan produksjonen av erytrocytter reguleres.",
+   "a": "<i>Sensorveiledning (NOKUT april 2017, oppgave 1c, 3,0 poeng):</i><br>Lavt oksygeninnhold i blodet registreres i nyrene og medfører økt produksjon av hormonet erytropoietin (EPO) i nyrene. (2 poeng) Erytropoietin stimulerer beinmargen til økt produksjon av røde blodceller/erytrocytter.",
+   "src": "NOKUT apr. 2017, oppg. 1c",
+   "exonly": true
+  },
+  {
+   "q": "Nevn to faktorer i kosten som er nødvendige for produksjon av erytrocytter.",
+   "a": "<i>Sensorveiledning (NOKUT april 2017, oppgave 1d, 1,0 poeng):</i><br>Studenten skal nevne to faktorer, for eksempel jern, folinsyre (folat) og vitamin B12. Hvis man i stedet nevner andre faktorer (for eksempel proteiner og andre næringsstoffer) som er nødvendige, må dette også godtas som riktig svar. Det gis 0,5 p for hvert riktige svar.",
+   "src": "NOKUT apr. 2017, oppg. 1d",
+   "exonly": true
+  },
+  {
+   "q": "Forklar hvordan produksjonen av erytrocytter reguleres.",
+   "a": "<i>Sensorveiledning (NOKUT desember 2021, oppgave 9, 3,0 poeng):</i><br>Lavt oksygeninnhold i blodet registreres i nyrene (1 poeng) og medfører økt produksjon av hormonet erytropoietin (EPO) i nyrene. (1 poeng)<br>Erytropoietin stimulerer beinmargen til økt produksjon av røde blodceller/erytrocytter.",
+   "src": "NOKUT des. 2021, oppg. 9",
+   "exonly": true
   }
  ]
 }

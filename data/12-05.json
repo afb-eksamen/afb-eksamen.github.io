@@ -73,6 +73,19 @@
    "correct": 2,
    "expl": "",
    "src": "NOKUT apr. 2021, oppg. 90"
+  },
+  {
+   "q": "Hvilket utsagn om albumin er riktig?",
+   "options": [
+    "Albumin har betydning for det osmotiske trykket i blodet",
+    "Albumin har en viktig funksjon i koagulasjonsmekanismen",
+    "Albumin er viktig for reabsorpsjon av urin i distale tubuli",
+    "Albumin er et antistoff i blodbanen"
+   ],
+   "correct": 0,
+   "expl": "Riktig svar ifølge sensorveiledningen: A.",
+   "src": "NOKUT des. 2017, oppg. 7.6",
+   "exonly": true
   }
  ]
 }

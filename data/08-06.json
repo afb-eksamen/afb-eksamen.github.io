@@ -105,6 +105,19 @@
    "correct": 0,
    "expl": "",
    "src": "NOKUT aug. 2019; aug. 2018"
+  },
+  {
+   "q": "Hva er én av virkningene av glukagon?",
+   "options": [
+    "Øker blodglukose ved at glykogen brytes ned til glukose",
+    "Reduserer blodglukose ved at opptaket av glukose fra blodet til kroppens celler øker",
+    "Øker mengden glykogen i muskel og lever",
+    "Reduserer frisetting av glukose fra leveren"
+   ],
+   "correct": 0,
+   "expl": "Riktig svar ifølge sensorveiledningen: A.",
+   "src": "NOKUT apr. 2017, oppg. 5.15",
+   "exonly": true
   }
  ],
  "fill": [
@@ -123,6 +136,120 @@
    "q": "Beskriv fire funksjoner som insulin har.",
    "a": "<i>Sensorveiledning (NOKUT desember 2024, oppgave 45, 2 poeng):</i><br>Oppgaven: «Beskriv fire funksjoner som insulin har.»<br>Studenten skal beskrive fire av følgende funksjoner:<br>• Insulin senker blodglukosen ved at insulinfølsomme celler som muskel og fettceller tar opp glukose<br>• Insulin stimulerer til lagring av glukose som glykogen i lever- og muskelceller.<br>• Insulin stimulerer til økt proteinsyntese<br>• Insulin øker lagrene av triglyserider i fettcellene<br>• Insulin stimulerer syntesen av triglyserider fra glukose i leverceller og fettceller",
    "src": "NOKUT des. 2024, oppg. 45; des. 2021"
+  },
+  {
+   "q": "Beskriv tre virkninger av insulin.",
+   "a": "<i>Sensorveiledning (NOKUT desember 2019, oppgave 3d, 3 poeng):</i><br>Studenten skal beskrive tre av følgende virkninger: Insulin:<br>• senker blodglukose ved at insulinfølsomme celler (som muskel- og fettceller) tar opp glukose (1 poeng)<br>• stimulerer til lagring av glukose som glykogen i lever og muskler (1 poeng)<br>• stimulerer til økt proteinsyntese (1 poeng)<br>• stimulerer opptak av fettsyrer til fettcellene og øker lagrene av fettstoffer (1 poeng)<br>• stimulerer syntesen av triglyserider fra glukose i lever- og fettceller (1 poeng)",
+   "src": "NOKUT des. 2019, oppg. 3d"
+  },
+  {
+   "q": "Nevn i hvilket organ hormonene insulin og glukagon produseres.",
+   "a": "<i>Sensorveiledning (NOKUT desember 2016, oppgave 4a, 1,0 poeng):</i><br>Insulin og glukagon produseres i pankreas. (1 poeng)",
+   "src": "NOKUT des. 2016, oppg. 4a",
+   "exonly": true
+  },
+  {
+   "q": "Navngi celletypen som produserer insulin og celletypen som produserer glukagon.",
+   "a": "<i>Sensorveiledning (NOKUT desember 2016, oppgave 4b, 1,0 poeng):</i><br>- Insulin produseres i betacellene. (0,5 poeng)<br>- Glukagon produseres i alfacellene. (0,5 poeng)",
+   "src": "NOKUT des. 2016, oppg. 4b",
+   "exonly": true
+  },
+  {
+   "q": "Beskriv hvilken virkning insulin har på:\ni. glukosenivået i blodet (blodglukosen)\nii. lagring av glukose i kroppen",
+   "a": "<i>Sensorveiledning (NOKUT desember 2016, oppgave 4c, 4,0 poeng):</i><br>Følgende momenter bør være med:<br>i. Insulin reduserer blodglukose ved at insulinfølsomme celler tar opp glukose. (2 poeng)<br>ii. Insulin stimulerer til lagring av glukose som glykogen i muskel og lever. (2 poeng)<br>Det forventes ikke at studenten beskriver at når glykogenlagrene er fulle stimulerer insulin til omdanning av glukose til fett.",
+   "src": "NOKUT des. 2016, oppg. 4c",
+   "exonly": true
+  },
+  {
+   "q": "Beskriv hvordan blodglukose (konsentrasjonen av glukose i blodet) påvirker utskillelsen av insulin og glukagon.",
+   "a": "<i>Sensorveiledning (NOKUT desember 2017, oppgave 5c, 2,0 poeng):</i><br>Insulin frisettes når blodglukose øker. Glukagon frisettes når blodglukose er lav.",
+   "src": "NOKUT des. 2017, oppg. 5c",
+   "exonly": true
+  },
+  {
+   "q": "Beskriv tre av funksjonene til insulin",
+   "a": "<i>Sensorveiledning (NOKUT desember 2017, oppgave 5d, 3,0 poeng):</i><br>Tre av følgende funksjoner til insulin skal beskrives – 1 poeng pr rett svar:<br>- senker blodglukose ved at insulinfølsomme celler (som muskel- og fettceller) tar opp glukose<br>- stimulerer til lagring av glukose som glykogen i lever og muskler<br>- stimulerer til økt proteinsyntese<br>- stimulerer syntesen av triglyserider fra glukose<br>- stimulerer opptak av fettsyrer til fettcellene og øker lagrene av fettstoffer",
+   "src": "NOKUT des. 2017, oppg. 5d",
+   "exonly": true
+  },
+  {
+   "q": "Beskriv to av funksjonene til glukagon.",
+   "a": "<i>Sensorveiledning (NOKUT desember 2017, oppgave 5e, 2,0 poeng):</i><br>To av følgende funksjoner til glukagon skal beskrives – 1 poeng pr rett svar:<br>- stimulerer nedbryting av glykogen til glukose i lever, og øker dermed blodglukose<br>- stimulerer glukoneogenesen (dannelse av glukose fra aminosyrer, noe som øker blodglukose)<br>- stimulerer fettnedbrytningen<br>Ved en feiltagelse er det oppgitt i «Læringsutbyttebeskrivelse og faginnhold for emnet anatomi, fysiologi og biokjemi, Bachelorutdanning i sykepleie, Studieåret 2017 – 2018», at glukagon bidrar til nedbrytning av glykogen til glukose også i muskel. Dette er ikke riktig, men må likevel godkjennes som svar ved denne eksamenen.",
+   "src": "NOKUT des. 2017, oppg. 5e",
+   "exonly": true
+  },
+  {
+   "q": "I hvilket organ produseres insulin?",
+   "a": "<i>Sensorveiledning (NOKUT august 2020, oppgave 4a, 1,0 poeng):</i><br>I bukspyttkjertelen (pankreas).",
+   "src": "NOKUT aug. 2020, oppg. 4a",
+   "exonly": true
+  },
+  {
+   "q": "I hvilket organ (1-5) skilles glukagon ut ved lav blodglukose?",
+   "a": "<i>Sensorveiledning (NOKUT desember 2021, oppgave 12, 1,0 poeng):</i><br>Automatisk rettet. Alternativ 4 er riktig.",
+   "img": "img/eksx_2021-12_12.jpg",
+   "src": "NOKUT des. 2021, oppg. 12",
+   "exonly": true
+  },
+  {
+   "q": "Beskriv to av funksjonene til insulin.",
+   "a": "<i>Sensorveiledning (NOKUT desember 2021, oppgave 15, 2,0 poeng):</i><br>To av de følgende funksjonene til insulin skal beskrives:<br>• Senker blodglukose ved at insulinfølsomme celler (som muskel- og fettceller) tar opp glukose<br>• Stimulerer til lagring av glukose som glykogen i lever og muskler<br>• Stimulerer til økt proteinsyntese<br>• Stimulerer syntesen av triglyserider fra glukose i leverceller og fettceller<br>• Stimulerer opptak av fettsyrer til fettcellene og øker lagrene av fettstoffer<br>Det gis 1 poeng pr rett svar. Maksimalt 2 poeng.",
+   "src": "NOKUT des. 2021, oppg. 15",
+   "exonly": true
+  },
+  {
+   "q": "Beskriv to (2) virkninger av insulin.",
+   "a": "<i>Sensorveiledning (NOKUT august 2022, oppgave 32, 2,0 poeng):</i><br>Studenten skal beskrive to av følgende virkninger. 1 poeng per punkt.<br>• Senker blodglukosen ved at insulinfølsomme celler (som muskel- og fettceller) tar opp glukose<br>• Stimulerer til lagring av glukose som glykogen i lever og muskelceller<br>• Stimulerer til økt proteinsyntese<br>• Stimulerer syntesen av triglyserider fra glukose i leverceller og fettceller",
+   "src": "NOKUT aug. 2022, oppg. 32",
+   "exonly": true
+  },
+  {
+   "q": "Beskriv én av funksjonene til glukagon.",
+   "a": "<i>Sensorveiledning (NOKUT desember 2022, oppgave 19, 1,0 poeng):</i><br>En av følgende funksjoner til glukagon skal beskrives:<br>• Stimulerer nedbrytning av glykogen til glukose i lever, og øker dermed blodglukose<br>• Stimulerer glukoneogenesen, det vil si dannelsen av glukose fra aminosyrer, noe som øker blodglukose<br>• Stimulerer fettnedbrytningen Alle momenter i det valgte kulepunktet må være med for å få full uttelling.",
+   "src": "NOKUT des. 2022, oppg. 19",
+   "exonly": true
+  },
+  {
+   "q": "Beskriv virkningen insulin har på lagring av glukose.",
+   "a": "<i>Sensorveiledning (NOKUT april 2023, oppgave 40, 2,0 poeng):</i><br>Ved økt blodglukose vil insulin skilles ut og stimulere til lagring av glukose som glykogen (1 poeng) i lever og muskelceller (1 poeng). Dersom kandidaten beskriver at insulin stimulerer syntesen av triglyserider fra glukose i leverceller og fettceller skal dette gi full score.",
+   "src": "NOKUT apr. 2023, oppg. 40",
+   "exonly": true
+  },
+  {
+   "q": "Hvilket organ og hvilke celler produserer hormonet insulin?",
+   "a": "<i>Sensorveiledning (NOKUT april 2024, oppgave 24, 2,0 poeng):</i><br>Pankreas/ bukspyttkjertelen (1 poeng).<br>Insulin: frisettes fra β-celler i de langerhanske øyene (1 poeng).",
+   "src": "NOKUT apr. 2024, oppg. 24",
+   "exonly": true
+  },
+  {
+   "q": "Beskriv hvor, og i hvilke celler i kroppen insulin produseres.",
+   "a": "<i>Sensorveiledning (NOKUT desember 2025, oppgave 23, 2,0 poeng):</i><br>Skal beskrive at insulin produseres i bukspyttkjertelen (1 poeng), i β-cellene (0,5 poeng) og i de langerhanske øyene (0,5 poeng)",
+   "src": "NOKUT des. 2025, oppg. 23",
+   "exonly": true
+  }
+ ],
+ "match": [
+  {
+   "q": "Koble effektene til riktig hormon.",
+   "pairs": [
+    [
+     "Frisettes fra betacellene i de langerhanske øyene når blodglukose øker",
+     "Insulin"
+    ],
+    [
+     "Stimulerer nedbrytningen av glykogen til glukose og øker dermed blodglukose",
+     "Glukagon"
+    ],
+    [
+     "Stimulerer til økt proteinsyntese",
+     "Insulin"
+    ],
+    [
+     "Stimulerer til lagring av glukose som glykogen i lever og muskler",
+     "Insulin"
+    ]
+   ],
+   "src": "NOKUT apr. 2025, oppg. 23"
   }
  ]
 }

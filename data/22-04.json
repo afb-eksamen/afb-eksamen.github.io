@@ -91,6 +91,31 @@
      "Oksytocin"
     ]
    ]
+  },
+  {
+   "q": "Koble sammen funksjonene med riktig hormon (FSH = follikkelstimulerende hormon, LH = luteiniserende hormon).",
+   "pairs": [
+    [
+     "Stimulerer eggmodning og produksjon og modning av sædceller",
+     "FSH"
+    ],
+    [
+     "Stimulerer eggløsning og øker testosteronutskillelse",
+     "LH"
+    ],
+    [
+     "Stimulerer produksjon av brystmelk",
+     "Prolaktin"
+    ],
+    [
+     "Stimulerer sammentrekning av livmor under fødsel",
+     "Oksytocin"
+    ]
+   ],
+   "extra": [
+    "Progesteron"
+   ],
+   "src": "NOKUT apr. 2025, oppg. 49"
   }
  ],
  "tf": [

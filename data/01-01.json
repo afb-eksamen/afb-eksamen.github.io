@@ -172,6 +172,18 @@
    "correct": 3,
    "expl": "",
    "src": "NOKUT aug. 2020, oppg. 7.6"
+  },
+  {
+   "q": "Nedenfor er det fire utsagn knyttet til retninger i kroppen:\n1. Ryggsøylen ligger lateralt for ribbeina\n2. Albuen ligger distalt for skulderen\n3. Brystbeinet ligger medialt for kragebeinet\n4. Kneleddet ligger proksimalt for hofteleddet\nHvilke to utsagn er riktige?",
+   "options": [
+    "Utsagn 1 og 2",
+    "Utsagn 2 og 3",
+    "Utsagn 1 og 4",
+    "Utsagn 3 og 4"
+   ],
+   "correct": 1,
+   "expl": "Albuen ligger distalt for skulderen, og brystbeinet ligger medialt for kragebeinet.",
+   "src": "NOKUT des. 2019, oppg. 7.10"
   }
  ],
  "tf": [
@@ -284,6 +296,51 @@
   {
    "src": "NOKUT apr. 2024, oppg. 12",
    "text": "A. radialis ligger [distalt|medialt|proksimalt] for a. brachialis. Hjertet ligger [posteriort|kranialt|anteriort] for os sternum."
+  }
+ ],
+ "match": [
+  {
+   "q": "Koble anatomiske retningsbeskrivelser med riktig definisjon.",
+   "pairs": [
+    [
+     "Lateralt",
+     "Ut mot siden"
+    ],
+    [
+     "Medialt",
+     "Inn mot midten"
+    ],
+    [
+     "Anterior",
+     "Fremre"
+    ],
+    [
+     "Posterior",
+     "Bakre"
+    ],
+    [
+     "Distalt",
+     "Lengst fra"
+    ],
+    [
+     "Proksimalt",
+     "Nærmest"
+    ]
+   ],
+   "src": "NOKUT apr. 2025, oppg. 27"
+  }
+ ],
+ "open": [
+  {
+   "q": "Finn den riktige beskrivelsen (1-4) til hvert av de anatomiske begrepene (A-C) nedenfor. Svarene skrives i listeform ved at hver av bokstavene kombineres med ett av tallene. En av beskrivelsene (1-4) passer ikke med noen av begrepene og skal derfor ikke brukes.\n\nA. Bruskvev\nB. Beinvev\nC. Beinhinne/periost\n\n1.   Produserer synovialvæske\n2.   Er mineralisert med kalsium- og fosfationer\n3.   Inneholder mange smertereseptorer\n4.   Inneholder ikke blodårer",
+   "a": "<i>Sensorveiledning (NOKUT april 2019, oppgave 5e, 3 poeng):</i><br>A4 – B2 – C3<br>Beskrivelse nummer 1 skal ikke brukes. Det gis 1 poeng for hver riktige kombinasjon. (3 poeng)",
+   "src": "NOKUT apr. 2019, oppg. 5e"
+  },
+  {
+   "q": "Sett inn riktig ord.\nm. trapezius ligger (lateralt, dorsalt , kaudalt, medialt) for m. pectoralis major.",
+   "a": "<i>Sensorveiledning (NOKUT april 2022, oppgave 48, 1,0 poeng):</i><br><b>Riktig svar:</b><br>m. trapezius ligger <b>dorsalt</b> for m. pectoralis major.",
+   "src": "NOKUT apr. 2022, oppg. 48",
+   "exonly": true
   }
  ]
 }

@@ -155,6 +155,19 @@
    "expl": "Les av kurven: ved 6 kPa er metningen ca. 80 %. Kurven er bratt under ca. 8 kPa, og flat (ca. 96 %) over.",
    "src": "NOKUT apr. 2022, oppg. 3",
    "img": "img/eks_o2kurve.jpg"
+  },
+  {
+   "q": "Figuren viser sammenhengen mellom oksygentrykk i plasma og oksygenmetning av hemoglobin i hvile. Hvor stor andel av jernatomene på hemoglobinmolekylene har bundet til seg oksygen, dersom partialtrykket av oksygen i plasma er 6 kPa?",
+   "options": [
+    "Ca. 80 %",
+    "Ca. 1 %",
+    "Ca. 96 %",
+    "Ca. 6 %"
+   ],
+   "correct": 0,
+   "expl": "Ved pO₂ 6 kPa viser kurven en oksygenmetning på ca. 80 %.",
+   "img": "img/eks25a_9.jpg",
+   "src": "NOKUT apr. 2025, oppg. 9"
   }
  ],
  "fill": [
@@ -173,6 +186,52 @@
    "q": "Forklar gassutvekslingen mellom vevskapillærene i det store kretsløpet og kroppens celler.",
    "a": "<i>Sensorveiledning (NOKUT desember 2025, oppgave 13, 4 poeng):</i><br>Oppgaven: «Forklar gassutvekslingen mellom vevskapillærene i systemkretsløpet/det store kretsløpet og kroppens celler. Svaret skal også inkludere forutsetninger for effektiv gassutveksling.»<br>• Forskjeller i partialtrykk/konsentrasjon av O2 og CO2 i blodet i kapillærene og i cellene i vevene er en forutsetning for gassutvekslingen (1 poeng)<br>• I blodet er konsentrasjonen av O2 høyere enn i cellene, derfor diffunderer O2 fra blodet i kapillærene til cellene, inntil likevekt av gassen er nådd (1 poeng)<br>• Konsentrasjonen av CO2 er høyere i cellene enn i blodet, derfor diffunderer CO2 fra cellene til blodet i kapillærene, inntil likevekt av gassen er nådd (1 poeng)<br>• Kort diffusjonsavstand mellom blod og celler er en forutsetning for tilstrekkelig diffusjon (1 poeng). Andre riktige momenter kan også gi poeng.",
    "src": "NOKUT des. 2025, oppg. 13; des. 2018; des. 2022, oppg. 11"
+  },
+  {
+   "q": "Forklar gassutvekslingen mellom kapillærene i systemkretsløpet/det store kretsløpet og kroppens celler.\n\nSide 7 av 23",
+   "a": "<i>Sensorveiledning (NOKUT april 2019, oppgave 2e, 4 poeng):</i><br>Forskjeller i partialtrykk/konsentrasjon av O2 og CO2 i blodet i kapillærene og i cellene i vevene er en forutsetning for gassutvekslingen. (1 poeng) I blodet er konsentrasjonen av O2 høyere enn i cellene, derfor diffunderer O2 fra blodet i kapillærene til cellene, inntil likevekt av gassen er nådd. (1 poeng) Konsentrasjonen av CO2 er høyere i cellene enn i blodet, derfor diffunderer CO2 fra cellene til blodet i kapillærene, inntil likevekt av gassen er nådd. (1 poeng) Kort diffusjonsavstand mellom blod og celler er en forutsetning for tilstrekkelig diffusjon. (1 poeng)",
+   "src": "NOKUT apr. 2019, oppg. 2e"
+  },
+  {
+   "q": "Gjør rede for hvordan gassutvekslingen foregår mellom alveoler og lungekapillærer.",
+   "a": "<i>Sensorveiledning (NOKUT desember 2019, oppgave 2a, 5 poeng):</i><br>Det forventes at studenten har med følgende momenter:<br>• Forskjeller i partialtrykk/konsentrasjon av O2 og CO2 mellom alveolluften og blodet i lungekapillærene, er en forutsetning for gassutvekslingen. (1 poeng)<br>• Partialtrykket/konsentrasjonen av O2 er høyere i alveolene enn i lungekapillærene, derfor diffunderer O2 fra alveolene til lungekapillærene, inntil likevekt av gassene er nådd. (1 poeng)<br>• Partialtrykket/konsentrasjonen av CO2 er høyere i lungekapillærene enn i alveolene, derfor diffunderer CO2 fra lungekapillærene til alveolene, inntil likevekt av gassene er nådd. (1 poeng)<br>• Kort diffusjonsavstand mellom alveoler og kapillærer (enlaget plateepitel i alveolvegg, basallamina/basalmembran, endotel i kapillærvegg) er en forutsetning for tilstrekkelig diffusjon. (1 poeng)<br>• Størrelsen på diffusjonsflaten har betydning. (1 poeng)",
+   "src": "NOKUT des. 2019, oppg. 2a"
+  },
+  {
+   "q": "Forklar hvordan gassutvekslingen foregår mellom alveoler og lungekapillærer.",
+   "a": "<i>Sensorveiledning (NOKUT desember 2016, oppgave 2c, 6,0 poeng):</i><br>Forventer her følgende for full uttelling:<br>- Trykkforskjeller / konsentrasjonsforskjeller / forskjell i partialtrykk av O2 / CO2 vil gjennom diffusjon søke utjevning mellom alveolluft og blodets kapillærer. I alveoleluften er konsentrasjonen av O2 høyere enn i blodet som kommer til lungene, mens konsentrasjonen av CO2 er høyere i blodet enn i lufta i alveolene. (2 poeng)<br>- O2 diffunderer fra alveole til kapillærene, mens CO2 diffunderer fra blodet til alveoleluften inntil likevekt av begge gasser er nådd både i alveolluften og i blodet. (2 poeng)<br>- Den korte diffusjonsavstanden fra alveoler til kapillærer er en forutsetning for tilstrekkelig diffusjon. (2 poeng)<br>Transport av O2-molekyler og CO2-molekyler i blodet ligger utenfor oppgaven.",
+   "src": "NOKUT des. 2016, oppg. 2c",
+   "exonly": true
+  },
+  {
+   "q": "Forklar hvordan gassutvekslingen foregår mellom alveoler og lungekapillærer.",
+   "a": "<i>Sensorveiledning (NOKUT april 2017, oppgave 2d, 6,0 poeng):</i><br>Forventer her følgende for full uttelling:<br>- Trykkforskjeller / konsentrasjonsforskjeller / forskjell i partialtrykk av O2 / CO2 vil gjennom diffusjon søke utjevning mellom alveolluft og blodets kapillærer. Diffusjon er vandring av molekyler i en gass eller væske fra høy konsentrasjon til lav konsentrasjon. I alveolluften er konsentrasjonen av O2 høyere enn i blodet som kommer til lungene, mens konsentrasjonen av CO2 er høyere i blodet enn i lufta i alveolene. O2 diffunderer fra alveole til kapillærene, mens CO2 diffunderer fra blodet til alveolluften, inntil likevekt av begge gasser er nådd både i alveolluften og i blodet. (4 poeng)<br>- Veggen mellom alveollufta og blodet i kapillærene er tynn (består av enlaget plateepitel i alveolene, endotelcellene i kapillærveggen og basallamina). Den korte diffusjonsavstanden fra alveoler til kapillærer er en forutsetning for tilstrekkelig diffusjon. (2 poeng)<br>Transport av O2-molekyler og CO2-molekyler i blodet ligger utenfor oppgaven.",
+   "src": "NOKUT apr. 2017, oppg. 2d",
+   "exonly": true
+  },
+  {
+   "q": "Gjør rede for hvordan gassutvekslingen foregår mellom alveoler og lungekapillærer.",
+   "a": "<i>Sensorveiledning (NOKUT desember 2017, oppgave 2b, 6,0 poeng):</i><br>Forskjeller i partialtrykk / konsentrasjon av O2 og CO2 i alveolluften og i lungekapillærene er en forutsetning for gassutvekslingen. I alveolluften er konsentrasjonen av O2 høyere enn i blodet som kommer til lungene, mens konsentrasjonen av CO2 er høyere i blodet enn i luften i alveolene. O2 diffunderer fra alveolluften til kapillærene, mens CO2 diffunderer fra blodet til alveolluften, inntil likevekt av begge gassene er nådd. Veggen mellom alveolluften og blodet i kapillærene er tynn. Den korte diffusjonsavstanden fra alveoler til lungekapillærer er en forutsetning for tilstrekkelig diffusjon. (6 poeng)<br>Transport av O2-molekyler og CO2-molekyler i blodet ligger utenfor oppgaven.",
+   "src": "NOKUT des. 2017, oppg. 2b",
+   "exonly": true
+  },
+  {
+   "q": "Diffusjon er en viktig transportform, for eksempel over cellemembraner. Et eksempel på en prosess som skjer ved diffusjon, er gassutvekslingen mellom kapillærene i systemkretsløpet/det store kretsløpet og kroppens celler. Forklar denne gassutvekslingen.",
+   "a": "<i>Sensorveiledning (NOKUT desember 2018, oppgave 1b, 4,0 poeng):</i><br>Forskjeller i partialtrykk/konsentrasjon av O2 og CO2 i blodet i kapillærene og i cellene i vevene er en forutsetning for gassutvekslingen. (1 poeng) I blodet er konsentrasjonen av O2 høyere enn i cellene, mens konsentrasjonen av CO2 er høyere i cellene enn i blodet. (1 poeng) Derfor diffunderer O2 fra blodet i kapillærene til cellene, mens CO2 diffunderer fra cellene til blodet i kapillærene, inntil likevekt av begge gassene er nådd. (1 poeng) Kort diffusjonsavstand mellom blod og celler er en forutsetning for tilstrekkelig diffusjon. (1 poeng)",
+   "src": "NOKUT des. 2018, oppg. 1b",
+   "exonly": true
+  },
+  {
+   "q": "Beskriv tre forutsetninger for effektiv gassutveksling av oksygen mellom alveol og kapillær.",
+   "a": "<i>Sensorveiledning (NOKUT august 2020, oppgave 1b, 3,0 poeng):</i><br>Studenten skal beskrive følgende:<br>• Høyere partialtrykk av oksygen i alveol enn i kapillær<br>• Kort anatomisk avstand mellom alveol og blodet i kapillærene<br>• Stor diffusjonsflate – arealet som gassutvekslingen skjer på må være stort<br>1 poeng pr riktig moment. Andre riktige momenter må også godtas. For eksempel temperatur og luftfuktighet i innåndingsluften og hemoglobinverdi i blodet.",
+   "src": "NOKUT aug. 2020, oppg. 1b",
+   "exonly": true
+  },
+  {
+   "q": "Gjør rede for gassutvekslingen mellom alveoler og lungekapillærer. Svaret skal inneholde en definisjon av diffusjon og forutsetninger for effektiv gassutveksling.",
+   "a": "<i>Sensorveiledning (NOKUT august 2022, oppgave 2, 5,0 poeng):</i><br>Diffusjon er transport av stoff fra et område med høy konsentrasjon til et område med lav konsentrasjon inntil konsentrasjonsforskjellen er utjevnet (inntil likevekt er nådd). (1 poeng)<br>─ Forskjeller i partialtrykk/konsentrasjon av O2 og CO2 mellom alveolluften og blodet i lungekapillærene, er en forutsetning for gassutveksling. (1 poeng) ─ I luften i alveolene er konsentrasjonen av O2 høyere enn i blodet i lungekapillærene, derfor diffunderer O2 fra alveolene til lungekapillærene, inntil likevekt av gassen er nådd. (0.5 poeng) ─ Konsentrasjonen av CO2 er høyere i blodet i lungekapillærene enn i luften i alveolene, derfor diffunderer CO2 fra lungekapillærene til alveolene, inntil likevekt av gassen er nådd. (0.5 poeng)<br>Forutsetninger for effektiv gassutveksling:<br>─ Kort diffusjonsavstand mellom alveoler og kapillærer pga. to tynne lag med epitelceller (plateepitel og endotelceller). (1 poeng) ─ Stor diffusjonsoverflate fordi det er mange alveoler. (1 poeng)",
+   "src": "NOKUT aug. 2022, oppg. 2",
+   "exonly": true
   }
  ]
 }

@@ -624,7 +624,7 @@ function vQuiz(){
  let items=[];
  if(S.exam)items=ex[S.exam].slice();
  else{const c=D.chapters.find(x=>x.n==S.ch);(c.sections||[]).forEach((s,i)=>{if(S.sec>=0&&S.sec!=i)return;items.push(...toItems(s,c).filter(x=>!x.exonly).map(x=>({...x,s:s.title})))})}
- if(S.qshuf)items=shuffle(items);
+ 
  QS.right=0;QS.done=0;let total=0;
  const html=items.map((q,n)=>{const _r=(()=>{const head=S.exam?`<div class="src"><b>${q.nr<999?'Oppgave '+(q.lab||q.nr):'Oppgave'}</b>${q.pts?` · <span class="pts">${String(q.pts).replace('.',',')} poeng</span>`:''} · ${esc(q.s)}</div>`:`<div class="src">${esc(q.s)}</div>`;
   if(q.k=='mc'){total++;const o=shuffle(q.options.map((t,i)=>({t,i})));return `<div class="qa" data-sk="${esc((q.ch||0)+':'+String(q.q||q.text||'').slice(0,70))}" data-ch="${q.ch||0}" data-k="mc" data-c="${q.correct}">${head}<div class="qq">${esc(q.q)}</div>${q.img?`<img class="qimg" src="${esc(q.img)}" alt="Figur til oppgaven" loading="lazy">`:''}<div class="opts">${o.map(x=>`<button data-i="${x.i}">${esc(x.t)}</button>`).join('')}</div><div class="expl" hidden>${esc(q.expl||'')}</div></div>`}
@@ -636,7 +636,7 @@ function vQuiz(){
  if(EXM&&EXM.exam!==S.exam){EXM=null;exSave()}
  if(EXM&&EXM.stage=='setup'){exSetupView(items.length,total);return}
  const one=!S.qall&&items.length>1&&!(EXM);S.qi=Math.min(S.qi||0,Math.max(0,items.length-1));
- app.innerHTML=`<div class="bar">${EXM&&EXM.stage=='run'?`<b class="exname">${esc(exName(S.exam))}</b>`:examSel()}${S.exam?'':chapterSel(false)+secSel()}<span style="flex:1"></span>${S.exam&&!EXM?`<button class="btn pri exbtn" id="exOpen">⏱ Eksamensmodus</button>`:''}${EXM?'':`<button class="tl" id="qmode">${one?'Vis alle på én side':'Én oppgave om gangen'}</button><button class="tl${S.qshuf?' on':''}" id="qsh" aria-pressed="${!!S.qshuf}">${S.qshuf?'↺ Tilbake til rekkefølge':'🔀 Stokk'}</button><button class="tl" id="qre">Start på nytt</button>`}</div>${EXM?exBar(items.length,total):''}
+ app.innerHTML=`<div class="bar">${EXM&&EXM.stage=='run'?`<b class="exname">${esc(exName(S.exam))}</b>`:examSel()}${S.exam?'':chapterSel(false)+secSel()}<span style="flex:1"></span>${S.exam&&!EXM?`<button class="btn pri exbtn" id="exOpen">⏱ Eksamensmodus</button>`:''}${EXM?'':`<button class="tl" id="qmode">${one?'Vis alle på én side':'Én oppgave om gangen'}</button><button class="tl" id="qre">Start på nytt</button>`}</div>${EXM?exBar(items.length,total):''}
  <div class="score"${EXM?' hidden':''}><b id="sc">0 av ${total}</b><span class="small">riktige</span>${one?`<span class="qpos" id="qpos"></span>`:''}</div>${one?`<div class="prog qprog"><i id="qbar"></i></div>`:''}
  <div id="qlist" class="${one?'one':''}">${html||'<div class="empty">Ingen oppgaver her ennå.</div>'}</div>
  ${one?`<div class="ctrl main qnav"><button class="btn" id="qprev">← Forrige</button><button class="btn pri" id="qnext">Neste oppgave →</button></div>`:''}`;
@@ -644,7 +644,7 @@ function vQuiz(){
   $('#qprev').onclick=()=>{if(S.qi>0){S.qi--;show();scrollTo({top:0,behavior:'smooth'})}};$('#qnext').onclick=()=>{if(S.qi<qs.length-1){S.qi++;show();scrollTo({top:0,behavior:'smooth'})}};show()}
  if($('#qmode'))$('#qmode').onclick=()=>{S.qall=!S.qall;vQuiz()};if($('#exOpen'))$('#exOpen').onclick=()=>{EXM={stage:'setup',exam:S.exam,dur:store.get('exdur',180)};exSave();vQuiz();scrollTo(0,0)};
  bindSel(vQuiz);if($('#exSel'))$('#exSel').onchange=e=>{S.exam=e.target.value;store.set('exam',S.exam);S.qshuf=false;S.qi=0;vQuiz()};
- if($('#qsh')){$('#qsh').onclick=()=>{const cur=$('#qlist .qa.cur');const id=cur&&cur.dataset.qid;S.qshuf=!S.qshuf;S.qi=0;vQuiz();if(!S.qshuf&&id){const i=[...app.querySelectorAll('#qlist .qa')].findIndex(e=>e.dataset.qid==id);if(i>0){S.qi=i;vQuiz()}}};$('#qre').onclick=()=>{S.qi=0;delete QAST[qaCtx()];store.set('qa',QAST);if(window.FB&&FB.user)FB.queue();vQuiz()}}
+ if($('#qre')){$('#qre').onclick=()=>{S.qi=0;delete QAST[qaCtx()];store.set('qa',QAST);if(window.FB&&FB.user)FB.queue();vQuiz()}}
  const upd=(ok,el)=>{QS.done++;if(ok)QS.right++;$('#sc').textContent=`${QS.right} av ${total}`;try{const qa=el&&el.closest('.qa');if(qa&&qa.dataset.sk){const tf=el.classList.contains('tf')?'#'+[...qa.querySelectorAll('.tf')].indexOf(el):'';if(!REPLAY)statE(qa.dataset.sk+tf,+qa.dataset.ch,ok)}}catch(e){}};
  app.querySelectorAll('.qa[data-k=mc]').forEach(el=>{const c=+el.dataset.c;el.querySelectorAll('.opts button').forEach(b=>b.onclick=()=>{qaSet(el,r=>r.i=+b.dataset.i);const ok=+b.dataset.i==c;el.querySelectorAll('.opts button').forEach(x=>{x.disabled=true;if(+x.dataset.i==c)x.classList.add('right')});if(!ok)b.classList.add('wrong');const ex=el.querySelector('.expl');ex.innerHTML=`<b class="${ok?'ok':'no'}">${ok?'Riktig.':'Ikke riktig.'}</b> `+ex.innerHTML;ex.hidden=false;upd(ok,el)})});
  app.querySelectorAll('.tf').forEach(el=>el.querySelectorAll('button').forEach(b=>b.onclick=()=>{if(el.dataset.done)return;el.dataset.done=1;qaSet(el,r=>{(r.t=r.t||{})[[...el.closest('.qa').querySelectorAll('.tf')].indexOf(el)]=b.dataset.a});const ok=b.dataset.a==el.dataset.v;b.setAttribute('aria-pressed','true');el.classList.add(ok?'right':'wrong');el.querySelector('span').insertAdjacentHTML('beforeend',` <b>${ok?'✓':'✗'} ${el.dataset.v=='true'?'Riktig':'Galt'}</b>`);upd(ok,el)}));

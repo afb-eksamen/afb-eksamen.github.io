@@ -854,8 +854,8 @@ const KONTAKT_EPOST='';
  const kb=el.querySelector('.kb'),km=el.querySelector('.km');
  if(url)kb.href=url;else kb.hidden=true;
  const kv=el.querySelector('.kv'),kok=el.querySelector('.kok');if(VIPPS_NR){kv.onclick=async()=>{const n=VIPPS_NR.replace(/\s/g,'');let ok=false;try{await navigator.clipboard.writeText(n);ok=true}catch(e){}kv.innerHTML='Vipps til <b style="letter-spacing:.04em">'+VIPPS_NR+'</b>';kok.textContent=ok?'Nummeret er kopiert – lim det inn i Vipps 💛':'Åpne Vipps og send til nummeret over 💛';kok.hidden=false;merk()}}else kv.hidden=true;
- if(VIPPS_NR){km.addEventListener('click',e=>{e.preventDefault();const n='+47'+VIPPS_NR.replace(/\s/g,'');const mob=/Android|iPhone|iPad/i.test(navigator.userAgent);if(mob)location.href='sms:'+n+(/iPhone|iPad/.test(navigator.userAgent)?'&':'?')+'body='+encodeURIComponent('Hei! Angående AFB-siden: ');else{km.textContent='💬 Send SMS til +47 '+VIPPS_NR;km.removeAttribute('href')}})}else km.hidden=true;
- km.addEventListener('click',()=>{merk();setTimeout(skjul,300)});
+ if(VIPPS_NR){km.addEventListener('click',e=>{e.preventDefault();const n='+47'+VIPPS_NR.replace(/\s/g,'');const mob=/Android|iPhone|iPad/i.test(navigator.userAgent);if(mob)location.href='sms:'+n+(/iPhone|iPad/.test(navigator.userAgent)?'&':'?')+'body='+encodeURIComponent('Hei! Angående AFB-siden: ');else{km.textContent='💬 Send SMS til +47 '+VIPPS_NR;km.removeAttribute('href');try{navigator.clipboard.writeText(n)}catch(e){}}})}else km.hidden=true;
+
  const skjul=()=>{el.classList.remove('vis');el.setAttribute('aria-hidden','true')};
  el.querySelector('.kx').onclick=()=>{merk();skjul()};
  el.querySelector('.kb').addEventListener('click',()=>{merk();setTimeout(skjul,300)});

@@ -11,8 +11,8 @@
    "a": "<b>B</b> modnes i <b>beinmargen</b>, <b>T</b> modnes i <b>thymus</b> (brisselen). Huskeregel: B = beinmarg, T = thymus."
   },
   {
-   "q": "Hvilke celler er fagocytter?",
-   "a": "<b>Nøytrofile granulocytter</b> og <b>makrofager</b> (monocytter i vevet)."
+   "q": "Hva er fagocytter, og hvilke celler er fagocytter?",
+   "a": "Celler som <b>spiser</b> (fagocyterer) mikrober, døde celler og rester.<br><br>De viktigste er <b>nøytrofile granulocytter</b> og <b>makrofager</b> (monocytter som har gått ut i vevet). Dendrittiske celler kan også fagocytere."
   },
   {
    "q": "Hvilke celler frigjør histamin?",
@@ -86,6 +86,22 @@
   {
    "q": "Hvorfor virker vaksiner?",
    "a": "B- og T-lymfocytter danner <b>hukommelsesceller</b> som reagerer raskt og kraftig ved neste møte."
+  },
+  {
+   "q": "Hva er lymfocytter, og hvilke typer finnes?",
+   "a": "Hvite blodceller som står for det <b>spesifikke (ervervede) forsvaret</b> og danner hukommelse.<br><br>• <b>B-lymfocytter</b>: blir til plasmaceller som lager antistoffer<br>• <b>T-lymfocytter</b>: T-hjelpeceller (styrer) og T-drepeceller (dreper infiserte celler)<br>• <b>NK-celler</b>: dreper virusinfiserte celler og kreftceller, men hører til det uspesifikke forsvaret"
+  },
+  {
+   "q": "Hvilke celler er granulocytter?",
+   "a": "<b>Nøytrofile</b>, <b>eosinofile</b> og <b>basofile</b> granulocytter.<br><br>(De har korn i cytoplasma. Monocytter og lymfocytter har ikke det.)"
+  },
+  {
+   "q": "Hva gjør nøytrofile granulocytter?",
+   "a": "<b>Fagocyterer bakterier</b> og er de <b>første</b> hvite blodcellene på stedet ved en infeksjon. De er den <b>vanligste</b> leukocytten (ca. 50–70 %)."
+  },
+  {
+   "q": "Hva gjør basofile granulocytter?",
+   "a": "Skiller ut <b>histamin</b> (og heparin) og er med i <b>betennelse og allergiske reaksjoner</b>. De ligner mastcellene, men sirkulerer i blodet."
   }
  ],
  "deep": [
@@ -399,6 +415,14 @@
    "a": "<i>Sensorveiledning (NOKUT desember 2025, oppgave 26, 4,0 poeng):</i><br><b>Riktig svar:</b><br>Fagocytterer bakterier – Nøytrofile granulocytter<br>Lager antistoffer/immu noglobuliner – B-lymfocytter<br>Modnes til makrofager – Monocytter<br>Frigjør histamin – Basofile granulocytter /mastceller<br><br>Automatisk rettet. 1 poeng pr riktig svar.",
    "src": "NOKUT des. 2025, oppg. 26",
    "exonly": true
+  },
+  {
+   "q": "Hva er fagocytter? Nevn hvilke celler som er fagocytter.",
+   "a": "Fagocytter er celler som spiser (fagocyterer) mikrober, døde celler og rester. De viktigste er <b>nøytrofile granulocytter</b> og <b>makrofager</b>, som utvikles fra monocytter når de går ut i vevet. Dendrittiske celler kan også fagocytere."
+  },
+  {
+   "q": "Hva er lymfocytter? Nevn de ulike typene.",
+   "a": "Lymfocytter er hvite blodceller som står for det spesifikke (ervervede) immunforsvaret og kan danne hukommelse.<br>• <b>B-lymfocytter</b> blir til plasmaceller som lager antistoffer.<br>• <b>T-lymfocytter</b>: T-hjelpeceller styrer immunresponsen, og T-drepeceller dreper virusinfiserte celler og kreftceller.<br>• <b>NK-celler</b> dreper infiserte celler og kreftceller, men hører til det uspesifikke forsvaret."
   }
  ]
 }

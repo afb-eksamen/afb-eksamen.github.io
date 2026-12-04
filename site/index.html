@@ -369,6 +369,7 @@ label.chk{display:flex!important;flex-direction:row;align-items:center;gap:8px;f
 #kaffe .kqr{display:block;width:120px;height:120px;margin:8px 0 0;background:#fff;border-radius:8px}
 #kaffe [hidden]{display:none!important}
 @media (prefers-reduced-motion:reduce){#kaffe{transition:none}}
+.zmem{margin-top:10px;padding:10px 12px;border-radius:10px;background:var(--soft);font-size:.95em;line-height:1.55}.zmem b{font-weight:700}.zmem u{text-decoration-thickness:2px;text-underline-offset:2px}
 </style>
 </head>
 <body>
@@ -379,9 +380,9 @@ label.chk{display:flex!important;flex-direction:row;align-items:center;gap:8px;f
 </div></header>
 <main id="app"><p class="empty" id="loading">Laster kortene …</p></main>
 <footer><p class="notelink">Trenger du å lese mer? Sjekk ut notatene mine her: <a href="https://bitter-holiday-07e.notion.site/Anatomi-fysiologi-og-biokjemi-2026-4173e1e711e9812bbc99f7d18721d7bb" target="_blank" rel="noopener">Anatomi, fysiologi og biokjemi 2026</a></p>Laget fra notatene «Anatomi, fysiologi og biokjemi 2026» og NOKUTs eksamener.<p class="notelink" style="margin-top:14px">Liker du det du ser? Sjekk ut nettsiden min for grunnleggende sykepleie også, da vel! <a href="https://josefinereichgjer.github.io/syg1000-eksamenstrening/" target="_blank" rel="noopener">Eksamenstrening i grunnleggende sykepleie</a> <span style="color:var(--mute)">(ny nettside for sykdomslære kommer neste år!)</span></p></footer>
-<script src="quizq.js"></script>
+<script src="quizq.js?v=20261204"></script>
 <script src="quizbilde.js"></script>
-<script src="quizfyll.js"></script>
+<script src="quizfyll.js?v=20261204"></script>
 <script src="quizdef.js"></script>
 <script src="firebase-config.js"></script>
 <script>
@@ -783,7 +784,7 @@ function zQ(){const q=Z.list[Z.i],f=Z.fb;
 function zAnsC(q,vals){const G=zGaps(q),n=G.filter((g,i)=>zGapOk(g,vals[i])).length,ok=n==G.length;statZ(q,ok);Z.score+=ok?1:0;Z.res.push({q,ok,w:Z.w});Z.fb={ok,txt:JSON.stringify(vals),n,of:G.length};vSkriv()}
 function zAns(txt){const q=Z.list[Z.i],ok=!!txt.trim()&&qzGrade(q,txt);statZ(q,ok);Z.score+=ok?1:0;Z.res.push({q,ok,w:Z.w});Z.fb={ok,txt};vSkriv()}
 function zFb(q,f){return `<div class="fb ${f.ok?'good':'bad'}"><div class="v">${f.ok?(f.over?'Godkjent av deg':'Riktig'):'Ikke riktig'}</div>
- ${q.c?`<div class="you">${f.n} av ${f.of} felt riktig. Rett svar står i fet skrift over.</div>`:`${f.txt.trim()?`<div class="you">Du svarte: ${esc(f.txt)}</div>`:''}<div class="ans">Svar: <span>${esc(q.d)}</span></div>`}${q.e?`<p>${esc(q.e)}</p>`:''}${q.l?`<details class="zmore"><summary>Forklar mer</summary>${q.l.split('\n\n').map(x=>`<p>${esc(x)}</p>`).join('')}</details>`:''}</div>
+ ${q.c?`<div class="you">${f.n} av ${f.of} felt riktig. Rett svar står i fet skrift over.</div>`:`${f.txt.trim()?`<div class="you">Du svarte: ${esc(f.txt)}</div>`:''}<div class="ans">Svar: <span>${esc(q.d)}</span></div>`}${q.e?`<p>${esc(q.e)}</p>`:''}${q.m?`<p class="zmem">${q.m}</p>`:''}${q.l?`<details class="zmore"><summary>Forklar mer</summary>${q.l.split('\n\n').map(x=>`<p>${esc(x)}</p>`).join('')}</details>`:''}</div>
  <div class="zrow"><button class="go" id="znext">${Z.i+1<Z.list.length?'Neste':'Se resultat'}</button>${!f.ok?`<button class="ghost" id="zover">Jeg hadde egentlig rett</button>`:''}</div>`}
 function zNext(){Z.i++;Z.fb=null;Z.stage=Z.i<Z.list.length?'q':'end';vSkriv();window.scrollTo(0,0)}
 function zEnd(){const r=Z.res,ok=r.filter(x=>x.ok).length,by={};r.forEach(x=>{(by[x.q.t]??={n:0,ok:0}).n++;if(x.ok)by[x.q.t].ok++});const miss=r.filter(x=>!x.ok).map(x=>x.q);

@@ -265,4 +265,9 @@ window.QZ.push(
  c:"Første gang kroppen møter en mikrobe, kommer {{primærresponsen|primær respons|primærrespons~første}}. Den er {{treg|langsom|sen|sein|treig~rask eller treg?}} og tar ofte 1–2 uker, fordi riktig lymfocytt må finnes og dele seg.\nNeste gang står {{hukommelsescellene|hukommelsesceller|minnecellene}} klare. Da kommer {{sekundærresponsen|sekundær respons|sekundærrespons~andre}}, som er rask og kraftig.\nDette er grunnlaget for {{vaksinasjon|vaksiner|vaksine|vaksinering}}.",
  d:"Primærrespons: treg (1–2 uker), IgM først. Sekundærrespons: rask og kraftig takket være hukommelsesceller, mye IgG. Grunnlaget for vaksiner.",
  e:"Huskeregel: IgM = Møte (primær) · IgG = Gjensyn (sekundær)."}
+,{t:"Blod og immunologi",s:"Lymfatiske organer",h:"Fyll inn",
+ q:"Fyll inn: Hva er *primære* og *sekundære* lymfatiske organer?",
+ c:"De {{primære|primaere~første}} lymfatiske organene er der lymfocyttene lages og modnes: den røde {{beinmargen|benmargen|beinmarg|benmarg!thymus}} og {{thymus|brisselen|tymus!beinmargen}}.\nB-cellene modnes i beinmargen, og {{T-cellene|T-celler|T-lymfocyttene|t celler~bokstav}} modnes i thymus.\nDe {{sekundære|sekundaere~andre}} lymfatiske organene er der lymfocyttene møter antigenene, for eksempel {{lymfeknutene|lymfeknuter|lymfekjertlene|lymfekjertler}}, {{milten|milt}} og mandlene.",
+ d:"Primære: rød beinmarg og thymus (lymfocyttene lages og modnes). Sekundære: lymfeknuter, milt, mandler og lymfatisk vev i slimhinnene (lymfocyttene møter antigenene).",
+ e:"Huskeregel: B = beinmarg (bone marrow), T = thymus."}
 );

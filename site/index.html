@@ -267,7 +267,7 @@ body.exam-on nav a:not([aria-current]){pointer-events:none;opacity:.4}
 }
 /* Repetisjon og statistikk */
 .duen{display:inline-block;min-width:20px;padding:1px 6px;margin-left:4px;border-radius:999px;background:#c5db00;color:#1d1d22;font-size:12px;font-weight:700;line-height:18px}
-.raterow{text-align:center;margin-top:14px}.raterow .rq{margin:0 0 10px;font-size:14px;color:var(--mute)}
+.raterow{text-align:center;margin-top:26px}.raterow .rq{margin:0 0 10px;font-size:14px;color:var(--mute)}
 .rbtns{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;width:min(480px,100%);margin:0 auto}
 .rb{display:flex;flex-direction:column;align-items:center;gap:2px;padding:13px 6px;border-radius:12px;border:1.5px solid var(--line);background:var(--bg);cursor:pointer;color:var(--ink)}
 .rb b{font-size:16px}.rb small{font-size:12px;color:var(--mute)}
@@ -552,8 +552,8 @@ function vFlash(){
  app.innerHTML=`<div class="bar">${chapterSel(true)}${S.ch?secSel():''}<div class="seg" role="group" aria-label="Utvalg">${[['rep',`Repeter${nDue?` <span class="duen">${nDue}</span>`:''}`],['alle','Alle'],['ikke','Ikke lært'],['stjerne',STARSVG],['mine','Mine kort']].map(([v,l])=>`<button data-m="${v}" aria-pressed="${S.mode==v}"${v=='stjerne'?' aria-label="Stjernemerkede kort" title="Stjernemerkede kort"':''}>${l}</button>`).join('')}</div></div>
  ${c?`<div class="stage"><div class="card ${S.flip?'flip':''} ${known.has(c.id)?'known':''}" id="card" tabindex="0" role="button" aria-label="Snu kortet"><div class="face front"><span class="lab">${c.ch?c.ch+". ":""}${esc(c.cht)} · ${esc(c.sec)}${c.edited?" · redigert av deg":""}</span><div class="q">${c.q}</div><span class="hint">Trykk for å snu</span></div><div class="face back"><span class="lab">Svar</span><div class="a">${c.a}</div><img class="aimg" id="aimg" alt="Eget bilde" hidden></div></div></div>
  <div class="prog"><i style="width:${(S.i+1)/d.length*100}%"></i></div><div class="count c2">${S.i+1} / ${d.length}</div>
- <div class="ctrl main" id="navrow" ${S.flip?'hidden':''}><button class="btn" id="prev" aria-label="Forrige kort">←</button><button class="btn pri" id="flipB">Snu</button><button class="btn" id="next" aria-label="Neste kort">→</button></div>
- <div class="raterow" id="raterow" ${S.flip?'':'hidden'}><div class="rbtns">${[['Kan ikke','r0',0],['Usikker','r1',1],['Kan','r2',2]].map(([l,cl,r])=>`<button class="rb ${cl}" data-rate="${r}" title="Kommer igjen om ${ivLabel(c.id,r)}"><b>${l}</b></button>`).join('')}</div><button class="tl" id="flipBack">Snu tilbake</button></div>
+ <div class="ctrl main" id="navrow"><button class="btn" id="prev" aria-label="Forrige kort">←</button><button class="btn pri" id="flipB">${S.flip?'Snu tilbake':'Snu'}</button><button class="btn" id="next" aria-label="Neste kort">→</button></div>
+ <div class="raterow" id="raterow" ${S.flip?'':'hidden'}><div class="rbtns">${[['Kan ikke','r0',0],['Usikker','r1',1],['Kan','r2',2]].map(([l,cl,r])=>`<button class="rb ${cl}" data-rate="${r}" title="Kommer igjen om ${ivLabel(c.id,r)}"><b>${l}</b></button>`).join('')}</div></div>
  <div class="ctrl tools"><button class="tl star" id="star" aria-pressed="${stars.has(c.id)}" aria-label="Stjernemerk" title="Stjernemerk">${stars.has(c.id)?STARSVG:STARSVG0}</button><button class="tl" id="shuf">Stokk</button><button class="tl" id="edit">Rediger</button><button class="tl" id="newc">+ Nytt kort</button><label class="tl"><span id="imgLab">Legg til bilde</span><input type="file" accept="image/*" id="imgIn" hidden></label><button class="tl" id="imgUndo" hidden>↶ Forrige bilde</button><button class="tl" id="imgDel" hidden>Fjern bilde</button></div>`
  :`<div class="empty">${S.mode=='ikke'?'Du kan alle kortene i dette utvalget. Bra jobbet!':S.mode=='stjerne'?'Ingen stjernemerkede kort her ennå.':S.mode=='mine'?'Du har ikke laget eller redigert noen kort her ennå.':S.mode=='rep'?repEmpty():'Ingen kort her ennå.'}<p><button class="btn pri" id="newc">+ Lag et nytt kort</button></p></div>`}${S.mode=='mine'?`<p class="acctp">${acctLine()}</p>`:''}`;
  bindSel(vFlash);
@@ -562,8 +562,8 @@ function vFlash(){
  if(!c)return;
  $('#edit').onclick=()=>openEditor(c);
  persist();
- const flip=()=>{S.flip=!S.flip;$('#card').classList.toggle('flip',S.flip);$('#navrow').hidden=S.flip;$('#raterow').hidden=!S.flip};
- $('#flipBack').onclick=flip;
+ const flip=()=>{S.flip=!S.flip;$('#card').classList.toggle('flip',S.flip);$('#flipB').textContent=S.flip?'Snu tilbake':'Snu';$('#raterow').hidden=!S.flip};
+ 
  app.querySelectorAll('[data-rate]').forEach(b=>b.onclick=()=>{rate(c.id,+b.dataset.rate);S.flip=false;if(S.mode=='rep'||(S.mode=='ikke'&&known.has(c.id)))vFlash();else go(1)});
  $('#card').onclick=e=>{if(e.target.closest('details'))return;flip()};$('#flipB').onclick=flip;
  $('#prev').onclick=()=>go(-1);$('#next').onclick=()=>go(1);

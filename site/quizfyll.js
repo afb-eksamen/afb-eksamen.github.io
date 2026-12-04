@@ -77,8 +77,8 @@ window.QZ.push(
  e:"Normalt blodtrykk hos voksne er rundt 120/80 mmHg."}
 ,{t:"Blod og immunologi",s:"Hemostase",h:"Fyll inn",
  q:"Fyll inn: Hvordan stopper en *blødning*?",
- c:"Hemostasen skjer i tre trinn:\n\n1. {{Vasokonstriksjon|karkonstriksjon|karsammentrekning}}: det skadde blodkaret trekker seg sammen.\n2. {{Blodplatene|trombocyttene|trombocytter|blodplater}} fester seg til skaden og danner en {{plugg|blodplatepropp|propp}}.\n3. {{Koagulasjon|koagulering|levring}}: koagulasjonsfaktorer aktiverer hverandre i en kaskade. Til slutt gjøres {{protrombin|protrombinet}} om til {{trombin|trombinet}}, som gjør {{fibrinogen|fibrinogenet}} om til {{fibrin|fibrintråder!fibrinogen}}.\n\nFibrintrådene danner et nett som binder sammen blodlegemene til et {{koagel|blodkoagel|levret blod|trombe}}.\n\nMange koagulasjonsfaktorer lages i {{leveren|lever|hepar}}, og flere av dem trenger {{vitamin K|k-vitamin|k vitamin}}.",
- d:"Vasokonstriksjon → blodplateplugg → koagulasjon (protrombin → trombin, fibrinogen → fibrin). Faktorene lages i leveren, flere krever vitamin K.",
+ c:"Hemostasen skjer i tre trinn:\n\n1. {{Vasokonstriksjon|karkonstriksjon|karsammentrekning}}: det skadde blodkaret trekker seg sammen.\n2. {{Blodplatene|trombocyttene|trombocytter|blodplater}} fester seg til skaden og danner en {{plugg|blodplatepropp|propp}}.\n3. {{Koagulasjon|koagulering|levring}}: koagulasjonsfaktorer aktiverer hverandre i en kaskade. Til slutt blir plasmaproteinet fibrinogen gjort om til {{fibrin|fibrintråder!fibrinogen}}.\n\nFibrintrådene danner et nett som binder sammen blodlegemene til et {{koagel|blodkoagel|levret blod|trombe}}.\n\nMange koagulasjonsfaktorer lages i {{leveren|lever|hepar}}, og flere av dem trenger {{vitamin K|k-vitamin|k vitamin}}.",
+ d:"Vasokonstriksjon → blodplateplugg → koagulasjon (fibrinogen → fibrin). Faktorene lages i leveren, flere krever vitamin K.",
  e:"Fibrinolyse (plasmin) løser opp koagelet når skaden er reparert."}
 ,{t:"Blod og immunologi",s:"Røde blodlegemer",h:"Fyll inn",
  q:"Fyll inn: Hva vet du om *erytrocyttene*?",
@@ -162,8 +162,8 @@ window.QZ.push(
  e:"Enzymet som løser opp fibrin ved fibrinolysen heter plasmin."}
 ,{t:"Blod og immunologi",s:"Hemostase",h:"Fyll inn",
  q:"Fyll inn: Hvorfor kan dårlig *fettopptak* gi økt blødningstendens?",
- c:"Vitamin {{K|k-vitamin}} er et {{fettløselig|fettløselige|fettoppløselig!vannløselig}} vitamin, og det tas opp i tarmen sammen med {{fett|fettet|lipider}}.\n\n{{Leveren|lever|hepar}} trenger dette vitaminet for å lage flere av {{koagulasjonsfaktorene|koagulasjonsfaktorer|levringsfaktorene}}, blant annet {{protrombin|protrombinet|faktor ii|faktor 2}}.\n\nVed langvarig svikt i fettopptaket, for eksempel ved mangel på {{galle|gallesalter|gallen}}, tas det opp for lite av vitaminet. Da lages det færre koagulasjonsfaktorer, og blodet {{koagulerer|levrer seg|størkner}} dårligere. Resultatet er økt {{blødningstendens|blødning|blødninger}}.",
- d:"Vitamin K er fettløselig og tas opp med fett. Leveren trenger det for å lage koagulasjonsfaktorer (f.eks. protrombin). Dårlig fettopptak → lite vitamin K → økt blødningstendens.",
+ c:"Vitamin {{K|k-vitamin}} er et {{fettløselig|fettløselige|fettoppløselig!vannløselig}} vitamin, og det tas opp i tarmen sammen med {{fett|fettet|lipider}}.\n\n{{Leveren|lever|hepar}} trenger dette vitaminet for å lage flere av {{koagulasjonsfaktorene|koagulasjonsfaktorer|levringsfaktorene}}.\n\nVed langvarig svikt i fettopptaket, for eksempel ved mangel på {{galle|gallesalter|gallen}}, tas det opp for lite av vitaminet. Da lages det færre koagulasjonsfaktorer, og blodet {{koagulerer|levrer seg|størkner}} dårligere. Resultatet er økt {{blødningstendens|blødning|blødninger}}.",
+ d:"Vitamin K er fettløselig og tas opp med fett. Leveren trenger det for å lage koagulasjonsfaktorer. Dårlig fettopptak → lite vitamin K → økt blødningstendens.",
  e:"De andre fettløselige vitaminene er A, D og E."}
 ,{t:"Blod og immunologi",s:"Immunforsvaret",h:"Fyll inn",
  q:"Fyll inn: Hva er en *vaksine*, og hvordan virker den?",

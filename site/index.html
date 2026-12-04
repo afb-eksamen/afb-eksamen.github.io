@@ -370,6 +370,7 @@ label.chk{display:flex!important;flex-direction:row;align-items:center;gap:8px;f
 #kaffe [hidden]{display:none!important}
 @media (prefers-reduced-motion:reduce){#kaffe{transition:none}}
 .zmem{margin-top:10px;padding:10px 12px;border-radius:10px;background:var(--soft);font-size:.95em;line-height:1.55}.zmem b{font-weight:700}.zmem u{text-decoration-thickness:2px;text-underline-offset:2px}
+.zfimg,.fimg{display:block;width:100%;max-width:560px;height:auto;margin:12px auto 0;border-radius:10px;background:#fff}
 </style>
 </head>
 <body>
@@ -384,6 +385,7 @@ label.chk{display:flex!important;flex-direction:row;align-items:center;gap:8px;f
 <script src="quizbilde.js"></script>
 <script src="quizfyll.js?v=20261204h"></script>
 <script src="quizdef.js?v=20261204"></script>
+<script>(window.QZ||[]).forEach(q=>{if((q.s=='Hemostase'&&!/fettopptak/i.test(q.q))||q.q=='Hva er *hemostase*?'){q.fimg='img/hemostase_trinn.jpg';q.falt='Hemostasens trinn: sammentrekning av blodkar, primær hemostase (blodplateplugg), sekundær hemostase (koagulasjonsfaktorer) og stabilt fibrinnettverk'}})</script>
 <script src="firebase-config.js"></script>
 <script>
 {
@@ -784,7 +786,7 @@ function zQ(){const q=Z.list[Z.i],f=Z.fb;
 function zAnsC(q,vals){Z.draft=[];Z.dk=null;const G=zGaps(q),n=G.filter((g,i)=>zGapOk(g,vals[i])).length,ok=n==G.length;statZ(q,ok);Z.score+=ok?1:0;Z.res.push({q,ok,w:Z.w});Z.fb={ok,txt:JSON.stringify(vals),n,of:G.length};vSkriv()}
 function zAns(txt){Z.draft=[];Z.dk=null;const q=Z.list[Z.i],ok=!!txt.trim()&&qzGrade(q,txt);statZ(q,ok);Z.score+=ok?1:0;Z.res.push({q,ok,w:Z.w});Z.fb={ok,txt};vSkriv()}
 function zFb(q,f){return `<div class="fb ${f.ok?'good':'bad'}"><div class="v">${f.ok?(f.over?'Godkjent av deg':'Riktig'):'Ikke riktig'}</div>
- ${q.c?`<div class="you">${f.n} av ${f.of} felt riktig. Rett svar står i fet skrift over.</div>`:`${f.txt.trim()?`<div class="you">Du svarte: ${esc(f.txt)}</div>`:''}<div class="ans">Svar: <span>${esc(q.d)}</span></div>`}${q.e?`<p>${esc(q.e)}</p>`:''}${q.m?`<p class="zmem">${q.m}</p>`:''}${q.l?`<details class="zmore"><summary>Forklar mer</summary>${q.l.split('\n\n').map(x=>`<p>${esc(x)}</p>`).join('')}</details>`:''}</div>
+ ${q.c?`<div class="you">${f.n} av ${f.of} felt riktig. Rett svar står i fet skrift over.</div>`:`${f.txt.trim()?`<div class="you">Du svarte: ${esc(f.txt)}</div>`:''}<div class="ans">Svar: <span>${esc(q.d)}</span></div>`}${q.e?`<p>${esc(q.e)}</p>`:''}${q.m?`<p class="zmem">${q.m}</p>`:''}${q.fimg?`<img class="zfimg" src="${esc(q.fimg)}" alt="${esc(q.falt||'Illustrasjon')}" loading="lazy">`:''}${q.l?`<details class="zmore"><summary>Forklar mer</summary>${q.l.split('\n\n').map(x=>`<p>${esc(x)}</p>`).join('')}</details>`:''}</div>
  <div class="zrow"><button class="go" id="znext">${Z.i+1<Z.list.length?'Neste':'Se resultat'}</button>${!f.ok?`<button class="ghost" id="zover">Jeg hadde egentlig rett</button>`:''}</div>`}
 function zNext(){Z.i++;Z.fb=null;Z.stage=Z.i<Z.list.length?'q':'end';vSkriv();window.scrollTo(0,0)}
 function zEnd(){const r=Z.res,ok=r.filter(x=>x.ok).length,by={};r.forEach(x=>{(by[x.q.t]??={n:0,ok:0}).n++;if(x.ok)by[x.q.t].ok++});const miss=r.filter(x=>!x.ok).map(x=>x.q);

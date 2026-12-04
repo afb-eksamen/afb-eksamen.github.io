@@ -15,7 +15,7 @@
   },
   {
    "q": "Koagulasjonen",
-   "a": "Kjedereaksjon → <b>trombin</b> gjør <b>fibrinogen</b> om til <b>fibrin</b>, som lager nett rundt pluggen."
+   "a": "Koagulasjonsfaktorene reagerer med hverandre i en kaskade, og plasmaproteinet <b>fibrinogen</b> blir til <b>fibrin</b>, som lager nett rundt pluggen."
   },
   {
    "q": "Fibrinolyse",
@@ -50,7 +50,7 @@
   {
    "title": "Hemostasen trinn for trinn",
    "fig": "hemostase",
-   "body": "<ol><li><b>Vasokonstriksjon</b> (glatt muskel, endotelin, reflekser).</li><li><b>Blodplateplugg</b>: kollagen aktiverer trombocytter.</li><li><b>Koagulasjon</b>: trombin, fibrinogen → fibrin.</li></ol><p>Etterpå: <b>fibrinolyse</b> med plasmin.</p><p class='trap'>Leukocytter lager ikke pluggen, og plasmin <b>løser opp</b>, det forsterker ikke.</p>"
+   "body": "<ol><li><b>Vasokonstriksjon</b> (glatt muskel, endotelin, reflekser).</li><li><b>Blodplateplugg</b>: kollagen aktiverer trombocytter.</li><li><b>Koagulasjon</b>: kaskade av koagulasjonsfaktorer, fibrinogen → fibrin.</li></ol><p>Etterpå: <b>fibrinolyse</b> med plasmin.</p><p class='trap'>Leukocytter lager ikke pluggen, og plasmin <b>løser opp</b>, det forsterker ikke.</p>"
   },
   {
    "title": "Trombose",

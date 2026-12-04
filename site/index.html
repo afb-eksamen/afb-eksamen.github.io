@@ -718,7 +718,7 @@ function exWire(total){
    el.querySelectorAll('.tf').forEach(t=>t.querySelectorAll('button').forEach(b=>{b._grade=b.onclick;b.onclick=()=>{t.querySelectorAll('button').forEach(x=>x.setAttribute('aria-pressed','false'));b.setAttribute('aria-pressed','true');cnt()}}));
    el.querySelectorAll('[data-chk]').forEach(b=>b.hidden=true);
    el.querySelectorAll('select').forEach(x=>x.addEventListener('change',cnt));
-   if(el.dataset.k=='open'){el.querySelector('[data-show]').hidden=true;el.querySelector('.small').hidden=true;el.querySelector('.qq').insertAdjacentHTML('afterend','<textarea class="exta" rows="5" placeholder="Skriv svaret ditt her …"></textarea>');el.querySelector('.exta').addEventListener('input',cnt)}
+   if(el.dataset.k=='open'){el.querySelector('[data-show]').hidden=true;el.querySelector('.small').hidden=true;{const oa=el.querySelector('.oans');if(oa){const n=oa.cloneNode(false);n.className='exta';n.rows=5;n.value='';oa.replaceWith(n)}else el.querySelector('.qq').insertAdjacentHTML('afterend','<textarea class="exta" rows="5" placeholder="Skriv svaret ditt her …"></textarea>')}el.querySelector('.exta').addEventListener('input',cnt)}
   });
   const done=el=>{const k=el.dataset.k;if(k=='mc')return !!el.querySelector('.opts .sel');if(k=='open')return !!el.querySelector('.exta').value.trim();
    if(k=='match'||k=='fill')return [...el.querySelectorAll('select')].every(x=>x.value);const t=[...el.querySelectorAll('.tf')];return t.length&&t.every(x=>x.querySelector('[aria-pressed=true]'))};

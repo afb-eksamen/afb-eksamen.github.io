@@ -303,7 +303,7 @@ window.QZ=[
 ];
 window.QZ_TOPICS=["Grunnbegreper og genetikk","Cellebiologi","Energiomsetning","Nervesystemet","Sanser","Hormoner","Hjerte og sirkulasjon","Blod og immunologi","Respirasjon","Nyrer","Væske og syre-base","Fordøyelse","Hud og temperatur","Muskel og skjelett","Forplantning"];
 (function(){
-function norm(s){return (s||"").toLowerCase().replace(/(^|\s)([o0])\s*-(?=\s|$)/g,"$1$2 negativ").replace(/(^|\s)([o0])\s*\+(?=\s|$)/g,"$1$2 positiv").replace(/æ/g,"ae").replace(/ø/g,"o").replace(/å/g,"a").normalize("NFD").replace(/[̀-ͯ]/g,"").replace(/[^a-z0-9\s+-]/g," ").replace(/-/g," ").replace(/\s+/g," ").trim();}
+function norm(s){return (s||"").replace(/[₀-₉]/g,c=>String.fromCharCode(c.charCodeAt(0)-8272)).replace(/⁺/g,"+").replace(/⁻/g,"-").toLowerCase().replace(/(^|\s)([o0])\s*-(?=\s|$)/g,"$1$2 negativ").replace(/(^|\s)([o0])\s*\+(?=\s|$)/g,"$1$2 positiv").replace(/æ/g,"ae").replace(/ø/g,"o").replace(/å/g,"a").normalize("NFD").replace(/[̀-ͯ]/g,"").replace(/[^a-z0-9\s+-]/g," ").replace(/-/g," ").replace(/\s+/g," ").trim();}
 function lev(a,b){const m=a.length,n=b.length;if(!m)return n;if(!n)return m;let prev=Array.from({length:n+1},(_,j)=>j);for(let i=1;i<=m;i++){const cur=[i];for(let j=1;j<=n;j++)cur[j]=Math.min(prev[j]+1,cur[j-1]+1,prev[j-1]+(a[i-1]===b[j-1]?0:1));prev=cur;}return prev[n];}
 function hit(inp,variant,fuzzy){const v=norm(variant);if(!v)return false;const I=" "+inp+" ";const toks=inp.split(" ");
  if(v.length<=3&&!v.includes(" "))return toks.some(t=>t===v||(t.startsWith(v)&&v.length>=3));
@@ -312,7 +312,10 @@ function hit(inp,variant,fuzzy){const v=norm(variant);if(!v)return false;const I
  const tol=v.length<=5?1:v.length<=9?2:3;const wc=v.split(" ").length;
  const vt=v.split(" ");for(let i=0;i+wc<=toks.length;i++){const wt=toks.slice(i,i+wc);if(vt.some((t,j)=>t.length<=2&&wt[j]!==t))continue;const w=wt.join(" ");if(lev(w,v)<=tol)return true;if(w.length>v.length&&lev(w.slice(0,v.length),v)<=tol)return true;}
  return false;}
+window.qzLang=function(q,raw){const inp=norm(raw);return q.L.map(m=>!!inp&&m[1].some(v=>v.split('&').every(x=>hit(inp,x,true))))};
+window.qzLangPass=q=>q.p||Math.ceil(q.L.length*0.6);
 window.qzGrade=function(q,raw){const inp=norm(raw);if(!inp)return false;
+ if(q.L)return window.qzLang(q,raw).filter(Boolean).length>=window.qzLangPass(q);
  if(q.x&&q.x.some(x=>hit(inp,x,false)))return false;
  if(q.r){const nums=(raw.match(/\d+([.,]\d+)?/g)||[]).map(s=>parseFloat(s.replace(",",".")));return nums.some(n=>n>=q.r[0]&&n<=q.r[1]);}
  if(q.o){const toks=inp.split(" "),starts=[];{let c=0;for(const t of toks){starts.push(c);c+=t.length+1;}}

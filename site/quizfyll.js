@@ -155,4 +155,9 @@ window.QZ.push(
  c:"Sædcellene lages i {{sædkanalene|sædkanaler|tubuli seminiferi}} i {{testiklene|testis|testikkel|testes}}. {{Sertolicellene|sertoliceller|støttecellene}} gir dem næring og støtte.\n\n{{Leydigcellene|leydigceller|interstitielle celler}} lager {{testosteron|testosteronet}}, styrt av {{LH|luteiniserende hormon}}. Sædproduksjonen styres av {{FSH|follikkelstimulerende hormon}} og testosteron.\n\nSædcellene modnes og lagres i {{bitestikkelen|epididymis|bitestiklene}}, og fraktes videre gjennom {{sædlederen|ductus deferens|vas deferens}}.\n\n{{Sædblærene|sædblære|vesicula seminalis}} og {{prostata|blærehalskjertelen}} lager det meste av sædvæsken.\n\nTestiklene ligger i pungen fordi sædproduksjonen krever en temperatur litt {{lavere|under|kaldere!høyere}} enn kroppstemperaturen.",
  d:"Sædcellene lages i sædkanalene (Sertoliceller), testosteron fra Leydigceller (LH). Modnes i bitestikkelen → sædleder. Sædblærer og prostata lager sædvæsken.",
  e:"Sædproduksjonen tar ca. 2–3 måneder fra stamcelle til ferdig sædcelle."}
+,{t:"Blod og immunologi",s:"Hemostase",h:"Fyll inn",
+ q:"Fyll inn: Hva er de fire trinnene i *hemostasen*?",
+ c:"1. Først trekker det skadde blodkaret seg sammen. Dette kalles {{karkontraksjon|vasokonstriksjon|karsammentrekning|konstriksjon!dilatasjon}}.\n2. Deretter fester {{trombocyttene|trombocytter|blodplatene|blodplater}} seg og danner en plugg. Dette kalles {{primær|primære!sekundær}} hemostase.\n3. Så stabiliserer {{koagulasjonen|koagulasjon|koagulering|levringen}} pluggen med tråder av {{fibrin|fibrintråder!fibrinogen}}. Dette kalles {{sekundær|sekundære!primær}} hemostase.\n4. Til slutt løser {{fibrinolysen|fibrinolyse}} opp koagelet når skaden er {{reparert|leget|grodd|helet}}.",
+ d:"Karkontraksjon → blodplateplugg (primær hemostase) → koagulasjon med fibrin (sekundær hemostase) → fibrinolyse når skaden er reparert.",
+ e:"Enzymet som løser opp fibrin ved fibrinolysen heter plasmin."}
 );

@@ -140,7 +140,8 @@ d(T, 'Blodet', 'hematokrit', [['andel', 'prosent', 'del', 'volum'], ['erytrocytt
 d(T, 'Blodet', 'hemostase', [['stans', 'stopp', 'stoppe', 'stanse'], ['blod', 'bloding', 'blødning']], 2,
   'Kroppens stans av blødning: karsammentrekning, trombocyttplugg og koagulasjon.')
 d(T, 'Blodet', 'anemi', [['lav', 'lite', 'for lite', 'mangel', 'redusert', 'nedsatt'], ['hemoglobin', 'hb', 'erytrocytt', 'rode', 'røde', 'blodprosent']], 2,
-  'For lite hemoglobin (eller røde blodceller) i blodet, slik at blodet frakter mindre oksygen.')
+  'For lite hemoglobin (eller røde blodceller) i blodet, slik at blodet frakter mindre oksygen.',
+  'Vanligste årsak er jernmangel, ofte på grunn av blodtap (f.eks. menstruasjon eller blødning i tarmen). Andre årsaker: mangel på vitamin B12 eller folat (f.eks. pernisiøs anemi ved for lite intrinsic factor), akutt eller langvarig blodtap, hemolyse (de røde blodcellene brytes ned for fort) og nyresvikt (for lite erytropoietin).')
 d(T, 'Immunforsvaret', 'et antistoff', [['protein', 'immunglobulin', 'molekyl'], ['antigen', 'binder', 'gjenkjenn'], ['plasmacell', 'b celle', 'b lymf']], 2,
   'Et protein (immunglobulin) laget av plasmaceller som binder seg spesifikt til et antigen.')
 d(T, 'Immunforsvaret', 'inflammasjon (betennelse)', [['reaksjon', 'respons', 'forsvar'], ['skade', 'infeksjon', 'vev', 'rodme', 'rødme', 'hevelse', 'varme', 'smerte']], 2,

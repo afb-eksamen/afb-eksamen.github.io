@@ -1335,7 +1335,7 @@ window.QZ.push(...[
 ],
 "n": 2,
 "d": "For lite hemoglobin (eller røde blodceller) i blodet, slik at blodet frakter mindre oksygen.",
-"e": "",
+"e": "Vanligste årsak er jernmangel, ofte på grunn av blodtap (f.eks. menstruasjon eller blødning i tarmen). Andre årsaker: mangel på vitamin B12 eller folat (f.eks. pernisiøs anemi ved for lite intrinsic factor), akutt eller langvarig blodtap, hemolyse (de røde blodcellene brytes ned for fort) og nyresvikt (for lite erytropoietin).",
 "h": "Definisjon"
 },
 {

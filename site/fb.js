@@ -29,6 +29,11 @@ FB.queue=()=>{if(!FB.user)return;clearTimeout(saveT);saveT=setTimeout(saveUser,1
 async function saveUser(){if(!FB.user)return;const s=H().snapshot();const body={known:s.known,stars:s.stars,state:s.state,stateT:s.stateT||Date.now(),srs:s.srs||{},stat:s.stat||{},hideimg:s.hideimg||[],zst:s.zst||null,qa:s.qa||{}};
  const j=JSON.stringify(body);if(j==lastSaved)return;lastSaved=j;
  try{await F.setDoc(userDoc(),{...body,updated:F.serverTimestamp()},{merge:true})}catch(e){lastSaved='';console.warn(e)}}
+let lastFetch=0;
+async function refresh(){if(!FB.user||document.hidden||Date.now()-lastFetch<4000)return;const ae=document.activeElement;if(ae&&/^(INPUT|TEXTAREA)$/.test(ae.tagName)&&ae.value)return;lastFetch=Date.now();try{const snap=await F.getDoc(userDoc());if(snap.exists())H().applyUser(snap.data())}catch(e){console.warn(e)}}
+function flush(){if(FB.user&&saveT){clearTimeout(saveT);saveT=null;saveUser()}}
+document.addEventListener('visibilitychange',()=>{if(document.hidden)flush();else refresh()});
+window.addEventListener('pagehide',flush);window.addEventListener('focus',refresh);
 FB.putCard=async(id,body)=>{await F.setDoc(F.doc(db,'users',FB.user.uid,'cards',id),body)};
 FB.delCard=async id=>{await F.deleteDoc(F.doc(db,'users',FB.user.uid,'cards',id))};
 
@@ -38,7 +43,7 @@ async function onUser(u){
  if(btn)btn.textContent=u?(u.displayName||u.email||'Min bruker').split(' ')[0]:'Logg inn';
  if(!u){try{H().setCards(JSON.parse(localStorage.getItem('afb.mine')||'[]'))}catch(e){}H().rerender();return}
  try{
-  const snap=await F.getDoc(userDoc());const d=snap.exists()?snap.data():null;
+  lastFetch=Date.now();const snap=await F.getDoc(userDoc());const d=snap.exists()?snap.data():null;
   H().applyUser(d);
   let first=true;
   unsubCards=F.onSnapshot(cardsCol(),qs=>{

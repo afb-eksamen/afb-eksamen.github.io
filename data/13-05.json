@@ -61,6 +61,22 @@
   {
    "q": "Felle: Lager T-lymfocytter antistoffer eller antigener?",
    "a": "Ingen av delene. <b>Plasmaceller</b> (fra B-lymfocytter) lager antistoffer. Antigener kommer fra mikroben."
+  },
+  {
+   "q": "MHC I og MHC II",
+   "a": "<b>MHC I</b>: på alle celler → T-drepeceller (CD8).<br><b>MHC II</b>: på antigenpresenterende celler → T-hjelpeceller (CD4).<br><br>(Huskeregel: begge blir 8! 4 × 2 = 8 og 8 × 1 = 8)"
+  },
+  {
+   "q": "Hva angriper hiv?",
+   "a": "<b>T-hjelpecellene (CD4)</b>.<br><br>(Uten dem slås ingen alarm → immunsvikt/aids.)"
+  },
+  {
+   "q": "B-celler vs. T-celler",
+   "a": "<b>B</b>: beinmarg, «flytende forsvar» med antistoffer.<br><b>T</b>: thymus, «cellemediert forsvar» mot infiserte celler."
+  },
+  {
+   "q": "Hvilke fire måter virker antistoffer på?",
+   "a": "Øker <b>fagocytosen</b> · hindrer mikroben i å <b>feste seg</b> · aktiverer <b>komplement</b> · gjør <b>toksiner</b> uskadelige."
   }
  ],
  "deep": [

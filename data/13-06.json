@@ -33,6 +33,14 @@
   {
    "q": "Hva er effekten av hukommelsesceller?",
    "a": "<b>Rask bekjempelse av infeksjon</b>. (De hindrer ikke selve smitten.)"
+  },
+  {
+   "q": "Autoimmun sykdom",
+   "a": "Immunforsvaret angriper <b>kroppens eget vev</b>.<br><br>(F.eks. diabetes type 1, leddgikt, hypotyreose.)"
+  },
+  {
+   "q": "Avstøtning ved transplantasjon",
+   "a": "Immunforsvaret angriper det nye organet. Unngås med <b>lik vevstype (HLA)</b> og <b>immundempende medisiner</b>."
   }
  ],
  "deep": [

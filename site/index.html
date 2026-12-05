@@ -797,7 +797,7 @@ function zSetW(w){Z.w=w;Z.stage='q';Z.fb=null;vSkriv()}
 /* Fyll-inn (cloze) */
 const zGaps=q=>{const g=[];q.c.replace(/\{\{([^}]+)\}\}/g,(m,y)=>{const[x,hint]=y.split('~');const[a,b]=x.split('!');g.push({a:a.split('|'),x:b?b.split('|'):[],h:hint||''})});return g};
 const zGapOk=(g,v)=>!!(v||'').trim()&&qzGrade({a:g.a,x:g.x},v);
-const zcGet=q=>((STAT.zc||{})[qzKey(q)]||{}).g||{};
+const zcGet=q=>{const g=((STAT.zc||{})[qzKey(q)]||{}).g||{},G=zGaps(q),o={};for(const i in g)if(G[i]&&zGapOk(G[i],g[i]))o[i]=g[i];return o};
 const ZMAX=6;function zPick(q){Z.pick=Z.pick||{};const key=q.q;let p=Z.pick[key];const n=zGaps(q).length;if(!p||p.some(i=>i>=n)){const all=[...Array(n).keys()];if(n<=ZMAX)p=all;else{const D=zcGet(q),s=shuffle(all.slice()).sort((a,b)=>((a in D)?1:0)-((b in D)?1:0));p=s.slice(0,ZMAX).sort((a,b)=>a-b)}Z.pick[key]=p}return p}
 function zCloze(q,vals,fb){let i=0;const P=new Set(zPick(q)),D=fb?{}:zcGet(q);return `<div class="zcloze">${q.c.split(/(\{\{[^}]+\}\})/).map(part=>{if(!part.startsWith('{{'))return esc(part).replace(/\n/g,'<br>');const k=i++,g=zGaps(q)[k];if(!P.has(k))return esc(g.a[0]);
  if(!fb&&(k in D))return `<input class="zgap zdone" data-gi="${k}" value="${esc(D[k])}" readonly tabindex="-1" aria-label="Felt ${k+1}, riktig fra sist" style="width:${Math.max(6,String(D[k]).length+1,g.a[0].length+1)}ch">`;

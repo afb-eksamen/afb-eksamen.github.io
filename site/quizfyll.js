@@ -275,4 +275,33 @@ window.QZ.push(
  c:"Lufta går inn gjennom {{nesehulen|nesen|cavum nasi}} og videre ned i {{svelget|svelg|pharynx|farynx}}. Dette hører til de {{øvre|ovre!nedre}} luftveiene, sammen med bihulene og munnhulen.\nSå går den gjennom strupehodet ({{larynx|larynks|strupehodet}}) og ned i luftrøret ({{trachea|trakea|luftrøret}}).\nLuftrøret deler seg i to {{hovedbronkier|hovedbronkiene|hovedbronkie|bronkier}}, som forgreiner seg til stadig mindre bronkier og {{bronkioler|bronkiolene|bronkiole}}.\nHelt ytterst ligger {{alveolene|alveoler|lungeblærene}}, der gassutvekslingen skjer.",
  d:"Nesehule → svelg (pharynx) → strupehode (larynx) → luftrør (trachea) → hovedbronkier → bronkier → bronkioler → alveoler.",
  e:"Øvre luftveier: bihuler, nesehule, munnhule, svelg og (ifølge NOKUT) strupehode. Nedre luftveier: luftrør, bronkier, bronkioler og alveoler."}
+,{t:"Hormoner",s:"Kalsium",h:"Fyll inn",
+ q:"Fyll inn: Hvordan reguleres *kalsiumnivået* i blodet?",
+ c:"Når kalsiumnivået i blodet synker, skiller {{biskjoldkjertlene|biskjoldkjertelen|parathyreoidea~fire små kjertler}} ut hormonet {{PTH|parathyreoideahormon|parathormon}}.\nPTH frigjør kalsium fra {{beinvevet|bein|skjelettet|beina}} og øker reabsorpsjonen av kalsium i {{nyrene|nyre|nyretubuli}}.\nVitamin D dannes i {{huden|hud~ved sollys}} og får vi også fra kosten. Det aktiveres i nyrene til {{kalsitriol|aktivt vitamin d}}, som øker opptaket av kalsium fra {{tarmen|tynntarmen|tarm}}.",
+ d:"Lavt Ca²⁺ → biskjoldkjertlene skiller ut PTH → Ca²⁺ fra beinvev + mer reabsorpsjon i nyrene + mer kalsitriol. Vitamin D (hud/kost) → kalsitriol i nyrene → mer Ca²⁺ fra tarmen.",
+ e:"Mangel på vitamin D gir rakitt hos barn."}
+,{t:"Hormoner",s:"Blodsukker",h:"Fyll inn",
+ q:"Fyll inn: Hva gjør *insulin* og *glukagon*?",
+ c:"Insulin og glukagon lages i de {{langerhanske|langerhans~øyer}} øyene i bukspyttkjertelen. Insulin lages i {{β-cellene|beta-cellene|betacellene|β|beta!alfa}}, og glukagon i {{α-cellene|alfa-cellene|alfacellene|α|alfa!beta}}.\nInsulin skilles ut når blodglukosen er {{høy|høyt|stiger!lav}}. Det får muskel- og fettceller til å ta opp glukose, og leveren lagrer glukose som {{glykogen|glykogenet!glukagon}}.\nGlukagon skilles ut når blodglukosen er {{lav|lavt|synker!høy}}. Det bryter ned glykogen i leveren og stimulerer {{glukoneogenese|nydannelse av glukose}}.",
+ d:"Langerhanske øyer: β-celler → insulin (høy glukose, senker), α-celler → glukagon (lav glukose, øker via glykogennedbrytning og glukoneogenese).",
+ e:"Glykogen er lageret, glukagon er hormonet."}
+,{t:"Hormoner",s:"Binyrene",h:"Langsvar",lang:1,pts:3,src:"NOKUT april 2018 og april 2019",
+ q:"Langsvar: Beskriv tre av funksjonene til binyrebarkhormonet *kortisol*.",
+ L:[["Øker blodglukosen ved glukoneogenese i leveren",["blodglukose","blodsukker","glukoneogenese","glukose"]],
+  ["Øker nedbrytningen av proteiner",["protein"]],
+  ["Øker nedbrytningen av fett",["fett"]],
+  ["Hemmer immunforsvaret / demper betennelse",["immun","betennelse","inflammasjon"]],
+  ["Hemmer DNA-syntesen",["dna"]]],
+ p:3,
+ d:"Kortisol øker blodglukosen ved glukoneogenese i leveren, øker nedbrytningen av proteiner og fett, hemmer immunforsvaret (demper betennelse) og hemmer DNA-syntesen.",
+ e:"1 poeng per funksjon."}
+,{t:"Hormoner",s:"Blodsukker",h:"Langsvar",lang:1,pts:3,src:"NOKUT desember 2017, desember 2022 og desember 2025",
+ q:"Langsvar: Forklar virkningen av *glukagon*.",
+ L:[["Skilles ut fra α-cellene når blodglukosen er lav",["alfa","α","lav","synker","faste"]],
+  ["Stimulerer nedbrytning av glykogen til glukose i leveren",["glykogen"]],
+  ["Stimulerer glukoneogenese i leveren",["glukoneogenese","ny glukose","lager glukose"]],
+  ["Stimulerer fettnedbrytning",["fett","lipolyse"]],
+  ["Resultat: blodglukosen øker",["øker blod","blodglukosen øker","blodsukkeret øker","høyere blod","øke blod","stiger"]]],
+ p:3,
+ d:"Glukagon skilles ut fra α-cellene i de langerhanske øyene når blodglukosen er lav. Det stimulerer nedbrytning av glykogen til glukose i leveren, stimulerer glukoneogenese i leveren og stimulerer fettnedbrytning. Resultatet er at blodglukosen øker."}
 );

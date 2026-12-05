@@ -363,7 +363,7 @@ function hit(inp,variant,fuzzy){const v=norm(variant);if(!v)return false;const I
  const tol=v.length<=5?1:v.length<=9?2:3;const wc=v.split(" ").length;
  const vt=v.split(" ");for(let i=0;i+wc<=toks.length;i++){const wt=toks.slice(i,i+wc);if(vt.some((t,j)=>t.length<=2&&wt[j]!==t))continue;const w=wt.join(" ");if(lev(w,v)<=tol)return true;if(w.length>v.length&&lev(w.slice(0,v.length),v)<=tol)return true;}
  return false;}
-window.qzLang=function(q,raw){const inp=norm(raw);return q.L.map(m=>!!inp&&m[1].some(v=>v.split('&').every(x=>hit(inp,x,true))))};
+window.qzLang=function(q,raw){const inp=norm(raw),cl=(raw||'').split(/[.;:!?\n]+/).map(norm);const ord=v=>cl.some(c=>{let p=0;for(const x of v.split('>')){const n=norm(x),r=new RegExp('(^|[^a-z0-9])'+n.replace(/[.*+?^${}()|[\]\\]/g,'\\$&')),m=r.exec(c.slice(p));if(!m)return false;p+=m.index+m[0].length}return true});return q.L.map(m=>!!inp&&m[1].some(v=>v.includes('>')?ord(v):v.split('&').every(x=>hit(inp,x,true))))};
 window.qzLangPass=q=>q.p||Math.ceil(q.L.length*0.6);
 window.qzGrade=function(q,raw){const inp=norm(raw);if(!inp)return false;
  if(q.L)return window.qzLang(q,raw).filter(Boolean).length>=window.qzLangPass(q);

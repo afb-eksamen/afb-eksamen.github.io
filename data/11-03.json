@@ -6,40 +6,40 @@
    "a": "<b>Aortabuen</b> → <b>aorta descendens</b> (brystet) → <b>aorta abdominalis</b> (buken)."
   },
   {
-   "q": "A. carotis communis (felles halspulsåre)",
+   "q": "A. carotis communis",
    "a": "På <b>halsen</b>. Deler seg i <b>interna</b> (hjernen) og <b>eksterna</b> (ansiktet)."
   },
   {
-   "q": "A. brachialis (overarmsarterien)",
+   "q": "A. brachialis",
    "a": "<b>Overarmen</b>, kjennes i albuebøyen.<br><br>(Her setter vi stetoskopet når vi måler blodtrykket.)"
   },
   {
-   "q": "A. radialis (spolebeinsarterien)",
+   "q": "A. radialis",
    "a": "<b>Underarmen</b>, tommelsiden av håndleddet.<br><br>(Her kjenner vi vanligvis pulsen.)"
   },
   {
-   "q": "A. renalis (nyrearterien)",
+   "q": "A. renalis",
    "a": "Til <b>nyrene</b>, i buken.<br><br>(Går fra aorta abdominalis til hver nyre og fører ca. 20–25 % av minuttvolumet.)"
   },
   {
-   "q": "A. iliaca communis (felles hoftearterie)",
+   "q": "A. iliaca communis",
    "a": "Aorta (hovedpulsåren) deler seg i bekkenet, én til hvert bein."
   },
   {
-   "q": "A. femoralis (lårarterien)",
+   "q": "A. femoralis",
    "a": "<b>Låret</b>, kjennes i lysken.<br><br>(Brukes ofte til å føre inn katetre, f.eks. ved hjerteundersøkelser.)"
   },
   {
-   "q": "A. poplitea (knehasearterien)",
+   "q": "A. poplitea",
    "a": "I <b>knehasen</b>.<br><br>(Fortsettelsen av a. femoralis bak kneet. Pulsen kjennes i knehasen.)"
   },
   {
-   "q": "A. tibialis posterior (bakre leggarterie)",
+   "q": "A. tibialis posterior",
    "a": "<b>Leggen</b>, bak indre ankelknoke.<br><br>(Pulsen kjennes bak den indre ankelknoken. Brukes for å sjekke blodsirkulasjonen i føttene.)"
   },
   {
-   "q": "A. dorsalis pedis (fotryggarterien)",
-   "a": "På <b>fotryggen</b> (a. dorsalis pedis)."
+   "q": "A. dorsalis pedis",
+   "a": "På <b>fotryggen</b>. Arterien heter fotryggarterien på norsk."
   },
   {
    "q": "V. portae (portvenen)",

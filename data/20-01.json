@@ -10,35 +10,35 @@
    "a": "<b>7 halsvirvler</b> (C1 atlas, C2 axis), <b>12 brystvirvler</b>, <b>5 lendevirvler</b>, korsbeinet (os sacrum), halebeinet (os coccygis)."
   },
   {
-   "q": "Femur (lårbeinet), humerus (overarmsbeinet), clavicula (kragebeinet), scapula (skulderbladet)",
-   "a": "Lårbeinet (femur), overarmsbeinet (humerus), kragebeinet (clavicula), skulderbladet (scapula)."
+   "q": "Hva heter femur, humerus, clavicula og scapula på norsk?",
+   "a": "Lårbeinet, overarmsbeinet, kragebeinet og skulderbladet."
   },
   {
-   "q": "Radius (spolebeinet) og ulna (albuebeinet)",
+   "q": "Radius og ulna: hva heter de på norsk, og hvilken ligger på tommelsiden?",
    "a": "<b>Radius</b> (spolebeinet) på tommelsiden, <b>ulna</b> (albubeinet) på lillefingersiden."
   },
   {
-   "q": "Tibia (skinnebeinet) og fibula (leggbeinet)",
+   "q": "Tibia og fibula: hva heter de på norsk, og hvilken ligger innerst?",
    "a": "<b>Tibia</b> (skinnebeinet) innerst, <b>fibula</b> (leggbeinet) ytterst."
   },
   {
-   "q": "Sternum (brystbeinet), costae (ribbeina), cranium (hodeskallen), mandibula (underkjeven), maxilla (overkjeven)",
-   "a": "Brystbeinet (sternum), ribbeina, hodeskallen (cranium), underkjeven, overkjeven."
+   "q": "Hva heter sternum, costae, cranium, mandibula og maxilla på norsk?",
+   "a": "Brystbeinet, ribbeina, hodeskallen, underkjeven og overkjeven."
   },
   {
    "q": "Os coxae (hoftebeinet)",
    "a": "Hoftebeinet: <b>os ilium</b> (tarmbeinet), <b>os ischii</b> (sittebeinet), <b>os pubis</b> (skambeinet). Møtes i symfysen."
   },
   {
-   "q": "Patella (kneskjellet), talus (ankelbeinet), calcaneus (hælbeinet)",
-   "a": "Kneskjellet (patella), vristbeinet, hælbeinet (calcaneus)."
+   "q": "Hva heter patella, talus og calcaneus på norsk?",
+   "a": "Kneskjellet, ankelbeinet (vristbeinet) og hælbeinet."
   },
   {
    "q": "Karpalknokler",
    "a": "8 håndrotsknokler. Karpaltunnelen med n. medianus (midtnerven) på håndflatesiden."
   },
   {
-   "q": "Collum og caput femoris (lårbeinshodet)",
+   "q": "Hva er collum femoris og caput femoris?",
    "a": "Lårhalsen og lårbeinshodet. Lårhalsen ligger <b>lateralt</b> for hodet."
   },
   {

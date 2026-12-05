@@ -18,36 +18,36 @@
    "a": "<b>musculus</b>: muskel. F.eks. m. deltoideus (deltamuskelen)."
   },
   {
-   "q": "cor / pulmo / hepar (leveren) / ren (nyren)",
+   "q": "cor / pulmo / hepar / ren",
    "a": "<b>Hjerte / lunge / lever / nyre</b>."
   },
   {
-   "q": "ventriculus (hjertekammer)",
+   "q": "ventriculus",
    "a": "<b>Magesekk</b> (også hjertekammer)."
   },
   {
-   "q": "os / ossa · cranium (hodeskallen) · thorax · abdomen · cutis (huden)",
+   "q": "os / ossa · cranium · thorax · abdomen · cutis",
    "a": "Bein · hodeskalle · brystkasse · buk · hud."
   },
   {
-   "q": "humerus (overarmsbeinet) / radius (spolebeinet) / ulna (albuebeinet)",
-   "a": "Overarmsbein (humerus) / spolebein (radius) / albuebein (ulna).",
+   "q": "humerus / radius / ulna",
+   "a": "Overarmsbein / spolebein / albuebein.",
    "img": "img/humerus_radius.jpg"
   },
   {
-   "q": "femur (lårbeinet) / tibia (skinnebeinet) / fibula (leggbeinet)",
-   "a": "Lårbein (femur) / skinnebein (tibia) / leggbein (fibula)."
+   "q": "femur / tibia / fibula",
+   "a": "Lårbein / skinnebein / leggbein."
   },
   {
-   "q": "sternum (brystbeinet) / clavicula (kragebeinet) / columna vertebralis (ryggsøylen)",
-   "a": "Brystbein (sternum) / kragebein (clavicula) / ryggsøyle."
+   "q": "sternum / clavicula / columna vertebralis",
+   "a": "Brystbein / kragebein / ryggsøyle."
   },
   {
    "q": "Peristaltikk",
    "a": "<b>Bølgeformede sammentrekninger</b> av glatt muskulatur i veggen av hulorganer (f.eks. spiserøret og tarmen) som <b>skyver innholdet framover</b>."
   },
   {
-   "q": "pankreas (bukspyttkjertelen)",
+   "q": "pankreas",
    "a": "<b>Bukspyttkjertelen.</b>"
   }
  ],

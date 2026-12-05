@@ -2061,7 +2061,75 @@ window.QZ.push(...[
 ],
 "n": 2,
 "d": "2 er vitalkapasiteten, 4 er tidevolumet",
-"e": "Vitalkapasiteten er største utpust etter største innpust (ca. 5 l). Tidevolumet er det vi puster inn og ut i hvile (ca. 0,5 l)."
+"e": "Vitalkapasiteten er største utpust etter største innpust (ca. 5 l). Tidevolumet er det vi puster inn og ut i hvile (ca. 0,5 l).",
+"tb": {
+"h": [
+"Nr.",
+"Begrep",
+"Fork.",
+"Volum",
+"Forklaring"
+],
+"r": [
+[
+"1",
+"Residualvolum",
+"RV",
+"1000 ml",
+"Lufta som er igjen etter maksimal utpust"
+],
+[
+"2",
+"Vitalkapasitet",
+"VC",
+"5000 ml",
+"Maksimal utpust etter maksimal innpust"
+],
+[
+"3",
+"Inspiratorisk reservevolum",
+"IRV",
+"3000 ml",
+"Ekstra innpust etter normal innpust"
+],
+[
+"4",
+"Tidevolum",
+"TV",
+"500 ml",
+"Vanlig innpust/utpust i hvile"
+],
+[
+"–",
+"Ekspiratorisk reservevolum",
+"ERV",
+"1500 ml",
+"Ekstra utpust etter normal utpust"
+],
+[
+"–",
+"Total lungekapasitet",
+"TLC",
+"6000 ml",
+"All luft etter maksimal innpust (VC + RV)"
+],
+[
+"–",
+"Funksjonell residualkapasitet",
+"FRC",
+"2500 ml",
+"Igjen etter normal utpust (ERV + RV)"
+],
+[
+"–",
+"Inspiratorisk kapasitet",
+"IC",
+"3500 ml",
+"Maksimal innpust etter normal utpust (TV + IRV)"
+]
+],
+"n": "Volumene er lest av spirometrifiguren og varierer fra person til person."
+}
 },
 {
 "t": "Respirasjon",

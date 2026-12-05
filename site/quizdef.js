@@ -1567,7 +1567,7 @@ window.QZ.push(...[
 ],
 "n": 2,
 "d": "Luft i luftveiene som ikke deltar i gassutvekslingen (ca. 150 ml).",
-"e": "",
+"e": "Dette omfatter den ledende sonen fra nese/munn, svelg og luftrør (trachea) ned til de terminale bronkiolene. Veggene her er for tykke til at oksygen og karbondioksid kan passere over i blodet. Det er først når luften når de respiratoriske bronkiolene og lungeblærene (alveolene), at veggene er tynne nok til at gassutveksling kan skje.",
 "h": "Definisjon"
 },
 {

@@ -161,7 +161,7 @@ d(T, 'Lungevolumer', 'vitalkapasitet', [['maksimal', 'storst', 'størst', 'mest 
 d(T, 'Lungevolumer', 'residualvolum', [['igjen', 'rest', 'blir igjen', 'gjenværende', 'gjenvaerende'], ['lunge', 'utanding', 'utånding', 'maksimal', 'etter']], 2,
   'Luften som alltid blir igjen i lungene etter en maksimal utånding, ca. 1–1,5 liter.')
 d(T, 'Lungevolumer', 'dødrom', [['luft', 'volum'], ['ikke', 'ingen'], ['gassutveksling', 'utveksling', 'alveol', 'luftveier', 'ror']], 2,
-  'Luft i luftveiene som ikke deltar i gassutvekslingen (ca. 150 ml).')
+  'Luft i luftveiene som ikke deltar i gassutvekslingen (ca. 150 ml).', 'Dette omfatter den ledende sonen fra nese/munn, svelg og luftrør (trachea) ned til de terminale bronkiolene. Veggene her er for tykke til at oksygen og karbondioksid kan passere over i blodet. Det er først når luften når de respiratoriske bronkiolene og lungeblærene (alveolene), at veggene er tynne nok til at gassutveksling kan skje.')
 d(T, 'Gassutveksling', 'hypoksi', [['lite', 'for lite', 'mangel', 'lavt', 'lav', 'nedsatt'], ['oksygen', 'o2']], 2,
   'For lite oksygen i vevet.')
 

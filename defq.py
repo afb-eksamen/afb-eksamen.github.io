@@ -144,8 +144,8 @@ d(T, 'Blodet', 'anemi', [['lav', 'lite', 'for lite', 'mangel', 'redusert', 'neds
   'Vanligste årsak er jernmangel, ofte på grunn av blodtap (f.eks. menstruasjon eller blødning i tarmen). Andre årsaker: mangel på vitamin B12 eller folat (f.eks. pernisiøs anemi ved for lite intrinsic factor), akutt eller langvarig blodtap, hemolyse (de røde blodcellene brytes ned for fort) og nyresvikt (for lite erytropoietin).')
 d(T, 'Immunforsvaret', 'et antistoff', [['protein', 'immunglobulin', 'molekyl'], ['antigen', 'binder', 'gjenkjenn'], ['plasmacell', 'b celle', 'b lymf']], 2,
   'Et protein (immunglobulin) laget av plasmaceller som binder seg spesifikt til et antigen.')
-d(T, 'Immunforsvaret', 'inflammasjon (betennelse)', [['reaksjon', 'respons', 'forsvar'], ['skade', 'infeksjon', 'vev', 'rodme', 'rødme', 'hevelse', 'varme', 'smerte']], 2,
-  'Vevets forsvarsreaksjon på skade eller infeksjon, med rødme, varme, hevelse, smerte og nedsatt funksjon.')
+d(T, 'Immunforsvaret', 'inflammasjon (betennelse)', [['reaksjon', 'respons', 'forsvar', 'immun'], ['skade', 'infeksjon', 'vev', 'allergi', 'fjerne', 'fremmed', 'tilhel', 'repar', 'rodme', 'rødme', 'hevelse', 'varme', 'smerte']], 2,
+  'Inflammasjon er en nyttig (men iblant overdreven) immunreaksjon som oppstår ved blant annet infeksjoner, vevsskader og allergiske reaksjoner. Inflammasjon fjerner fremmede organismer og dødt eller skadet vev. Overordnet mål ved inflammasjon er tilheling og reparasjon.')
 d(T, 'Immunforsvaret', 'en vaksine', [['svekket', 'drept', 'dod', 'død', 'ufarlig', 'del av', 'antigen', 'mrna'], ['immunrespons', 'hukommelse', 'immun', 'antistoff', 'beskytt']], 2,
   'Ufarlige mikrober eller deler av dem (antigener) som gir en immunrespons og hukommelsesceller uten at man blir syk.')
 d(T, 'Immunforsvaret', 'en allergi', [['overreaksjon', 'overfolsom', 'overdreven', 'for kraftig', 'kraftig'], ['ufarlig', 'allergen', 'pollen', 'stoff', 'ige', 'histamin', 'immun']], 2,

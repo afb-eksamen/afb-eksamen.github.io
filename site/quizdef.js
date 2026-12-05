@@ -1372,12 +1372,18 @@ window.QZ.push(...[
 [
 "reaksjon",
 "respons",
-"forsvar"
+"forsvar",
+"immun"
 ],
 [
 "skade",
 "infeksjon",
 "vev",
+"allergi",
+"fjerne",
+"fremmed",
+"tilhel",
+"repar",
 "rodme",
 "rødme",
 "hevelse",
@@ -1386,7 +1392,7 @@ window.QZ.push(...[
 ]
 ],
 "n": 2,
-"d": "Vevets forsvarsreaksjon på skade eller infeksjon, med rødme, varme, hevelse, smerte og nedsatt funksjon.",
+"d": "Inflammasjon er en nyttig (men iblant overdreven) immunreaksjon som oppstår ved blant annet infeksjoner, vevsskader og allergiske reaksjoner. Inflammasjon fjerner fremmede organismer og dødt eller skadet vev. Overordnet mål ved inflammasjon er tilheling og reparasjon.",
 "e": "",
 "h": "Definisjon"
 },

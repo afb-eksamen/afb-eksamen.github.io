@@ -48,6 +48,18 @@
   {
    "q": "Retning: radius (spolebeinet) vs. humerus (overarmsbeinet), clavicula (kragebeinet) vs. sternum (brystbeinet)",
    "a": "Radius (spolebeinet) ligger <b>distalt</b> for humerus (overarmsbeinet). Clavicula (kragebeinet) ligger <b>superiort</b> for sternum (brystbeinet) og <b>ventralt</b> for columna (ryggsøylen)."
+  },
+  {
+   "q": "Hvilke knokler er det i hånden?",
+   "a": "<b>Karpaler</b> (håndrotsknokler), <b>metakarpaler</b> (mellomhåndsknokler) og <b>falanger</b> (fingerknokler)."
+  },
+  {
+   "q": "Hvilke knokler er det i foten?",
+   "a": "<b>Tarsaler</b> (fotrotsknokler, blant annet talus og calcaneus), <b>metatarsaler</b> (mellomfotsknokler) og <b>tåfalanger</b>."
+  },
+  {
+   "q": "Hva er os zygomaticum?",
+   "a": "<b>Kinnbeinet</b>, under øyehulen. Det danner kinnet."
   }
  ],
  "deep": [

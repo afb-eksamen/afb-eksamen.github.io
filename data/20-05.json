@@ -24,6 +24,10 @@
   {
    "q": "Felle: Ligger patella (kneskjellet) på baksiden av kneet?",
    "a": "Nei, <b>foran</b>.<br><br>(Patella ligger i senen til quadriceps foran på kneet og øker muskelens vektarm.)"
+  },
+  {
+   "q": "Hva er malleolene?",
+   "a": "<b>Ankelknokene:</b> den mediale malleolen nederst på tibia og den laterale nederst på fibula. Ankelens sidebånd fester seg her."
   }
  ],
  "deep": [

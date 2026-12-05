@@ -26,12 +26,12 @@
    "a": "<b>Slim</b> og <b>HCO₃⁻</b>.<br><br>(Ved for lite beskyttelse (f.eks. ved bruk av NSAIDs eller Helicobacter-infeksjon) kan det bli magesår.)"
   },
   {
-   "q": "Gastrin",
-   "a": "Fra hormonceller ved fylling. Øker saltsyre og bevegelser."
+   "q": "Sekretin",
+   "a": "Fra duodenum når surt mageinnhold kommer inn → bukspyttkjertelen skiller ut <b>HCO₃⁻</b> som nøytraliserer syren. Hemmer også tømmingen av magesekken."
   },
   {
-   "q": "Pylorus (nedre magemunn)",
-   "a": "Ringmuskel som slipper litt og litt over i duodenum (tolvfingertarmen)."
+   "q": "Hva styrer tømmingen av magesekken?",
+   "a": "<b>Gastrin</b> fra magesekken øker bevegelsene og tømmingen. Fra duodenum hemmer <b>CCK</b> og <b>sekretin</b> tømmingen, så tynntarmen ikke får for mye surt og fettrikt innhold på en gang."
   },
   {
    "q": "Hva bremser magetømmingen?",

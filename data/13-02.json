@@ -63,8 +63,8 @@
    "a": "<b>Dreper</b> virusinfiserte celler og kreftceller.<br><br>(De gjenkjenner fremmed antigen på overflaten av en infisert celle og får den til å dø (apoptose).)"
   },
   {
-   "q": "Hva er et antigen?",
-   "a": "Et stoff, oftest et protein på overflaten av en mikrobe, som immunsystemet <b>kjenner igjen som fremmed</b> og som <b>utløser en spesifikk immunrespons</b>."
+   "q": "Antigen vs. antistoff",
+   "a": "<b>Antigen:</b> stoffet (ofte et protein på en mikrobe) som immunforsvaret gjenkjenner.<br><b>Antistoff:</b> et protein (immunglobulin) fra plasmacellene som binder seg til antigenet."
   },
   {
    "id": "ervervet-respons",

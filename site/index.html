@@ -379,6 +379,15 @@ label.chk{display:flex!important;flex-direction:row;align-items:center;gap:8px;f
 @media(max-width:330px){body .stnums{grid-template-columns:1fr}}
 @media(max-width:360px){body nav{gap:2px}body nav a{flex:1 1 auto;min-width:0;text-align:center;padding:9px 4px!important;font-size:12px!important;letter-spacing:0!important}body nav a[aria-current]{text-transform:none!important}}
 @media(max-width:300px){body nav a{font-size:11px!important;padding:8px 2px!important}}
+.pause{position:fixed;z-index:60;right:18px;bottom:18px;width:min(340px,calc(100vw - 24px));background:#fffaf2;border:1px solid var(--line);border-radius:22px;box-shadow:0 18px 40px -16px rgba(60,10,0,.45);padding:18px 18px 16px;display:flex;gap:14px;align-items:center;transform:translateY(24px) scale(.96);opacity:0;transition:transform .45s cubic-bezier(.2,.9,.3,1.3),opacity .3s}
+.pause.on{transform:none;opacity:1}
+.pause img{width:96px;height:96px;object-fit:contain;flex:none;animation:pbob 2.6s ease-in-out infinite}
+.pause p{margin:0 0 10px;padding-right:14px;font-size:16px;line-height:1.4;color:var(--ink,#3a0300);font-weight:600}
+.pause .btn{padding:8px 16px;font-size:14px;min-height:0}
+.pause .px{position:absolute;top:6px;right:8px;border:0;background:none;font-size:20px;line-height:1;color:var(--mute);cursor:pointer;padding:6px}
+@keyframes pbob{0%,100%{transform:translateY(0) rotate(-2deg)}50%{transform:translateY(-6px) rotate(2deg)}}
+@media(max-width:600px){.pause{left:12px;right:12px;bottom:12px;width:auto}.pause img{width:80px;height:80px}}
+@media(prefers-reduced-motion:reduce){.pause,.pause img{transition:none;animation:none}}
 </style>
 </head>
 <body>
@@ -388,7 +397,7 @@ label.chk{display:flex!important;flex-direction:row;align-items:center;gap:8px;f
 
 </div></header>
 <main id="app"><p class="empty" id="loading">Laster kortene …</p></main>
-<footer><p class="notelink">Liker du det du ser? Sjekk ut nettsiden min for grunnleggende sykepleie også, da vel! <a href="https://josefinereichgjer.github.io/syg1000-eksamenstrening/" target="_blank" rel="noopener">Eksamenstrening i grunnleggende sykepleie</a> <span style="color:var(--mute)">(ny nettside for sykdomslære kommer neste år!)</span></p><details class="credits"><summary>Kilder og opphavsrett</summary><p>Eksamensoppgavene, sensorveiledningene og figurene i dem er hentet fra NOKUTs nasjonale eksamener i anatomi, fysiologi og biokjemi (<a href="https://www.nokut.no/nasjonale-deleksamener/" target="_blank" rel="noopener">nokut.no</a>). Illustrasjonene tilhører de opprinnelige opphavspersonene, blant annet K. C. Toverud. Siden er gratis, ikke-kommersiell og laget for å øve til eksamen.</p><p>Er du rettighetshaver og ønsker at noe fjernes eller krediteres annerledes? Ta kontakt via «Send meg en melding» nederst på Flashcards-siden, så ordner jeg det med en gang.</p></details></footer>
+<footer><p class="notelink">Liker du det du ser? Sjekk ut nettsiden min for grunnleggende sykepleie også, da vel! <a href="https://josefinereichgjer.github.io/syg1000-eksamenstrening/" target="_blank" rel="noopener">Eksamenstrening i grunnleggende sykepleie</a> <span style="color:var(--mute)">(ny nettside for sykdomslære kommer neste år!)</span></p><details class="credits"><summary>Kilder og opphavsrett</summary><p>Eksamensoppgavene, sensorveiledningene og figurene i dem er hentet fra NOKUTs nasjonale eksamener i anatomi, fysiologi og biokjemi (<a href="https://www.nokut.no/nasjonale-deleksamener/" target="_blank" rel="noopener">nokut.no</a>). Illustrasjonene tilhører de opprinnelige opphavspersonene, blant annet K. C. Toverud. Siden er gratis, ikke-kommersiell og laget for å øve til eksamen.</p><p>3D-illustrasjonene i pausemeldingene («Cat Character Raises Both Hands» av Unerispace, «3D Chocolate Bar» av adimaskur48 og «Mulled Wine» av PixelSquid360) er lisensiert via Envato Elements.</p><p>Er du rettighetshaver og ønsker at noe fjernes eller krediteres annerledes? Ta kontakt via «Send meg en melding» nederst på Flashcards-siden, så ordner jeg det med en gang.</p></details></footer>
 <script src="quizq.js?v=20261205m"></script>
 <script src="quizbilde.js"></script>
 <script src="quizfyll.js?v=20261205g"></script>
@@ -543,8 +552,8 @@ const QZCH=q=>{const s=q.s||'',t=q.t;const m={"Grunnbegreper og genetikk":/Arv|D
  "Hjerte og sirkulasjon":/Blodtrykk|Kapill|Lymfe|Blodår|Kretsløp|Lungekrets/.test(s)?11:10,"Blod og immunologi":/mmun|Antistoff|T-cell|Betennelse|Komplement|Lymfoide|Fagocyt|Vaksin/.test(s)?13:12,
  "Respirasjon":9,"Nyrer":14,"Væske og syre-base":15,"Fordøyelse":16,"Hud og temperatur":/Temperatur|Feber/.test(s)?18:19,"Muskel og skjelett":/Beinvev|Skjelett|Ledd|Kne|Rygg/.test(s)?20:21,"Forplantning":22};return m[t]||1};
 const qzKey=q=>q.t+'|'+q.q.slice(0,80);
-function statZ(q,ok){const k=qzKey(q),x=STAT.z[k]||[0,0,0,0];STAT.z[k]=[x[0]+1,x[1]+(ok?1:0),ok?1:0,Date.now()];saveStat()}
-function statE(key,ch,ok){const x=STAT.e[key]||[ch,0,0,0,0];STAT.e[key]=[ch,x[1]+1,x[2]+(ok?1:0),ok?1:0,Date.now()];saveStat()}
+function statZ(q,ok){pzAnswer(ok);const k=qzKey(q),x=STAT.z[k]||[0,0,0,0];STAT.z[k]=[x[0]+1,x[1]+(ok?1:0),ok?1:0,Date.now()];saveStat()}
+function statE(key,ch,ok){pzAnswer(ok);const x=STAT.e[key]||[ch,0,0,0,0];STAT.e[key]=[ch,x[1]+1,x[2]+(ok?1:0),ok?1:0,Date.now()];saveStat()}
 /* Mestring per kapittel (0–100) fra flashcard-vurderinger, Skriv svaret og eksamensoppgaver */
 function mastery(){const out={};D.chapters.forEach(c=>out[c.n]={n:c.n,title:c.title,cards:0,rated:0,fsum:0,zN:0,zOk:0,eN:0,eOk:0});
  const val=[0,.35,.8,1];
@@ -827,6 +836,21 @@ window.AFBHOOK={
  rerender(){const ae=document.activeElement;if(ae&&app.contains(ae)&&/^(INPUT|TEXTAREA)$/.test(ae.tagName))return;if(D&&!document.querySelector('#edDlg[open]'))route()},
  toast:m=>toast(m),esc:x=>esc(x)
 };
+/* ---------- Pausemeldinger ---------- */
+const PAUSE=[{id:'sjokolade',at:30,img:'img/pause/sjokolade.webp',alt:'Sjokoladebiter',t:'Nå synes jeg du har jobbet godt! Ta deg en sjokoladebit 🍫',b:'Mmm, takk!'},
+ {id:'katt',at:60,img:'img/pause/katt.webp',alt:'Glad katt som strekker armene i været',t:'Så stolt du burde være av deg selv som er så flink å jobbe! 🎉',b:'Takk! 💛'},
+ {id:'te',at:90,img:'img/pause/te.webp',alt:'En varm kopp med appelsinskiver',t:'Ikke stress, dette klarer du! Ta deg en god kopp te og ro ned systemet ☕',b:'Det skal jeg!'}];
+const PZ=(()=>{const d=new Date().toISOString().slice(0,10);let x=store.get('pause',null);if(!x||x.d!==d)x={d,s:0,shown:[]};return x})();
+let pzAct=Date.now(),pzWrong=0;['pointerdown','keydown','scroll','touchstart'].forEach(e=>addEventListener(e,()=>{pzAct=Date.now()},{passive:true}));
+function pzBusy(){return (typeof EXM!='undefined'&&EXM&&EXM.stage=='run')||document.querySelector('.pause')||document.querySelector('dialog[open]')}
+function pzShow(id){const m=PAUSE.find(x=>x.id==id);if(!m||PZ.shown.includes(id)||pzBusy())return false;PZ.shown.push(id);store.set('pause',PZ);
+ const el=document.createElement('div');el.className='pause';el.setAttribute('role','status');el.setAttribute('aria-live','polite');
+ el.innerHTML=`<button class="px" aria-label="Lukk">×</button><img src="${m.img}" alt="${esc(m.alt)}"><div><p>${esc(m.t)}</p><button class="btn pri">${esc(m.b)}</button></div>`;
+ document.body.appendChild(el);requestAnimationFrame(()=>requestAnimationFrame(()=>el.classList.add('on')));
+ const close=()=>{el.classList.remove('on');setTimeout(()=>el.remove(),400)};el.querySelectorAll('button').forEach(b=>b.onclick=close);setTimeout(close,25000);return true}
+setInterval(()=>{if(document.visibilityState!='visible'||Date.now()-pzAct>3*60e3)return;PZ.s+=15;store.set('pause',PZ);const due=PAUSE.find(m=>PZ.s>=m.at*60&&!PZ.shown.includes(m.id));if(due)pzShow(due.id)},15e3);
+function pzAnswer(ok){if(ok){pzWrong=0;return}if(++pzWrong>=4&&pzShow('te'))pzWrong=0}
+window.pauseDemo=pzShow;
 /* ---------- Statistikk ---------- */
 function vStat(){const M=mastery(),rows=Object.values(M);const all=allCards();
  const nRated=Object.keys(SRS).length,nDue=dueCount(all),zN=Object.keys(STAT.z).length,zOk=Object.values(STAT.z).filter(x=>x[2]).length,eN=Object.keys(STAT.e).length,eOk=Object.values(STAT.e).filter(x=>x[3]).length;

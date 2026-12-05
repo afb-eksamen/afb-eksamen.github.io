@@ -837,9 +837,9 @@ window.AFBHOOK={
  toast:m=>toast(m),esc:x=>esc(x)
 };
 /* ---------- Pausemeldinger ---------- */
-const PAUSE=[{id:'sjokolade',at:30,img:'img/pause/sjokolade.webp',alt:'Sjokoladebiter',t:'Nå synes jeg du har jobbet godt! Ta deg en sjokoladebit 🍫',b:'Nam! 🍫'},
- {id:'katt',at:60,img:'img/pause/katt.webp',alt:'Glad katt som strekker armene i været',t:'Så stolt du burde være av deg selv som er så flink å jobbe! 🎉',b:'Det er jeg! 💛'},
- {id:'te',at:90,img:'img/pause/te.webp',alt:'En varm kopp med appelsinskiver',t:'Ikke stress, dette klarer du! Ta deg en god kopp te og ro ned systemet ☕',b:'Det skal jeg!'}];
+const PAUSE=[{id:'sjokolade',at:30,img:'img/pause/sjokolade.webp',alt:'Sjokoladebiter',t:'Nå synes jeg DU har jobbet GODT! Ta deg en sjokoladebit 🍫',b:'Nam! 🍫'},
+ {id:'katt',at:60,img:'img/pause/katt.webp',alt:'Glad katt som strekker armene i været',t:'Så STOLT DU burde være av deg selv som er så flink å jobbe! 🎉',b:'Det er jeg! 💛'},
+ {id:'te',at:90,img:'img/pause/te.webp',alt:'En varm kopp med appelsinskiver',t:'Ikke stress, dette klarer DU! Ta deg en GOD kopp te og ro ned systemet ☕',b:'Det skal jeg!'}];
 const PZ=(()=>{const d=new Date().toISOString().slice(0,10);let x=store.get('pause',null);if(!x||x.d!==d)x={d,s:0,shown:[]};return x})();
 let pzAct=Date.now(),pzWrong=0;['pointerdown','keydown','scroll','touchstart'].forEach(e=>addEventListener(e,()=>{pzAct=Date.now()},{passive:true}));
 function pzBusy(){return (typeof EXM!='undefined'&&EXM&&EXM.stage=='run')||document.querySelector('.pause')||document.querySelector('dialog[open]')}

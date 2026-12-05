@@ -339,4 +339,23 @@ window.QZ.push(
  p:3,
  d:"Reabsorpsjonen foregår i proksimale tubuli, Henles sløyfe, distale tubuli og samlerør. De fleste nyttestoffene og mesteparten av vannet tas tilbake til blodet, mens avfallsstoffene blir igjen i urinen. Glukose og aminosyrer tas aktivt tilbake allerede i proksimale tubuli. Den endelige mengden salter (Na⁺, K⁺) og vann reguleres i distale tubuli og samlerør av aldosteron og ADH.",
  e:"1 poeng per moment."}
+,{t:"Blod og immunologi",s:"Betennelse",h:"Fyll inn",
+ q:"Fyll inn: Hva skjer *trinn for trinn* i en akutt betennelse?",
+ c:"1. Stasjonære {{vevsmakrofager|makrofager|vevsmakrofagene~store spisere}} oppdager det fremmede, starter fagocytose og skiller ut {{cytokiner|interleukiner|cytokin~signalstoffer}} som varsler resten av immunforsvaret. Skadede celler skiller ut kjemokiner.\n2. {{Mastceller|mastcellene|mastcelle}} skiller ut histamin, som utvider arteriolene og gjør kapillærene lekke. Det gir rødhet, varme og {{hevelse|ødem|hovenhet}}.\n3. {{Nøytrofile granulocytter|nøytrofile|nøytrofiler}} kommer raskt til stedet. Tiltrekningen kalles {{kjemotakse|kjemotaksis}}, og vandringen gjennom åreveggen kalles {{diapedese|diapedesen}}.\n4. Litt senere kommer flere {{makrofager|makrofagene!nøytrofile~storspisere}} og øker fagocytosen ytterligere.",
+ d:"1) Vevsmakrofager oppdager, fagocyterer og skiller ut cytokiner; skadede celler skiller ut kjemokiner. 2) Mastceller → histamin → vasodilatasjon og lekke kapillærer → rødhet, varme, hevelse. 3) Nøytrofile kommer raskt (kjemotakse, diapedese). 4) Flere makrofager kommer senere.",
+ e:"Utfallet kan bli vellykket tilheling, arrvev, abscess eller kronisk betennelse."}
+,{t:"Blod og immunologi",s:"Betennelse",h:"Langsvar",lang:1,pts:6,src:"Typisk eksamensoppgave",
+ q:"Langsvar: Gjør rede for en *betennelsesreaksjon*, og forklar hvordan de kliniske kjennetegnene oppstår (_tumor, rubor, calor, dolor og functio laesa_).",
+ L:[["Stasjonære vevsmakrofager oppdager det fremmede og starter fagocytose",["vevsmakrofag","stasjonær","makrofag"]],
+  ["Cytokiner/interleukiner og kjemokiner tilkaller flere fagocytter",["cytokin","interleukin","kjemokin"]],
+  ["Mastceller skiller ut histamin",["histamin","mastcelle"]],
+  ["Arteriolene utvider seg → mer blod → rødhet (rubor) og varme (calor)",["dilat","utvid","mer blod","økt blodstrøm","økt sirkulasjon"]],
+  ["Kapillærene lekker væske → hevelse (tumor)",["lekk","permeab","gjennomtrengel","væske&ut","ødem"]],
+  ["Skadede nerveender/prostaglandiner gir smerte (dolor)",["nerveende","prostaglandin","smertereseptor","bradykinin","smerte"]],
+  ["Smerte og hevelse gir nedsatt funksjon (functio laesa)",["nedsatt funksjon","functio","funksjon"]],
+  ["Nøytrofile granulocytter kommer raskt (kjemotakse og diapedese)",["nøytrofil","noytrofil","kjemotak","diapedese"]],
+  ["Flere makrofager kommer senere og øker fagocytosen",["senere","forsink","etterpå","flere makrofag"]]],
+ p:6,
+ d:"Stasjonære vevsmakrofager gjenkjenner det fremmede, starter fagocytose og skiller ut cytokiner (interleukiner). Skadede celler skiller ut kjemokiner. Begge tilkaller flere fagocytter. Mastceller skiller ut histamin, som utvider arteriolene (mer blod gir rødhet og varme) og gjør kapillærene lekke (væske siver ut og gir hevelse). Skadede nerveender og stoffer som prostaglandiner gir smerte. Smerte og hevelse gir nedsatt funksjon. Nøytrofile granulocytter kommer raskt til stedet (kjemotakse) og vandrer gjennom åreveggen (diapedese). Litt senere kommer flere makrofager og øker fagocytosen.",
+ e:"Utfallet kan bli vellykket tilheling, arrvev, abscess eller kronisk betennelse."}
 );

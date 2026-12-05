@@ -26,346 +26,63 @@ window.QZ.push(...[
 "s": "Nervecellen",
 "h": "NOKUT des. 2016",
 "img": "img/eks_nervecelle_des16.jpg",
-"q": "Hva heter struktur *nummer 1* på figuren av _nervecellen_?",
-"a": [
-"dendritt"
-],
-"d": "Dendritt",
-"e": "Tar imot signaler fra andre nerveceller og leder dem mot cellekroppen."
-},
-{
-"t": "Nervesystemet",
-"s": "Nervecellen",
-"h": "NOKUT des. 2016",
-"img": "img/eks_nervecelle_des16.jpg",
-"q": "Hva heter struktur *nummer 2* på figuren av _nervecellen_?",
-"a": [
-"cellekropp",
-"soma"
-],
-"d": "Cellekropp (soma)",
-"e": "Inneholder kjernen og lager proteiner. Signalene summeres her."
-},
-{
-"t": "Nervesystemet",
-"s": "Nervecellen",
-"h": "NOKUT des. 2016",
-"img": "img/eks_nervecelle_des16.jpg",
-"q": "Hva heter struktur *nummer 3* på figuren av _nervecellen_?",
-"a": [
-"akson",
-"nervetråd",
-"neuritt"
-],
-"d": "Akson",
-"e": "Leder aksjonspotensialet bort fra cellekroppen.",
-"x": [
-"terminal",
-"nerveende",
-"synaps"
-]
-},
-{
-"t": "Nervesystemet",
-"s": "Nervecellen",
-"h": "NOKUT des. 2016",
-"img": "img/eks_nervecelle_des16.jpg",
-"q": "Hva heter struktur *nummer 4* på figuren av _nervecellen_?",
-"a": [
-"terminal",
-"nerveende",
-"synapse",
-"endeknapp",
-"endeknopp"
-],
-"d": "Aksonterminal / nerveende (synapseknapp)",
-"e": "Her frigjøres signalsubstans til neste celle."
+"q": "Fyll inn: Hva heter struktur *1–4* på figuren av _nervecellen_, og hva gjør de?",
+"c": "1: {{^Dendritt}}. Tar imot signaler fra andre nerveceller og leder dem mot cellekroppen.\n2: {{^Cellekropp|soma}}. Inneholder kjernen og lager proteiner. Signalene summeres her.\n3: {{^Akson|nervetråd|neuritt!terminal|nerveende|synaps}}. Leder aksjonspotensialet bort fra cellekroppen.\n4: {{^Aksonterminal|terminal|nerveende|synapse|endeknapp|endeknopp}}. Her frigjøres signalsubstans til neste celle.",
+"d": "1: Dendritt · 2: Cellekropp (soma) · 3: Akson · 4: Aksonterminal / nerveende (synapseknapp)"
 },
 {
 "t": "Nervesystemet",
 "s": "Storhjernen",
 "h": "NOKUT aug. 2017",
 "img": "img/eks_hjerne_aug17.jpg",
-"q": "Hva heter struktur *nummer 1* på figuren av _hjernen_?",
-"a": [
-"motorisk",
-"precentral",
-"presentral"
-],
-"d": "Motorisk bark (gyrus precentralis)",
-"e": "Sender signaler til viljestyrte muskler.",
-"x": [
-"sensorisk"
-]
+"q": "Fyll inn: Hva heter struktur *1–4* på figuren av _hjernen_, og hva gjør de?",
+"c": "1: {{^Motorisk bark|motorisk|precentral|presentral!sensorisk}}. Sender signaler til viljestyrte muskler.\n2: {{^Brocas område|broca}}. Taleproduksjon (motorisk talesenter).\n3: {{^Hørselsbarken|horsel|auditiv}}. Tar imot og tolker lyd. Ligger i tinninglappen.\n4: {{^Sensorisk bark|sensorisk|somatosensorisk|postcentral|kroppsfolelse!motorisk}}. Tar imot følelse fra huden og kroppen.",
+"d": "1: Motorisk bark (gyrus precentralis) · 2: Brocas område · 3: Hørselsbarken · 4: Sensorisk bark (gyrus postcentralis)"
 },
 {
 "t": "Nervesystemet",
 "s": "Storhjernen",
 "h": "NOKUT aug. 2017",
 "img": "img/eks_hjerne_aug17.jpg",
-"q": "Hva heter struktur *nummer 2* på figuren av _hjernen_?",
-"a": [
-"broca"
-],
-"d": "Brocas område",
-"e": "Taleproduksjon (motorisk talesenter)."
-},
-{
-"t": "Nervesystemet",
-"s": "Storhjernen",
-"h": "NOKUT aug. 2017",
-"img": "img/eks_hjerne_aug17.jpg",
-"q": "Hva heter struktur *nummer 3* på figuren av _hjernen_?",
-"a": [
-"horsel",
-"auditiv"
-],
-"d": "Hørselsbarken",
-"e": "Tar imot og tolker lyd. Ligger i tinninglappen."
-},
-{
-"t": "Nervesystemet",
-"s": "Storhjernen",
-"h": "NOKUT aug. 2017",
-"img": "img/eks_hjerne_aug17.jpg",
-"q": "Hva heter struktur *nummer 4* på figuren av _hjernen_?",
-"a": [
-"sensorisk",
-"somatosensorisk",
-"postcentral",
-"kroppsfolelse"
-],
-"d": "Sensorisk bark (gyrus postcentralis)",
-"e": "Tar imot følelse fra huden og kroppen.",
-"x": [
-"motorisk"
-]
-},
-{
-"t": "Nervesystemet",
-"s": "Storhjernen",
-"h": "NOKUT aug. 2017",
-"img": "img/eks_hjerne_aug17.jpg",
-"q": "Hva heter struktur *nummer 5* på figuren av _hjernen_?",
-"a": [
-"wernicke"
-],
-"d": "Wernickes område",
-"e": "Forståelse av språk (sensorisk talesenter)."
-},
-{
-"t": "Nervesystemet",
-"s": "Storhjernen",
-"h": "NOKUT aug. 2017",
-"img": "img/eks_hjerne_aug17.jpg",
-"q": "Hva heter struktur *nummer 6* på figuren av _hjernen_?",
-"a": [
-"syn",
-"visuell",
-"occipital"
-],
-"d": "Synsbarken",
-"e": "Tolker synsinntrykk. Ligger i bakhodelappen."
-},
-{
-"t": "Nervesystemet",
-"s": "Storhjernen",
-"h": "NOKUT aug. 2017",
-"img": "img/eks_hjerne_aug17.jpg",
-"q": "Hva heter struktur *nummer 7* på figuren av _hjernen_?",
-"a": [
-"lillehjern",
-"cerebellum"
-],
-"d": "Lillehjernen (cerebellum)",
-"e": "Koordinerer bevegelser og balanse."
-},
-{
-"t": "Nervesystemet",
-"s": "Storhjernen",
-"h": "NOKUT aug. 2017",
-"img": "img/eks_hjerne_aug17.jpg",
-"q": "Hva heter struktur *nummer 8* på figuren av _hjernen_?",
-"a": [
-"ryggmarg",
-"medulla",
-"hjernestamme",
-"forlengede marg"
-],
-"d": "Ryggmargen / hjernestammen",
-"e": "Forbinder hjernen med resten av kroppen."
+"q": "Fyll inn: Hva heter struktur *5–8* på figuren av _hjernen_, og hva gjør de?",
+"c": "5: {{^Wernickes område|wernicke}}. Forståelse av språk (sensorisk talesenter).\n6: {{^Synsbarken|syn|visuell|occipital}}. Tolker synsinntrykk. Ligger i bakhodelappen.\n7: {{^Lillehjernen|lillehjern|cerebellum}}. Koordinerer bevegelser og balanse.\n8: {{^Ryggmargen|ryggmarg|medulla|hjernestamme|forlengede marg}}. Forbinder hjernen med resten av kroppen.",
+"d": "5: Wernickes område · 6: Synsbarken · 7: Lillehjernen (cerebellum) · 8: Ryggmargen / hjernestammen"
 },
 {
 "t": "Sanser",
 "s": "Øret",
 "h": "NOKUT apr. 2018",
 "img": "img/eks_ore_apr18.jpg",
-"q": "Hva heter struktur *nummer 1* på figuren av _øret_?",
-"a": [
-"oregang",
-"meatus",
-"ytre ore"
-],
-"d": "Ytre øregang",
-"e": "Leder lydbølgene inn til trommehinnen."
+"q": "Fyll inn: Hva heter struktur *1–3* på figuren av _øret_, og hva gjør de?",
+"c": "1: {{^Ytre øregang|oregang|meatus|ytre ore}}. Leder lydbølgene inn til trommehinnen.\n2: {{^Trommehinnen|trommehinne|membrana tympani|tympan}}. Settes i svingninger av lyden og overfører dem til øreknoklene.\n3: {{^Hammeren|hammer|malleus}}. Første øreknokkel, festet til trommehinnen.",
+"d": "1: Ytre øregang · 2: Trommehinnen · 3: Hammeren (malleus)"
 },
 {
 "t": "Sanser",
 "s": "Øret",
 "h": "NOKUT apr. 2018",
 "img": "img/eks_ore_apr18.jpg",
-"q": "Hva heter struktur *nummer 2* på figuren av _øret_?",
-"a": [
-"trommehinne",
-"membrana tympani",
-"tympan"
-],
-"d": "Trommehinnen",
-"e": "Settes i svingninger av lyden og overfører dem til øreknoklene."
-},
-{
-"t": "Sanser",
-"s": "Øret",
-"h": "NOKUT apr. 2018",
-"img": "img/eks_ore_apr18.jpg",
-"q": "Hva heter struktur *nummer 3* på figuren av _øret_?",
-"a": [
-"hammer",
-"malleus"
-],
-"d": "Hammeren (malleus)",
-"e": "Første øreknokkel, festet til trommehinnen."
-},
-{
-"t": "Sanser",
-"s": "Øret",
-"h": "NOKUT apr. 2018",
-"img": "img/eks_ore_apr18.jpg",
-"q": "Hva heter struktur *nummer 4* på figuren av _øret_?",
-"a": [
-"ambolt",
-"incus",
-"stigboyle",
-"stapes",
-"oreknokl"
-],
-"d": "Ambolten / stigbøylen (øreknoklene)",
-"e": "Overfører og forsterker svingningene til det ovale vinduet."
-},
-{
-"t": "Sanser",
-"s": "Øret",
-"h": "NOKUT apr. 2018",
-"img": "img/eks_ore_apr18.jpg",
-"q": "Hva heter struktur *nummer 5* på figuren av _øret_?",
-"a": [
-"vestibulocochlear",
-"horselsnerv",
-"horsels og likevekt",
-"nerve"
-],
-"d": "Hørsels- og likevektsnerven (n. vestibulocochlearis)",
-"e": "Den 8. hjernenerven. Leder signaler fra sneglehuset og likevektsorganet til hjernen."
-},
-{
-"t": "Sanser",
-"s": "Øret",
-"h": "NOKUT apr. 2018",
-"img": "img/eks_ore_apr18.jpg",
-"q": "Hva heter struktur *nummer 6* på figuren av _øret_?",
-"a": [
-"snegle",
-"cochlea",
-"koklea"
-],
-"d": "Sneglehuset (cochlea)",
-"e": "Inneholder hårcellene som omdanner lyd til nerveimpulser.",
-"x": [
-"nerve",
-"vestibulo"
-]
+"q": "Fyll inn: Hva heter struktur *4–6* på figuren av _øret_, og hva gjør de?",
+"c": "4: {{^Ambolten|ambolt|incus|stigboyle|stapes|oreknokl}}. Overfører og forsterker svingningene til det ovale vinduet.\n5: {{^Hørsels- og likevektsnerven|vestibulocochlear|horselsnerv|horsels og likevekt|nerve}}. Den 8. hjernenerven. Leder signaler fra sneglehuset og likevektsorganet til hjernen.\n6: {{^Sneglehuset|snegle|cochlea|koklea!nerve|vestibulo}}. Inneholder hårcellene som omdanner lyd til nerveimpulser.",
+"d": "4: Ambolten / stigbøylen (øreknoklene) · 5: Hørsels- og likevektsnerven (n. vestibulocochlearis) · 6: Sneglehuset (cochlea)"
 },
 {
 "t": "Sanser",
 "s": "Øyet",
 "h": "NOKUT des. 2016",
 "img": "img/eks_oye_des16.jpg",
-"q": "Hva heter struktur *nummer 1* på figuren av _øyet_?",
-"a": [
-"hornhinne",
-"cornea",
-"kornea"
-],
-"d": "Hornhinnen (cornea)",
-"e": "Klar, krum hinne foran som bryter lyset mest."
+"q": "Fyll inn: Hva heter struktur *1–3* på figuren av _øyet_, og hva gjør de?",
+"c": "1: {{^Hornhinnen|hornhinne|cornea|kornea}}. Klar, krum hinne foran som bryter lyset mest.\n2: {{^Linsen|linse|lens}}. Finjusterer lysbrytningen (akkommodasjon).\n3: {{^Glasslegemet|glasslegeme|vitreum|glasslegem}}. Geléaktig masse som fyller øyeeplet og holder formen.",
+"d": "1: Hornhinnen (cornea) · 2: Linsen · 3: Glasslegemet (corpus vitreum)"
 },
 {
 "t": "Sanser",
 "s": "Øyet",
 "h": "NOKUT des. 2016",
 "img": "img/eks_oye_des16.jpg",
-"q": "Hva heter struktur *nummer 2* på figuren av _øyet_?",
-"a": [
-"linse",
-"lens"
-],
-"d": "Linsen",
-"e": "Finjusterer lysbrytningen (akkommodasjon)."
-},
-{
-"t": "Sanser",
-"s": "Øyet",
-"h": "NOKUT des. 2016",
-"img": "img/eks_oye_des16.jpg",
-"q": "Hva heter struktur *nummer 3* på figuren av _øyet_?",
-"a": [
-"glasslegeme",
-"vitreum",
-"glasslegem"
-],
-"d": "Glasslegemet (corpus vitreum)",
-"e": "Geléaktig masse som fyller øyeeplet og holder formen."
-},
-{
-"t": "Sanser",
-"s": "Øyet",
-"h": "NOKUT des. 2016",
-"img": "img/eks_oye_des16.jpg",
-"q": "Hva heter struktur *nummer 4* på figuren av _øyet_?",
-"a": [
-"senehinne",
-"sclera",
-"sklera"
-],
-"d": "Senehinnen (sclera)",
-"e": "Den hvite, faste ytterste hinnen."
-},
-{
-"t": "Sanser",
-"s": "Øyet",
-"h": "NOKUT des. 2016",
-"img": "img/eks_oye_des16.jpg",
-"q": "Hva heter struktur *nummer 5* på figuren av _øyet_?",
-"a": [
-"netthinne",
-"retina"
-],
-"d": "Netthinnen (retina)",
-"e": "Har staver og tapper som omdanner lys til nerveimpulser."
-},
-{
-"t": "Sanser",
-"s": "Øyet",
-"h": "NOKUT des. 2016",
-"img": "img/eks_oye_des16.jpg",
-"q": "Hva heter struktur *nummer 6* på figuren av _øyet_?",
-"a": [
-"synsnerv",
-"opticus",
-"optikus"
-],
-"d": "Synsnerven (n. opticus)",
-"e": "Leder signalene fra netthinnen til hjernen."
+"q": "Fyll inn: Hva heter struktur *4–6* på figuren av _øyet_, og hva gjør de?",
+"c": "4: {{^Senehinnen|senehinne|sclera|sklera}}. Den hvite, faste ytterste hinnen.\n5: {{^Netthinnen|netthinne|retina}}. Har staver og tapper som omdanner lys til nerveimpulser.\n6: {{^Synsnerven|synsnerv|opticus|optikus}}. Leder signalene fra netthinnen til hjernen.",
+"d": "4: Senehinnen (sclera) · 5: Netthinnen (retina) · 6: Synsnerven (n. opticus)"
 },
 {
 "t": "Respirasjon",
@@ -412,1541 +129,288 @@ window.QZ.push(...[
 "s": "Hjertet",
 "h": "NOKUT apr. 2017",
 "img": "img/eks_hjerte_apr17.jpg",
-"q": "Hva heter struktur *nummer 1* på figuren av _hjertet_?",
-"a": [
-"ovre hulven",
-"cava superior",
-"vena cava sup",
-"overste hulven"
-],
-"d": "Øvre hulvene (v. cava superior)",
-"e": "Fører oksygenfattig blod fra hode og armer til høyre atrium.",
-"x": [
-"nedre",
-"inferior"
-]
+"q": "Fyll inn: Hva heter struktur *1–4* på figuren av _hjertet_, og hva gjør de?",
+"c": "1: {{^Øvre hulvene|ovre hulven|cava superior|vena cava sup|overste hulven!nedre|inferior}}. Fører oksygenfattig blod fra hode og armer til høyre atrium.\n2: {{^Nedre hulvene|nedre hulven|cava inferior|vena cava inf!ovre|superior}}. Fører oksygenfattig blod fra underkroppen til høyre atrium.\n3: {{^Lungearterien|lungearteri|truncus pulmonalis|arteria pulmonalis|pulmonalarteri!vene|klaff}}. Fører oksygenfattig blod fra høyre ventrikkel til lungene.\n4: {{^Aorta!klaff}}. Fører oksygenrikt blod fra venstre ventrikkel ut i kroppen.",
+"d": "1: Øvre hulvene (v. cava superior) · 2: Nedre hulvene (v. cava inferior) · 3: Lungearterien (truncus pulmonalis) · 4: Aorta"
 },
 {
 "t": "Hjerte og sirkulasjon",
 "s": "Hjertet",
 "h": "NOKUT apr. 2017",
 "img": "img/eks_hjerte_apr17.jpg",
-"q": "Hva heter struktur *nummer 2* på figuren av _hjertet_?",
-"a": [
-"nedre hulven",
-"cava inferior",
-"vena cava inf"
-],
-"d": "Nedre hulvene (v. cava inferior)",
-"e": "Fører oksygenfattig blod fra underkroppen til høyre atrium.",
-"x": [
-"ovre",
-"superior"
-]
+"q": "Fyll inn: Hva heter struktur *5–7* på figuren av _hjertet_, og hva gjør de?",
+"c": "5: {{^Lungevenene|lungeven|venae pulmonales|vena pulmonalis|pulmonalven!arteri|klaff|truncus}}. Fører oksygenrikt blod fra lungene til venstre atrium.\n6: {{^Skilleveggen mellom ventriklene|septum|skillevegg}}. Skiller høyre og venstre side av hjertet.\n7: {{^Pulmonalklaffen|pulmonalklaff|pulmonal klaff!aorta}}. Hindrer at blod strømmer tilbake fra lungearterien til høyre ventrikkel.",
+"d": "5: Lungevenene (vv. pulmonales) · 6: Skilleveggen mellom ventriklene (septum) · 7: Pulmonalklaffen"
 },
 {
 "t": "Hjerte og sirkulasjon",
 "s": "Hjertet",
 "h": "NOKUT apr. 2017",
 "img": "img/eks_hjerte_apr17.jpg",
-"q": "Hva heter struktur *nummer 3* på figuren av _hjertet_?",
-"a": [
-"lungearteri",
-"truncus pulmonalis",
-"arteria pulmonalis",
-"pulmonalarteri"
-],
-"d": "Lungearterien (truncus pulmonalis)",
-"e": "Fører oksygenfattig blod fra høyre ventrikkel til lungene.",
-"x": [
-"vene",
-"klaff"
-]
-},
-{
-"t": "Hjerte og sirkulasjon",
-"s": "Hjertet",
-"h": "NOKUT apr. 2017",
-"img": "img/eks_hjerte_apr17.jpg",
-"q": "Hva heter struktur *nummer 4* på figuren av _hjertet_?",
-"a": [
-"aorta"
-],
-"d": "Aorta",
-"e": "Fører oksygenrikt blod fra venstre ventrikkel ut i kroppen.",
-"x": [
-"klaff"
-]
-},
-{
-"t": "Hjerte og sirkulasjon",
-"s": "Hjertet",
-"h": "NOKUT apr. 2017",
-"img": "img/eks_hjerte_apr17.jpg",
-"q": "Hva heter struktur *nummer 5* på figuren av _hjertet_?",
-"a": [
-"lungeven",
-"venae pulmonales",
-"vena pulmonalis",
-"pulmonalven"
-],
-"d": "Lungevenene (vv. pulmonales)",
-"e": "Fører oksygenrikt blod fra lungene til venstre atrium.",
-"x": [
-"arteri",
-"klaff",
-"truncus"
-]
-},
-{
-"t": "Hjerte og sirkulasjon",
-"s": "Hjertet",
-"h": "NOKUT apr. 2017",
-"img": "img/eks_hjerte_apr17.jpg",
-"q": "Hva heter struktur *nummer 6* på figuren av _hjertet_?",
-"a": [
-"septum",
-"skillevegg"
-],
-"d": "Skilleveggen mellom ventriklene (septum)",
-"e": "Skiller høyre og venstre side av hjertet."
-},
-{
-"t": "Hjerte og sirkulasjon",
-"s": "Hjertet",
-"h": "NOKUT apr. 2017",
-"img": "img/eks_hjerte_apr17.jpg",
-"q": "Hva heter struktur *nummer 7* på figuren av _hjertet_?",
-"a": [
-"pulmonalklaff",
-"pulmonal klaff"
-],
-"d": "Pulmonalklaffen",
-"e": "Hindrer at blod strømmer tilbake fra lungearterien til høyre ventrikkel.",
-"x": [
-"aorta"
-]
-},
-{
-"t": "Hjerte og sirkulasjon",
-"s": "Hjertet",
-"h": "NOKUT apr. 2017",
-"img": "img/eks_hjerte_apr17.jpg",
-"q": "Hva heter struktur *nummer 8* på figuren av _hjertet_?",
-"a": [
-"aortaklaff"
-],
-"d": "Aortaklaffen",
-"e": "Hindrer at blod strømmer tilbake fra aorta til venstre ventrikkel.",
-"x": [
-"pulmonal"
-]
-},
-{
-"t": "Hjerte og sirkulasjon",
-"s": "Hjertet",
-"h": "NOKUT apr. 2017",
-"img": "img/eks_hjerte_apr17.jpg",
-"q": "Hva heter struktur *nummer 9* på figuren av _hjertet_?",
-"a": [
-"venstre ventrik",
-"venstre hjertekammer",
-"venstre kammer"
-],
-"d": "Venstre ventrikkel",
-"e": "Har tykkest vegg fordi den pumper blodet ut i hele kroppen.",
-"x": [
-"hoyre"
-]
-},
-{
-"t": "Hjerte og sirkulasjon",
-"s": "Hjertet",
-"h": "NOKUT apr. 2017",
-"img": "img/eks_hjerte_apr17.jpg",
-"q": "Hva heter struktur *nummer 10* på figuren av _hjertet_?",
-"a": [
-"hoyre atri",
-"hoyre forkammer",
-"hoyre forgard"
-],
-"d": "Høyre atrium",
-"e": "Tar imot oksygenfattig blod fra hulvenene.",
-"x": [
-"venstre"
-]
+"q": "Fyll inn: Hva heter struktur *8–10* på figuren av _hjertet_, og hva gjør de?",
+"c": "8: {{^Aortaklaffen|aortaklaff!pulmonal}}. Hindrer at blod strømmer tilbake fra aorta til venstre ventrikkel.\n9: {{^Venstre ventrikkel|venstre ventrik|venstre hjertekammer|venstre kammer!hoyre}}. Har tykkest vegg fordi den pumper blodet ut i hele kroppen.\n10: {{^Høyre atrium|hoyre atri|hoyre forkammer|hoyre forgard!venstre}}. Tar imot oksygenfattig blod fra hulvenene.",
+"d": "8: Aortaklaffen · 9: Venstre ventrikkel · 10: Høyre atrium"
 },
 {
 "t": "Hjerte og sirkulasjon",
 "s": "Ledningssystemet",
 "h": "NOKUT apr. 2023",
 "img": "img/eks_ledning_apr23.jpg",
-"q": "Hva heter struktur *nummer 1* på figuren av _hjertets ledningssystem_?",
-"a": [
-"sinus"
-],
-"d": "Sinusknuten",
-"e": "Hjertets naturlige pacemaker. Her starter impulsen."
+"q": "Fyll inn: Hva heter struktur *1–3* på figuren av _hjertets ledningssystem_, og hva gjør de?",
+"c": "1: {{^Sinusknuten|sinus}}. Hjertets naturlige pacemaker. Her starter impulsen.\n2: {{^AV-knuten|av knut|atrioventrikul|av noden}}. Forsinker impulsen litt, så atriene rekker å tømme seg før ventriklene trekker seg sammen.\n3: {{^His-bunten|his}}. Leder impulsen fra AV-knuten ned i skilleveggen.",
+"d": "1: Sinusknuten · 2: AV-knuten · 3: His-bunten"
 },
 {
 "t": "Hjerte og sirkulasjon",
 "s": "Ledningssystemet",
 "h": "NOKUT apr. 2023",
 "img": "img/eks_ledning_apr23.jpg",
-"q": "Hva heter struktur *nummer 2* på figuren av _hjertets ledningssystem_?",
-"a": [
-"av knut",
-"atrioventrikul",
-"av noden"
-],
-"d": "AV-knuten",
-"e": "Forsinker impulsen litt, så atriene rekker å tømme seg før ventriklene trekker seg sammen."
-},
-{
-"t": "Hjerte og sirkulasjon",
-"s": "Ledningssystemet",
-"h": "NOKUT apr. 2023",
-"img": "img/eks_ledning_apr23.jpg",
-"q": "Hva heter struktur *nummer 3* på figuren av _hjertets ledningssystem_?",
-"a": [
-"his"
-],
-"d": "His-bunten",
-"e": "Leder impulsen fra AV-knuten ned i skilleveggen."
-},
-{
-"t": "Hjerte og sirkulasjon",
-"s": "Ledningssystemet",
-"h": "NOKUT apr. 2023",
-"img": "img/eks_ledning_apr23.jpg",
-"q": "Hva heter struktur *nummer 4* på figuren av _hjertets ledningssystem_?",
-"a": [
-"purkinje"
-],
-"d": "Purkinjefibre",
-"e": "Sprer impulsen raskt ut i ventrikkelmuskulaturen."
-},
-{
-"t": "Hjerte og sirkulasjon",
-"s": "Ledningssystemet",
-"h": "NOKUT apr. 2023",
-"img": "img/eks_ledning_apr23.jpg",
-"q": "Hva heter struktur *nummer 5* på figuren av _hjertets ledningssystem_?",
-"a": [
-"ledningsgren",
-"tawara",
-"grener",
-"bunt grener",
-"grenene"
-],
-"d": "Høyre og venstre ledningsgren (Tawaras grener)",
-"e": "Leder impulsen nedover på hver side av skilleveggen."
+"q": "Fyll inn: Hva heter struktur *4–5* på figuren av _hjertets ledningssystem_, og hva gjør de?",
+"c": "4: {{^Purkinjefibre|purkinje}}. Sprer impulsen raskt ut i ventrikkelmuskulaturen.\n5: {{^Høyre og venstre ledningsgren|ledningsgren|tawara|grener|bunt grener|grenene}}. Leder impulsen nedover på hver side av skilleveggen.",
+"d": "4: Purkinjefibre · 5: Høyre og venstre ledningsgren (Tawaras grener)"
 },
 {
 "t": "Hjerte og sirkulasjon",
 "s": "Blodårer: arterier",
 "h": "NOKUT des. 2025",
 "img": "img/eks_arterier_des25.jpg",
-"q": "Hva heter struktur *nummer 1* på figuren av _arteriene (skriv latinsk navn)_?",
-"a": [
-"iliaca"
-],
-"d": "A. iliaca communis",
-"e": "Felles hoftearterie. Aorta deler seg i to slike i bekkenet."
-},
-{
-"t": "Hjerte og sirkulasjon",
-"s": "Blodårer: arterier",
-"h": "NOKUT des. 2025",
-"img": "img/eks_arterier_des25.jpg",
-"q": "Hva heter struktur *nummer 2* på figuren av _arteriene (skriv latinsk navn)_?",
-"a": [
-"brachialis",
-"brakialis"
-],
-"d": "A. brachialis",
-"e": "Overarmsarterien. Her måler vi blodtrykket."
-},
-{
-"t": "Hjerte og sirkulasjon",
-"s": "Blodårer: arterier",
-"h": "NOKUT des. 2025",
-"img": "img/eks_arterier_des25.jpg",
-"q": "Hva heter struktur *nummer 3* på figuren av _arteriene (skriv latinsk navn)_?",
-"a": [
-"carotis",
-"karotis"
-],
-"d": "A. carotis communis",
-"e": "Halspulsåren. Forsyner hodet og hjernen."
-},
-{
-"t": "Hjerte og sirkulasjon",
-"s": "Blodårer: arterier",
-"h": "NOKUT des. 2025",
-"img": "img/eks_arterier_des25.jpg",
-"q": "Hva heter struktur *nummer 4* på figuren av _arteriene (skriv latinsk navn)_?",
-"a": [
-"femoralis"
-],
-"d": "A. femoralis",
-"e": "Lårarterien. Fortsettelsen av a. iliaca externa."
+"q": "Fyll inn: Hva heter struktur *1–4* på figuren av _arteriene (skriv latinsk navn)_, og hva gjør de?",
+"c": "1: {{^A. iliaca communis|iliaca}}. Felles hoftearterie. Aorta deler seg i to slike i bekkenet.\n2: {{^A. brachialis|brachialis|brakialis}}. Overarmsarterien. Her måler vi blodtrykket.\n3: {{^A. carotis communis|carotis|karotis}}. Halspulsåren. Forsyner hodet og hjernen.\n4: {{^A. femoralis|femoralis}}. Lårarterien. Fortsettelsen av a. iliaca externa.",
+"d": "1: A. iliaca communis · 2: A. brachialis · 3: A. carotis communis · 4: A. femoralis"
 },
 {
 "t": "Nyrer",
 "s": "Nyren",
 "h": "NOKUT apr. 2017",
 "img": "img/eks_nyre_apr17.jpg",
-"q": "Hva heter struktur *nummer 1* på figuren av _nyren_?",
-"a": [
-"nyrebark",
-"cortex",
-"korteks",
-"bark"
-],
-"d": "Nyrebarken (cortex)",
-"e": "Ytre del av nyren. Her ligger glomeruli.",
-"x": [
-"marg",
-"medulla",
-"bekken",
-"pelvis"
-]
+"q": "Fyll inn: Hva heter struktur *1–3* på figuren av _nyren_, og hva gjør de?",
+"c": "1: {{^Nyrebarken|nyrebark|cortex|korteks|bark!marg|medulla|bekken|pelvis}}. Ytre del av nyren. Her ligger glomeruli.\n2: {{^Nyremargen|nyremarg|medulla|pyramide|marg!bark|cortex}}. Indre del med Henles sløyfer og samlerør.\n3: {{^Nyrearterien|nyrearteri|arteria renalis|a renalis|renalis arteri!ven|nyreven|vena}}. Fører oksygenrikt blod fra aorta til nyren.",
+"d": "1: Nyrebarken (cortex) · 2: Nyremargen (medulla, nyrepyramide) · 3: Nyrearterien (a. renalis)"
 },
 {
 "t": "Nyrer",
 "s": "Nyren",
 "h": "NOKUT apr. 2017",
 "img": "img/eks_nyre_apr17.jpg",
-"q": "Hva heter struktur *nummer 2* på figuren av _nyren_?",
-"a": [
-"nyremarg",
-"medulla",
-"pyramide",
-"marg"
-],
-"d": "Nyremargen (medulla, nyrepyramide)",
-"e": "Indre del med Henles sløyfer og samlerør.",
-"x": [
-"bark",
-"cortex"
-]
-},
-{
-"t": "Nyrer",
-"s": "Nyren",
-"h": "NOKUT apr. 2017",
-"img": "img/eks_nyre_apr17.jpg",
-"q": "Hva heter struktur *nummer 3* på figuren av _nyren_?",
-"a": [
-"nyrearteri",
-"arteria renalis",
-"a renalis",
-"renalis arteri"
-],
-"d": "Nyrearterien (a. renalis)",
-"e": "Fører oksygenrikt blod fra aorta til nyren.",
-"x": [
-"ven",
-"nyreven",
-"vena"
-]
-},
-{
-"t": "Nyrer",
-"s": "Nyren",
-"h": "NOKUT apr. 2017",
-"img": "img/eks_nyre_apr17.jpg",
-"q": "Hva heter struktur *nummer 4* på figuren av _nyren_?",
-"a": [
-"nyreven",
-"vena renalis",
-"v renalis"
-],
-"d": "Nyrevenen (v. renalis)",
-"e": "Fører blodet fra nyren til nedre hulvene.",
-"x": [
-"arteri",
-"bekken",
-"pelvis"
-]
-},
-{
-"t": "Nyrer",
-"s": "Nyren",
-"h": "NOKUT apr. 2017",
-"img": "img/eks_nyre_apr17.jpg",
-"q": "Hva heter struktur *nummer 5* på figuren av _nyren_?",
-"a": [
-"nyrebekken",
-"pelvis renalis",
-"pelvis"
-],
-"d": "Nyrebekkenet (pelvis renalis)",
-"e": "Samler urinen fra nyrekalkene.",
-"x": [
-"bark",
-"cortex",
-"ven",
-"vena",
-"nyreven"
-]
-},
-{
-"t": "Nyrer",
-"s": "Nyren",
-"h": "NOKUT apr. 2017",
-"img": "img/eks_nyre_apr17.jpg",
-"q": "Hva heter struktur *nummer 6* på figuren av _nyren_?",
-"a": [
-"urinleder",
-"ureter"
-],
-"d": "Urinlederen (ureter)",
-"e": "Fører urinen ned til urinblæren.",
-"x": [
-"urethra",
-"urinror"
-]
+"q": "Fyll inn: Hva heter struktur *4–6* på figuren av _nyren_, og hva gjør de?",
+"c": "4: {{^Nyrevenen|nyreven|vena renalis|v renalis!arteri|bekken|pelvis}}. Fører blodet fra nyren til nedre hulvene.\n5: {{^Nyrebekkenet|nyrebekken|pelvis renalis|pelvis!bark|cortex|ven|vena|nyreven}}. Samler urinen fra nyrekalkene.\n6: {{^Urinlederen|urinleder|ureter!urethra|urinror}}. Fører urinen ned til urinblæren.",
+"d": "4: Nyrevenen (v. renalis) · 5: Nyrebekkenet (pelvis renalis) · 6: Urinlederen (ureter)"
 },
 {
 "t": "Nyrer",
 "s": "Urinveiene",
 "h": "NOKUT apr. 2026",
 "img": "img/eks_urin_apr26.jpg",
-"q": "Hva heter struktur *nummer 1* på figuren av _urinveiene_?",
-"a": [
-"nyre",
-"ren"
-],
-"d": "Nyre (ren)",
-"e": "Lager urin ved filtrasjon, reabsorpsjon og sekresjon."
-},
-{
-"t": "Nyrer",
-"s": "Urinveiene",
-"h": "NOKUT apr. 2026",
-"img": "img/eks_urin_apr26.jpg",
-"q": "Hva heter struktur *nummer 2* på figuren av _urinveiene_?",
-"a": [
-"urinleder",
-"ureter"
-],
-"d": "Urinleder (ureter)",
-"e": "Fører urinen fra nyrebekkenet til blæren med peristaltikk.",
-"x": [
-"urethra",
-"urinror"
-]
-},
-{
-"t": "Nyrer",
-"s": "Urinveiene",
-"h": "NOKUT apr. 2026",
-"img": "img/eks_urin_apr26.jpg",
-"q": "Hva heter struktur *nummer 3* på figuren av _urinveiene_?",
-"a": [
-"urinblaere",
-"blaere",
-"vesica"
-],
-"d": "Urinblære (vesica urinaria)",
-"e": "Lagrer urinen til vi tisser."
-},
-{
-"t": "Nyrer",
-"s": "Urinveiene",
-"h": "NOKUT apr. 2026",
-"img": "img/eks_urin_apr26.jpg",
-"q": "Hva heter struktur *nummer 4* på figuren av _urinveiene_?",
-"a": [
-"urinror",
-"urethra",
-"uretra"
-],
-"d": "Urinrør (urethra)",
-"e": "Fører urinen ut av kroppen.",
-"x": [
-"ureter",
-"urinleder"
-]
+"q": "Fyll inn: Hva heter struktur *1–4* på figuren av _urinveiene_, og hva gjør de?",
+"c": "1: {{^Nyre|ren}}. Lager urin ved filtrasjon, reabsorpsjon og sekresjon.\n2: {{^Urinleder|ureter!urethra|urinror}}. Fører urinen fra nyrebekkenet til blæren med peristaltikk.\n3: {{^Urinblære|urinblaere|blaere|vesica}}. Lagrer urinen til vi tisser.\n4: {{^Urinrør|urinror|urethra|uretra!ureter|urinleder}}. Fører urinen ut av kroppen.",
+"d": "1: Nyre (ren) · 2: Urinleder (ureter) · 3: Urinblære (vesica urinaria) · 4: Urinrør (urethra)"
 },
 {
 "t": "Nyrer",
 "s": "Nefronet",
 "h": "NOKUT aug. 2017–2019",
 "img": "img/eks_nefron.jpg",
-"q": "Hva heter struktur *nummer 1* på figuren av _nefronet_?",
-"a": [
-"arteriol"
-],
-"d": "Arteriol (afferent / efferent)",
-"e": "Afferent arteriol fører blod inn til glomerulus, efferent arteriol fører det ut."
+"q": "Fyll inn: Hva heter struktur *1–4* på figuren av _nefronet_, og hva gjør de?",
+"c": "1: {{^Arteriol}}. Afferent arteriol fører blod inn til glomerulus, efferent arteriol fører det ut.\n2: {{^Proksimale tubulus|proksimal|proximal!distal}}. Tar tilbake det meste av vann, salter, all glukose og aminosyrer.\n3: {{^Arteriol}}. Afferent arteriol fører blod inn til glomerulus, efferent arteriol fører det ut.\n4: {{^Henles sløyfe|henle}}. Lager høy osmolaritet i nyremargen, slik at urinen kan konsentreres.",
+"d": "1: Arteriol (afferent / efferent) · 2: Proksimale tubulus · 3: Arteriol (afferent / efferent) · 4: Henles sløyfe"
 },
 {
 "t": "Nyrer",
 "s": "Nefronet",
 "h": "NOKUT aug. 2017–2019",
 "img": "img/eks_nefron.jpg",
-"q": "Hva heter struktur *nummer 2* på figuren av _nefronet_?",
-"a": [
-"proksimal",
-"proximal"
-],
-"d": "Proksimale tubulus",
-"e": "Tar tilbake det meste av vann, salter, all glukose og aminosyrer.",
-"x": [
-"distal"
-]
-},
-{
-"t": "Nyrer",
-"s": "Nefronet",
-"h": "NOKUT aug. 2017–2019",
-"img": "img/eks_nefron.jpg",
-"q": "Hva heter struktur *nummer 3* på figuren av _nefronet_?",
-"a": [
-"arteriol"
-],
-"d": "Arteriol (afferent / efferent)",
-"e": "Afferent arteriol fører blod inn til glomerulus, efferent arteriol fører det ut."
-},
-{
-"t": "Nyrer",
-"s": "Nefronet",
-"h": "NOKUT aug. 2017–2019",
-"img": "img/eks_nefron.jpg",
-"q": "Hva heter struktur *nummer 4* på figuren av _nefronet_?",
-"a": [
-"henle"
-],
-"d": "Henles sløyfe",
-"e": "Lager høy osmolaritet i nyremargen, slik at urinen kan konsentreres."
-},
-{
-"t": "Nyrer",
-"s": "Nefronet",
-"h": "NOKUT aug. 2017–2019",
-"img": "img/eks_nefron.jpg",
-"q": "Hva heter struktur *nummer 5* på figuren av _nefronet_?",
-"a": [
-"bowman"
-],
-"d": "Bowmans kapsel",
-"e": "Omgir glomerulus og samler opp filtratet (primærurin)."
-},
-{
-"t": "Nyrer",
-"s": "Nefronet",
-"h": "NOKUT aug. 2017–2019",
-"img": "img/eks_nefron.jpg",
-"q": "Hva heter struktur *nummer 6* på figuren av _nefronet_?",
-"a": [
-"glomerul",
-"kapillarnoste"
-],
-"d": "Glomerulus",
-"e": "Kapillærnøste der blodet filtreres over til Bowmans rom."
-},
-{
-"t": "Nyrer",
-"s": "Nefronet",
-"h": "NOKUT aug. 2017–2019",
-"img": "img/eks_nefron.jpg",
-"q": "Hva heter struktur *nummer 7* på figuren av _nefronet_?",
-"a": [
-"distal"
-],
-"d": "Distale tubulus",
-"e": "Finjusterer Na⁺ og K⁺ (aldosteron) og vann (ADH).",
-"x": [
-"proksimal"
-]
-},
-{
-"t": "Nyrer",
-"s": "Nefronet",
-"h": "NOKUT aug. 2017–2019",
-"img": "img/eks_nefron.jpg",
-"q": "Hva heter struktur *nummer 8* på figuren av _nefronet_?",
-"a": [
-"samleror",
-"samlerør"
-],
-"d": "Samlerør",
-"e": "Samler urin fra mange nefroner. ADH styrer hvor mye vann som tas tilbake."
+"q": "Fyll inn: Hva heter struktur *5–8* på figuren av _nefronet_, og hva gjør de?",
+"c": "5: {{^Bowmans kapsel|bowman}}. Omgir glomerulus og samler opp filtratet (primærurin).\n6: {{^Glomerulus|glomerul|kapillarnoste}}. Kapillærnøste der blodet filtreres over til Bowmans rom.\n7: {{^Distale tubulus|distal!proksimal}}. Finjusterer Na⁺ og K⁺ (aldosteron) og vann (ADH).\n8: {{^Samlerør|samleror}}. Samler urin fra mange nefroner. ADH styrer hvor mye vann som tas tilbake.",
+"d": "5: Bowmans kapsel · 6: Glomerulus · 7: Distale tubulus · 8: Samlerør"
 },
 {
 "t": "Fordøyelse",
 "s": "Fordøyelsessystemet",
 "h": "NOKUT aug. 2020",
 "img": "img/eks_fordoy_aug20.jpg",
-"q": "Hva heter struktur *nummer 1* på figuren av _fordøyelsessystemet_?",
-"a": [
-"spiseror",
-"osofagus",
-"oesophagus",
-"esophagus",
-"osophagus"
-],
-"d": "Spiserøret (øsofagus)",
-"e": "Frakter maten ned til magesekken med peristaltikk."
+"q": "Fyll inn: Hva heter struktur *1–3* på figuren av _fordøyelsessystemet_, og hva gjør de?",
+"c": "1: {{^Spiserøret|spiseror|osofagus|oesophagus|esophagus|osophagus}}. Frakter maten ned til magesekken med peristaltikk.\n2: {{^Leveren|lever|hepar}}. Lager galle, lagrer glykogen og omdanner næringsstoffer og legemidler.\n3: {{^Magesekken|magesekk|ventrik|gaster|mage}}. Blander maten med saltsyre og pepsin.",
+"d": "1: Spiserøret (øsofagus) · 2: Leveren (hepar) · 3: Magesekken (ventrikkelen)"
 },
 {
 "t": "Fordøyelse",
 "s": "Fordøyelsessystemet",
 "h": "NOKUT aug. 2020",
 "img": "img/eks_fordoy_aug20.jpg",
-"q": "Hva heter struktur *nummer 2* på figuren av _fordøyelsessystemet_?",
-"a": [
-"lever",
-"hepar"
-],
-"d": "Leveren (hepar)",
-"e": "Lager galle, lagrer glykogen og omdanner næringsstoffer og legemidler."
+"q": "Fyll inn: Hva heter struktur *4–6* på figuren av _fordøyelsessystemet_, og hva gjør de?",
+"c": "4: {{^Galleblæren|galleblaere|vesica fellea}}. Lagrer og konsentrerer gallen.\n5: {{^Bukspyttkjertelen|bukspytt|pankreas|pancreas}}. Lager fordøyelsesenzymer og bikarbonat, og hormonene insulin og glukagon.\n6: {{^Tolvfingertarmen|tolvfinger|duodenum}}. Første del av tynntarmen. Her kommer galle og bukspytt inn.",
+"d": "4: Galleblæren · 5: Bukspyttkjertelen (pankreas) · 6: Tolvfingertarmen (duodenum)"
 },
 {
 "t": "Fordøyelse",
 "s": "Fordøyelsessystemet",
 "h": "NOKUT aug. 2020",
 "img": "img/eks_fordoy_aug20.jpg",
-"q": "Hva heter struktur *nummer 3* på figuren av _fordøyelsessystemet_?",
-"a": [
-"magesekk",
-"ventrik",
-"gaster",
-"mage"
-],
-"d": "Magesekken (ventrikkelen)",
-"e": "Blander maten med saltsyre og pepsin."
-},
-{
-"t": "Fordøyelse",
-"s": "Fordøyelsessystemet",
-"h": "NOKUT aug. 2020",
-"img": "img/eks_fordoy_aug20.jpg",
-"q": "Hva heter struktur *nummer 4* på figuren av _fordøyelsessystemet_?",
-"a": [
-"galleblaere",
-"vesica fellea"
-],
-"d": "Galleblæren",
-"e": "Lagrer og konsentrerer gallen."
-},
-{
-"t": "Fordøyelse",
-"s": "Fordøyelsessystemet",
-"h": "NOKUT aug. 2020",
-"img": "img/eks_fordoy_aug20.jpg",
-"q": "Hva heter struktur *nummer 5* på figuren av _fordøyelsessystemet_?",
-"a": [
-"bukspytt",
-"pankreas",
-"pancreas"
-],
-"d": "Bukspyttkjertelen (pankreas)",
-"e": "Lager fordøyelsesenzymer og bikarbonat, og hormonene insulin og glukagon."
-},
-{
-"t": "Fordøyelse",
-"s": "Fordøyelsessystemet",
-"h": "NOKUT aug. 2020",
-"img": "img/eks_fordoy_aug20.jpg",
-"q": "Hva heter struktur *nummer 6* på figuren av _fordøyelsessystemet_?",
-"a": [
-"tolvfinger",
-"duodenum"
-],
-"d": "Tolvfingertarmen (duodenum)",
-"e": "Første del av tynntarmen. Her kommer galle og bukspytt inn."
-},
-{
-"t": "Fordøyelse",
-"s": "Fordøyelsessystemet",
-"h": "NOKUT aug. 2020",
-"img": "img/eks_fordoy_aug20.jpg",
-"q": "Hva heter struktur *nummer 7* på figuren av _fordøyelsessystemet_?",
-"a": [
-"ascendens",
-"tykktarm",
-"colon",
-"kolon"
-],
-"d": "Colon ascendens (tykktarmen)",
-"e": "Den oppadstigende delen av tykktarmen på høyre side.",
-"x": [
-"transvers",
-"descendens",
-"sigmoid"
-]
-},
-{
-"t": "Fordøyelse",
-"s": "Fordøyelsessystemet",
-"h": "NOKUT aug. 2020",
-"img": "img/eks_fordoy_aug20.jpg",
-"q": "Hva heter struktur *nummer 8* på figuren av _fordøyelsessystemet_?",
-"a": [
-"appendix",
-"appendiks",
-"blindtarmsvedheng",
-"blindtarm"
-],
-"d": "Appendix (blindtarmsvedhenget)",
-"e": "Lite vedheng på blindtarmen med lymfatisk vev."
-},
-{
-"t": "Fordøyelse",
-"s": "Fordøyelsessystemet",
-"h": "NOKUT aug. 2020",
-"img": "img/eks_fordoy_aug20.jpg",
-"q": "Hva heter struktur *nummer 9* på figuren av _fordøyelsessystemet_?",
-"a": [
-"endetarm",
-"rektum",
-"rectum"
-],
-"d": "Endetarmen (rektum)",
-"e": "Lagrer avføringen før tømming."
+"q": "Fyll inn: Hva heter struktur *7–9* på figuren av _fordøyelsessystemet_, og hva gjør de?",
+"c": "7: {{^Colon ascendens|ascendens|tykktarm|colon|kolon!transvers|descendens|sigmoid}}. Den oppadstigende delen av tykktarmen på høyre side.\n8: {{^Appendix|appendiks|blindtarmsvedheng|blindtarm}}. Lite vedheng på blindtarmen med lymfatisk vev.\n9: {{^Endetarmen|endetarm|rektum|rectum}}. Lagrer avføringen før tømming.",
+"d": "7: Colon ascendens (tykktarmen) · 8: Appendix (blindtarmsvedhenget) · 9: Endetarmen (rektum)"
 },
 {
 "t": "Fordøyelse",
 "s": "Tennene",
 "h": "NOKUT aug. 2019",
 "img": "img/eks_tann.jpg",
-"q": "Hva heter struktur *nummer 1* på figuren av _tannen_?",
-"a": [
-"emalje",
-"tannemalje"
-],
-"d": "Emalje",
-"e": "Kroppens hardeste stoff. Dekker kronen."
-},
-{
-"t": "Fordøyelse",
-"s": "Tennene",
-"h": "NOKUT aug. 2019",
-"img": "img/eks_tann.jpg",
-"q": "Hva heter struktur *nummer 2* på figuren av _tannen_?",
-"a": [
-"pulpa",
-"tannmarg",
-"marg"
-],
-"d": "Tannmarg (pulpa)",
-"e": "Bløtvev med blodårer og nerver."
-},
-{
-"t": "Fordøyelse",
-"s": "Tennene",
-"h": "NOKUT aug. 2019",
-"img": "img/eks_tann.jpg",
-"q": "Hva heter struktur *nummer 3* på figuren av _tannen_?",
-"a": [
-"tannkjott",
-"gingiva"
-],
-"d": "Tannkjøtt (gingiva)",
-"e": "Slimhinnen som omgir tannhalsen."
-},
-{
-"t": "Fordøyelse",
-"s": "Tennene",
-"h": "NOKUT aug. 2019",
-"img": "img/eks_tann.jpg",
-"q": "Hva heter struktur *nummer 4* på figuren av _tannen_?",
-"a": [
-"dentin",
-"tannbein"
-],
-"d": "Dentin (tannbein)",
-"e": "Hovedmassen i tannen, under emaljen."
+"q": "Fyll inn: Hva heter struktur *1–4* på figuren av _tannen_, og hva gjør de?",
+"c": "1: {{^Emalje|tannemalje}}. Kroppens hardeste stoff. Dekker kronen.\n2: {{^Tannmarg|pulpa|marg}}. Bløtvev med blodårer og nerver.\n3: {{^Tannkjøtt|tannkjott|gingiva}}. Slimhinnen som omgir tannhalsen.\n4: {{^Dentin|tannbein}}. Hovedmassen i tannen, under emaljen.",
+"d": "1: Emalje · 2: Tannmarg (pulpa) · 3: Tannkjøtt (gingiva) · 4: Dentin (tannbein)"
 },
 {
 "t": "Fordøyelse",
 "s": "Tykktarmen",
 "h": "NOKUT des. 2018",
 "img": "img/eks_tykktarm.jpg",
-"q": "Hva heter struktur *nummer 1* på figuren av _tykktarmen_?",
-"a": [
-"blindtarm",
-"cokum",
-"caecum",
-"cecum"
-],
-"d": "Blindtarmen (cøkum)",
-"e": "Første del av tykktarmen, nede til høyre.",
-"x": [
-"vedheng",
-"appendix"
-]
+"q": "Fyll inn: Hva heter struktur *1–4* på figuren av _tykktarmen_, og hva gjør de?",
+"c": "1: {{^Blindtarmen|blindtarm|cokum|caecum|cecum!vedheng|appendix}}. Første del av tykktarmen, nede til høyre.\n2: {{^Blindtarmsvedhenget|appendix|appendiks|vedheng}}. Lite vedheng med lymfatisk vev.\n3: {{^Colon ascendens|ascendens!descendens}}. Går oppover på høyre side.\n4: {{^Colon transversum|transvers}}. Går på tvers fra høyre til venstre.",
+"d": "1: Blindtarmen (cøkum) · 2: Blindtarmsvedhenget (appendix) · 3: Colon ascendens · 4: Colon transversum"
 },
 {
 "t": "Fordøyelse",
 "s": "Tykktarmen",
 "h": "NOKUT des. 2018",
 "img": "img/eks_tykktarm.jpg",
-"q": "Hva heter struktur *nummer 2* på figuren av _tykktarmen_?",
-"a": [
-"appendix",
-"appendiks",
-"vedheng"
-],
-"d": "Blindtarmsvedhenget (appendix)",
-"e": "Lite vedheng med lymfatisk vev."
-},
-{
-"t": "Fordøyelse",
-"s": "Tykktarmen",
-"h": "NOKUT des. 2018",
-"img": "img/eks_tykktarm.jpg",
-"q": "Hva heter struktur *nummer 3* på figuren av _tykktarmen_?",
-"a": [
-"ascendens"
-],
-"d": "Colon ascendens",
-"e": "Går oppover på høyre side.",
-"x": [
-"descendens"
-]
-},
-{
-"t": "Fordøyelse",
-"s": "Tykktarmen",
-"h": "NOKUT des. 2018",
-"img": "img/eks_tykktarm.jpg",
-"q": "Hva heter struktur *nummer 4* på figuren av _tykktarmen_?",
-"a": [
-"transvers"
-],
-"d": "Colon transversum",
-"e": "Går på tvers fra høyre til venstre."
-},
-{
-"t": "Fordøyelse",
-"s": "Tykktarmen",
-"h": "NOKUT des. 2018",
-"img": "img/eks_tykktarm.jpg",
-"q": "Hva heter struktur *nummer 5* på figuren av _tykktarmen_?",
-"a": [
-"descendens"
-],
-"d": "Colon descendens",
-"e": "Går nedover på venstre side.",
-"x": [
-"ascendens"
-]
-},
-{
-"t": "Fordøyelse",
-"s": "Tykktarmen",
-"h": "NOKUT des. 2018",
-"img": "img/eks_tykktarm.jpg",
-"q": "Hva heter struktur *nummer 6* på figuren av _tykktarmen_?",
-"a": [
-"sigmoid"
-],
-"d": "Colon sigmoideum",
-"e": "S-formet del ned i bekkenet."
-},
-{
-"t": "Fordøyelse",
-"s": "Tykktarmen",
-"h": "NOKUT des. 2018",
-"img": "img/eks_tykktarm.jpg",
-"q": "Hva heter struktur *nummer 7* på figuren av _tykktarmen_?",
-"a": [
-"endetarm",
-"rektum",
-"rectum"
-],
-"d": "Endetarmen (rektum)",
-"e": "Lagrer avføringen før tømming."
-},
-{
-"t": "Fordøyelse",
-"s": "Tykktarmen",
-"h": "NOKUT des. 2018",
-"img": "img/eks_tykktarm.jpg",
-"q": "Hva heter struktur *nummer 8* på figuren av _tykktarmen_?",
-"a": [
-"anal",
-"anus"
-],
-"d": "Analkanalen / anus",
-"e": "Har en indre (ikke viljestyrt) og en ytre (viljestyrt) lukkemuskel."
+"q": "Fyll inn: Hva heter struktur *5–8* på figuren av _tykktarmen_, og hva gjør de?",
+"c": "5: {{^Colon descendens|descendens!ascendens}}. Går nedover på venstre side.\n6: {{^Colon sigmoideum|sigmoid}}. S-formet del ned i bekkenet.\n7: {{^Endetarmen|endetarm|rektum|rectum}}. Lagrer avføringen før tømming.\n8: {{^Analkanalen|anal|anus}}. Har en indre (ikke viljestyrt) og en ytre (viljestyrt) lukkemuskel.",
+"d": "5: Colon descendens · 6: Colon sigmoideum · 7: Endetarmen (rektum) · 8: Analkanalen / anus"
 },
 {
 "t": "Muskel og skjelett",
 "s": "Skjelettet",
 "h": "NOKUT apr. 2026",
 "img": "img/eks_skjelett_apr26.jpg",
-"q": "Hva heter struktur *nummer 1* på figuren av _skjelettet_?",
-"a": [
-"cranium",
-"kranium",
-"kraniet",
-"hodeskall"
-],
-"d": "Cranium (hodeskallen)",
-"e": "Beskytter hjernen."
+"q": "Fyll inn: Hva heter struktur *1–4* på figuren av _skjelettet_, og hva gjør de?",
+"c": "1: {{^Cranium|kranium|kraniet|hodeskall}}. Beskytter hjernen.\n2: {{^Clavicula|klavikula|kragebein}}. Forbinder skulderbladet med brystbeinet.\n3: {{^Humerus|overarmsbein}}. Rørknokkelen mellom skulder og albue.\n4: {{^Ulna|albubein}}. Ligger på lillefingersiden av underarmen.",
+"d": "1: Cranium (hodeskallen) · 2: Clavicula (kragebeinet) · 3: Humerus (overarmsbeinet) · 4: Ulna (albubeinet)"
 },
 {
 "t": "Muskel og skjelett",
 "s": "Skjelettet",
 "h": "NOKUT apr. 2026",
 "img": "img/eks_skjelett_apr26.jpg",
-"q": "Hva heter struktur *nummer 2* på figuren av _skjelettet_?",
-"a": [
-"clavicula",
-"klavikula",
-"kragebein"
-],
-"d": "Clavicula (kragebeinet)",
-"e": "Forbinder skulderbladet med brystbeinet."
+"q": "Fyll inn: Hva heter struktur *5–7* på figuren av _skjelettet_, og hva gjør de?",
+"c": "5: {{^Fibula|leggbein!tibia}}. Den tynne knokkelen på utsiden av leggen.\n6: {{^Cervikalvirvel|cervikal|cervical|halsvirvel}}. Vi har 7 halsvirvler (C1–C7).\n7: {{^Scapula|skapula|skulderblad}}. Flat knokkel bak på brystkassen.",
+"d": "5: Fibula (leggbeinet) · 6: Cervikalvirvel (halsvirvel) · 7: Scapula (skulderbladet)"
 },
 {
 "t": "Muskel og skjelett",
 "s": "Skjelettet",
 "h": "NOKUT apr. 2026",
 "img": "img/eks_skjelett_apr26.jpg",
-"q": "Hva heter struktur *nummer 3* på figuren av _skjelettet_?",
-"a": [
-"humerus",
-"overarmsbein"
-],
-"d": "Humerus (overarmsbeinet)",
-"e": "Rørknokkelen mellom skulder og albue."
-},
-{
-"t": "Muskel og skjelett",
-"s": "Skjelettet",
-"h": "NOKUT apr. 2026",
-"img": "img/eks_skjelett_apr26.jpg",
-"q": "Hva heter struktur *nummer 4* på figuren av _skjelettet_?",
-"a": [
-"ulna",
-"albubein"
-],
-"d": "Ulna (albubeinet)",
-"e": "Ligger på lillefingersiden av underarmen."
-},
-{
-"t": "Muskel og skjelett",
-"s": "Skjelettet",
-"h": "NOKUT apr. 2026",
-"img": "img/eks_skjelett_apr26.jpg",
-"q": "Hva heter struktur *nummer 5* på figuren av _skjelettet_?",
-"a": [
-"fibula",
-"leggbein"
-],
-"d": "Fibula (leggbeinet)",
-"e": "Den tynne knokkelen på utsiden av leggen.",
-"x": [
-"tibia"
-]
-},
-{
-"t": "Muskel og skjelett",
-"s": "Skjelettet",
-"h": "NOKUT apr. 2026",
-"img": "img/eks_skjelett_apr26.jpg",
-"q": "Hva heter struktur *nummer 6* på figuren av _skjelettet_?",
-"a": [
-"cervikal",
-"cervical",
-"halsvirvel"
-],
-"d": "Cervikalvirvel (halsvirvel)",
-"e": "Vi har 7 halsvirvler (C1–C7)."
-},
-{
-"t": "Muskel og skjelett",
-"s": "Skjelettet",
-"h": "NOKUT apr. 2026",
-"img": "img/eks_skjelett_apr26.jpg",
-"q": "Hva heter struktur *nummer 7* på figuren av _skjelettet_?",
-"a": [
-"scapula",
-"skapula",
-"skulderblad"
-],
-"d": "Scapula (skulderbladet)",
-"e": "Flat knokkel bak på brystkassen."
-},
-{
-"t": "Muskel og skjelett",
-"s": "Skjelettet",
-"h": "NOKUT apr. 2026",
-"img": "img/eks_skjelett_apr26.jpg",
-"q": "Hva heter struktur *nummer 8* på figuren av _skjelettet_?",
-"a": [
-"costa",
-"kosta",
-"ribbein"
-],
-"d": "Costa (ribbein)",
-"e": "Vi har 12 par ribbein."
-},
-{
-"t": "Muskel og skjelett",
-"s": "Skjelettet",
-"h": "NOKUT apr. 2026",
-"img": "img/eks_skjelett_apr26.jpg",
-"q": "Hva heter struktur *nummer 9* på figuren av _skjelettet_?",
-"a": [
-"sacrum",
-"sakrum",
-"korsbein"
-],
-"d": "Os sacrum (korsbeinet)",
-"e": "Fem sammenvokste virvler nederst i ryggen."
-},
-{
-"t": "Muskel og skjelett",
-"s": "Skjelettet",
-"h": "NOKUT apr. 2026",
-"img": "img/eks_skjelett_apr26.jpg",
-"q": "Hva heter struktur *nummer 10* på figuren av _skjelettet_?",
-"a": [
-"femur",
-"larbein"
-],
-"d": "Femur (lårbeinet)",
-"e": "Kroppens lengste knokkel."
+"q": "Fyll inn: Hva heter struktur *8–10* på figuren av _skjelettet_, og hva gjør de?",
+"c": "8: {{^Costa|kosta|ribbein}}. Vi har 12 par ribbein.\n9: {{^Os sacrum|sacrum|sakrum|korsbein}}. Fem sammenvokste virvler nederst i ryggen.\n10: {{^Femur|larbein}}. Kroppens lengste knokkel.",
+"d": "8: Costa (ribbein) · 9: Os sacrum (korsbeinet) · 10: Femur (lårbeinet)"
 },
 {
 "t": "Muskel og skjelett",
 "s": "Ryggsøylen",
 "h": "NOKUT apr. 2024",
 "img": "img/eks_virvel_apr24.jpg",
-"q": "Hva heter struktur *nummer 1* på figuren av _ryggvirvelen_?",
-"a": [
-"ryggtagg",
-"spinosus"
-],
-"d": "Ryggtagg (processus spinosus)",
-"e": "Peker bakover. Den du kjenner på ryggen."
+"q": "Fyll inn: Hva heter struktur *1–3* på figuren av _ryggvirvelen_, og hva gjør de?",
+"c": "1: {{^Ryggtagg|spinosus}}. Peker bakover. Den du kjenner på ryggen.\n2: {{^Tverrtagg|transversus}}. Peker til sidene. Feste for muskler.\n3: {{^Virvelkanalen|virvelkanal|virvelhull|spinalkanal|canalis vertebralis|foramen vertebrale}}. Her ligger ryggmargen beskyttet.",
+"d": "1: Ryggtagg (processus spinosus) · 2: Tverrtagg (processus transversus) · 3: Virvelkanalen / virvelhullet"
 },
 {
 "t": "Muskel og skjelett",
 "s": "Ryggsøylen",
 "h": "NOKUT apr. 2024",
 "img": "img/eks_virvel_apr24.jpg",
-"q": "Hva heter struktur *nummer 2* på figuren av _ryggvirvelen_?",
-"a": [
-"tverrtagg",
-"transversus"
-],
-"d": "Tverrtagg (processus transversus)",
-"e": "Peker til sidene. Feste for muskler."
-},
-{
-"t": "Muskel og skjelett",
-"s": "Ryggsøylen",
-"h": "NOKUT apr. 2024",
-"img": "img/eks_virvel_apr24.jpg",
-"q": "Hva heter struktur *nummer 3* på figuren av _ryggvirvelen_?",
-"a": [
-"virvelkanal",
-"virvelhull",
-"spinalkanal",
-"canalis vertebralis",
-"foramen vertebrale"
-],
-"d": "Virvelkanalen / virvelhullet",
-"e": "Her ligger ryggmargen beskyttet."
-},
-{
-"t": "Muskel og skjelett",
-"s": "Ryggsøylen",
-"h": "NOKUT apr. 2024",
-"img": "img/eks_virvel_apr24.jpg",
-"q": "Hva heter struktur *nummer 4* på figuren av _ryggvirvelen_?",
-"a": [
-"bruskring",
-"anulus",
-"annulus",
-"fiberbrusk"
-],
-"d": "Bruskring (anulus fibrosus)",
-"e": "Ytre ring av fiberbrusk i mellomvirvelskiven."
-},
-{
-"t": "Muskel og skjelett",
-"s": "Ryggsøylen",
-"h": "NOKUT apr. 2024",
-"img": "img/eks_virvel_apr24.jpg",
-"q": "Hva heter struktur *nummer 5* på figuren av _ryggvirvelen_?",
-"a": [
-"nucleus",
-"pulposus",
-"blot kjerne",
-"kjerne"
-],
-"d": "Bløt kjerne (nucleus pulposus)",
-"e": "Geléaktig kjerne som gir støtdemping. Presses ut ved prolaps."
-},
-{
-"t": "Muskel og skjelett",
-"s": "Ryggsøylen",
-"h": "NOKUT apr. 2024",
-"img": "img/eks_virvel_apr24.jpg",
-"q": "Hva heter struktur *nummer 6* på figuren av _ryggvirvelen_?",
-"a": [
-"virvellegem",
-"corpus"
-],
-"d": "Virvellegemet (corpus vertebrae)",
-"e": "Den tykke delen foran som bærer vekten."
+"q": "Fyll inn: Hva heter struktur *4–6* på figuren av _ryggvirvelen_, og hva gjør de?",
+"c": "4: {{^Bruskring|anulus|annulus|fiberbrusk}}. Ytre ring av fiberbrusk i mellomvirvelskiven.\n5: {{^Bløt kjerne|nucleus|pulposus|blot kjerne|kjerne}}. Geléaktig kjerne som gir støtdemping. Presses ut ved prolaps.\n6: {{^Virvellegemet|virvellegem|corpus}}. Den tykke delen foran som bærer vekten.",
+"d": "4: Bruskring (anulus fibrosus) · 5: Bløt kjerne (nucleus pulposus) · 6: Virvellegemet (corpus vertebrae)"
 },
 {
 "t": "Muskel og skjelett",
 "s": "Kneleddet",
 "h": "NOKUT des. 2018",
 "img": "img/eks_kne_des18.jpg",
-"q": "Hva heter struktur *nummer 1* på figuren av _kneleddet_?",
-"a": [
-"menisk"
-],
-"d": "Menisk (medial eller lateral)",
-"e": "Halvmåneformet bruskskive mellom femur og tibia. Demper støt."
+"q": "Fyll inn: Hva heter struktur *1–3* på figuren av _kneleddet_, og hva gjør de?",
+"c": "1: {{^Menisk}}. Halvmåneformet bruskskive mellom femur og tibia. Demper støt.\n2: {{^Menisk}}. Halvmåneformet bruskskive mellom femur og tibia. Demper støt.\n3: {{^Sidebånd|sideband|kollateral|sideligament!kors|menisk}}. Hindrer sideveis bevegelse i kneet.",
+"d": "1: Menisk (medial eller lateral) · 2: Menisk (medial eller lateral) · 3: Sidebånd (kollateralligament)"
 },
 {
 "t": "Muskel og skjelett",
 "s": "Kneleddet",
 "h": "NOKUT des. 2018",
 "img": "img/eks_kne_des18.jpg",
-"q": "Hva heter struktur *nummer 2* på figuren av _kneleddet_?",
-"a": [
-"menisk"
-],
-"d": "Menisk (medial eller lateral)",
-"e": "Halvmåneformet bruskskive mellom femur og tibia. Demper støt."
-},
-{
-"t": "Muskel og skjelett",
-"s": "Kneleddet",
-"h": "NOKUT des. 2018",
-"img": "img/eks_kne_des18.jpg",
-"q": "Hva heter struktur *nummer 3* på figuren av _kneleddet_?",
-"a": [
-"sidebånd",
-"sideband",
-"kollateral",
-"sideligament"
-],
-"d": "Sidebånd (kollateralligament)",
-"e": "Hindrer sideveis bevegelse i kneet.",
-"x": [
-"kors",
-"menisk"
-]
-},
-{
-"t": "Muskel og skjelett",
-"s": "Kneleddet",
-"h": "NOKUT des. 2018",
-"img": "img/eks_kne_des18.jpg",
-"q": "Hva heter struktur *nummer 4* på figuren av _kneleddet_?",
-"a": [
-"korsband",
-"korsbånd",
-"cruciat",
-"kors"
-],
-"d": "Korsbånd",
-"e": "Hindrer at tibia glir fram eller bak i forhold til femur."
-},
-{
-"t": "Muskel og skjelett",
-"s": "Kneleddet",
-"h": "NOKUT des. 2018",
-"img": "img/eks_kne_des18.jpg",
-"q": "Hva heter struktur *nummer 5* på figuren av _kneleddet_?",
-"a": [
-"tibia",
-"skinnebein"
-],
-"d": "Skinnebeinet (tibia)",
-"e": "Den tykke knokkelen på innsiden av leggen.",
-"x": [
-"fibula"
-]
-},
-{
-"t": "Muskel og skjelett",
-"s": "Kneleddet",
-"h": "NOKUT des. 2018",
-"img": "img/eks_kne_des18.jpg",
-"q": "Hva heter struktur *nummer 6* på figuren av _kneleddet_?",
-"a": [
-"fibula",
-"leggbein"
-],
-"d": "Leggbeinet (fibula)",
-"e": "Den tynne knokkelen på utsiden av leggen.",
-"x": [
-"tibia"
-]
+"q": "Fyll inn: Hva heter struktur *4–6* på figuren av _kneleddet_, og hva gjør de?",
+"c": "4: {{^Korsbånd|korsband|cruciat|kors}}. Hindrer at tibia glir fram eller bak i forhold til femur.\n5: {{^Skinnebeinet|tibia|skinnebein!fibula}}. Den tykke knokkelen på innsiden av leggen.\n6: {{^Leggbeinet|fibula|leggbein!tibia}}. Den tynne knokkelen på utsiden av leggen.",
+"d": "4: Korsbånd · 5: Skinnebeinet (tibia) · 6: Leggbeinet (fibula)"
 },
 {
 "t": "Muskel og skjelett",
 "s": "Muskler",
 "h": "NOKUT des. 2017",
 "img": "img/eks_muskler_des17.jpg",
-"q": "Hva heter struktur *nummer 1* på figuren av _musklene_?",
-"a": [
-"pectoralis",
-"pektoralis",
-"brystmuskel"
-],
-"d": "M. pectoralis major",
-"e": "Trekker armen fram og inn mot kroppen."
+"q": "Fyll inn: Hva heter struktur *1–3* på figuren av _musklene_, og hva gjør de?",
+"c": "1: {{^M. pectoralis major|pectoralis|pektoralis|brystmuskel}}. Trekker armen fram og inn mot kroppen.\n2: {{^M. deltoideus|deltoid|deltamuskel}}. Abduksjon i skulderen (løfter armen ut til siden).\n3: {{^M. biceps brachii|biceps!triceps}}. Fleksjon i albuen.",
+"d": "1: M. pectoralis major · 2: M. deltoideus · 3: M. biceps brachii"
 },
 {
 "t": "Muskel og skjelett",
 "s": "Muskler",
 "h": "NOKUT des. 2017",
 "img": "img/eks_muskler_des17.jpg",
-"q": "Hva heter struktur *nummer 2* på figuren av _musklene_?",
-"a": [
-"deltoid",
-"deltamuskel"
-],
-"d": "M. deltoideus",
-"e": "Abduksjon i skulderen (løfter armen ut til siden)."
-},
-{
-"t": "Muskel og skjelett",
-"s": "Muskler",
-"h": "NOKUT des. 2017",
-"img": "img/eks_muskler_des17.jpg",
-"q": "Hva heter struktur *nummer 3* på figuren av _musklene_?",
-"a": [
-"biceps"
-],
-"d": "M. biceps brachii",
-"e": "Fleksjon i albuen.",
-"x": [
-"triceps"
-]
-},
-{
-"t": "Muskel og skjelett",
-"s": "Muskler",
-"h": "NOKUT des. 2017",
-"img": "img/eks_muskler_des17.jpg",
-"q": "Hva heter struktur *nummer 4* på figuren av _musklene_?",
-"a": [
-"latissimus"
-],
-"d": "M. latissimus dorsi",
-"e": "Trekker armen ned og bakover."
-},
-{
-"t": "Muskel og skjelett",
-"s": "Muskler",
-"h": "NOKUT des. 2017",
-"img": "img/eks_muskler_des17.jpg",
-"q": "Hva heter struktur *nummer 5* på figuren av _musklene_?",
-"a": [
-"trapezius",
-"kappemuskel"
-],
-"d": "M. trapezius",
-"e": "Løfter og trekker skulderbladene bakover."
-},
-{
-"t": "Muskel og skjelett",
-"s": "Muskler",
-"h": "NOKUT des. 2017",
-"img": "img/eks_muskler_des17.jpg",
-"q": "Hva heter struktur *nummer 6* på figuren av _musklene_?",
-"a": [
-"triceps"
-],
-"d": "M. triceps brachii",
-"e": "Ekstensjon i albuen.",
-"x": [
-"biceps",
-"surae"
-]
+"q": "Fyll inn: Hva heter struktur *4–6* på figuren av _musklene_, og hva gjør de?",
+"c": "4: {{^M. latissimus dorsi|latissimus}}. Trekker armen ned og bakover.\n5: {{^M. trapezius|trapezius|kappemuskel}}. Løfter og trekker skulderbladene bakover.\n6: {{^M. triceps brachii|triceps!biceps|surae}}. Ekstensjon i albuen.",
+"d": "4: M. latissimus dorsi · 5: M. trapezius · 6: M. triceps brachii"
 },
 {
 "t": "Muskel og skjelett",
 "s": "Motorisk enhet",
 "h": "NOKUT aug. 2020",
 "img": "img/eks_motorisk_aug20.jpg",
-"q": "Hva heter struktur *nummer 1* på figuren av _den motoriske enheten_?",
-"a": [
-"dendritt"
-],
-"d": "Dendritter",
-"e": "Tar imot signaler til den motoriske nervecellen."
+"q": "Fyll inn: Hva heter struktur *1–3* på figuren av _den motoriske enheten_, og hva gjør de?",
+"c": "1: {{^Dendritter|dendritt}}. Tar imot signaler til den motoriske nervecellen.\n2: {{^Ranviers innsnøring|ranvier|innsnoring}}. Mellomrom i myelinet der impulsen hopper (saltatorisk ledning).\n3: {{^Myelinskjede|myelin|schwann}}. Isolerer aksonet og gjør ledningen raskere.",
+"d": "1: Dendritter · 2: Ranviers innsnøring · 3: Myelinskjede"
 },
 {
 "t": "Muskel og skjelett",
 "s": "Motorisk enhet",
 "h": "NOKUT aug. 2020",
 "img": "img/eks_motorisk_aug20.jpg",
-"q": "Hva heter struktur *nummer 2* på figuren av _den motoriske enheten_?",
-"a": [
-"ranvier",
-"innsnoring"
-],
-"d": "Ranviers innsnøring",
-"e": "Mellomrom i myelinet der impulsen hopper (saltatorisk ledning)."
-},
-{
-"t": "Muskel og skjelett",
-"s": "Motorisk enhet",
-"h": "NOKUT aug. 2020",
-"img": "img/eks_motorisk_aug20.jpg",
-"q": "Hva heter struktur *nummer 3* på figuren av _den motoriske enheten_?",
-"a": [
-"myelin",
-"schwann"
-],
-"d": "Myelinskjede",
-"e": "Isolerer aksonet og gjør ledningen raskere."
-},
-{
-"t": "Muskel og skjelett",
-"s": "Motorisk enhet",
-"h": "NOKUT aug. 2020",
-"img": "img/eks_motorisk_aug20.jpg",
-"q": "Hva heter struktur *nummer 4* på figuren av _den motoriske enheten_?",
-"a": [
-"endeplate",
-"synaps",
-"nerveende",
-"nevromuskul",
-"nervemuskel"
-],
-"d": "Motoriske endeplater (nevromuskulære synapser)",
-"e": "Her frigjøres acetylkolin til muskelfiberen."
-},
-{
-"t": "Muskel og skjelett",
-"s": "Motorisk enhet",
-"h": "NOKUT aug. 2020",
-"img": "img/eks_motorisk_aug20.jpg",
-"q": "Hva heter struktur *nummer 5* på figuren av _den motoriske enheten_?",
-"a": [
-"muskelfib",
-"muskelcelle",
-"muskelfiber",
-"skjelettmuskel"
-],
-"d": "Muskelfibre (skjelettmuskelceller)",
-"e": "Trekker seg sammen når de får signal."
+"q": "Fyll inn: Hva heter struktur *4–5* på figuren av _den motoriske enheten_, og hva gjør de?",
+"c": "4: {{^Motoriske endeplater|endeplate|synaps|nerveende|nevromuskul|nervemuskel}}. Her frigjøres acetylkolin til muskelfiberen.\n5: {{^Muskelfibre|muskelfib|muskelcelle|muskelfiber|skjelettmuskel}}. Trekker seg sammen når de får signal.",
+"d": "4: Motoriske endeplater (nevromuskulære synapser) · 5: Muskelfibre (skjelettmuskelceller)"
 },
 {
 "t": "Forplantning",
 "s": "Mannens kjønnsorganer",
 "h": "NOKUT des. 2016",
 "img": "img/eks_mann.jpg",
-"q": "Hva heter struktur *nummer 1* på figuren av _mannens kjønnsorganer_?",
-"a": [
-"testik",
-"testis",
-"testes"
-],
-"d": "Testikkel (testis)",
-"e": "Lager sædceller og testosteron.",
-"x": [
-"bitestik"
-]
+"q": "Fyll inn: Hva heter struktur *1–4* på figuren av _mannens kjønnsorganer_, og hva gjør de?",
+"c": "1: {{^Testikkel|testik|testis|testes!bitestik}}. Lager sædceller og testosteron.\n2: {{^Urinrøret|urinror|urethra|uretra}}. Fører både urin og sæd ut gjennom penis.\n3: {{^Svamplegemet|svamplegem|penis|corpus}}. Ereksjonsvev som fylles med blod.\n4: {{^Sædlederen|saedleder|deferens|vas deferens}}. Frakter sædcellene fra bitestikkelen til urinrøret.",
+"d": "1: Testikkel (testis) · 2: Urinrøret (urethra) · 3: Svamplegemet / penis · 4: Sædlederen (ductus deferens)"
 },
 {
 "t": "Forplantning",
 "s": "Mannens kjønnsorganer",
 "h": "NOKUT des. 2016",
 "img": "img/eks_mann.jpg",
-"q": "Hva heter struktur *nummer 2* på figuren av _mannens kjønnsorganer_?",
-"a": [
-"urinror",
-"urethra",
-"uretra"
-],
-"d": "Urinrøret (urethra)",
-"e": "Fører både urin og sæd ut gjennom penis."
-},
-{
-"t": "Forplantning",
-"s": "Mannens kjønnsorganer",
-"h": "NOKUT des. 2016",
-"img": "img/eks_mann.jpg",
-"q": "Hva heter struktur *nummer 3* på figuren av _mannens kjønnsorganer_?",
-"a": [
-"svamplegem",
-"penis",
-"corpus"
-],
-"d": "Svamplegemet / penis",
-"e": "Ereksjonsvev som fylles med blod."
-},
-{
-"t": "Forplantning",
-"s": "Mannens kjønnsorganer",
-"h": "NOKUT des. 2016",
-"img": "img/eks_mann.jpg",
-"q": "Hva heter struktur *nummer 4* på figuren av _mannens kjønnsorganer_?",
-"a": [
-"saedleder",
-"deferens",
-"vas deferens"
-],
-"d": "Sædlederen (ductus deferens)",
-"e": "Frakter sædcellene fra bitestikkelen til urinrøret."
-},
-{
-"t": "Forplantning",
-"s": "Mannens kjønnsorganer",
-"h": "NOKUT des. 2016",
-"img": "img/eks_mann.jpg",
-"q": "Hva heter struktur *nummer 5* på figuren av _mannens kjønnsorganer_?",
-"a": [
-"urinblaere",
-"blaere",
-"vesica"
-],
-"d": "Urinblæren",
-"e": "Lagrer urin.",
-"x": [
-"saedblaere",
-"halskjertel",
-"prostata"
-]
-},
-{
-"t": "Forplantning",
-"s": "Mannens kjønnsorganer",
-"h": "NOKUT des. 2016",
-"img": "img/eks_mann.jpg",
-"q": "Hva heter struktur *nummer 6* på figuren av _mannens kjønnsorganer_?",
-"a": [
-"saedblaere",
-"seminal"
-],
-"d": "Sædblæren (vesicula seminalis)",
-"e": "Lager mesteparten av sædvæsken, med fruktose som næring.",
-"x": [
-"leder",
-"deferens"
-]
-},
-{
-"t": "Forplantning",
-"s": "Mannens kjønnsorganer",
-"h": "NOKUT des. 2016",
-"img": "img/eks_mann.jpg",
-"q": "Hva heter struktur *nummer 7* på figuren av _mannens kjønnsorganer_?",
-"a": [
-"prostata",
-"blaerehalskjertel"
-],
-"d": "Prostata (blærehalskjertelen)",
-"e": "Lager sekret som gjør sædcellene bevegelige og nøytraliserer skjeden."
-},
-{
-"t": "Forplantning",
-"s": "Mannens kjønnsorganer",
-"h": "NOKUT des. 2016",
-"img": "img/eks_mann.jpg",
-"q": "Hva heter struktur *nummer 8* på figuren av _mannens kjønnsorganer_?",
-"a": [
-"bitestik",
-"epididym"
-],
-"d": "Bitestikkelen (epididymis)",
-"e": "Sædcellene modnes og lagres her."
+"q": "Fyll inn: Hva heter struktur *5–8* på figuren av _mannens kjønnsorganer_, og hva gjør de?",
+"c": "5: {{^Urinblæren|urinblaere|blaere|vesica!saedblaere|halskjertel|prostata}}. Lagrer urin.\n6: {{^Sædblæren|saedblaere|seminal!leder|deferens}}. Lager mesteparten av sædvæsken, med fruktose som næring.\n7: {{^Prostata|blaerehalskjertel}}. Lager sekret som gjør sædcellene bevegelige og nøytraliserer skjeden.\n8: {{^Bitestikkelen|bitestik|epididym}}. Sædcellene modnes og lagres her.",
+"d": "5: Urinblæren · 6: Sædblæren (vesicula seminalis) · 7: Prostata (blærehalskjertelen) · 8: Bitestikkelen (epididymis)"
 },
 {
 "t": "Forplantning",
 "s": "Kvinnens kjønnsorganer",
 "h": "NOKUT apr. 2018",
 "img": "img/eks_kvinne_apr18.jpg",
-"q": "Hva heter struktur *nummer 1* på figuren av _kvinnens kjønnsorganer_?",
-"a": [
-"eggstokk",
-"ovari"
-],
-"d": "Eggstokken (ovarium)",
-"e": "Lager eggceller, østrogen og progesteron."
+"q": "Fyll inn: Hva heter struktur *1–3* på figuren av _kvinnens kjønnsorganer_, og hva gjør de?",
+"c": "1: {{^Eggstokken|eggstokk|ovari}}. Lager eggceller, østrogen og progesteron.\n2: {{^Egglederen|eggleder|tuba|salping}}. Fanger egget. Befruktningen skjer vanligvis her.\n3: {{^Livmoren|livmor|uterus!eggleder|tuba}}. Her fester det befruktede egget seg og fosteret vokser.",
+"d": "1: Eggstokken (ovarium) · 2: Egglederen (tuba uterina) · 3: Livmoren (uterus)"
 },
 {
 "t": "Forplantning",
 "s": "Kvinnens kjønnsorganer",
 "h": "NOKUT apr. 2018",
 "img": "img/eks_kvinne_apr18.jpg",
-"q": "Hva heter struktur *nummer 2* på figuren av _kvinnens kjønnsorganer_?",
-"a": [
-"eggleder",
-"tuba",
-"salping"
-],
-"d": "Egglederen (tuba uterina)",
-"e": "Fanger egget. Befruktningen skjer vanligvis her."
-},
-{
-"t": "Forplantning",
-"s": "Kvinnens kjønnsorganer",
-"h": "NOKUT apr. 2018",
-"img": "img/eks_kvinne_apr18.jpg",
-"q": "Hva heter struktur *nummer 3* på figuren av _kvinnens kjønnsorganer_?",
-"a": [
-"livmor",
-"uterus"
-],
-"d": "Livmoren (uterus)",
-"e": "Her fester det befruktede egget seg og fosteret vokser.",
-"x": [
-"eggleder",
-"tuba"
-]
-},
-{
-"t": "Forplantning",
-"s": "Kvinnens kjønnsorganer",
-"h": "NOKUT apr. 2018",
-"img": "img/eks_kvinne_apr18.jpg",
-"q": "Hva heter struktur *nummer 4* på figuren av _kvinnens kjønnsorganer_?",
-"a": [
-"skjede",
-"vagina"
-],
-"d": "Skjeden (vagina)",
-"e": "Muskelrør fra vulva til livmorhalsen. Fødselskanal."
-},
-{
-"t": "Forplantning",
-"s": "Kvinnens kjønnsorganer",
-"h": "NOKUT apr. 2018",
-"img": "img/eks_kvinne_apr18.jpg",
-"q": "Hva heter struktur *nummer 5* på figuren av _kvinnens kjønnsorganer_?",
-"a": [
-"klitoris",
-"clitoris"
-],
-"d": "Klitoris",
-"e": "Ereksjonsvev med mange nerveender."
-},
-{
-"t": "Forplantning",
-"s": "Kvinnens kjønnsorganer",
-"h": "NOKUT apr. 2018",
-"img": "img/eks_kvinne_apr18.jpg",
-"q": "Hva heter struktur *nummer 6* på figuren av _kvinnens kjønnsorganer_?",
-"a": [
-"kjonnslepp",
-"labia",
-"labium"
-],
-"d": "Kjønnsleppene (labia)",
-"e": "Hudfolder som beskytter åpningene til skjeden og urinrøret."
+"q": "Fyll inn: Hva heter struktur *4–6* på figuren av _kvinnens kjønnsorganer_, og hva gjør de?",
+"c": "4: {{^Skjeden|skjede|vagina}}. Muskelrør fra vulva til livmorhalsen. Fødselskanal.\n5: {{^Klitoris|clitoris}}. Ereksjonsvev med mange nerveender.\n6: {{^Kjønnsleppene|kjonnslepp|labia|labium}}. Hudfolder som beskytter åpningene til skjeden og urinrøret.",
+"d": "4: Skjeden (vagina) · 5: Klitoris · 6: Kjønnsleppene (labia)"
 },
 {
 "t": "Nervesystemet",

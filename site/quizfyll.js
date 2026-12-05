@@ -270,4 +270,9 @@ window.QZ.push(
  c:"De {{primære|primaere~første}} lymfatiske organene er der lymfocyttene lages og modnes: den røde {{beinmargen|benmargen|beinmarg|benmarg!thymus}} og {{thymus|brisselen|tymus!beinmargen}}.\nB-cellene modnes i beinmargen, og {{T-cellene|T-celler|T-lymfocyttene|t celler~bokstav}} modnes i thymus.\nDe {{sekundære|sekundaere~andre}} lymfatiske organene er der lymfocyttene møter antigenene, for eksempel {{lymfeknutene|lymfeknuter|lymfekjertlene|lymfekjertler}}, {{milten|milt}} og mandlene.",
  d:"Primære: rød beinmarg og thymus (lymfocyttene lages og modnes). Sekundære: lymfeknuter, milt, mandler og lymfatisk vev i slimhinnene (lymfocyttene møter antigenene).",
  e:"Huskeregel: B = beinmarg (bone marrow), T = thymus."}
+,{t:"Respirasjon",s:"Luftveiene",h:"Fyll inn",
+ q:"Fyll inn: Hvilken vei går *lufta* fra nesen til alveolene?",
+ c:"Lufta går inn gjennom {{nesehulen|nesen|cavum nasi}} og videre ned i {{svelget|svelg|pharynx|farynx}}. Dette hører til de {{øvre|ovre!nedre}} luftveiene, sammen med bihulene og munnhulen.\nSå går den gjennom strupehodet ({{larynx|larynks|strupehodet}}) og ned i luftrøret ({{trachea|trakea|luftrøret}}).\nLuftrøret deler seg i to {{hovedbronkier|hovedbronkiene|hovedbronkie|bronkier}}, som forgreiner seg til stadig mindre bronkier og {{bronkioler|bronkiolene|bronkiole}}.\nHelt ytterst ligger {{alveolene|alveoler|lungeblærene}}, der gassutvekslingen skjer.",
+ d:"Nesehule → svelg (pharynx) → strupehode (larynx) → luftrør (trachea) → hovedbronkier → bronkier → bronkioler → alveoler.",
+ e:"Øvre luftveier: bihuler, nesehule, munnhule, svelg og (ifølge NOKUT) strupehode. Nedre luftveier: luftrør, bronkier, bronkioler og alveoler."}
 );

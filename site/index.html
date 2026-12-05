@@ -374,6 +374,8 @@ label.chk{display:flex!important;flex-direction:row;align-items:center;gap:8px;f
 @media (prefers-reduced-motion:reduce){#kaffe{transition:none}}
 .zmem{margin-top:10px;padding:10px 12px;border-radius:10px;background:var(--soft);font-size:.95em;line-height:1.55}.zmem b{font-weight:700}.zmem u{text-decoration-thickness:2px;text-underline-offset:2px}
 .zfimg,.fimg{display:block;width:100%;max-width:560px;height:auto;margin:12px auto 0;border-radius:10px;background:#fff}
+
+@media(min-width:700px) and (max-height:900px){body .stage{margin-top:18px}body .card{min-height:min(38vh,320px)}}
 </style>
 </head>
 <body>
@@ -831,7 +833,7 @@ function vStat(){const M=mastery(),rows=Object.values(M);const all=allCards();
  const lvl=v=>v==null?'Ikke startet':v<40?'Svak':v<70?'På vei':v<85?'God':'Sterk';
  app.innerHTML=`<div class="stwrap">
  <div class="sthead"><div><h2>Din fremgang</h2><p class="small">Kunnskapsnivå per organsystem, ut fra hvordan du vurderer flashcardene og hvordan du svarer i Skriv svaret og på eksamensoppgavene.</p></div>
-  <div class="stbig"><b>${scored.length?tot+' %':'–'}</b><span>snitt i de ${scored.length} av ${rows.length} organsystemene du har øvd på</span></div></div>
+  <div class="stbig"><b>${scored.length?tot+' %':'–'}</b><span>${scored.length?`snitt i de ${scored.length} av ${rows.length} organsystemene du har øvd på`:'ikke startet ennå'}</span></div></div>
  <details class="sthow"><summary>Hvordan regnes prosenten ut?</summary><p>Hvert organsystem får en prosent ut fra tre ting:</p><ul><li><b>Flashcards:</b> «Kan» teller fullt, «Usikker» teller litt og «Kan ikke» teller null.</li><li><b>Skriv svaret:</b> om du hadde rett <i>sist</i> du svarte på hvert spørsmål.</li><li><b>Eksamensoppgaver:</b> om du hadde rett sist du løste hver oppgave.</li></ul><p>Prosenten er lavere i starten og stiger mot det fulle tallet når du har øvd på rundt 25 kort eller oppgaver i systemet. Da blir ikke et par heldige svar til «Sterk» med en gang.</p><p><span style="color:#d40000">■</span> Svak under 40 % · <span style="color:#e59a00">■</span> På vei 40–69 % · <span style="color:#8fa400">■</span> God 70–84 % · Sterk fra 85 %</p></details>
  <div class="stnums"><div><b>${nDue}</b><span>kort å repetere nå</span>${nDue?`<button class="btn pri" data-gorep>Repeter nå</button>`:''}</div><div><b>${nRated}</b><span>av ${all.length} kort vurdert</span></div><div><b>${zN?Math.round(zOk/zN*100)+' %':'–'}</b><span>riktig i Skriv svaret (${zN} spm.)</span></div><div><b>${eN?Math.round(eOk/eN*100)+' %':'–'}</b><span>riktig på eksamensoppgaver (${eN})</span></div></div>
  ${weak.length?`<h3 class="sth3">Øv mest på</h3><div class="stweak">${weak.map(r=>`<div class="stw"><div><b>${r.n}. ${esc(r.title)}</b><span style="color:${col(r.score)}">${r.score} % · ${lvl(r.score)}</span></div><div class="stwb"><button class="btn" data-cards="${r.n}">Repeter kort</button><button class="btn pri" data-zch="${r.n}">Skriv svaret</button></div></div>`).join('')}</div>`:''}

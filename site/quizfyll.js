@@ -272,7 +272,7 @@ window.QZ.push(
  e:"Huskeregel: IgM = Møte (primær) · IgG = Gjensyn (sekundær)."}
 ,{t:"Blod og immunologi",s:"Lymfatiske organer",h:"Fyll inn",
  q:"Fyll inn: Hva er *primære* og *sekundære* lymfatiske organer?",
- c:"De {{primære|primaere~første}} lymfatiske organene er der lymfocyttene lages og modnes: den røde {{beinmargen|benmargen|beinmarg|benmarg!thymus}} og {{thymus|brisselen|tymus!beinmargen}}.\nB-cellene modnes i beinmargen, og {{T-cellene|T-celler|T-lymfocyttene|t celler~bokstav}} modnes i thymus.\nDe {{sekundære|sekundaere~andre}} lymfatiske organene er der lymfocyttene møter antigenene, for eksempel {{lymfeknutene|lymfeknuter|lymfekjertlene|lymfekjertler}}, {{milten|milt}} og mandlene.",
+ c:"De {{primære|primaere~første}} lymfatiske organene er der lymfocyttene lages og modnes: den røde {{beinmargen|benmargen|beinmarg|benmarg!thymus}} og {{thymus|brisselen|tymus!beinmargen}}.\nB-cellene modnes i beinmargen, og {{T-cellene|T-celler|T-lymfocyttene|t celler~bokstav}} modnes i thymus.\nDe {{sekundære|sekundaere~andre}} lymfatiske organene er der lymfocyttene møter antigenene, for eksempel {{lymfeknutene|lymfeknuter|lymfekjertlene|lymfekjertler|mandlene|mandler#sek}}, {{milten|milt|mandlene|mandler#sek}} og mandlene.",
  d:"Primære: rød beinmarg og thymus (lymfocyttene lages og modnes). Sekundære: lymfeknuter, milt, mandler og lymfatisk vev i slimhinnene (lymfocyttene møter antigenene).",
  e:"Huskeregel: B = beinmarg (bone marrow), T = thymus."}
 ,{t:"Respirasjon",s:"Luftveiene",h:"Fyll inn",

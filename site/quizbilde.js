@@ -462,7 +462,7 @@ window.QZ.push(...[
 "s": "Luftveiene",
 "h": "NOKUT apr. 2019 / aug. 2017",
 "img": "img/eks_luft_apr19.jpg",
-"q": "Fyll inn: Hva heter struktur *1–4* på figuren av _luftveiene_?",
+"q": "Fyll inn: Hva heter struktur *1–4* på figuren av _luftveiene og lungene_?",
 "c": "1: {{Nesehulen|nesehule|cavum nasi|nese}}\n2: {{Strupehodet|strupehode|larynx|larynks}}\n3: {{Luftrøret|luftror|trachea|trakea}}\n4: {{Høyre lunge|lunge|lungevev|alveol|lungelapp}}",
 "d": "1: Nesehulen (cavum nasi) · 2: Strupehodet (larynx) · 3: Luftrøret (trachea) · 4: Høyre lunge / lungevev (alveoler)",
 "e": "1) Nesehulen varmer, fukter og renser lufta. 2) Strupehodet ligger øverst på luftrøret og inneholder stemmebåndene. 3) Luftrøret holdes åpent av C-formede bruskringer. 4) Lungevevet består mest av alveoler, der gassutvekslingen skjer. Sensorveiledningen godtar norsk eller latin."
@@ -472,7 +472,7 @@ window.QZ.push(...[
 "s": "Luftveiene",
 "h": "NOKUT apr. 2019 / aug. 2017",
 "img": "img/eks_luft_apr19.jpg",
-"q": "Fyll inn: Hva heter struktur *5–8* på figuren av _luftveiene_?",
+"q": "Fyll inn: Hva heter struktur *5–8* på figuren av _luftveiene og lungene_?",
 "c": "5: {{Svelget|svelg|pharynx|farynx}}\n6: {{Ytre pleurablad|ytre|parietal|pleura|pleurahule!indre|viscer}}\n7: {{Indre pleurablad|indre|viscer|pleura|pleurahule!ytre|pariet}}\n8: {{Venstre hovedbronkie|hovedbronk|bronk|hovedluftrorsgrein|luftrorsgrein!hoyre}}",
 "d": "5: Svelget (pharynx) · 6: Ytre pleurablad (pleura parietalis) · 7: Indre pleurablad (pleura visceralis) · 8: Venstre hovedbronkie",
 "e": "5) Svelget er felles vei for luft og mat. 6) Det ytre pleurabladet kler innsiden av brystveggen. 7) Det indre pleurabladet sitter fast på lungeoverflaten. Mellom bladene er pleurahulen med litt væske, som gjør at lungene følger med når brystkassa utvider seg. 8) Hovedbronkiene er luftrørets to første greiner. Sensorveiledningen godtar «pleura»/«pleurahulen» på 6 og 7, og «bronkie» på 8."

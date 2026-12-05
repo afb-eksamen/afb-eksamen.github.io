@@ -442,112 +442,20 @@ window.QZ.push(...[
 "s": "Luftveiene",
 "h": "NOKUT apr. 2026",
 "img": "img/eks_luft_apr26.jpg",
-"q": "Hva heter struktur *nummer 1* på figuren av _luftveiene_?",
-"a": [
-"sinus frontalis",
-"pannebihule",
-"bihule",
-"sinus"
-],
-"d": "Pannebihulen (sinus frontalis)",
-"e": "Luftfylt hulrom i pannebeinet."
+"q": "Fyll inn: Hva heter struktur *1–4* på figuren av _luftveiene_?",
+"c": "1: {{Pannebihulen|sinus frontalis|pannebihule|bihule|sinus}}\n2: {{Nesehulen|nesehule|cavum nasi|nese}}\n3: {{Svelget|svelg|pharynx|farynx}}\n4: {{Strupelokket|strupelokk|epiglottis}}",
+"d": "1: Pannebihulen (sinus frontalis) · 2: Nesehulen (cavum nasi) · 3: Svelget (pharynx) · 4: Strupelokket (epiglottis)",
+"e": "Luftfylt hulrom i pannebeinet. Varmer, fukter og renser lufta. Felles vei for luft og mat. Lukker inngangen til strupehodet når vi svelger."
 },
 {
 "t": "Respirasjon",
 "s": "Luftveiene",
 "h": "NOKUT apr. 2026",
 "img": "img/eks_luft_apr26.jpg",
-"q": "Hva heter struktur *nummer 2* på figuren av _luftveiene_?",
-"a": [
-"nesehule",
-"cavum nasi",
-"nese"
-],
-"d": "Nesehulen (cavum nasi)",
-"e": "Varmer, fukter og renser lufta."
-},
-{
-"t": "Respirasjon",
-"s": "Luftveiene",
-"h": "NOKUT apr. 2026",
-"img": "img/eks_luft_apr26.jpg",
-"q": "Hva heter struktur *nummer 3* på figuren av _luftveiene_?",
-"a": [
-"svelg",
-"pharynx",
-"farynx"
-],
-"d": "Svelget (pharynx)",
-"e": "Felles vei for luft og mat."
-},
-{
-"t": "Respirasjon",
-"s": "Luftveiene",
-"h": "NOKUT apr. 2026",
-"img": "img/eks_luft_apr26.jpg",
-"q": "Hva heter struktur *nummer 4* på figuren av _luftveiene_?",
-"a": [
-"strupelokk",
-"epiglottis"
-],
-"d": "Strupelokket (epiglottis)",
-"e": "Lukker inngangen til strupehodet når vi svelger."
-},
-{
-"t": "Respirasjon",
-"s": "Luftveiene",
-"h": "NOKUT apr. 2026",
-"img": "img/eks_luft_apr26.jpg",
-"q": "Hva heter struktur *nummer 5* på figuren av _luftveiene_?",
-"a": [
-"luftror",
-"trachea",
-"trakea"
-],
-"d": "Luftrøret (trachea)",
-"e": "Holdes åpent av bruskringer og leder luft ned til bronkiene."
-},
-{
-"t": "Respirasjon",
-"s": "Luftveiene",
-"h": "NOKUT apr. 2026",
-"img": "img/eks_luft_apr26.jpg",
-"q": "Hva heter struktur *nummer 6* på figuren av _luftveiene_?",
-"a": [
-"hovedbronk",
-"bronk"
-],
-"d": "Høyre hovedbronkie",
-"e": "Høyre hovedbronkie er kortere, bredere og mer loddrett enn venstre.",
-"x": [
-"venstre"
-]
-},
-{
-"t": "Respirasjon",
-"s": "Luftveiene",
-"h": "NOKUT apr. 2026",
-"img": "img/eks_luft_apr26.jpg",
-"q": "Hva heter struktur *nummer 7* på figuren av _luftveiene_?",
-"a": [
-"bronk"
-],
-"d": "Bronkie",
-"e": "Forgreiner seg videre til bronkioler og alveoler."
-},
-{
-"t": "Respirasjon",
-"s": "Luftveiene",
-"h": "NOKUT apr. 2026",
-"img": "img/eks_luft_apr26.jpg",
-"q": "Hva heter struktur *nummer 8* på figuren av _luftveiene_?",
-"a": [
-"pleura",
-"brysthinne",
-"lungehinne"
-],
-"d": "Pleura / pleurahulen",
-"e": "Tynn hinne med litt væske som får lungene til å følge brystveggen."
+"q": "Fyll inn: Hva heter struktur *5–8* på figuren av _luftveiene_?",
+"c": "5: {{Luftrøret|luftror|trachea|trakea}}\n6: {{Høyre hovedbronkie|hovedbronk|bronk!venstre}}\n7: {{Bronkie|bronk}}\n8: {{Pleura|pleura|brysthinne|lungehinne}}",
+"d": "5: Luftrøret (trachea) · 6: Høyre hovedbronkie · 7: Bronkie · 8: Pleura / pleurahulen",
+"e": "Holdes åpent av bruskringer og leder luft ned til bronkiene. Høyre hovedbronkie er kortere, bredere og mer loddrett enn venstre. Forgreiner seg videre til bronkioler og alveoler. Tynn hinne med litt væske som får lungene til å følge brystveggen."
 },
 {
 "t": "Hjerte og sirkulasjon",

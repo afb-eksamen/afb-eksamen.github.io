@@ -382,7 +382,7 @@ label.chk{display:flex!important;flex-direction:row;align-items:center;gap:8px;f
 </div></header>
 <main id="app"><p class="empty" id="loading">Laster kortene …</p></main>
 <footer><p class="notelink">Trenger du å lese mer? Sjekk ut notatene mine her: <a href="https://bitter-holiday-07e.notion.site/Anatomi-fysiologi-og-biokjemi-2026-4173e1e711e9812bbc99f7d18721d7bb" target="_blank" rel="noopener">Anatomi, fysiologi og biokjemi 2026</a></p>Laget fra notatene «Anatomi, fysiologi og biokjemi 2026» og NOKUTs eksamener.<p class="notelink" style="margin-top:14px">Liker du det du ser? Sjekk ut nettsiden min for grunnleggende sykepleie også, da vel! <a href="https://josefinereichgjer.github.io/syg1000-eksamenstrening/" target="_blank" rel="noopener">Eksamenstrening i grunnleggende sykepleie</a> <span style="color:var(--mute)">(ny nettside for sykdomslære kommer neste år!)</span></p></footer>
-<script src="quizq.js?v=20261205c"></script>
+<script src="quizq.js?v=20261205e"></script>
 <script src="quizbilde.js"></script>
 <script src="quizfyll.js?v=20261205a"></script>
 <script src="quizlang.js?v=20261205c"></script>
@@ -763,7 +763,7 @@ function zStart(){const T=window.QZ_TOPICS,cnt=t=>QZ.filter(q=>q.t==t&&zTyp(q)).
  <button class="go" id="zgo">Start</button></div>`;
  app.querySelectorAll('[data-t]').forEach(b=>b.onclick=()=>{const t=b.dataset.t;if(t=='*')Z.sel.clear();else Z.sel.has(t)?Z.sel.delete(t):Z.sel.add(t);zStart()});
  app.querySelectorAll('[data-n]').forEach(b=>b.onclick=()=>{Z.n=+b.dataset.n;zStart()});app.querySelectorAll('[data-ty]').forEach(b=>b.onclick=()=>{Z.typ=b.dataset.ty;zStart()});app.querySelectorAll('[data-ad]').forEach(b=>b.onclick=()=>{Z.adapt=b.dataset.ad=='1';zStart()});
- $('#zgo').onclick=()=>{let pool=QZ.filter(q=>(!Z.sel.size||Z.sel.has(q.t))&&zTyp(q));if(!pool.length){toast('Ingen spørsmål med dette utvalget.');return}pool=Z.adapt===false?zShuf(pool):zAdapt(pool);if(Z.n)pool=pool.slice(0,Z.n);zBegin(pool)}}
+ $('#zgo').onclick=()=>{let pool=QZ.filter(q=>(!Z.sel.size||Z.sel.has(q.t))&&zTyp(q));if(!pool.length){toast('Ingen spørsmål med dette utvalget.');return}pool=Z.adapt===false?zShuf(pool):zAdapt(pool);if(Z.n)pool=pool.slice(0,Z.n);{const lv=q=>q.lvl==1?0:q.c?1:q.L?3:2;pool=pool.map((q,i)=>[q,i]).sort((a,b)=>lv(a[0])-lv(b[0])||a[1]-b[1]).map(x=>x[0])}zBegin(pool)}}
 function zAdapt(pool){const tAcc={};QZ.forEach(q=>{const x=STAT.z[qzKey(q)];if(!x)return;const a=tAcc[q.t]||(tAcc[q.t]=[0,0]);a[0]++;a[1]+=x[2]});
  const sc=q=>{const x=STAT.z[qzKey(q)],a=tAcc[q.t],weak=a?1-a[1]/a[0]:.5;let v=Math.random()*1.2+weak*1.5;if(!x)v+=1.4;else if(!x[2])v+=2.2;else v-=(Date.now()-x[3]<3*DAY?1.5:.6);return v};
  return pool.map(q=>[sc(q),q]).sort((a,b)=>b[0]-a[0]).map(x=>x[1])}

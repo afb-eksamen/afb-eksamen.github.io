@@ -5,91 +5,21 @@ window.QZ.push(...[
 "s": "Cellen",
 "h": "NOKUT apr. 2022",
 "img": "img/eks_celle.jpg",
-"q": "Hva heter struktur *nummer 1* på figuren av _cellen_?",
-"a": [
-"golgi"
-],
-"d": "Golgiapparatet",
-"e": "Pakker, sorterer og sender ut proteiner i vesikler."
+"q": "Fyll inn: Hva heter struktur *1–3* på figuren av _cellen_, og hva gjør de?",
+"c": "1: {{Golgiapparatet|golgi|golgi-apparatet|golgiapparat}}. Det {{pakker|sorterer|pakker og sorterer|sender ut}} proteiner og sender dem videre i små blærer (vesikler), for eksempel ut av cellen.\n2: {{Ribosomer|ribosom|ribosomene|kornet er|ru er}}. Her skjer {{translasjonen|translasjon|proteinsyntesen|proteinsyntese}}: mRNA oversettes til protein. Ribosomene sitter fritt i cytosol eller på det kornete endoplasmatiske retikulum.\n3: {{DNA|arvestoffet|kromatin|cellekjernen|kjernen|nukleus}} i cellekjernen. Her skjer {{transkripsjonen|transkripsjon}}: oppskriften i et gen kopieres til mRNA.",
+"d": "1: Golgiapparatet (pakker og sorterer proteiner i vesikler) · 2: Ribosomer (translasjon, mRNA → protein) · 3: DNA i cellekjernen (transkripsjon, DNA → mRNA)",
+"e": "Huskeregel for rekkefølgen i proteinsyntesen: kjernen (transkripsjon) → ribosomene (translasjon) → Golgi (pakking og utsending)."
 },
 {
 "t": "Cellebiologi",
 "s": "Cellen",
 "h": "NOKUT apr. 2022",
 "img": "img/eks_celle.jpg",
-"q": "Hva heter struktur *nummer 2* på figuren av _cellen_?",
-"a": [
-"ribosom"
-],
-"d": "Ribosomer",
-"e": "Her skjer translasjonen: mRNA oversettes til protein."
-},
-{
-"t": "Cellebiologi",
-"s": "Cellen",
-"h": "NOKUT apr. 2022",
-"img": "img/eks_celle.jpg",
-"q": "Hva heter struktur *nummer 3* på figuren av _cellen_?",
-"a": [
-"dna",
-"kjerne",
-"nukleus",
-"kromatin",
-"arvestoff"
-],
-"d": "DNA i cellekjernen",
-"e": "Kjernen inneholder arvestoffet. Transkripsjonen skjer her."
-},
-{
-"t": "Cellebiologi",
-"s": "Cellen",
-"h": "NOKUT apr. 2022",
-"img": "img/eks_celle.jpg",
-"q": "Hva heter struktur *nummer 4* på figuren av _cellen_?",
-"a": [
-"cellemembran",
-"plasmamembran",
-"membran"
-],
-"d": "Cellemembranen",
-"e": "Dobbelt lag av fosfolipider som skiller cellen fra omgivelsene og styrer transporten inn og ut."
-},
-{
-"t": "Cellebiologi",
-"s": "Cellen",
-"h": "NOKUT apr. 2022",
-"img": "img/eks_celle.jpg",
-"q": "Hva heter struktur *nummer 5* på figuren av _cellen_?",
-"a": [
-"lysosom"
-],
-"d": "Lysosom",
-"e": "Inneholder fordøyelsesenzymer som bryter ned slitte celledeler og opptatt materiale."
-},
-{
-"t": "Cellebiologi",
-"s": "Cellen",
-"h": "NOKUT apr. 2022",
-"img": "img/eks_celle.jpg",
-"q": "Hva heter struktur *nummer 6* på figuren av _cellen_?",
-"a": [
-"cytosol",
-"cytoplasma"
-],
-"d": "Cytosol",
-"e": "Væsken i cellen. Her skjer glykolysen."
-},
-{
-"t": "Cellebiologi",
-"s": "Cellen",
-"h": "NOKUT apr. 2022",
-"img": "img/eks_celle.jpg",
-"q": "Hva heter struktur *nummer 7* på figuren av _cellen_?",
-"a": [
-"mitokond"
-],
-"d": "Mitokondrie",
-"e": "Her skjer den aerobe metabolismen (sitronsyresyklus og elektrontransportkjede) som lager mest ATP."
+"q": "Fyll inn: Hva heter struktur *4–7* på figuren av _cellen_, og hva gjør de?",
+"mx": 8,
+"c": "4: {{Cellemembranen|cellemembran|plasmamembran|membran|plasmamembranen}}. Den er et dobbelt lag av fosfolipider som skiller cellen fra omgivelsene og {{styrer transporten|regulerer transport|kontrollerer hva som går inn og ut|transport|slipper stoffer inn og ut}} inn og ut av cellen. Den er semipermeabel.\n5: {{Lysosom|lysosomer|lysosomet}}. Det inneholder {{enzymer|fordøyelsesenzymer|nedbrytende enzymer}} som bryter ned slitte celledeler og stoffer cellen har tatt opp.\n6: {{Cytosol|cytoplasma|cytosolen|cellevæske}}, væsken inne i cellen. Her skjer {{glykolysen|glykolyse|anaerob metabolisme}}, den første delen av forbrenningen av glukose.\n7: {{Mitokondrie|mitokondrier|mitokondriene|mitokondrien}}. Her skjer den {{aerobe|aerob|aerobe metabolismen|aerob forbrenning!anaerob}} metabolismen (sitronsyresyklusen og oksidativ fosforylering), som lager mesteparten av cellens {{ATP|energi}}.",
+"d": "4: Cellemembranen (semipermeabel, styrer transporten inn og ut) · 5: Lysosom (enzymer som bryter ned) · 6: Cytosol (glykolysen) · 7: Mitokondrie (aerob metabolisme, mest ATP)",
+"e": "På eksamen i april 2022 kom det spørsmål om hvor aerob metabolisme (7, mitokondriene) og translasjon (2, ribosomene) skjer."
 },
 {
 "t": "Nervesystemet",

@@ -445,7 +445,7 @@ window.QZ.push(...[
 "q": "Fyll inn: Hva heter struktur *1–4* på figuren av _luftveiene_?",
 "c": "1: {{Pannebihulen|sinus frontalis|pannebihule|bihule|sinus}}\n2: {{Nesehulen|nesehule|cavum nasi|nese}}\n3: {{Svelget|svelg|pharynx|farynx}}\n4: {{Strupelokket|strupelokk|epiglottis}}",
 "d": "1: Pannebihulen (sinus frontalis) · 2: Nesehulen (cavum nasi) · 3: Svelget (pharynx) · 4: Strupelokket (epiglottis)",
-"e": "Luftfylt hulrom i pannebeinet. Varmer, fukter og renser lufta. Felles vei for luft og mat. Lukker inngangen til strupehodet når vi svelger."
+"e": "1) Pannebihulen er et luftfylt hulrom i pannebeinet. 2) Nesehulen varmer, fukter og renser lufta. 3) Svelget er felles vei for luft og mat. 4) Strupelokket lukker inngangen til strupehodet når vi svelger."
 },
 {
 "t": "Respirasjon",
@@ -455,7 +455,7 @@ window.QZ.push(...[
 "q": "Fyll inn: Hva heter struktur *5–8* på figuren av _luftveiene_?",
 "c": "5: {{Luftrøret|luftror|trachea|trakea}}\n6: {{Høyre hovedbronkie|hovedbronk|bronk!venstre}}\n7: {{Bronkie|bronk}}\n8: {{Pleura|pleura|brysthinne|lungehinne}}",
 "d": "5: Luftrøret (trachea) · 6: Høyre hovedbronkie · 7: Bronkie · 8: Pleura / pleurahulen",
-"e": "Holdes åpent av bruskringer og leder luft ned til bronkiene. Høyre hovedbronkie er kortere, bredere og mer loddrett enn venstre. Forgreiner seg videre til bronkioler og alveoler. Tynn hinne med litt væske som får lungene til å følge brystveggen."
+"e": "5) Luftrøret holdes åpent av bruskringer og leder luft ned til bronkiene. 6) Høyre hovedbronkie er kortere, bredere og mer loddrett enn venstre. 7) Bronkiene forgreiner seg videre til bronkioler og alveoler. 8) Pleura er en tynn hinne med litt væske som får lungene til å følge brystveggen."
 },
 {
 "t": "Hjerte og sirkulasjon",

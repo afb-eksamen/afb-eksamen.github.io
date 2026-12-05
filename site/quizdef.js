@@ -1572,25 +1572,58 @@ window.QZ.push(...[
 },
 {
 "t": "Respirasjon",
-"s": "Gassutveksling",
-"q": "Hva er *hypoksi*?",
+"s": "Ventilasjon",
+"q": "Hva er *hyperventilering*?",
 "k": [
 [
-"lite",
-"for lite",
-"mangel",
-"lavt",
-"lav",
-"nedsatt"
+"mer",
+"økt",
+"for mye",
+"raskere",
+"dyp",
+"større",
+"over"
 ],
 [
-"oksygen",
-"o2"
+"ventil",
+"pust",
+"puste",
+"respirasjon",
+"co2",
+"karbondioksid"
 ]
 ],
 "n": 2,
-"d": "For lite oksygen i vevet.",
-"e": "",
+"d": "Ventilasjonen er større enn kroppens behov, så det blåses ut mer CO₂ enn kroppen lager. pCO₂ i blodet synker.",
+"e": "Gir respiratorisk alkalose (pH stiger). Læringsutbyttet: «beskrive hva som menes med hyperventilering og hypoventilering».",
+"h": "Definisjon"
+},
+{
+"t": "Respirasjon",
+"s": "Ventilasjon",
+"q": "Hva er *hypoventilering*?",
+"k": [
+[
+"mindre",
+"redusert",
+"for lite",
+"saktere",
+"grunn",
+"nedsatt",
+"under"
+],
+[
+"ventil",
+"pust",
+"puste",
+"respirasjon",
+"co2",
+"karbondioksid"
+]
+],
+"n": 2,
+"d": "Ventilasjonen er mindre enn kroppens behov, så det blåses ut for lite CO₂. pCO₂ i blodet stiger.",
+"e": "Gir respiratorisk acidose (pH synker).",
 "h": "Definisjon"
 },
 {

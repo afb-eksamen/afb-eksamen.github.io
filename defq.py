@@ -162,8 +162,10 @@ d(T, 'Lungevolumer', 'residualvolum', [['igjen', 'rest', 'blir igjen', 'gjenvær
   'Luften som alltid blir igjen i lungene etter en maksimal utånding, ca. 1–1,5 liter.')
 d(T, 'Lungevolumer', 'dødrom', [['luft', 'volum'], ['ikke', 'ingen'], ['gassutveksling', 'utveksling', 'alveol', 'luftveier', 'ror']], 2,
   'Luft i luftveiene som ikke deltar i gassutvekslingen (ca. 150 ml).', 'Dette omfatter den ledende sonen fra nese/munn, svelg og luftrør (trachea) ned til de terminale bronkiolene. Veggene her er for tykke til at oksygen og karbondioksid kan passere over i blodet. Det er først når luften når de respiratoriske bronkiolene og lungeblærene (alveolene), at veggene er tynne nok til at gassutveksling kan skje.')
-d(T, 'Gassutveksling', 'hypoksi', [['lite', 'for lite', 'mangel', 'lavt', 'lav', 'nedsatt'], ['oksygen', 'o2']], 2,
-  'For lite oksygen i vevet.')
+d(T, 'Ventilasjon', 'hyperventilering', [['mer', 'økt', 'for mye', 'raskere', 'dyp', 'større', 'over'], ['ventil', 'pust', 'puste', 'respirasjon', 'co2', 'karbondioksid']], 2,
+  'Ventilasjonen er større enn kroppens behov, så det blåses ut mer CO₂ enn kroppen lager. pCO₂ i blodet synker.', 'Gir respiratorisk alkalose (pH stiger). Læringsutbyttet: «beskrive hva som menes med hyperventilering og hypoventilering».')
+d(T, 'Ventilasjon', 'hypoventilering', [['mindre', 'redusert', 'for lite', 'saktere', 'grunn', 'nedsatt', 'under'], ['ventil', 'pust', 'puste', 'respirasjon', 'co2', 'karbondioksid']], 2,
+  'Ventilasjonen er mindre enn kroppens behov, så det blåses ut for lite CO₂. pCO₂ i blodet stiger.', 'Gir respiratorisk acidose (pH synker).')
 
 T = 'Nyrer'
 d(T, 'Urinproduksjon', 'filtrasjon (i nyrene)', [['glomerul'], ['bowman', 'trykk', 'presses', 'plasma', 'primaerurin', 'preurin', 'raurin']], 2,

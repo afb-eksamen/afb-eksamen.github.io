@@ -846,13 +846,13 @@ const PAUSE=[{id:'sjokolade',at:30,img:'img/pause/sjokolade.webp',alt:'Sjokolade
 const PZ=(()=>{const d=new Date().toISOString().slice(0,10);let x=store.get('pause',null);if(!x||x.d!==d)x={d,s:0,c:0,shown:[]};x.c=x.c||0;return x})();
 let pzAct=Date.now(),pzWrong=0;['pointerdown','keydown','scroll','touchstart'].forEach(e=>addEventListener(e,()=>{pzAct=Date.now()},{passive:true}));
 function pzBusy(){return (typeof EXM!='undefined'&&EXM&&EXM.stage=='run')||document.querySelector('.pause')||document.querySelector('dialog[open]')}
-function pzShow(id){const m=PAUSE.find(x=>x.id==id);if(!m||PZ.shown.includes(id)||pzBusy())return false;PZ.shown.push(id);store.set('pause',PZ);
+function pzShow(id,again){const m=PAUSE.find(x=>x.id==id);if(!m||(!again&&PZ.shown.includes(id))||pzBusy())return false;if(!PZ.shown.includes(id))PZ.shown.push(id);store.set('pause',PZ);
  const el=document.createElement('div');el.className='pause';el.setAttribute('role','status');el.setAttribute('aria-live','polite');
  el.innerHTML=`<button class="px" aria-label="Lukk">×</button><img src="${m.img}" alt="${esc(m.alt)}"><p>${esc(m.t)}</p>`;
  document.body.appendChild(el);requestAnimationFrame(()=>requestAnimationFrame(()=>el.classList.add('on')));
  const close=()=>{el.classList.remove('on');setTimeout(()=>el.remove(),400)};el.querySelector('.px').onclick=close;const ms=Math.max(9000,m.t.split(/\s+/).length*450+4500);let h=setTimeout(close,ms);el.onmouseenter=()=>clearTimeout(h);el.onmouseleave=()=>{h=setTimeout(close,2500)};return true}
-setInterval(()=>{if(document.visibilityState!='visible'||Date.now()-pzAct>3*60e3)return;PZ.s+=15;store.set('pause',PZ);const due=PAUSE.find(m=>PZ.s>=m.at*60&&!PZ.shown.includes(m.id));if(due)pzShow(due.id)},15e3);
-function pzCard(){PZ.c++;store.set('pause',PZ);if(PZ.c>=25)pzShow('katt')}
+setInterval(()=>{if(document.visibilityState!='visible')return;PZ.s+=15;store.set('pause',PZ);const due=PAUSE.find(m=>m.id!='katt'&&PZ.s>=m.at*60&&!PZ.shown.includes(m.id));if(due&&pzShow(due.id))return;const hr=Math.floor(PZ.s/3600);if(hr>(PZ.h||0)&&pzShow('katt',true)){PZ.h=hr;store.set('pause',PZ)}},15e3);
+function pzCard(){PZ.c++;store.set('pause',PZ);if(PZ.c==30)pzShow('katt',true)}
 function pzAnswer(ok){if(ok){pzWrong=0;return}if(++pzWrong>=4&&pzShow('te'))pzWrong=0}
 window.pauseDemo=pzShow;
 /* ---------- Statistikk ---------- */

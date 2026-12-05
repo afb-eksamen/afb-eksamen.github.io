@@ -376,6 +376,9 @@ label.chk{display:flex!important;flex-direction:row;align-items:center;gap:8px;f
 .zfimg,.fimg{display:block;width:100%;max-width:560px;height:auto;margin:12px auto 0;border-radius:10px;background:#fff}
 
 @media(min-width:700px) and (max-height:900px){body .stage{margin-top:18px}body .card{min-height:min(38vh,320px)}}
+@media(max-width:330px){body .stnums{grid-template-columns:1fr}}
+@media(max-width:360px){body nav{gap:2px}body nav a{flex:1 1 auto;min-width:0;text-align:center;padding:9px 4px!important;font-size:12px!important;letter-spacing:0!important}body nav a[aria-current]{text-transform:none!important}}
+@media(max-width:300px){body nav a{font-size:11px!important;padding:8px 2px!important}}
 </style>
 </head>
 <body>
@@ -572,9 +575,9 @@ function vFlash(){
  if(!c)return;
  $('#edit').onclick=()=>openEditor(c);
  persist();
- const flip=()=>{S.flip=!S.flip;$('#card').classList.toggle('flip',S.flip);$('#flipB').textContent=S.flip?'Snu tilbake':'Snu';$('#raterow').hidden=!S.flip};
+ const flip=()=>{S.flip=!S.flip;$('#card').classList.toggle('flip',S.flip);$('#flipB').textContent=S.flip?'Snu tilbake':'Snu';$('#raterow').hidden=!S.flip;if(S.flip)requestAnimationFrame(()=>{const r=$('#raterow').getBoundingClientRect();if(r.bottom>innerHeight)window.scrollBy({top:r.bottom-innerHeight+12,behavior:'smooth'})})};
  
- app.querySelectorAll('[data-rate]').forEach(b=>b.onclick=()=>{rate(c.id,+b.dataset.rate);S.flip=false;if(S.mode=='rep'||(S.mode=='ikke'&&known.has(c.id)))vFlash();else go(1)});
+ app.querySelectorAll('[data-rate]').forEach(b=>b.onclick=()=>{rate(c.id,+b.dataset.rate);S.flip=false;if(S.mode=='rep'||(S.mode=='ikke'&&known.has(c.id)))vFlash();else go(1);const cd=$('#card');if(cd){const t=cd.getBoundingClientRect().top;if(t<0)window.scrollBy({top:t-12,behavior:'smooth'})}});
  $('#card').onclick=e=>{if(e.target.closest('details'))return;flip()};$('#flipB').onclick=flip;
  $('#prev').onclick=()=>go(-1);$('#next').onclick=()=>go(1);
  if($('#kan'))$('#kan').onclick=()=>{known.has(c.id)?known.delete(c.id):known.add(c.id);save();if(S.mode=='ikke'&&known.has(c.id)){S.flip=false;vFlash()}else vFlash()};

@@ -168,6 +168,13 @@
    "a": "<i>Sensorveiledning (NOKUT desember 2022, oppgave 13, 2,0 poeng):</i><br>Baroreseptorene registrerer strekk for eksempel i arterieveggen. Hvis man skriver at de registrerer blodtrykk/trykk, godtas dette. (1 poeng)<br>Baroreseptorer finnes blant annet i aortabuen og a. carotis. (1 poeng)",
    "src": "NOKUT des. 2022, oppg. 13",
    "exonly": true
+  },
+  {
+   "q": "Nevn tre (3) ulike typer sansereseptorer og en (1) stimulus hver av de tre kan reagere på.",
+   "a": "<i>Sensorveiledning (NOKUT desember 2023, oppgave 29, 3 poeng):</i><br>Studenten velger tre av følgende:<br>• Mekanoreseptorer – trykk, strekk, berøring, lydbølger<br>• Baroreseptorer – trykk, strekk<br>• Termoreseptorer – varme, kulde, temperaturendringer<br>• Kjemoreseptorer – ulike molekyler i luft, væske, H⁺, CO₂, O₂<br>• Fotoreseptorer – lys<br>• Smertereseptorer/nociseptorer – vevsskade, intense termiske, kjemiske eller mekaniske stimuli<br><br>0,5 poeng per riktig nevnte reseptor og 0,5 poeng for riktig tilhørende stimulus. Manuelt rettet.",
+   "src": "NOKUT des. 2023, oppg. 29",
+   "exonly": true,
+   "pri": 1
   }
  ]
 }

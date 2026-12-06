@@ -268,6 +268,13 @@
    "a": "<i>Sensorveiledning (NOKUT desember 2025, oppgave 31, 2,0 poeng):</i><br><b>Riktig svar:</b><br>Urea – Ja<br>Na⁺ – Ja<br>Glukose – Nei<br>H⁺ – Ja<br><br>Automatisk rettet. 0,5 per riktig svar.",
    "src": "NOKUT des. 2025, oppg. 31",
    "exonly": true
+  },
+  {
+   "q": "Gi en definisjon av følgende begreper knyttet til nyrene og urinveiene:<br>1. Filtrasjon<br>2. Nyreterskelen for glukose<br>3. Sekresjon<br>4. Diurese",
+   "a": "<i>Sensorveiledning (NOKUT april 2024, oppgave 14, 4 poeng):</i><br>1. <b>Filtrasjon:</b> Den prosessen hvor væske og mindre molekyler i blod transporteres pga. trykkforskjeller fra kapillærnøste/karnøste/glomerulus til Bowmans rom.<br>2. <b>Nyreterskelen for glukose:</b> Den laveste glukosekonsentrasjonen i plasma der glukose kan påvises i urinen.<br>3. <b>Sekresjon:</b> Transport av substanser fra blodbanen (peritubulære kapillærer) og over til tubulussystemet.<br>4. <b>Diurese:</b> Mengde urin som produseres i løpet av et bestemt tidsrom (f.eks. per time eller døgn).<br><br>Manuelt rettet. 1 poeng for hvert riktige svar.",
+   "src": "NOKUT apr. 2024, oppg. 14",
+   "exonly": true,
+   "pri": 1
   }
  ]
 }

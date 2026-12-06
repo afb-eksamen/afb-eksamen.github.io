@@ -159,6 +159,13 @@
    "a": "<i>Sensorveiledning (NOKUT desember 2024, oppgave 11, 1,0 poeng):</i><br>0.5 poeng for riktig navn på arterie hvor puls kan palperes<br>0.5 poeng for riktig anatomisk plassering av nevnt arterie hvor puls kan palperes<br>Nevnes flere arterier er det kun første nevnte arterie og plassering som skal vurderes.",
    "src": "NOKUT des. 2024, oppg. 11",
    "exonly": true
+  },
+  {
+   "q": "Forklar hvordan arteriolene bidrar til regulering av det arterielle blodtrykket.",
+   "a": "<i>Sensorveiledning (NOKUT desember 2024, oppgave 8, 3 poeng):</i><br>Arteriolenes diameter påvirker total perifer motstand og dermed blodtrykket (1 poeng).<br>Blodtrykket øker når arteriolene trekker seg sammen/får mindre diameter (konstriksjon). Blodtrykket synker når arteriolene utvides/får større diameter (dilatasjon) (1 poeng).<br>Det er den glatte muskulaturen i arteriolene som endrer diameteren på arteriolene (1 poeng).<br><br>BT = TPM × MV alene gir ikke uttelling. Manuelt rettet.",
+   "src": "NOKUT des. 2024, oppg. 8",
+   "exonly": true,
+   "pri": 1
   }
  ],
  "fill": [

@@ -251,6 +251,13 @@
    "img": "img/eksx_2024-04_32.jpg",
    "src": "NOKUT apr. 2024, oppg. 32",
    "exonly": true
+  },
+  {
+   "q": "Beskriv hovedfunksjonen til følgende celleorganeller/cellestrukturer:<br>i. Cellekjerne<br>ii. Ribosomer<br>iii. Lysosomer",
+   "a": "<i>Sensorveiledning (NOKUT desember 2018, oppgave 1a, 3 poeng):</i><br>i. <b>Cellekjerne:</b> Inneholder arvestoffet DNA, som inneholder oppskriftene på proteiner (1 poeng).<br>ii. <b>Ribosomer:</b> Her foregår proteinsyntesen – proteindannelsen (1 poeng).<br>iii. <b>Lysosomer:</b> Cellens «renholdsverk». Bryter ned makromolekyler som cellen ikke har bruk for. Andre begreper som ødelagte cellekomponenter eller mikroorganismer (f.eks. hos fagocytter) gir også poeng (1 poeng).",
+   "src": "NOKUT des. 2018, oppg. 1a",
+   "exonly": true,
+   "pri": 1
   }
  ]
 }

@@ -494,7 +494,7 @@
   },
   {
    "q": "Hva er det latinske navnet på rørknoklene mellom a) hoften og kneet, b) kneet og ankelen, c) håndleddet og albuen, d) albuen og skulderen? (3 p)",
-   "src": "NOKUT des. 2023, oppg. 49; des. 2017, oppg. 4b",
+   "src": "NOKUT des. 2023, oppg. 49",
    "img": "img/eks_skjelett_des23.jpg",
    "a": "<i>Sensorveiledning (NOKUT desember 2023, oppgave 49, 3 poeng):</i><br>Oppgaven: «Hva er det latinske navnet på rørknoklene mellom:»<br>a) femur (0.5 poeng)<br>b) tibia (0.5 poeng) og fibula (0.5 poeng)<br>c) radius (0.5 poeng) og ulna (0.5 poeng)<br>d) humerus (0.5 poeng)"
   },
@@ -508,6 +508,13 @@
    "a": "<i>Sensorveiledning (NOKUT desember 2018, oppgave 6a, 5,0 poeng):</i><br>1. Lårbeinet - femur<br>2. Ribbein – costa/costae<br>3. Skulderbladet - scapula<br>4. Spolebeinet - radius<br>5. Albubeinet - ulna<br>6. Overarmsbeinet - humerus<br>7. Brystbeinet - sternum<br>8. Kragebeinet - clavicula<br>9. Bekkenet - pelvis<br>10. Lårhalsen - collum femoris<br>Det gis følgende poengfordeling:<br>1 - 2 riktig gir 1 poeng<br>3 - 4 riktige gir 2 poeng<br>5 - 6 riktige gir 3 poeng<br>7 - 8 riktige gir 4 poeng<br>9 - 10 riktige gir 5 poeng",
    "src": "NOKUT des. 2018, oppg. 6a",
    "exonly": true
+  },
+  {
+   "q": "Beskriv fire av skjelettets funksjoner.",
+   "a": "<i>Sensorveiledning (NOKUT desember 2017, oppgave 4b, 4 poeng):</i><br>Fire av følgende funksjoner skal beskrives – 1 poeng per riktig svar:<br>• Knoklene er kroppens reisverk som gjør det mulig å holde kroppen i oppreist stilling. Gir feste for sener og muskler.<br>• Skjelettet gir beskyttelse for indre organer (for eksempel hjernen, hjertet og lungene).<br>• Skjelettet muliggjør bevegelse gjennom samspill mellom knokler, ledd og muskler.<br>• Blodceller dannes i den røde beinmargen.<br>• Skjelettet er kroppens største minerallager og er særlig viktig for omsetningen av kalsium og fosfat.",
+   "src": "NOKUT des. 2017, oppg. 4b",
+   "exonly": true,
+   "pri": 1
   }
  ],
  "quiz": [

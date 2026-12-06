@@ -232,6 +232,13 @@
    "a": "<i>Sensorveiledning (NOKUT august 2022, oppgave 2, 5,0 poeng):</i><br>Diffusjon er transport av stoff fra et område med høy konsentrasjon til et område med lav konsentrasjon inntil konsentrasjonsforskjellen er utjevnet (inntil likevekt er nådd). (1 poeng)<br>─ Forskjeller i partialtrykk/konsentrasjon av O2 og CO2 mellom alveolluften og blodet i lungekapillærene, er en forutsetning for gassutveksling. (1 poeng) ─ I luften i alveolene er konsentrasjonen av O2 høyere enn i blodet i lungekapillærene, derfor diffunderer O2 fra alveolene til lungekapillærene, inntil likevekt av gassen er nådd. (0.5 poeng) ─ Konsentrasjonen av CO2 er høyere i blodet i lungekapillærene enn i luften i alveolene, derfor diffunderer CO2 fra lungekapillærene til alveolene, inntil likevekt av gassen er nådd. (0.5 poeng)<br>Forutsetninger for effektiv gassutveksling:<br>─ Kort diffusjonsavstand mellom alveoler og kapillærer pga. to tynne lag med epitelceller (plateepitel og endotelceller). (1 poeng) ─ Stor diffusjonsoverflate fordi det er mange alveoler. (1 poeng)",
    "src": "NOKUT aug. 2022, oppg. 2",
    "exonly": true
+  },
+  {
+   "q": "Forklar gassutvekslingen mellom vevskapillærene i systemkretsløpet/det store kretsløpet og kroppens celler.",
+   "a": "<i>Sensorveiledning (NOKUT desember 2022, oppgave 11, 4 poeng):</i><br>Forskjeller i partialtrykk/konsentrasjon av O₂ og CO₂ i blodet i kapillærene og i cellene i vevene er en forutsetning for gassutvekslingen (1 poeng).<br>I blodet er konsentrasjonen av O₂ høyere enn i cellene, derfor diffunderer O₂ fra blodet i kapillærene til cellene, inntil likevekt av gassen er nådd (1 poeng).<br>Konsentrasjonen av CO₂ er høyere i cellene enn i blodet, derfor diffunderer CO₂ fra cellene til blodet i kapillærene, inntil likevekt av gassen er nådd (1 poeng).<br>Kort diffusjonsavstand mellom blod og celler er en forutsetning for tilstrekkelig diffusjon (1 poeng).<br><br>Manuelt rettet.",
+   "src": "NOKUT des. 2022, oppg. 11",
+   "exonly": true,
+   "pri": 1
   }
  ]
 }

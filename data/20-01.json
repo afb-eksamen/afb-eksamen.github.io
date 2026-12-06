@@ -10,40 +10,130 @@
    "a": "<b>7 halsvirvler</b> (C1 atlas, C2 axis), <b>12 brystvirvler</b>, <b>5 lendevirvler</b>, korsbeinet (os sacrum), halebeinet (os coccygis)."
   },
   {
-   "q": "Hva heter femur, humerus, clavicula og scapula på norsk?",
-   "a": "Lårbeinet, overarmsbeinet, kragebeinet og skulderbladet."
+   "q": "Hva heter femur på norsk?",
+   "a": "<b>Lårbeinet</b>."
   },
   {
-   "q": "Radius og ulna: hva heter de på norsk, og hvilken ligger på tommelsiden?",
-   "a": "<b>Radius</b> (spolebeinet) på tommelsiden, <b>ulna</b> (albubeinet) på lillefingersiden."
+   "id": "humerus",
+   "q": "Hva heter humerus på norsk?",
+   "a": "<b>Overarmsbeinet</b>."
   },
   {
-   "q": "Tibia og fibula: hva heter de på norsk, og hvilken ligger innerst?",
-   "a": "<b>Tibia</b> (skinnebeinet) innerst, <b>fibula</b> (leggbeinet) ytterst."
+   "id": "clavicula",
+   "q": "Hva heter clavicula på norsk?",
+   "a": "<b>Kragebeinet</b>."
   },
   {
-   "q": "Hva heter sternum, costae, cranium, mandibula og maxilla på norsk?",
-   "a": "Brystbeinet, ribbeina, hodeskallen, underkjeven og overkjeven."
+   "id": "scapula",
+   "q": "Hva heter scapula på norsk?",
+   "a": "<b>Skulderbladet</b>."
+  },
+  {
+   "q": "Hva heter radius på norsk, og hvor ligger den?",
+   "a": "<b>Spolebeinet</b>. Ligger på tommelsiden av underarmen."
+  },
+  {
+   "id": "ulna",
+   "q": "Hva heter ulna på norsk, og hvor ligger den?",
+   "a": "<b>Albuebeinet</b>. Ligger på lillefingersiden av underarmen."
+  },
+  {
+   "q": "Hva heter tibia på norsk, og hvor ligger den?",
+   "a": "<b>Skinnebeinet</b>. Ligger medialt (innerst) i leggen og bærer mesteparten av vekten."
+  },
+  {
+   "id": "fibula",
+   "q": "Hva heter fibula på norsk, og hvor ligger den?",
+   "a": "<b>Leggbeinet</b>. Ligger lateralt (ytterst) i leggen."
+  },
+  {
+   "q": "Hva heter sternum på norsk?",
+   "a": "<b>Brystbeinet</b>."
+  },
+  {
+   "id": "costae",
+   "q": "Hva heter costae på norsk?",
+   "a": "<b>Ribbeina</b>."
+  },
+  {
+   "id": "cranium",
+   "q": "Hva heter cranium på norsk?",
+   "a": "<b>Hodeskallen</b>."
+  },
+  {
+   "id": "mandibula",
+   "q": "Hva heter mandibula på norsk?",
+   "a": "<b>Underkjeven</b>."
+  },
+  {
+   "id": "maxilla",
+   "q": "Hva heter maxilla på norsk?",
+   "a": "<b>Overkjeven</b>."
   },
   {
    "q": "Os coxae (hoftebeinet)",
    "a": "Hoftebeinet: <b>os ilium</b> (tarmbeinet), <b>os ischii</b> (sittebeinet), <b>os pubis</b> (skambeinet). Møtes i symfysen."
   },
   {
-   "q": "Hva heter patella, talus og calcaneus på norsk?",
-   "a": "Kneskjellet, ankelbeinet (vristbeinet) og hælbeinet."
+   "id": "ilium",
+   "q": "Hva heter os ilium på norsk?",
+   "a": "<b>Tarmbeinet</b>."
+  },
+  {
+   "id": "ischii",
+   "q": "Hva heter os ischii på norsk?",
+   "a": "<b>Sittebeinet</b>."
+  },
+  {
+   "id": "pubis",
+   "q": "Hva heter os pubis på norsk?",
+   "a": "<b>Skambeinet</b>."
+  },
+  {
+   "q": "Hva heter patella på norsk?",
+   "a": "<b>Kneskjellet</b>."
+  },
+  {
+   "id": "talus",
+   "q": "Hva heter talus på norsk?",
+   "a": "<b>Ankelbeinet</b> (vristbeinet)."
+  },
+  {
+   "id": "calcaneus",
+   "q": "Hva heter calcaneus på norsk?",
+   "a": "<b>Hælbeinet</b>."
   },
   {
    "q": "Karpalknokler",
    "a": "8 håndrotsknokler. Karpaltunnelen med n. medianus (midtnerven) på håndflatesiden."
   },
   {
-   "q": "Hva er collum femoris og caput femoris?",
-   "a": "Lårhalsen og lårbeinshodet. Lårhalsen ligger <b>lateralt</b> for hodet."
+   "q": "Hva heter collum femoris på norsk?",
+   "a": "<b>Lårhalsen</b>. Ligger lateralt for lårbeinshodet."
   },
   {
-   "q": "Rørknokler mellom hofte–kne, kne–ankel, håndledd–albue, albue–skulder",
-   "a": "<b>Femur</b> (lårbeinet); <b>tibia (skinnebeinet) og fibula</b> (leggbeinet); <b>radius (spolebeinet) og ulna</b> (albuebeinet); <b>humerus</b> (overarmsbeinet)."
+   "id": "caput-fem",
+   "q": "Hva heter caput femoris på norsk?",
+   "a": "<b>Lårbeinshodet</b>."
+  },
+  {
+   "q": "Hvilken knokkel ligger mellom hofte og kne?",
+   "a": "<b>Femur</b> (lårbeinet)."
+  },
+  {
+   "id": "rk-legg",
+   "q": "Hvilke knokler ligger mellom kne og ankel?",
+   "a": "<b>Tibia</b> (skinnebeinet) og <b>fibula</b> (leggbeinet)."
+  },
+  {
+   "id": "rk-under",
+   "q": "Hvilke knokler ligger mellom håndledd og albue?",
+   "a": "<b>Radius</b> (spolebeinet) og <b>ulna</b> (albuebeinet)."
+  },
+  {
+   "id": "rk-over",
+   "q": "Hvilken knokkel ligger mellom albue og skulder?",
+   "a": "<b>Humerus</b> (overarmsbeinet)."
   },
   {
    "q": "Retning: radius (spolebeinet) vs. humerus (overarmsbeinet), clavicula (kragebeinet) vs. sternum (brystbeinet)",

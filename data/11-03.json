@@ -50,8 +50,13 @@
    "a": "Fra leveren til v. cava inferior (nedre hulvene)."
   },
   {
-   "q": "V. jugularis interna (indre halsvene) og v. subclavia (kragebeinsvenen)",
-   "a": "<b>Jugularis:</b> på halsen fra hjernen. <b>Subclavia:</b> under kragebeinet (clavicula); her munner lymfen ut."
+   "q": "Hva heter v. jugularis interna på norsk, og hvor går den?",
+   "a": "<b>Indre halsvene</b>. Går på halsen og fører blod fra hjernen."
+  },
+  {
+   "id": "subclavia",
+   "q": "Hva heter v. subclavia på norsk, og hvor går den?",
+   "a": "<b>Kragebeinsvenen</b>. Går under kragebeinet (clavicula). Her munner lymfen ut i blodet."
   }
  ],
  "deep": [

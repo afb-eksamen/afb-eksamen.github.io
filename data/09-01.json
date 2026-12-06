@@ -34,8 +34,28 @@
    "a": "<b>C-formede bruskringer.</b><br><br>(Ringene er åpne bak (mot spiserøret), så spiserøret kan utvide seg når vi svelger.)"
   },
   {
-   "q": "Latin: cavum nasi (nesehulen), farynx, larynx (strupehodet), trakea (luftrøret), pulmones",
-   "a": "Nesehulen, svelget (pharynx), strupehodet (larynx), luftrøret (trachea), lungene."
+   "q": "Hva heter cavum nasi på norsk?",
+   "a": "<b>Nesehulen</b>."
+  },
+  {
+   "id": "pharynx",
+   "q": "Hva heter pharynx på norsk?",
+   "a": "<b>Svelget</b>."
+  },
+  {
+   "id": "larynx",
+   "q": "Hva heter larynx på norsk?",
+   "a": "<b>Strupehodet</b>."
+  },
+  {
+   "id": "trachea",
+   "q": "Hva heter trachea på norsk?",
+   "a": "<b>Luftrøret</b>."
+  },
+  {
+   "id": "pulmones",
+   "q": "Hva heter pulmones på norsk?",
+   "a": "<b>Lungene</b>."
   },
   {
    "q": "Adrenalins virkning på luftveiene",

@@ -2,20 +2,80 @@
  "title": "Grunnstoffer og ioner",
  "flash": [
   {
-   "q": "C, H, O, N, P, Fe",
-   "a": "Karbon, hydrogen, oksygen, nitrogen, fosfor, jern."
+   "q": "Hvilket grunnstoff er C?",
+   "a": "<b>Karbon</b>."
   },
   {
-   "q": "Na, Cl, K, Ca, Mg",
-   "a": "Natrium, klor, kalium, kalsium, magnesium."
+   "id": "el-H",
+   "q": "Hvilket grunnstoff er H?",
+   "a": "<b>Hydrogen</b>."
+  },
+  {
+   "id": "el-O",
+   "q": "Hvilket grunnstoff er O?",
+   "a": "<b>Oksygen</b>."
+  },
+  {
+   "id": "el-N",
+   "q": "Hvilket grunnstoff er N?",
+   "a": "<b>Nitrogen</b>."
+  },
+  {
+   "id": "el-P",
+   "q": "Hvilket grunnstoff er P?",
+   "a": "<b>Fosfor</b>."
+  },
+  {
+   "id": "el-Fe",
+   "q": "Hvilket grunnstoff er Fe?",
+   "a": "<b>Jern</b>."
+  },
+  {
+   "q": "Hvilket grunnstoff er Na?",
+   "a": "<b>Natrium</b>."
+  },
+  {
+   "id": "el-Cl",
+   "q": "Hvilket grunnstoff er Cl?",
+   "a": "<b>Klor</b>."
+  },
+  {
+   "id": "el-K",
+   "q": "Hvilket grunnstoff er K?",
+   "a": "<b>Kalium</b>."
+  },
+  {
+   "id": "el-Ca",
+   "q": "Hvilket grunnstoff er Ca?",
+   "a": "<b>Kalsium</b>."
+  },
+  {
+   "id": "el-Mg",
+   "q": "Hvilket grunnstoff er Mg?",
+   "a": "<b>Magnesium</b>."
   },
   {
    "q": "Hva er et ion, og hvordan skrives ladningen?",
    "a": "Et atom eller molekyl med <b>elektrisk ladning</b>. Ladningen skrives oppe til høyre, f.eks. Na⁺, Ca²⁺, Cl⁻."
   },
   {
-   "q": "Natriumion, kaliumion, kalsiumion, kloridion",
-   "a": "<b>Na⁺, K⁺, Ca²⁺, Cl⁻</b>."
+   "q": "Hvordan skrives et natriumion?",
+   "a": "<b>Na⁺</b>."
+  },
+  {
+   "id": "ion-kaliumion",
+   "q": "Hvordan skrives et kaliumion?",
+   "a": "<b>K⁺</b>."
+  },
+  {
+   "id": "ion-kalsiumion",
+   "q": "Hvordan skrives et kalsiumion?",
+   "a": "<b>Ca²⁺</b>."
+  },
+  {
+   "id": "ion-kloridion",
+   "q": "Hvordan skrives et kloridion?",
+   "a": "<b>Cl⁻</b>."
   },
   {
    "q": "Hvilket ion dominerer i ekstracellulærvæsken?",

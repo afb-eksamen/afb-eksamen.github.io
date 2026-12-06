@@ -6,8 +6,18 @@
    "a": "<b>Muskelfiber</b> (= muskelcelle, mange kjerner, aktin og myosin) → <b>bunter</b> → hele muskelen i bindevev → <b>sener</b> til skjelettet."
   },
   {
-   "q": "Sarkolemma, sarkoplasma, sarkoplasmatisk retikulum",
-   "a": "Cellemembran, cytoplasma, ER som <b>lagrer Ca²⁺</b>.<br><br>(«Sarko» betyr kjøtt. Muskelcellen har egne navn på de vanlige celledelene.)"
+   "q": "Hva er sarkolemma?",
+   "a": "<b>Cellemembranen</b> i muskelcellen.<br><br>(«Sarko» betyr kjøtt. Muskelcellen har egne navn på de vanlige celledelene.)"
+  },
+  {
+   "id": "sarkoplasma",
+   "q": "Hva er sarkoplasma?",
+   "a": "<b>Cytoplasmaet</b> i muskelcellen."
+  },
+  {
+   "id": "sr",
+   "q": "Hva er sarkoplasmatisk retikulum?",
+   "a": "<b>ER</b> i muskelcellen. <b>Lagrer Ca²⁺</b>."
   },
   {
    "q": "Fra nerve til muskel (kort)",

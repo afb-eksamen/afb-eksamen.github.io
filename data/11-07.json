@@ -91,12 +91,16 @@
    "a": "<i>Sensorveiledning (NOKUT april 2018, oppgave 1d, 2,0 poeng):</i><br>Det hydrostatiske trykket i blodbanen presser væske ut av kapillæret ved filtrasjon (skjer hovedsakelig i begynnelsen av kapillærnettet). (1 poeng) Osmolariteten i blodet (de osmotisk aktive partiklene) trekker væske fra vevet til blodbanen. (1 poeng)",
    "src": "NOKUT apr. 2018, oppg. 1d",
    "exonly": true
-  },
+  }
+ ],
+ "fill": [
   {
-   "q": "Fyll inn riktige ord i teksten om mobilisering av vevsvæske ved stort væsketap.\nEt stort væsketap fører til at hjertets slagvolum (reduseres – øker) og at blodtrykket (faller –\nøker).\nVæskestrømmen gjennom kapillærveggen bestemmes av forskjell i osmolaritet\n(proteinosmotisk trykk) og hydrostatisk trykk mellom kapillærblodet og vevsvæsken. Etter et\nvæsketap ( faller – øker) det hydrostatiske trykket i blodet.\nDet fører til overføring av vevsvæske fra det ekstracellulære rommet (ECV) til kapillærblodet,\nslik at blodvolumet ( øker – minker).\nDette vil øke venetrykket, og dermed ( øker – reduseres) hjertets slagvolum. Sammen med\nvirkningen av ( økt – redusert) aktivitet i det sympatiske nervesystemet, fører dette til at\nblodtrykket justeres mot normalt blodtrykk igjen.",
-   "a": "<i>Sensorveiledning (NOKUT april 2024, oppgave 9, 2,0 poeng):</i><br><b>Riktig svar:</b><br>Et stort væsketap fører til at hjertets slagvolum (reduseres – øker) og at blodtrykket (faller – øker). Væskestrømmen gjennom kapillærveggen bestemmes av forskjell i osmolaritet (proteinosmotisk trykk) og hydrostatisk trykk mellom kapillærblodet og vevsvæsken. Etter et væsketap <b>faller</b> det hydrostatiske trykket i blodet. Det fører til overføring av vevsvæske fra det ekstracellulære rommet (ECV) til kapillærblodet, slik at blodvolumet <b>øker</b>. Dette vil øke venetrykket, og dermed <b>øker</b> hjertets slagvolum. Sammen med virkningen av <b>økt</b> aktivitet i det sympatiske nervesystemet, fører dette til at blodtrykket justeres mot normalt blodtrykk igjen.<br><br>Alle svarene må være riktige plassert for å få 2 poeng. Automatisk rettet",
    "src": "NOKUT apr. 2024, oppg. 9",
-   "exonly": true
+   "q": "Fyll inn riktige ord i teksten om mobilisering av vevsvæske ved stort væsketap.",
+   "text": "Et stort væsketap fører til at hjertets slagvolum reduseres og at blodtrykket faller. Væskestrømmen gjennom kapillærveggen bestemmes av forskjell i osmolaritet (proteinosmotisk trykk) og hydrostatisk trykk mellom kapillærblodet og vevsvæsken. Etter et væsketap [faller|øker] det hydrostatiske trykket i blodet. Det fører til overføring av vevsvæske fra det ekstracellulære rommet (ECV) til kapillærblodet, slik at blodvolumet [øker|minker]. Dette vil øke venetrykket, og dermed [øker|reduseres] hjertets slagvolum. Sammen med virkningen av [økt|redusert] aktivitet i det sympatiske nervesystemet fører dette til at blodtrykket justeres mot normalt blodtrykk igjen.",
+   "expl": "<i>Sensorveiledning (NOKUT april 2024, oppgave 9, 2,0 poeng):</i><br><b>Riktig svar:</b><br>Et stort væsketap fører til at hjertets slagvolum (reduseres – øker) og at blodtrykket (faller – øker). Væskestrømmen gjennom kapillærveggen bestemmes av forskjell i osmolaritet (proteinosmotisk trykk) og hydrostatisk trykk mellom kapillærblodet og vevsvæsken. Etter et væsketap <b>faller</b> det hydrostatiske trykket i blodet. Det fører til overføring av vevsvæske fra det ekstracellulære rommet (ECV) til kapillærblodet, slik at blodvolumet <b>øker</b>. Dette vil øke venetrykket, og dermed <b>øker</b> hjertets slagvolum. Sammen med virkningen av <b>økt</b> aktivitet i det sympatiske nervesystemet, fører dette til at blodtrykket justeres mot normalt blodtrykk igjen.<br><br>Alle svarene må være riktige plassert for å få 2 poeng. Automatisk rettet",
+   "exonly": true,
+   "all": true
   }
  ]
 }

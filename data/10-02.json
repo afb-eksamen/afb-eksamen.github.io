@@ -154,18 +154,6 @@
    "exonly": true
   },
   {
-   "q": "Sett inn riktig begrep om blodforsyningen til myokard.\nMyokard får hovedsakelig sin blodforsyning i ( diastolen – systolen) via (a. carotis –\nkoronararteriene – a. radialis – pulmonalarterien).",
-   "a": "<i>Sensorveiledning (NOKUT april 2022, oppgave 5, 1,0 poeng):</i><br><b>Riktig svar:</b><br>Myokard får hovedsakelig sin blodforsyning i <b>diastolen</b> via <b>koronararteriene</b>.<br><br>Automatisk rettet. Begge begrepene må være rett plassert for å få 1 poeng .",
-   "src": "NOKUT apr. 2022, oppg. 5",
-   "exonly": true
-  },
-  {
-   "q": "Sett inn riktig ord i teksten om blodforsyningen til myokard i ventriklene.\nMyokard i ventriklene får hovedsakelig sin blodforsyning i ( diastolen , systolen) via (a.\nradialis, pulmonalarterien, a. carotis, a. coronariae ).",
-   "a": "<i>Sensorveiledning (NOKUT desember 2022, oppgave 3, 1,0 poeng):</i><br><b>Riktig svar:</b><br>Myokard i ventriklene får hovedsakelig sin blodforsyning i <b>diastolen</b> via <b>a. coronariae</b>.<br><br>Sensorveiledning: Automatisk rettet, begge må være riktig for å få 1 poeng.",
-   "src": "NOKUT des. 2022, oppg. 3",
-   "exonly": true
-  },
-  {
    "q": "Når i hjertesyklusen får myokard i ventriklene sin blodforsyning?",
    "a": "<i>Sensorveiledning (NOKUT april 2023, oppgave 1, 1,0 poeng):</i><br>Myokard i ventriklene får sin blodforsyning hovedsakelig i diastolen.",
    "src": "NOKUT apr. 2023, oppg. 1",
@@ -176,6 +164,24 @@
    "a": "<i>Sensorveiledning (NOKUT desember 2024, oppgave 6, 1,0 poeng):</i><br>Pulmonalklaffen (0.5 poeng) og aortaklaffen (0.5 poeng)",
    "src": "NOKUT des. 2024, oppg. 6",
    "exonly": true
+  }
+ ],
+ "fill": [
+  {
+   "src": "NOKUT apr. 2022, oppg. 5",
+   "q": "Sett inn riktig begrep om blodforsyningen til myokard.",
+   "text": "Myokard får hovedsakelig sin blodforsyning i [diastolen|systolen] via [koronararteriene|a. carotis|a. radialis|pulmonalarterien].",
+   "expl": "<i>Sensorveiledning (NOKUT april 2022, oppgave 5, 1,0 poeng):</i><br><b>Riktig svar:</b><br>Myokard får hovedsakelig sin blodforsyning i <b>diastolen</b> via <b>koronararteriene</b>.<br><br>Automatisk rettet. Begge begrepene må være rett plassert for å få 1 poeng .",
+   "exonly": true,
+   "all": true
+  },
+  {
+   "src": "NOKUT des. 2022, oppg. 3",
+   "q": "Sett inn riktig ord i teksten om blodforsyningen til myokard i ventriklene.",
+   "text": "Myokard i ventriklene får hovedsakelig sin blodforsyning i [diastolen|systolen] via [a. coronariae|a. radialis|pulmonalarterien|a. carotis].",
+   "expl": "<i>Sensorveiledning (NOKUT desember 2022, oppgave 3, 1,0 poeng):</i><br><b>Riktig svar:</b><br>Myokard i ventriklene får hovedsakelig sin blodforsyning i <b>diastolen</b> via <b>a. coronariae</b>.<br><br>Sensorveiledning: Automatisk rettet, begge må være riktig for å få 1 poeng.",
+   "exonly": true,
+   "all": true
   }
  ]
 }

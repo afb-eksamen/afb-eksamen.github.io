@@ -254,6 +254,20 @@
   {
    "src": "NOKUT apr. 2021; des. 2021; apr. 2022",
    "text": "Osteoblaster [bygger|bevarer|bryter ned] beinvev, og osteoklaster [bryter ned|bygger|bevarer] beinvev. Hinnen på utsiden av knoklene heter [periost|peritoneum|perikard], og smertereseptorene ved et spark mot leggen ligger i [periost|osteocyttene|osteoner]."
+  },
+  {
+   "src": "NOKUT des. 2021, oppg. 30",
+   "q": "Sett inn riktig ord i teksten under.",
+   "text": "Navnet på bindevevshinnen som dekker utsiden av knoklene er [periost|osteocyttene|peritoneum|osteoner]. Du får et spark mot skinnebeinet i leggen som kjennes smertefullt. Nerveendene som registrerer smertestimuli, er plassert i [periost|osteocyttene|peritoneum|osteoner].",
+   "expl": "<i>Sensorveiledning (NOKUT desember 2021, oppgave 30, 2,0 poeng):</i><br><b>Riktig svar:</b><br>Navnet på bindevevshinnen som dekker utsiden av knoklene er <b>periost</b> Du får et spark mot skinnebeinet i leggen som kjennes smertefullt. Nerveendene som registrerer smertestimuli, er plassert i <b>periost</b>.<br><br>Automatisk rettet. 1 poeng pr riktig svar.",
+   "exonly": true
+  },
+  {
+   "src": "NOKUT apr. 2022, oppg. 45",
+   "q": "Sett inn riktig ord.",
+   "text": "Bindevevshinna som dekker utsiden av knoklene kalles [periost|perikard|perineum|peritoneum].",
+   "expl": "<i>Sensorveiledning (NOKUT april 2022, oppgave 45, 1,0 poeng):</i><br><b>Riktig svar:</b><br>Bindevevshinna som dekker utsiden av knoklene kalles <b>periost</b>.",
+   "exonly": true
   }
  ],
  "open": [
@@ -271,18 +285,6 @@
    "q": "Beskriv hvilken funksjon epifyseskivene i rørknoklene har før puberteten.",
    "a": "<i>Sensorveiledning (NOKUT desember 2017, oppgave 4d, 2,0 poeng):</i><br>Rørknoklenes lengdevekst skjer i epifyseskivene til epifyseskivene forbeines («lukkes») etter puberteten. (2 poeng)",
    "src": "NOKUT des. 2017, oppg. 4d",
-   "exonly": true
-  },
-  {
-   "q": "Sett inn riktig ord i teksten under.\nNavnet på bindevevshinnen som dekker utsiden av knoklene er ( periost - osteocyttene –\nperitoneum - osteoner)\nDu får et spark mot skinnebeinet i leggen som kjennes smertefullt.\nNerveendene som registrerer smertestimuli, er plassert i ( periost - osteocyttene – peritoneum -\nosteoner).",
-   "a": "<i>Sensorveiledning (NOKUT desember 2021, oppgave 30, 2,0 poeng):</i><br><b>Riktig svar:</b><br>Navnet på bindevevshinnen som dekker utsiden av knoklene er <b>periost</b> Du får et spark mot skinnebeinet i leggen som kjennes smertefullt. Nerveendene som registrerer smertestimuli, er plassert i <b>periost</b>.<br><br>Automatisk rettet. 1 poeng pr riktig svar.",
-   "src": "NOKUT des. 2021, oppg. 30",
-   "exonly": true
-  },
-  {
-   "q": "Sett inn riktig ord.\nBindevevshinna som dekker utsiden av knoklene kalles ( periost , perikard, perineum,\nperitoneum).",
-   "a": "<i>Sensorveiledning (NOKUT april 2022, oppgave 45, 1,0 poeng):</i><br><b>Riktig svar:</b><br>Bindevevshinna som dekker utsiden av knoklene kalles <b>periost</b>.",
-   "src": "NOKUT apr. 2022, oppg. 45",
    "exonly": true
   }
  ]

@@ -143,12 +143,6 @@
    "exonly": true
   },
   {
-   "q": "Velg riktig tall.\nNormalverdi for systolisk blodtrykk hos voksne er: (80, 90, 120 , 145) mmHg\nNormalverdi for diastolisk blodtrykk hos voksne er: (50, 80 , 100, 120) mmHg",
-   "a": "<i>Sensorveiledning (NOKUT august 2022, oppgave 8, 1,0 poeng):</i><br><b>Riktig svar:</b><br>Normalverdi for systolisk blodtrykk hos voksne er: <b>120</b> mmHg Normalverdi for diastolisk blodtrykk hos voksne er: <b>80</b> mmHg<br><br>Automatisk rettet. 0.5 poeng per riktig svar, begge må være riktig for å få poeng.",
-   "src": "NOKUT aug. 2022, oppg. 8",
-   "exonly": true
-  },
-  {
    "q": "Forklar arteriolenes betydning for regulering av det arterielle blodtrykket.",
    "a": "<i>Sensorveiledning (NOKUT desember 2022, oppgave 4, 3,0 poeng):</i><br>• Arteriolenes diameter påvirker total perifer motstand og dermed blodtrykket. (1 poeng)<br>• Kandidaten forklarer enten at blodtrykket øker når arteriolene trekkes sammen/får mindre diameter/ (konstriksjon), eller at blodtrykket synker når arteriolene utvides/får større diameter (dilatasjon). (1 poeng)<br>• Det er den glatte muskulaturen i arteriolene som endrer diameteren på arteriolene. (1 poeng) BT= TPM x MV alene gir ikke uttelling.",
    "src": "NOKUT des. 2022, oppg. 4",
@@ -165,6 +159,16 @@
    "a": "<i>Sensorveiledning (NOKUT desember 2024, oppgave 11, 1,0 poeng):</i><br>0.5 poeng for riktig navn på arterie hvor puls kan palperes<br>0.5 poeng for riktig anatomisk plassering av nevnt arterie hvor puls kan palperes<br>Nevnes flere arterier er det kun første nevnte arterie og plassering som skal vurderes.",
    "src": "NOKUT des. 2024, oppg. 11",
    "exonly": true
+  }
+ ],
+ "fill": [
+  {
+   "src": "NOKUT aug. 2022, oppg. 8",
+   "q": "Velg riktig tall.",
+   "text": "Normalverdi for systolisk blodtrykk hos voksne er [120|80|90|145] mmHg. Normalverdi for diastolisk blodtrykk hos voksne er [80|50|100|120] mmHg.",
+   "expl": "<i>Sensorveiledning (NOKUT august 2022, oppgave 8, 1,0 poeng):</i><br><b>Riktig svar:</b><br>Normalverdi for systolisk blodtrykk hos voksne er: <b>120</b> mmHg Normalverdi for diastolisk blodtrykk hos voksne er: <b>80</b> mmHg<br><br>Automatisk rettet. 0.5 poeng per riktig svar, begge må være riktig for å få poeng.",
+   "exonly": true,
+   "all": true
   }
  ]
 }

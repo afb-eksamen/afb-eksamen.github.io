@@ -159,6 +159,13 @@
   {
    "src": "NOKUT des. 2020; apr. 2021; apr. 2022",
    "text": "En skadet blodåre vil spontant [kontrahere|dilatere] fordi den har [glatt muskulatur|trombin|nitrogenoksid] i veggen. Det [reduserer|aktiverer] akutt blødning. [Trombocytter|Erytrocytter|Fibrinogen] som kommer i kontakt med [kollagen|D-dimer|erytrocytter] blir [aktivert|inaktivert] og danner [blodplateplugg|koagulasjonsfaktorer|albumin]. Koagulasjonen [forsterker|hemmer|oppløser] blodplatepluggen ved hjelp av [fibrin|plasmin|troponin]."
+  },
+  {
+   "src": "NOKUT apr. 2022, oppg. 8",
+   "q": "Sett inn begrepene som mangler i teksten om hemostase.",
+   "text": "En skadet blodåre vil spontant [kontrahere|dilatere] forutsatt at den har [glatt muskulatur|trombin|nitrogenoksid] i blodåreveggen. Dette er med på å redusere akutt blødning. Trombocytter som kommer i kontakt med [kollagen|albumin|erytrocytter] vil bli aktivert og danne [blodplateplugg|koagulasjonsfaktorer|albumin]. Deretter begynner koagulasjonen. Koagulasjon er en prosess som [forsterker|oppløser|hemmer] blodplatepluggen ved hjelp av [fibrin|plasmin|trypsin].",
+   "expl": "<i>Sensorveiledning (NOKUT april 2022, oppgave 8, 3,0 poeng):</i><br><b>Riktig svar:</b><br>En skadet blodåre vil spontant <b>kontrahere</b> (dilatere) forutsatt at den har <b>glatt muskulatur</b> (trombin) (nitrogenoksid) i blodåreveggen. Dette er med på å redusere akutt blødning. Trombocytter som kommer i kontakt med <b>kollagen</b> (albumin) (erytrocytter) vil bli aktivert og danne <b>blodplateplugg</b> (koagulasjonsfaktorer) (albumin). Deretter begynner koagulasjonen. Koagulasjon er en prosess som <b>forsterker</b> (oppløser) (hemmer) blodplatepluggen ved hjelp av <b>fibrin</b> (plasmin) (trypsin).<br><br>Automatisk rettet. 0,5 poeng per riktig svar . Maksimalt 3 poeng.",
+   "exonly": true
   }
  ],
  "open": [
@@ -193,12 +200,6 @@
    "q": "Når en blodåre skades, starter prosesser som fører til at blødningen stanser. Dette kalles hemostase. Forklar hovedtrinnene i hemostasen.",
    "a": "<i>Sensorveiledning (NOKUT desember 2018, oppgave 3b, 4,0 poeng):</i><br>Studenten skal beskrive følgende:<br>• Vasokonstriksjon/åresammentrekning: Glatte muskelceller i åreveggen trekker seg sammen, slik at blodstrømmen til skadestedet reduseres. (1 poeng)<br>• Danning av blodplateplugg: Trombocytter aktiveres og klebes til hverandre. (1 poeng)<br>• Koagulasjon: Koagulasjonsfaktorene reagerer med hverandre i en bestemt rekkefølge (kaskadereaksjon). (1 poeng) Fra plasmaproteinet fibrinogen dannes sluttproduktet fibrin. Fibrintrådene forsterker blodplatepluggen og fanger opp erytrocytter i et koagel. (1 poeng)<br>Dersom studenten bare nevner alle de tre trinnene uten nærmere forklaring gir dette maksimalt 2 poeng. For øvrig gis poeng som angitt ovenfor.",
    "src": "NOKUT des. 2018, oppg. 3b",
-   "exonly": true
-  },
-  {
-   "q": "Sett inn begrepene som mangler i teksten om hemostase.\nEn skadet blodåre vil spontant ( kontrahere ) (dilatere) forutsatt at den har ( glatt muskulatur )\n(trombin) (nitrogenoksid) i blodåreveggen. Dette er med på å redusere akutt blødning.\nTrombocytter som kommer i kontakt med ( kollagen ) (albumin) (erytrocytter) vil bli aktivert\nog danne ( blodplateplugg ) (koagulasjonsfaktorer) (albumin).\nDeretter begynner koagulasjonen. Koagulasjon er en prosess som ( forsterker ) (oppløser)\n(hemmer) blodplatepluggen ved hjelp av ( fibrin ) (plasmin) (trypsin).",
-   "a": "<i>Sensorveiledning (NOKUT april 2022, oppgave 8, 3,0 poeng):</i><br><b>Riktig svar:</b><br>En skadet blodåre vil spontant <b>kontrahere</b> (dilatere) forutsatt at den har <b>glatt muskulatur</b> (trombin) (nitrogenoksid) i blodåreveggen. Dette er med på å redusere akutt blødning. Trombocytter som kommer i kontakt med <b>kollagen</b> (albumin) (erytrocytter) vil bli aktivert og danne <b>blodplateplugg</b> (koagulasjonsfaktorer) (albumin). Deretter begynner koagulasjonen. Koagulasjon er en prosess som <b>forsterker</b> (oppløser) (hemmer) blodplatepluggen ved hjelp av <b>fibrin</b> (plasmin) (trypsin).<br><br>Automatisk rettet. 0,5 poeng per riktig svar . Maksimalt 3 poeng.",
-   "src": "NOKUT apr. 2022, oppg. 8",
    "exonly": true
   },
   {

@@ -121,6 +121,33 @@
     "I lysken"
    ],
    "src": "NOKUT apr. 2025, oppg. 4"
+  },
+  {
+   "q": "Koble blodårene hvor puls kan registreres, med riktig anatomisk plassering.",
+   "pairs": [
+    [
+     "a. carotis communis",
+     "Hals"
+    ],
+    [
+     "a. brachialis",
+     "Albue"
+    ],
+    [
+     "a. femoralis",
+     "Lyske"
+    ],
+    [
+     "a. dorsalis pedis",
+     "Fotrygg"
+    ]
+   ],
+   "extra": [
+    "Underarm"
+   ],
+   "src": "NOKUT des. 2023, oppg. 11",
+   "exonly": true,
+   "expl": "<i>Sensorveiledning (NOKUT desember 2023, oppgave 11, 2,0 poeng):</i><br><b>Riktig svar:</b><br>a. carotis communis – Hals<br>a. brachialis – Albue<br>a. femoralis – Lyske<br>a. dorsalis pedis – Fotrygg<br><br>Automatisk rettet 0.5 poeng per riktig"
   }
  ],
  "open": [
@@ -144,12 +171,6 @@
    "q": "Nevn det latinske navnet på tre (3) arterier der det er mulig å palpere puls, og nevn hvor på kroppen disse arteriene er plassert.",
    "a": "<i>Sensorveiledning (NOKUT august 2022, oppgave 7, 3,0 poeng):</i><br>Tre av følgende skal nevnes. Skriver kandidaten flere, er det kun de tre første som skal vurderes.<br>a. carotis -halsen<br>a. temporalis -tinningen<br>a. brachialis -overarmen/ albuens bøyeside<br>a. radialis, a. ulnaris håndleddet<br>a. femoralis -lysken<br>a. poplitea -knehasen<br>a. tibialis posterior -ankelens innside a.dorsalis pedis -fotryggen/ vristen<br>0,5 poeng for latinsk navn og 0,5 poeng for anatomisk plassering",
    "src": "NOKUT aug. 2022, oppg. 7",
-   "exonly": true
-  },
-  {
-   "q": "Koble blodårene hvor puls kan registreres, med riktig anatomisk plassering.\nHals Albue Lyske Fotrygg Underarm\na. carotis\ncommunis\na. brachialis\na. femoralis\na. dorsalis\npedis",
-   "a": "<i>Sensorveiledning (NOKUT desember 2023, oppgave 11, 2,0 poeng):</i><br><b>Riktig svar:</b><br>a. carotis communis – Hals<br>a. brachialis – Albue<br>a. femoralis – Lyske<br>a. dorsalis pedis – Fotrygg<br><br>Automatisk rettet 0.5 poeng per riktig",
-   "src": "NOKUT des. 2023, oppg. 11",
    "exonly": true
   }
  ]

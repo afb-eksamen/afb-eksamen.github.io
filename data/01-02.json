@@ -103,6 +103,36 @@
      "Bøying"
     ]
    ]
+  },
+  {
+   "q": "Sett sammen riktige ordpar for begrepene under.",
+   "pairs": [
+    [
+     "Fleksjon",
+     "Bøyning"
+    ],
+    [
+     "Anterior",
+     "Fremre"
+    ],
+    [
+     "Superior",
+     "Øvre"
+    ],
+    [
+     "Abduksjon",
+     "Utoverføring"
+    ]
+   ],
+   "extra": [
+    "Strekning",
+    "Bakre",
+    "Nedre",
+    "Innoverføring"
+   ],
+   "src": "NOKUT des. 2024, oppg. 22",
+   "exonly": true,
+   "expl": "<i>Sensorveiledning (NOKUT desember 2024, oppgave 22, 2,0 poeng):</i><br><b>Riktig svar:</b><br>Fleksjon: <b>Bøyning</b> Anterior: <b>Fremre</b> Superior: <b>Øvre</b> Abduksjon: <b>Utoverføring</b><br><br>Automatisk rettet. Nedtrekk. 0.5 poeng per riktig."
   }
  ],
  "fill": [
@@ -115,12 +145,5 @@
    "text": "M. rectus abdominis skaper [fleksjon|ekstensjon|adduksjon|abduksjon] i columna."
   }
  ],
- "open": [
-  {
-   "q": "Sett sammen riktige ordpar for begrepene under.\nFleksjon: ( Bøyning , Strekning, Fremre, Bakre, Øvre, Nedre, Innoverføring, Utoverføring )\nAnterior: (Bøyning, Strekning, Fremre , Bakre, Øvre, Nedre, Innoverføring, Utoverføring )\nSuperior: ( Bøyning , Strekning, Fremre, Bakre, Øvre , Nedre, Innoverføring, Utoverføring )\nAbduksjon: ( Bøyning, Strekning, Fremre, Bakre, Øvre, Nedre, Innoverføring, Utoverføring )",
-   "a": "<i>Sensorveiledning (NOKUT desember 2024, oppgave 22, 2,0 poeng):</i><br><b>Riktig svar:</b><br>Fleksjon: <b>Bøyning</b> Anterior: <b>Fremre</b> Superior: <b>Øvre</b> Abduksjon: <b>Utoverføring</b><br><br>Automatisk rettet. Nedtrekk. 0.5 poeng per riktig.",
-   "src": "NOKUT des. 2024, oppg. 22",
-   "exonly": true
-  }
- ]
+ "open": []
 }

@@ -254,6 +254,84 @@
    ],
    "img": "img/eks25a_48.jpg",
    "src": "NOKUT apr. 2025, oppg. 48"
+  },
+  {
+   "q": "Koble riktig anatomisk struktur til de fire funksjonene nedenfor.",
+   "pairs": [
+    [
+     "Viktig for temperaturregulering av testes",
+     "Skrotum"
+    ],
+    [
+     "Produserer spermier og testosteron",
+     "Testes"
+    ],
+    [
+     "Danner sekret som stimulerer spermienes halebevegelser",
+     "Prostata"
+    ],
+    [
+     "Produserer næringsrikt sekret til spermiene",
+     "Sædblærer"
+    ]
+   ],
+   "extra": [
+    "Sædledere"
+   ],
+   "src": "NOKUT apr. 2022, oppg. 26",
+   "exonly": true,
+   "expl": "<i>Sensorveiledning (NOKUT april 2022, oppgave 26, 2,0 poeng):</i><br><b>Riktig svar:</b><br>Viktig for temperaturregulering av testes – Skrotum<br>Produserer spermier og testosteron – Testes<br>Danner sekret som stimulerer spermienes halebevegelser – Prostata<br>Produserer næringsrikt sekret til spermiene – Sædblærer<br><br>Automatisk rettet. 0,5 poeng pr riktig svar."
+  },
+  {
+   "q": "Koble sammen anatomisk struktur med riktig funksjon.",
+   "pairs": [
+    [
+     "Lagring og modning av sædceller",
+     "Bitestikler"
+    ],
+    [
+     "Sædcelleproduksjon og testosteronutskillelse",
+     "Testikler"
+    ],
+    [
+     "Produksjon av sekret som bidrar til å stimulere sædcellenes bevegelser",
+     "Prostata"
+    ],
+    [
+     "Transport av sædceller ved sæduttømming",
+     "Sædledere"
+    ]
+   ],
+   "src": "NOKUT apr. 2023, oppg. 46",
+   "exonly": true,
+   "expl": "<i>Sensorveiledning (NOKUT april 2023, oppgave 46, 2,0 poeng):</i><br><b>Riktig svar:</b><br>Lagring og modning av sædceller – Bitestikler<br>Sædcelleproduksjon og testosteronutskillelse – Testikler<br>Produksjon av sekret som bidrar til å stimulere sædcellenes bevegelser – Prostata<br>Transport av sædceller ved sæduttømming – Sædledere<br><br>Automatisk rettet 0.5 poeng per riktig svar."
+  },
+  {
+   "q": "Koble riktig anatomisk struktur til de fire funksjonene nedenfor.",
+   "pairs": [
+    [
+     "Viktig for temperaturregulering av testes",
+     "Skrotum"
+    ],
+    [
+     "Produserer spermier og testosteron",
+     "Testes"
+    ],
+    [
+     "Danner sekret som stimulerer spermienes halebevegelser",
+     "Prostata"
+    ],
+    [
+     "Transport av sædceller til vagina",
+     "Penis"
+    ]
+   ],
+   "extra": [
+    "Bitestikler"
+   ],
+   "src": "NOKUT des. 2024, oppg. 50",
+   "exonly": true,
+   "expl": "<i>Sensorveiledning (NOKUT desember 2024, oppgave 50, 2,0 poeng):</i><br><b>Riktig svar:</b><br>Viktig for temperaturregulering av testes – Skrotum<br>Produserer spermier og testosteron – Testes<br>Danner sekret som stimulerer spermienes halebevegelser – Prostata<br>Transport av sædceller til vagina – Penis<br><br>Automatisk rettet. 0.5 poeng pr riktig svar."
   }
  ],
  "open": [
@@ -267,24 +345,6 @@
    "src": "NOKUT des. 2016, oppg. 4e",
    "img": "img/eks_mann.jpg",
    "a": "<i>Sensorveiledning (NOKUT desember 2016, oppgave 4e, 4 poeng):</i><br>Oppgaven: «Navngi de åtte nummererte strukturene på illustrasjonen. Du velger selv om du bruker norske eller latinske benevnelser. Svarene skrives i nummerert listeform på innleveringspapir.»<br>Kari Toverud<br>1. Testikkel/testis<br>2. Urinrør/uretra<br>3. Svamplegeme. Her godtas også penis som riktig svar.<br>4. Sædleder/ductus deferens<br>5. Urinblære/vesica urinaria<br>6. Sædblære/vesicula seminalis<br>7. Blærehalskjertel/prostata<br>8. Bitestikkel/epididymis<br>Hvert riktig svar gir 0,5 poeng. (Maksimalt 4 poeng)"
-  },
-  {
-   "q": "Koble riktig anatomisk struktur til de fire funksjonene nedenfor.\nSkrotum Testes Prostata Sædledere Sædblærer\nViktig for\ntemperaturregulering av\ntestes\nProduserer spermier og\ntestosteron\nDanner sekret som\nstimulerer spermienes\nhalebevegelser\nProduserer næringsrikt\nsekret til spermiene",
-   "a": "<i>Sensorveiledning (NOKUT april 2022, oppgave 26, 2,0 poeng):</i><br><b>Riktig svar:</b><br>Viktig for temperaturregulering av testes – Skrotum<br>Produserer spermier og testosteron – Testes<br>Danner sekret som stimulerer spermienes halebevegelser – Prostata<br>Produserer næringsrikt sekret til spermiene – Sædblærer<br><br>Automatisk rettet. 0,5 poeng pr riktig svar.",
-   "src": "NOKUT apr. 2022, oppg. 26",
-   "exonly": true
-  },
-  {
-   "q": "Koble sammen anatomisk struktur med riktig funksjon.\nBitestikler Testikler Prostata Sædledere\nLagring og modning av sædceller\nSædcelleproduksjon og\ntestosteronutskillelse\nProduksjon av sekret som bidrar til å\nstimulere sædcellenes bevegelser\nTransport av sædceller ved\nsæduttømming",
-   "a": "<i>Sensorveiledning (NOKUT april 2023, oppgave 46, 2,0 poeng):</i><br><b>Riktig svar:</b><br>Lagring og modning av sædceller – Bitestikler<br>Sædcelleproduksjon og testosteronutskillelse – Testikler<br>Produksjon av sekret som bidrar til å stimulere sædcellenes bevegelser – Prostata<br>Transport av sædceller ved sæduttømming – Sædledere<br><br>Automatisk rettet 0.5 poeng per riktig svar.",
-   "src": "NOKUT apr. 2023, oppg. 46",
-   "exonly": true
-  },
-  {
-   "q": "Koble riktig anatomisk struktur til de fire funksjonene nedenfor.\nSkrotum Testes Prostata Bitestikler Penis\nViktig for\ntemperaturregulering av\ntestes\nProduserer spermier og\ntestosteron\nDanner sekret som\nstimulerer spermienes\nhalebevegelser\nTransport av sædceller til\nvagina",
-   "a": "<i>Sensorveiledning (NOKUT desember 2024, oppgave 50, 2,0 poeng):</i><br><b>Riktig svar:</b><br>Viktig for temperaturregulering av testes – Skrotum<br>Produserer spermier og testosteron – Testes<br>Danner sekret som stimulerer spermienes halebevegelser – Prostata<br>Transport av sædceller til vagina – Penis<br><br>Automatisk rettet. 0.5 poeng pr riktig svar.",
-   "src": "NOKUT des. 2024, oppg. 50",
-   "exonly": true
   }
  ]
 }

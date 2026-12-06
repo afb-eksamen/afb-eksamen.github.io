@@ -396,6 +396,61 @@
      "Proteiner som binder seg til antigen"
     ]
    ]
+  },
+  {
+   "q": "Koble funksjonene nedenfor med riktig type leukocytt.",
+   "pairs": [
+    [
+     "Fagocytterer bakterier",
+     "Nøytrofile granulocytter"
+    ],
+    [
+     "Frigjør histamin",
+     "Basofile granulocytter og mastceller"
+    ],
+    [
+     "Lager antistoffer/immunglobuliner",
+     "B-lymfocytter"
+    ],
+    [
+     "Modnes til makrofager",
+     "Monocytter"
+    ]
+   ],
+   "extra": [
+    "T-lymfocytter",
+    "Eosinofile granulocytter"
+   ],
+   "src": "NOKUT des. 2024, oppg. 14",
+   "exonly": true,
+   "expl": "<i>Sensorveiledning (NOKUT desember 2024, oppgave 14, 2,0 poeng):</i><br><b>Riktig svar:</b><br>Fagocytterer bakterier – Nøytrofile granulocytter<br>Frigjør histamin – Basofile granulocytter og mastceller<br>Lager antistoffer / immunglobuliner – B-lymfocytter<br>Modnes til makrofager – Monocytter<br><br>Automatisk rettet. 0.5 poeng per riktig. Randomisert"
+  },
+  {
+   "q": "Koble sammen beskrivelsene av egenskap(er) med riktig type leukocytter.",
+   "pairs": [
+    [
+     "Fagocytterer bakterier",
+     "Nøytrofile granulocytter"
+    ],
+    [
+     "Lager antistoffer/immunglobuliner",
+     "B-lymfocytter"
+    ],
+    [
+     "Modnes til makrofager",
+     "Monocytter"
+    ],
+    [
+     "Frigjør histamin",
+     "Basofile granulocytter/mastceller"
+    ]
+   ],
+   "extra": [
+    "Eosinofile granulocytter"
+   ],
+   "src": "NOKUT des. 2025, oppg. 26",
+   "exonly": true,
+   "expl": "<i>Sensorveiledning (NOKUT desember 2025, oppgave 26, 4,0 poeng):</i><br><b>Riktig svar:</b><br>Fagocytterer bakterier – Nøytrofile granulocytter<br>Lager antistoffer/immu noglobuliner – B-lymfocytter<br>Modnes til makrofager – Monocytter<br>Frigjør histamin – Basofile granulocytter /mastceller<br><br>Automatisk rettet. 1 poeng pr riktig svar."
   }
  ],
  "open": [
@@ -403,18 +458,6 @@
    "q": "Beskriv funksjonen til makrofagene.",
    "a": "<i>Sensorveiledning (NOKUT april 2025, oppgave 15, 1 poeng):</i><br>Makrofager fagocytterer mikroorganismer, vevsrester og fremmed materiale. (1 poeng)<br>Dersom studenten svarer at makrofagene produserer cytokiner (signalstoffer) eller presenterer antigener for det ervervede, spesifikke immunforsvaret gir det også poeng.",
    "src": "NOKUT apr. 2025, oppg. 15"
-  },
-  {
-   "q": "Koble funksjonene nedenfor med riktig type leukocytt.\nNøytrofile Basofile B- Monocytt T- Eosinofile\ngranulocyt granulocyt lymfocytter er lymfocytter granulocytt\nter ter og er\nmastceller\nFagocytterer bakterier\nFrigjør histamin\nLager antistoffer / immunglobuliner\nModnes til makrofager",
-   "a": "<i>Sensorveiledning (NOKUT desember 2024, oppgave 14, 2,0 poeng):</i><br><b>Riktig svar:</b><br>Fagocytterer bakterier – Nøytrofile granulocytter<br>Frigjør histamin – Basofile granulocytter og mastceller<br>Lager antistoffer / immunglobuliner – B-lymfocytter<br>Modnes til makrofager – Monocytter<br><br>Automatisk rettet. 0.5 poeng per riktig. Randomisert",
-   "src": "NOKUT des. 2024, oppg. 14",
-   "exonly": true
-  },
-  {
-   "q": "Koble sammen beskrivelsene av egenskap(er) med riktig type leukocytter\nB- Nøytrofile Eosinofile Monocytte Basofile\nlymfocytte granulocytte granulocytte r granulocytter\nr r r /mastceller\nFagocytterer\nbakterier\nLager\nantistoffer/immu\nnoglobuliner\nModnes til\nmakrofager\nFrigjør histamin",
-   "a": "<i>Sensorveiledning (NOKUT desember 2025, oppgave 26, 4,0 poeng):</i><br><b>Riktig svar:</b><br>Fagocytterer bakterier – Nøytrofile granulocytter<br>Lager antistoffer/immu noglobuliner – B-lymfocytter<br>Modnes til makrofager – Monocytter<br>Frigjør histamin – Basofile granulocytter /mastceller<br><br>Automatisk rettet. 1 poeng pr riktig svar.",
-   "src": "NOKUT des. 2025, oppg. 26",
-   "exonly": true
   },
   {
    "q": "Hva er fagocytter? Nevn hvilke celler som er fagocytter.",

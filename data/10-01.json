@@ -129,13 +129,6 @@
    "exonly": true
   },
   {
-   "q": "Koble seks nummererte strukturer (1-6) med riktig anatomisk betegnelse.\nTo av betegnelsene passer ikke til de nummererte strukturene.\n1 2 3 4 5 6\nHøyre forkammer/ høyre atrium\nØvre hulvene/vena cava superior\nLungearterien/arteria pulmonalis\nVenstre hjertekammer/venstre ventrikkel\nHovedpulsåre/ aorta/aortabuen\nLungevenene/vv. pulmonales\nHjertespissen/apex\nHjerteskilleveggen/septum",
-   "a": "<i>Sensorveiledning (NOKUT desember 2021, oppgave 4, 3,0 poeng):</i><br><b>Riktig svar:</b><br>Høyre forkammer/ høyre atrium – 1<br>Øvre hulvene/vena cava superior – 2<br>Lungearterien/arteria pulmonalis – 3<br>Venstre hjertekammer/venstre ventrikkel – 4<br>Hovedpulsåre/ aorta/aortabuen – 5<br>Lungevenene/vv. pulmonales – 6<br><br>Automatisk rettet. 0,5 poeng pr rett.",
-   "img": "img/eksx_2021-12_4.jpg",
-   "src": "NOKUT des. 2021, oppg. 4",
-   "exonly": true
-  },
-  {
    "q": "Hvilket tall (1-6) peker på området som gir bevisst synsopplevelse?",
    "a": "<i>Sensorveiledning (NOKUT desember 2021, oppgave 20, 1,0 poeng):</i><br>Automatisk rettet. Riktig alternativ: 3",
    "img": "img/eksx_2021-12_20.jpg",
@@ -254,6 +247,43 @@
     "Bicuspidalklaffen",
     "Arteria pulmonalis"
    ]
+  },
+  {
+   "q": "Koble de seks nummererte strukturene (1–6) med riktig anatomisk betegnelse. To av betegnelsene passer ikke.",
+   "pairs": [
+    [
+     "1",
+     "Høyre forkammer/høyre atrium"
+    ],
+    [
+     "2",
+     "Øvre hulvene/vena cava superior"
+    ],
+    [
+     "3",
+     "Lungearterien/arteria pulmonalis"
+    ],
+    [
+     "4",
+     "Venstre hjertekammer/venstre ventrikkel"
+    ],
+    [
+     "5",
+     "Hovedpulsåren/aorta/aortabuen"
+    ],
+    [
+     "6",
+     "Lungevenene/vv. pulmonales"
+    ]
+   ],
+   "extra": [
+    "Hjertespissen/apex",
+    "Hjerteskilleveggen/septum"
+   ],
+   "src": "NOKUT des. 2021, oppg. 4",
+   "img": "img/eksx_2021-12_4.jpg",
+   "exonly": true,
+   "expl": "<i>Sensorveiledning (NOKUT desember 2021, oppgave 4, 3,0 poeng):</i><br><b>Riktig svar:</b><br>Høyre forkammer/ høyre atrium – 1<br>Øvre hulvene/vena cava superior – 2<br>Lungearterien/arteria pulmonalis – 3<br>Venstre hjertekammer/venstre ventrikkel – 4<br>Hovedpulsåre/ aorta/aortabuen – 5<br>Lungevenene/vv. pulmonales – 6<br><br>Automatisk rettet. 0,5 poeng pr rett."
   }
  ]
 }

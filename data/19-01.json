@@ -170,6 +170,94 @@
      "Subcutis"
     ]
    ]
+  },
+  {
+   "q": "Koble de ulike strukturene med det riktige hudlaget.",
+   "pairs": [
+    [
+     "Fettvev",
+     "Subcutis"
+    ],
+    [
+     "Sansereseptorer",
+     "Dermis"
+    ],
+    [
+     "Hornlag",
+     "Epidermis"
+    ],
+    [
+     "Talgkjertler",
+     "Dermis"
+    ],
+    [
+     "Melanocytter",
+     "Epidermis"
+    ],
+    [
+     "Keratinocytter",
+     "Epidermis"
+    ]
+   ],
+   "src": "NOKUT apr. 2023, oppg. 53",
+   "exonly": true,
+   "expl": "<i>Sensorveiledning (NOKUT april 2023, oppgave 53, 3,0 poeng):</i><br><b>Riktig svar:</b><br>Fettvev – Subcutis<br>Sansereseptorer – Dermis<br>Hornlag – Epidermis<br>Talgkjertler – Dermis<br>Melanocytter – Epidermis<br>Keratinocytter – Epidermis<br><br>Automatisk rettet: 0,5 poeng per riktig svar"
+  },
+  {
+   "q": "Koble de ulike strukturene i huden med det riktige hudlaget.",
+   "pairs": [
+    [
+     "Fettvev",
+     "Subcutis"
+    ],
+    [
+     "Sansereseptorer",
+     "Dermis"
+    ],
+    [
+     "Hornlag",
+     "Epidermis"
+    ],
+    [
+     "Talgkjertler",
+     "Dermis"
+    ],
+    [
+     "Melanocytter",
+     "Epidermis"
+    ],
+    [
+     "Keratinocytter",
+     "Epidermis"
+    ]
+   ],
+   "src": "NOKUT apr. 2024, oppg. 45",
+   "exonly": true,
+   "expl": "<i>Sensorveiledning (NOKUT april 2024, oppgave 45, 3,0 poeng):</i><br><b>Riktig svar:</b><br>Fettvev – Subcutis<br>Sansereseptorer – Dermis<br>Hornlag – Epidermis<br>Talgkjertler – Dermis<br>Melanocytter – Epidermis<br>Keratinocytter – Epidermis<br><br>Automatisk rettet: 0,5 poeng per riktig svar"
+  },
+  {
+   "q": "Koble riktig struktur til de forskjellige lagene i huden.",
+   "pairs": [
+    [
+     "Keratinocytter",
+     "Epidermis"
+    ],
+    [
+     "Sansereseptorer",
+     "Dermis"
+    ],
+    [
+     "Svettekjertler",
+     "Dermis"
+    ],
+    [
+     "Fettceller",
+     "Subcutis"
+    ]
+   ],
+   "src": "NOKUT des. 2023, oppg. 55",
+   "exonly": true,
+   "expl": "<i>Sensorveiledning (NOKUT desember 2023, oppgave 55, 2,0 poeng):</i><br><b>Riktig svar:</b><br>Keratinocytter – Epidermis<br>Sansereseptorer – Dermis<br>Svettekjertler – Dermis<br>Fettceller – Subcutis<br><br>Automatisk rettet. (0.5 poeng for hvert riktig svar)"
   }
  ],
  "open": [
@@ -192,24 +280,6 @@
    "q": "Finn riktig beskrivelse av de ulike lagene i huden.\nOverhud Lærhud (dermis) Underhud\n(epidermis) (subcutis)\nBestår av flerlaget plateepitel\nbestående av blant annet keratinocytter\nBestår av bindevev som inneholder\nkollagene og elastiske fibre\nInneholder blant annet melanocytter\nInneholder blant annet\nsansereseptorer, talgkjertler og\nsvettekjertler\nBestår av fettvev og løst fibret bindevev\nInneholder ikke blodårer",
    "a": "<i>Sensorveiledning (NOKUT desember 2021, oppgave 26, 3,0 poeng):</i><br><b>Riktig svar:</b><br>Består av flerlaget plateepitel bestående av blant annet keratinocytter – Overhud (epidermis)<br>Består av bindevev som inneholder kollagene og elastiske fibre – Lærhud (dermis)<br>Inneholder blant annet melanocytter – Overhud (epidermis)<br>Inneholder blant annet sansereseptorer, talgkjertler og svettekjertler – Lærhud (dermis)<br>Består av fettvev og løst fibret bindevev – Underhud (subcutis)<br>Inneholder ikke blodårer – Overhud (epidermis)<br><br>Automatisk rettet. 0,5 poeng pr riktig.",
    "src": "NOKUT des. 2021, oppg. 26",
-   "exonly": true
-  },
-  {
-   "q": "Koble de ulike strukturene med det riktige hudlaget.\nEpidermis Dermis Subcutis\nFettvev\nSansereseptorer\nHornlag\nTalgkjertler\nMelanocytter\nKeratinocytter",
-   "a": "<i>Sensorveiledning (NOKUT april 2023, oppgave 53, 3,0 poeng):</i><br><b>Riktig svar:</b><br>Fettvev – Subcutis<br>Sansereseptorer – Dermis<br>Hornlag – Epidermis<br>Talgkjertler – Dermis<br>Melanocytter – Epidermis<br>Keratinocytter – Epidermis<br><br>Automatisk rettet: 0,5 poeng per riktig svar",
-   "src": "NOKUT apr. 2023, oppg. 53",
-   "exonly": true
-  },
-  {
-   "q": "Koble riktig struktur til de forskjellige lagene i huden\nEpidermis Dermis Subcutis\nKeratinocytter\nSansereseptore\nr\nSvettekjertler\nFettceller",
-   "a": "<i>Sensorveiledning (NOKUT desember 2023, oppgave 55, 2,0 poeng):</i><br><b>Riktig svar:</b><br>Keratinocytter – Epidermis<br>Sansereseptorer – Dermis<br>Svettekjertler – Dermis<br>Fettceller – Subcutis<br><br>Automatisk rettet. (0.5 poeng for hvert riktig svar)",
-   "src": "NOKUT des. 2023, oppg. 55",
-   "exonly": true
-  },
-  {
-   "q": "Koble de ulike strukturene i huden med det riktige hudlaget.\nEpidermis Dermis Subcutis\nFettvev\nSansereseptorer\nHornlag\nTalgkjertler\nMelanocytter\nKeratinocytter",
-   "a": "<i>Sensorveiledning (NOKUT april 2024, oppgave 45, 3,0 poeng):</i><br><b>Riktig svar:</b><br>Fettvev – Subcutis<br>Sansereseptorer – Dermis<br>Hornlag – Epidermis<br>Talgkjertler – Dermis<br>Melanocytter – Epidermis<br>Keratinocytter – Epidermis<br><br>Automatisk rettet: 0,5 poeng per riktig svar",
-   "src": "NOKUT apr. 2024, oppg. 45",
    "exonly": true
   }
  ]

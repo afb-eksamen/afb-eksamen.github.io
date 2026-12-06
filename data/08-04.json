@@ -76,6 +76,19 @@
    "correct": 2,
    "expl": "",
    "src": "NOKUT apr. 2017, oppg. 5.13–5.14"
+  },
+  {
+   "q": "Velg riktig plassering for skjoldkjertelen (thyreoidea).",
+   "options": [
+    "På halsen",
+    "I kraniehulen",
+    "I brysthulen",
+    "I bukhulen"
+   ],
+   "correct": 0,
+   "src": "NOKUT apr. 2023, oppg. 39",
+   "exonly": true,
+   "expl": "Sensorveiledning (NOKUT april 2023, oppgave 39, 1,0 poeng): Riktig svar: På halsen"
   }
  ],
  "tf": [
@@ -129,12 +142,6 @@
    "q": "Forklar hvordan utskillelsen av tyreoideahormoner reguleres når mengden av disse hormonene i blodet er økt.",
    "a": "<i>Sensorveiledning (NOKUT april 2022, oppgave 34, 3,0 poeng):</i><br>Her skal studenten forklare prinsippet for «negativ feedback» («negativ tilbakekopling»).<br>Økt mengde tyreoideahormoner i blodet gir redusert utskilling av TSH fra hypofysen (1 poeng) og tilhørende “releasing hormone” /TRH fra hypotalamus. (1 poeng)<br>Dette gir en hemmende effekt på utskillelsen av tyroksin (T4) og T3 fra skjoldkjertelen/glandula tyreoidea. (1 poeng)",
    "src": "NOKUT apr. 2022, oppg. 34",
-   "exonly": true
-  },
-  {
-   "q": "Velg riktig plassering for skjoldkjertelen (thyreoidea).",
-   "a": "<i>Sensorveiledning (NOKUT april 2023, oppgave 39, 1,0 poeng):</i><br><b>Riktig svar:</b><br>På halsen",
-   "src": "NOKUT apr. 2023, oppg. 39",
    "exonly": true
   }
  ]

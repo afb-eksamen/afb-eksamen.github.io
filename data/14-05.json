@@ -167,6 +167,49 @@
      true
     ]
    ]
+  },
+  {
+   "q": "Finnes normalt i urinen (tre av dem skal IKKE finnes)",
+   "items": [
+    [
+     "Leukocytter",
+     false
+    ],
+    [
+     "Kreatinin",
+     true
+    ],
+    [
+     "Na⁺",
+     true
+    ],
+    [
+     "Urea",
+     true
+    ],
+    [
+     "Vann",
+     true
+    ],
+    [
+     "Glukose",
+     false
+    ],
+    [
+     "K⁺",
+     true
+    ],
+    [
+     "Erytrocytter",
+     false
+    ],
+    [
+     "H⁺",
+     true
+    ]
+   ],
+   "src": "NOKUT des. 2021, oppg. 24",
+   "exonly": true
   }
  ],
  "match": [
@@ -213,12 +256,6 @@
    "q": "Hva er normal urinutskillelse/diurese per døgn hos voksne?",
    "a": "<i>Sensorveiledning (NOKUT desember 2019, oppgave 5f, 1 poeng):</i><br>Diuresen er normalt ca. 1,5 L per døgn hos voksne. Verdier mellom 1 – 2 liter godtas.",
    "src": "NOKUT des. 2019, oppg. 5f"
-  },
-  {
-   "q": "Hvilke tre av de følgende komponentene skal normalt IKKE finnes i urinen? (Velg tre\nalternativer)\nleukocytter\nkreatinin\nNa+\nurea\nvann\nglukose\nK+\nerytrocytter\nH+",
-   "a": "<i>Sensorveiledning (NOKUT desember 2021, oppgave 24, 3,0 poeng):</i><br><b>Riktig svar:</b><br>leukocytter<br>glukose<br>erytrocytter<br><br>Automatisk rettet. 1 poeng pr riktig.",
-   "src": "NOKUT des. 2021, oppg. 24",
-   "exonly": true
   },
   {
    "q": "Finnes følgende stoff normalt i urinen?\nJa Nei\nKreatinin\nNa\nUrea\nH⁺ ",

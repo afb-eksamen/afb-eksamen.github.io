@@ -163,6 +163,48 @@
      "Glomerulus"
     ]
    ]
+  },
+  {
+   "q": "Koble sammen beskrivelser av funksjoner i nefronet og hvor det skjer. Alle må være riktige for å få poeng.",
+   "pairs": [
+    [
+     "Filtrasjon fra blodet",
+     "Glomerulus"
+    ],
+    [
+     "Mesteparten av reabsorpsjonen",
+     "Proksimale tubulus"
+    ],
+    [
+     "Finregulert, hormonkontrollert reabsorpsjon",
+     "Distale tubulus"
+    ]
+   ],
+   "all": true,
+   "src": "NOKUT apr. 2023, oppg. 27",
+   "exonly": true,
+   "expl": "<i>Sensorveiledning (NOKUT april 2023, oppgave 27, 1,0 poeng):</i><br><b>Riktig svar:</b><br>Filtrasjon fra blodet – Glomerulus<br>Mesteparten av reabsorpsjonen – Proksimale tubulus<br>Finregulert, hormonkontrollert reabsorpsjon – Distale tubulus<br><br>Automatisk rettet: alle må være riktig for å få 1 poeng."
+  },
+  {
+   "q": "Koble sammen beskrivelser av funksjoner i nefronet og hvor det skjer. Alle må være riktige for å få poeng.",
+   "pairs": [
+    [
+     "Filtrasjon fra blodet",
+     "Glomerulus"
+    ],
+    [
+     "Mesteparten av reabsorpsjonen",
+     "Proksimale tubulus"
+    ],
+    [
+     "Finregulert, hormonkontrollert reabsorpsjon",
+     "Distale tubulus"
+    ]
+   ],
+   "all": true,
+   "src": "NOKUT des. 2023, oppg. 20",
+   "exonly": true,
+   "expl": "<i>Sensorveiledning (NOKUT desember 2023, oppgave 20, 1,0 poeng):</i><br><b>Riktig svar:</b><br>Filtrasjon fra blodet – Glomerulus<br>Mesteparten av reabsorpsjonen – Proksimale tubulus<br>Finregulert, hormonkontrollert reabsorpsjon – Distale tubulus<br><br>Automatisk rettet: alle må være riktig for å få 1 poeng."
   }
  ],
  "open": [
@@ -189,18 +231,6 @@
    "a": "<i>Sensorveiledning (NOKUT desember 2021, oppgave 22, 1,0 poeng):</i><br>Automatisk rettet. Riktig alternativ: 4",
    "img": "img/eksx_2021-12_22.jpg",
    "src": "NOKUT des. 2021, oppg. 22",
-   "exonly": true
-  },
-  {
-   "q": "Koble sammen beskrivelser av funksjoner i nefronet og hvor det skjer.\nDistale Proksimale Glomerulus\ntubulus tubulus\nFiltrasjon fra blodet\nMesteparten av reabsorpsjonen\nFinregulert, hormonkontrollert\nreabsorpsjon",
-   "a": "<i>Sensorveiledning (NOKUT april 2023, oppgave 27, 1,0 poeng):</i><br><b>Riktig svar:</b><br>Filtrasjon fra blodet – Glomerulus<br>Mesteparten av reabsorpsjonen – Proksimale tubulus<br>Finregulert, hormonkontrollert reabsorpsjon – Distale tubulus<br><br>Automatisk rettet: alle må være riktig for å få 1 poeng.",
-   "src": "NOKUT apr. 2023, oppg. 27",
-   "exonly": true
-  },
-  {
-   "q": "Koble sammen beskrivelser av funksjoner i nefronet med hvor det skjer.\nDistale Proksimale Glomerulus\ntubulus tubulus\nFiltrasjon fra blodet\nMesteparten av reabsorpsjonen\nFinregulert, hormonkontrollert\nreabsorpsjon",
-   "a": "<i>Sensorveiledning (NOKUT desember 2023, oppgave 20, 1,0 poeng):</i><br><b>Riktig svar:</b><br>Filtrasjon fra blodet – Glomerulus<br>Mesteparten av reabsorpsjonen – Proksimale tubulus<br>Finregulert, hormonkontrollert reabsorpsjon – Distale tubulus<br><br>Automatisk rettet: alle må være riktig for å få 1 poeng.",
-   "src": "NOKUT des. 2023, oppg. 20",
    "exonly": true
   },
   {

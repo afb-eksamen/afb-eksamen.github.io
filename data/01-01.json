@@ -335,13 +335,29 @@
     ]
    ],
    "src": "NOKUT apr. 2025, oppg. 27"
+  },
+  {
+   "q": "Finn riktig beskrivelse til hvert begrep. Én av beskrivelsene skal ikke brukes.",
+   "pairs": [
+    [
+     "Bruskvev",
+     "Inneholder ikke blodårer"
+    ],
+    [
+     "Beinvev",
+     "Er mineralisert med kalsium- og fosfationer"
+    ],
+    [
+     "Beinhinne/periost",
+     "Inneholder mange smertereseptorer"
+    ]
+   ],
+   "extra": [
+    "Produserer synovialvæske"
+   ],
+   "src": "NOKUT apr. 2019, oppg. 5e",
+   "expl": "<i>Sensorveiledning (NOKUT april 2019, oppgave 5e, 3 poeng):</i><br>A4 – B2 – C3<br>Beskrivelse nummer 1 skal ikke brukes. Det gis 1 poeng for hver riktige kombinasjon. (3 poeng)"
   }
  ],
- "open": [
-  {
-   "q": "Finn den riktige beskrivelsen (1-4) til hvert av de anatomiske begrepene (A-C) nedenfor. Svarene skrives i listeform ved at hver av bokstavene kombineres med ett av tallene. En av beskrivelsene (1-4) passer ikke med noen av begrepene og skal derfor ikke brukes.\n\nA. Bruskvev\nB. Beinvev\nC. Beinhinne/periost\n\n1.   Produserer synovialvæske\n2.   Er mineralisert med kalsium- og fosfationer\n3.   Inneholder mange smertereseptorer\n4.   Inneholder ikke blodårer",
-   "a": "<i>Sensorveiledning (NOKUT april 2019, oppgave 5e, 3 poeng):</i><br>A4 – B2 – C3<br>Beskrivelse nummer 1 skal ikke brukes. Det gis 1 poeng for hver riktige kombinasjon. (3 poeng)",
-   "src": "NOKUT apr. 2019, oppg. 5e"
-  }
- ]
+ "open": []
 }

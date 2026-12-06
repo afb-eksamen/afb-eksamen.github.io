@@ -113,6 +113,30 @@
      "Sensoriske fibrer fra det indre øret"
     ]
    ]
+  },
+  {
+   "q": "Hvilke av disse anatomiske strukturene tilhører sentralnervesystemet, og hvilke tilhører det perifere nervesystemet?",
+   "pairs": [
+    [
+     "Hjernenerve V og VII",
+     "Det perifere nervesystemet"
+    ],
+    [
+     "Ryggmargen",
+     "Sentralnervesystemet"
+    ],
+    [
+     "Spinalnervene",
+     "Det perifere nervesystemet"
+    ],
+    [
+     "Lillehjernen",
+     "Sentralnervesystemet"
+    ]
+   ],
+   "src": "NOKUT apr. 2026, oppg. 10",
+   "exonly": true,
+   "expl": "<i>Sensorveiledning (NOKUT april 2026, oppgave 10, 2,0 poeng):</i><br><b>Riktig svar:</b><br>Hjernenerve V og VII – Det perifere nervesystem<br>Ryggmargen – Sentralnervesystemet<br>Spinalnervene – Det perifere nervesystem<br>Lillehjernen – Sentralnervesystemet<br><br>Automatisk rettet. 0,5 poeng pr riktig."
   }
  ],
  "tf": [
@@ -139,12 +163,5 @@
    ]
   }
  ],
- "open": [
-  {
-   "q": "Hvilke av disse anatomiske strukturene tilhører sentralnervesystemet, og hvilke tilhører\ndet perifere nervesystemet?\nSentralnervesystemet Det perifere nervesystem\nHjernenerve V og VII\nRyggmargen\nSpinalnervene\nLillehjernen",
-   "a": "<i>Sensorveiledning (NOKUT april 2026, oppgave 10, 2,0 poeng):</i><br><b>Riktig svar:</b><br>Hjernenerve V og VII – Det perifere nervesystem<br>Ryggmargen – Sentralnervesystemet<br>Spinalnervene – Det perifere nervesystem<br>Lillehjernen – Sentralnervesystemet<br><br>Automatisk rettet. 0,5 poeng pr riktig.",
-   "src": "NOKUT apr. 2026, oppg. 10",
-   "exonly": true
-  }
- ]
+ "open": []
 }

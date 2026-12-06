@@ -67,6 +67,41 @@
      "Sensoriske"
     ]
    ]
+  },
+  {
+   "q": "Hvilken del av nervesystemet regulerer følgende vev eller organer?",
+   "pairs": [
+    [
+     "Myokard i ventriklene",
+     "Bare det sympatiske nervesystemet"
+    ],
+    [
+     "Sinusknuten",
+     "Både det sympatiske og det parasympatiske nervesystemet"
+    ],
+    [
+     "Arterioler i huden",
+     "Bare det sympatiske nervesystemet"
+    ],
+    [
+     "Tarmveggens muskulatur",
+     "Både det sympatiske og det parasympatiske nervesystemet"
+    ],
+    [
+     "Interkostalmuskler",
+     "Bare det somatisk-motoriske nervesystemet"
+    ],
+    [
+     "Svettekjertler",
+     "Bare det sympatiske nervesystemet"
+    ]
+   ],
+   "extra": [
+    "Bare det parasympatiske nervesystemet"
+   ],
+   "src": "NOKUT des. 2024, oppg. 19",
+   "exonly": true,
+   "expl": "<i>Sensorveiledning (NOKUT desember 2024, oppgave 19, 3,0 poeng):</i><br><b>Riktig svar:</b><br>Myokard i ventriklene – nervesystemet<br>Sinusknuten – det parasympatiske nervesystemet<br>Arterioler i huden – nervesystemet<br>Tarmveggens muskulatur – det parasympatiske nervesystemet<br>Interkostalmuskler – motoriske nervesystemet<br>Svettekjertler – nervesystemet<br><br>Automatisk rettet. 0.5 poeng per riktig svar."
   }
  ],
  "quiz": [
@@ -97,12 +132,6 @@
   }
  ],
  "open": [
-  {
-   "q": "Hvilken del av nervesystemet regulerer følgende vev eller organer?\nBare det Bare det Både det Bare det\nsympatiske parasympatiske sympatiske og somatisk-\nnervesystemet nervesystemet det motoriske\nparasympatiske nervesystemet\nnervesystemet\nMyokard i\nventriklene\nSinusknuten\nArterioler i huden\nTarmveggens\nmuskulatur\nInterkostalmuskler\nSvettekjertler",
-   "a": "<i>Sensorveiledning (NOKUT desember 2024, oppgave 19, 3,0 poeng):</i><br><b>Riktig svar:</b><br>Myokard i ventriklene – nervesystemet<br>Sinusknuten – det parasympatiske nervesystemet<br>Arterioler i huden – nervesystemet<br>Tarmveggens muskulatur – det parasympatiske nervesystemet<br>Interkostalmuskler – motoriske nervesystemet<br>Svettekjertler – nervesystemet<br><br>Automatisk rettet. 0.5 poeng per riktig svar.",
-   "src": "NOKUT des. 2024, oppg. 19",
-   "exonly": true
-  },
   {
    "q": "Hvilken del av nervesystemet formidler nervesignaler fra sentralnervesystemet til kjertler, glatt muskulatur og hjertemuskulatur?",
    "a": "<i>Sensorveiledning (NOKUT april 2026, oppgave 16, 1,0 poeng):</i><br>Det autonome nervesystemet. (1 poeng) (Det sympatiske + det parasympatiske nervesystemet er likeverdig riktig svar)",

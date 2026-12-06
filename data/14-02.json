@@ -121,6 +121,42 @@
    "expl": "Riktig svar ifølge sensorveiledningen: I distale tubulus.",
    "src": "NOKUT des. 2024, oppg. 30",
    "exonly": true
+  },
+  {
+   "q": "Hvilket tall (1–8) peker på proksimale tubulus?",
+   "options": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6",
+    "7",
+    "8"
+   ],
+   "correct": 6,
+   "src": "NOKUT des. 2021, oppg. 21",
+   "img": "img/eksx_2021-12_21.jpg",
+   "exonly": true,
+   "expl": "Sensorveiledning (NOKUT desember 2021, oppgave 21, 1,0 poeng): Automatisk rettet. Riktig alternativ: 7"
+  },
+  {
+   "q": "Hvilket tall (1–8) peker på Henles sløyfe?",
+   "options": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6",
+    "7",
+    "8"
+   ],
+   "correct": 3,
+   "src": "NOKUT des. 2021, oppg. 22",
+   "img": "img/eksx_2021-12_22.jpg",
+   "exonly": true,
+   "expl": "Sensorveiledning (NOKUT desember 2021, oppgave 22, 1,0 poeng): Automatisk rettet. Riktig alternativ: 4"
   }
  ],
  "match": [
@@ -205,6 +241,56 @@
    "src": "NOKUT des. 2023, oppg. 20",
    "exonly": true,
    "expl": "<i>Sensorveiledning (NOKUT desember 2023, oppgave 20, 1,0 poeng):</i><br><b>Riktig svar:</b><br>Filtrasjon fra blodet – Glomerulus<br>Mesteparten av reabsorpsjonen – Proksimale tubulus<br>Finregulert, hormonkontrollert reabsorpsjon – Distale tubulus<br><br>Automatisk rettet: alle må være riktig for å få 1 poeng."
+  },
+  {
+   "q": "Hvilken beskrivelse hører til de ulike delene av nefronet? Én av beskrivelsene skal ikke brukes.",
+   "pairs": [
+    [
+     "Distale tubulus",
+     "Her reabsorberes Na⁺ og sekreres K⁺ ved påvirkning av hormonet aldosteron"
+    ],
+    [
+     "Glomerulus",
+     "Her filtreres nesten proteinfritt plasma til Bowmans rom"
+    ],
+    [
+     "Henles sløyfe",
+     "Her dannes høy osmolaritet i vevsvæsken i nyremargen"
+    ],
+    [
+     "Proksimale tubulus",
+     "Her blir mesteparten av nyttestoffene og vannet reabsorbert til blodet"
+    ]
+   ],
+   "extra": [
+    "Her samles preurin fra alle nefronene og ledes ut i nyrebekkenet"
+   ],
+   "src": "NOKUT des. 2019, oppg. 5b",
+   "expl": "<i>Sensorveiledning (NOKUT desember 2019, oppgave 5b, 3 poeng):</i><br>A3 – B5 – C2 – D4 Beskrivelse 1 skal ikke brukes.<br>0 - 1 riktig gir 0 poeng<br>2 riktige gir 1 poeng<br>3 riktige gir 2 poeng<br>4 riktige gir 3 poeng"
+  },
+  {
+   "q": "Merk av om utsagnene om prosesser i nefronet er riktige eller gale. Alle må være riktige for å få poeng.",
+   "pairs": [
+    [
+     "K⁺ filtreres",
+     "Riktig"
+    ],
+    [
+     "K⁺ reabsorberes",
+     "Riktig"
+    ],
+    [
+     "K⁺ kan sekreres",
+     "Riktig"
+    ]
+   ],
+   "extra": [
+    "Galt"
+   ],
+   "all": true,
+   "src": "NOKUT des. 2024, oppg. 32",
+   "exonly": true,
+   "expl": "<i>Sensorveiledning (NOKUT desember 2024, oppgave 32, 1,0 poeng):</i><br>K⁺ filtreres – Riktig<br>K⁺ reabsorberes – Riktig<br>K⁺ kan sekreres – Riktig<br><br>Automatisk rettet. Alle må være riktige for å få 1 poeng."
   }
  ],
  "open": [
@@ -213,31 +299,7 @@
    "src": "NOKUT aug. 2017, oppg. 3a; aug. 2018, oppg. 3a; aug. 2019, oppg. 3a",
    "img": "img/eks_nefron.jpg",
    "a": "4 p etter antall riktige (8 gir 4 p, 6–7 gir 3 p, 4–5 gir 2 p, 2–3 gir 1 p):<br>1 og 3 <b>Arteriolene</b> (afferent og efferent arteriol)<br>2 <b>Proksimale tubulus</b><br>4 <b>Henles sløyfe</b><br>5 <b>Bowmans kapsel</b><br>6 <b>Glomerulus</b><br>7 <b>Distale tubulus</b><br>8 <b>Samlerør</b>"
-  },
-  {
-   "q": "Hvilken beskrivelse (1-5) av funksjon(er) hører til de ulike delene av nefronet (A-D)? Skriv svaret i listeform ved å kombinere hver bokstav (A-D) med ett tall (1-5). Merk at en av beskrivelsene (1-5) ikke skal brukes.\n\nA. Distale tubulus\nB. Glomerulus\nC. Henles sløyfe\nD. Proksimale tubulus\n\n1. Her samles preurin fra alle nefronene og ledes ut i nyrebekkenet\n2. Her dannes høy osmolaritet i vevsvæsken i nyremargen\n3. Her reabsorberes Na+ og sekreres K+ ved påvirkning av hormonet aldosteron\n4. Her blir mesteparten av nyttestoffene og vannet reabsorbert til blodet\n5. Her filtreres nesten proteinfritt plasma til Bowmans rom",
-   "a": "<i>Sensorveiledning (NOKUT desember 2019, oppgave 5b, 3 poeng):</i><br>A3 – B5 – C2 – D4 Beskrivelse 1 skal ikke brukes.<br>0 - 1 riktig gir 0 poeng<br>2 riktige gir 1 poeng<br>3 riktige gir 2 poeng<br>4 riktige gir 3 poeng",
-   "src": "NOKUT des. 2019, oppg. 5b"
-  },
-  {
-   "q": "Hvilket tall (1-8) peker på proksimale tubulus?",
-   "a": "<i>Sensorveiledning (NOKUT desember 2021, oppgave 21, 1,0 poeng):</i><br>Automatisk rettet. Riktig alternativ: 7",
-   "img": "img/eksx_2021-12_21.jpg",
-   "src": "NOKUT des. 2021, oppg. 21",
-   "exonly": true
-  },
-  {
-   "q": "Hvilket tall (1-8) peker på Henles sløyfe?",
-   "a": "<i>Sensorveiledning (NOKUT desember 2021, oppgave 22, 1,0 poeng):</i><br>Automatisk rettet. Riktig alternativ: 4",
-   "img": "img/eksx_2021-12_22.jpg",
-   "src": "NOKUT des. 2021, oppg. 22",
-   "exonly": true
-  },
-  {
-   "q": "Merk av om utsagnene om prosesser i nefronet er riktige eller gale.\nRiktig Galt\nK⁺ filtreres\nK⁺ reabsorberes\nK⁺ kan sekreres",
-   "a": "<i>Sensorveiledning (NOKUT desember 2024, oppgave 32, 1,0 poeng):</i><br><b>Riktig svar:</b><br>K⁺ filtreres – Riktig<br>K⁺ reabsorberes – Riktig<br>K⁺ kan sekreres – Riktig<br><br>Automatisk rettet. Alle må være riktige for å få 1 poeng.",
-   "src": "NOKUT des. 2024, oppg. 32",
-   "exonly": true
   }
- ]
+ ],
+ "tf": []
 }

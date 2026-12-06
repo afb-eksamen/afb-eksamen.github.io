@@ -135,6 +135,30 @@
      "Øker"
     ]
    ]
+  },
+  {
+   "q": "Merk av hva som skjer med blodtrykket. Alle tre må være riktige for å få poeng.",
+   "pairs": [
+    [
+     "Når total perifer motstand øker",
+     "Blodtrykket stiger"
+    ],
+    [
+     "Når hjertets minuttvolum øker",
+     "Blodtrykket stiger"
+    ],
+    [
+     "Når hjertets frekvens og slagvolum øker",
+     "Blodtrykket stiger"
+    ]
+   ],
+   "extra": [
+    "Blodtrykket synker"
+   ],
+   "all": true,
+   "src": "NOKUT des. 2021, oppg. 6",
+   "exonly": true,
+   "expl": "<i>Sensorveiledning (NOKUT desember 2021, oppgave 6, 1,0 poeng):</i><br><b>Riktig svar:</b><br>Når total perifer motstand øker – Blodtrykket stiger<br>Når hjertets minuttvolum øker – Blodtrykket stiger<br>Når hjertets frekvens og slagvolum øker – Blodtrykket stiger<br><br>Automatisk rettet. Alle tre må være riktige for å få 1 poeng."
   }
  ],
  "fill": [
@@ -183,12 +207,6 @@
    "q": "Baroreseptorene i aortabuen og arteria carotis registrerer endringer i kroppens blodtrykk. Gjør rede for hvordan nervesystemet bidrar til å regulere kroppens blodtrykk dersom baroreseptorene registrerer at blodtrykket er for lavt.",
    "a": "<i>Sensorveiledning (NOKUT august 2020, oppgave 2d, 5,0 poeng):</i><br>• Nerveimpulser sendes fra baroreseptorene til sirkulasjonssenteret i hjernestammen. (1 poeng)<br>• Informasjonen fra baroreseptorene registreres og analyseres i sirkulasjonssenteret. (1 poeng)<br>• Det sendes ut sympatiske nerveimpulser som øker hjertefrekvensen, øker hjertets kontraktilitet og slagvolum (1 poeng) og gir sammentrekning av blodårer (vasokonstriksjon). (1 poeng)<br>• I tillegg stimulerer det sympatiske nervesystemet binyremargens utskillelse av adrenalin som har samme virkning på hjertet og blodårer som sympatiske nerveimpulser. (1 poeng)",
    "src": "NOKUT aug. 2020, oppg. 2d",
-   "exonly": true
-  },
-  {
-   "q": "Merk av hva som skjer med blodtrykket.\nBlodtrykket stiger Blodtrykket synker\nNår total perifer motstand øker\nNår hjertets minuttvolum øker\nNår hjertets frekvens og slagvolum øker",
-   "a": "<i>Sensorveiledning (NOKUT desember 2021, oppgave 6, 1,0 poeng):</i><br><b>Riktig svar:</b><br>Når total perifer motstand øker – Blodtrykket stiger<br>Når hjertets minuttvolum øker – Blodtrykket stiger<br>Når hjertets frekvens og slagvolum øker – Blodtrykket stiger<br><br>Automatisk rettet. Alle tre må være riktige for å få 1 poeng.",
-   "src": "NOKUT des. 2021, oppg. 6",
    "exonly": true
   }
  ]

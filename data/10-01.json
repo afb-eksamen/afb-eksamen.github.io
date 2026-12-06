@@ -85,6 +85,22 @@
    "expl": "4 er lungearterien (truncus pulmonalis), som fører oksygenfattig blod fra høyre ventrikkel til lungene.",
    "src": "NOKUT des. 2023, oppg. 14",
    "img": "img/eks_hjerte_des23.jpg"
+  },
+  {
+   "q": "Hvilket tall (1–6) peker på området som gir bevisst synsopplevelse?",
+   "options": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6"
+   ],
+   "correct": 2,
+   "src": "NOKUT des. 2021, oppg. 20",
+   "img": "img/eksx_2021-12_20.jpg",
+   "exonly": true,
+   "expl": "Sensorveiledning (NOKUT desember 2021, oppgave 20, 1,0 poeng): Automatisk rettet. Riktig alternativ: 3"
   }
  ],
  "open": [
@@ -126,13 +142,6 @@
    "a": "<i>Sensorveiledning (NOKUT desember 2017, oppgave 1a, 5,0 poeng):</i><br>1. Øvre hulvene / v. cava superior<br>2. Nedre hulvene / v. cava inferior<br>3. Pulmonalarterie / lungearterie / a. pulmonalis<br>4. Hovedpulsåren / aorta<br>5. Lungevener / pulmonalvener / vv. pulmonales<br>6. Hjerteskilleveggen / septum<br>7. Pulmonalklaffen<br>8. Aortaklaffen<br>9. Venstre hjertekammer / venstre ventrikkel<br>10. Høyre forkammer / høyre atrium<br>Ved sensur gis 0,5 poeng for hvert riktig navn. Merk at det for noen av pilene kan være alternative benevnelser som godtas som riktig svar. Eksempelvis kan truncus pulmonalis være svaralternativ på punkt 3. På punkt 9 kan endokard eller myokard være alternativer.",
    "img": "img/eksx_2017-12_1a.jpg",
    "src": "NOKUT des. 2017, oppg. 1a",
-   "exonly": true
-  },
-  {
-   "q": "Hvilket tall (1-6) peker på området som gir bevisst synsopplevelse?",
-   "a": "<i>Sensorveiledning (NOKUT desember 2021, oppgave 20, 1,0 poeng):</i><br>Automatisk rettet. Riktig alternativ: 3",
-   "img": "img/eksx_2021-12_20.jpg",
-   "src": "NOKUT des. 2021, oppg. 20",
    "exonly": true
   },
   {

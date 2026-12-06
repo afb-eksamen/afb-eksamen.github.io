@@ -129,6 +129,114 @@
      true
     ]
    ]
+  },
+  {
+   "q": "Syrer og baser",
+   "items": [
+    [
+     "En sur løsning har høy konsentrasjon av H⁺-ioner",
+     true
+    ],
+    [
+     "En sur løsning har høy pH",
+     false
+    ],
+    [
+     "En base er et stoff som kan ta imot hydrogenioner (H⁺)",
+     true
+    ],
+    [
+     "For høy konsentrasjon av syrer i plasma kalles acidose",
+     true
+    ]
+   ],
+   "src": "NOKUT aug. 2022, oppg. 44",
+   "exonly": true
+  },
+  {
+   "q": "Utsagn om pH",
+   "items": [
+    [
+     "Høy pH i en væske betyr at væsken er sur",
+     false
+    ],
+    [
+     "Lav pH i en væske betyr overskudd av H⁺ i væsken",
+     true
+    ],
+    [
+     "7,35–7,45 er normal pH-verdi i blodplasma",
+     true
+    ],
+    [
+     "Buffere i plasma binder overskudd av H⁺ for å motvirke fall i pH",
+     true
+    ],
+    [
+     "Økt ventilasjon og redusert pCO₂ reduserer pH i plasma",
+     false
+    ],
+    [
+     "Nyrene kan sekrere H⁺ ved lav pH i plasma",
+     true
+    ]
+   ],
+   "src": "NOKUT apr. 2023, oppg. 32",
+   "exonly": true
+  },
+  {
+   "q": "Utsagn om pH",
+   "items": [
+    [
+     "Høy pH i en væske betyr at væsken er sur",
+     false
+    ],
+    [
+     "Lav pH i en væske tyder på overskudd av H⁺ i væsken",
+     true
+    ],
+    [
+     "7,35–7,45 er normal pH-verdi i blodplasma",
+     true
+    ],
+    [
+     "Buffere i plasma binder overskudd av H⁺ for å motvirke fall i pH",
+     true
+    ],
+    [
+     "Redusert pCO₂ i plasma reduserer pH i blodet",
+     false
+    ],
+    [
+     "Ved lav pH i plasma kan nyrene skille ut H⁺ ved sekresjon",
+     true
+    ]
+   ],
+   "src": "NOKUT apr. 2024, oppg. 17",
+   "exonly": true
+  },
+  {
+   "q": "Utsagn om pH",
+   "items": [
+    [
+     "Lav pH i en væske tyder på overskudd av H⁺ i væsken",
+     true
+    ],
+    [
+     "7,35–7,45 er normal pH-verdi i blodplasma",
+     true
+    ],
+    [
+     "Redusert pCO₂ i plasma reduserer pH i blodet",
+     false
+    ],
+    [
+     "Ved lav pH i plasma kan nyrene skille ut H⁺ ved sekresjon",
+     true
+    ]
+   ],
+   "src": "NOKUT des. 2024, oppg. 38",
+   "exonly": true
   }
  ],
  "fill": [
@@ -146,30 +254,6 @@
    "q": "Hva mangler i reaksjonslikningen under? CO2 + H2O ↔ H2CO3 ↔ H+ + …………",
    "a": "<i>Sensorveiledning (NOKUT desember 2019, oppgave 2e, 1 poeng):</i><br>Det er HCO3- som mangler.",
    "src": "NOKUT des. 2019, oppg. 2e"
-  },
-  {
-   "q": "Hva er riktig, og hva er galt om syrer og baser?\nRiktig Galt\nEn sur løsning har høy konsentrasjon av H⁺-ioner\nEn sur løsning har høy pH\nEn base er et stoff som kan ta imot hydrogenioner (H⁺)\nFor høy konsentrasjon av syrer i plasma kalles acidose",
-   "a": "<i>Sensorveiledning (NOKUT august 2022, oppgave 44, 2,0 poeng):</i><br><b>Riktig svar:</b><br>En sur løsning har høy konsentrasjon av H⁺-ioner – Riktig<br>En sur løsning har høy pH – Galt<br>En base er et stoff som kan ta imot hydrogenioner (H⁺) – Riktig<br>For høy konsentrasjon av syrer i plasma kalles acidose – Riktig<br><br>Automatisk rettet. 0,5 poeng per riktig svar.",
-   "src": "NOKUT aug. 2022, oppg. 44",
-   "exonly": true
-  },
-  {
-   "q": "Merk av om utsagnene er riktige eller gale.\nRiktig Galt\nHøy pH i en væske betyr at væsken er sur\nLav pH i en væske betyr overskudd av H⁺ i væsken\n7,35 - 7,45 er normal pH-verdi i blodplasma\nBuffere i plasma binder overskudd av H⁺ for å motvirke fall i pH\nØkt ventilasjon og redusert pCO₂ reduserer pH i plasma\nNyrene kan sekrere H⁺ ved lav pH i plasma",
-   "a": "<i>Sensorveiledning (NOKUT april 2023, oppgave 32, 3,0 poeng):</i><br><b>Riktig svar:</b><br>Høy pH i en væske betyr at væsken er sur – Galt<br>Lav pH i en væske betyr overskudd av H⁺ i væsken – Riktig<br>7,35 - 7,45 er normal pH-verdi i blodplasma – Riktig<br>Buffere i plasma binder overskudd av H⁺ for å motvirke fall i pH – Riktig<br>Økt ventilasjon og redusert pCO₂ reduserer pH i plasma – Galt<br>Nyrene kan sekrere H⁺ ved lav pH i plasma – Riktig<br><br>Automatisk rettet 0.5 poeng per riktig svar.",
-   "src": "NOKUT apr. 2023, oppg. 32",
-   "exonly": true
-  },
-  {
-   "q": "Merk av om utsagnene er riktige eller gale.\nRiktig Galt\nHøy pH i en væske betyr at væsken er sur\nLav pH i en væske tyder på overskudd av H⁺ i væsken\n7,35 - 7,45 er normal pH-verdi i blodplasma\nBuffere i plasma binder overskudd av H⁺ for å motvirke fall i pH\nRedusert pCO₂ i plasma reduserer pH i blodet\nVed lav pH i plasma kan nyrene skille ut H⁺ ved sekresjon",
-   "a": "<i>Sensorveiledning (NOKUT april 2024, oppgave 17, 3,0 poeng):</i><br><b>Riktig svar:</b><br>Høy pH i en væske betyr at væsken er sur – Galt<br>Lav pH i en væske tyder på overskudd av H⁺ i væsken – Riktig<br>7,35 - 7,45 er normal pH-verdi i blodplasma – Riktig<br>Buffere i plasma binder overskudd av H⁺ for å motvirke fall i pH – Riktig<br>Redusert pCO₂ i plasma reduserer pH i blodet – Galt<br>Ved lav pH i plasma kan nyrene skille ut H⁺ ved sekresjon – Riktig<br><br>Automatisk rettet 0.5 poeng per riktig svar.",
-   "src": "NOKUT apr. 2024, oppg. 17",
-   "exonly": true
-  },
-  {
-   "q": "Merk av om utsagnene er riktige eller gale.\nRiktig Galt\nLav pH i en væske tyder på overskudd av H⁺ i væsken\n7,35 - 7,45 er normal pH-verdi i blodplasma\nRedusert pCO₂ i plasma reduserer pH i blodet\nVed lav pH i plasma kan nyrene skille ut H⁺ ved sekresjon",
-   "a": "<i>Sensorveiledning (NOKUT desember 2024, oppgave 38, 2,0 poeng):</i><br><b>Riktig svar:</b><br>Lav pH i en væske tyder på overskudd av H⁺ i væsken – Riktig<br>7,35 - 7,45 er normal pH-verdi i blodplasma – Riktig<br>Redusert pCO₂ i plasma reduserer pH i blodet – Galt<br>Ved lav pH i plasma kan nyrene skille ut H⁺ ved sekresjon – Riktig<br><br>Automatisk rettet. 0.5 poeng per riktig svar.",
-   "src": "NOKUT des. 2024, oppg. 38",
-   "exonly": true
   }
  ]
 }

@@ -185,6 +185,92 @@
      true
     ]
    ]
+  },
+  {
+   "q": "Finnes normalt i urin (fire av dem skal IKKE finnes)",
+   "items": [
+    [
+     "H⁺",
+     true
+    ],
+    [
+     "Erytrocytter",
+     false
+    ],
+    [
+     "Glukose",
+     false
+    ],
+    [
+     "Albumin",
+     false
+    ],
+    [
+     "Na⁺",
+     true
+    ],
+    [
+     "Kreatinin",
+     true
+    ],
+    [
+     "Urea",
+     true
+    ],
+    [
+     "Leukocytter",
+     false
+    ]
+   ],
+   "src": "NOKUT des. 2017, oppg. 6d",
+   "exonly": true
+  },
+  {
+   "q": "Finnes normalt i urinen (fire av dem skal IKKE finnes)",
+   "items": [
+    [
+     "Leukocytter",
+     false
+    ],
+    [
+     "Glukose",
+     false
+    ],
+    [
+     "Kreatinin",
+     true
+    ],
+    [
+     "K⁺",
+     true
+    ],
+    [
+     "Na⁺",
+     true
+    ],
+    [
+     "Albumin",
+     false
+    ],
+    [
+     "Urea",
+     true
+    ],
+    [
+     "Erytrocytter",
+     false
+    ],
+    [
+     "Vann",
+     true
+    ],
+    [
+     "H⁺",
+     true
+    ]
+   ],
+   "src": "NOKUT apr. 2018, oppg. 4a",
+   "exonly": true
   }
  ],
  "open": [
@@ -213,18 +299,6 @@
    "q": "Nevn hva plasma består av.",
    "a": "<i>Sensorveiledning (NOKUT desember 2016, oppgave 1b, 2,5 poeng):</i><br>Plasma består av:<br>- vann<br>- albumin<br>- lipoproteiner (VLDL, LDL, HDL)<br>- koagulasjonsfaktorer<br>- antistoffer (immunglobuliner)<br>- elektrolytter (bl.a. Na+, K+, Cl-, Ca2+)<br>- næringsstoffer (bl.a. glukose, aminosyrer)<br>- avfallsstoffer (bl.a. kreatinin, urea)<br>- hormoner<br>- gasser (oksygen, karbondioksid)<br>- mm.<br>Det gis 0,5 poeng pr punkt av de nevnte punktene. Det er tilstrekkelig at en nevner fem punkter for full uttelling (2,5 poeng).<br>Det er ikke nødvendig å gi eksempler på hvert av punktene for å få full uttelling, men dersom en kun nevner eksempler (for eksempel eksemplene nevnt i parentes) uten å nevne det tilhørende overordnede punktet, gir det noe uttelling. Det må også gjøres en skjønnsmessig vurdering dersom noen nevner andre punkter enn dem som er tatt med i ovennevnte liste.",
    "src": "NOKUT des. 2016, oppg. 1b",
-   "exonly": true
-  },
-  {
-   "q": "Hvilke fire av de følgende komponentene skal normalt IKKE finnes i urin?\n\n   H+    erytrocytter    glukose    albumin    Na+    kreatinin    urea\n\nSide 13 av 17    leukocytter",
-   "a": "<i>Sensorveiledning (NOKUT desember 2017, oppgave 6d, 2,0 poeng):</i><br>Erytrocytter, leukocytter, glukose, albumin. (2 poeng) Det gis 0,5 poeng for hvert riktig svar. Dersom man nevner flere enn fire komponenter, skal bare de fire førstnevnte vurderes.",
-   "src": "NOKUT des. 2017, oppg. 6d",
-   "exonly": true
-  },
-  {
-   "q": "Hvilke fire av de følgende komponentene skal normalt IKKE finnes i urinen?  leukocytter                                     glukose  kreatinin                                       K+  Na    +  albumin  urea                                            erytrocytter  vann                                            H+",
-   "a": "<i>Sensorveiledning (NOKUT april 2018, oppgave 4a, 2,0 poeng):</i><br>Leukocytter, erytrocytter, albumin, glukose (2 poeng). Det gis 0,5 poeng for hvert riktig svar. Dersom man nevner flere enn fire komponenter, skal bare de fire første vurderes.",
-   "src": "NOKUT apr. 2018, oppg. 4a",
    "exonly": true
   },
   {

@@ -198,6 +198,27 @@
    "extra": [
     "1"
    ]
+  },
+  {
+   "q": "Et EKG beskriver den elektriske aktiviteten i hjertet. Hva representerer P-takken, QRS-komplekset og T-takken?",
+   "pairs": [
+    [
+     "P-takken",
+     "Depolarisering av atriene"
+    ],
+    [
+     "QRS-komplekset",
+     "Depolarisering av ventriklene"
+    ],
+    [
+     "T-takken",
+     "Repolarisering av ventriklene"
+    ]
+   ],
+   "src": "NOKUT aug. 2022, oppg. 6",
+   "img": "img/eksx_2022-08_6.jpg",
+   "exonly": true,
+   "expl": "<i>Sensorveiledning (NOKUT august 2022, oppgave 6, 2,0 poeng):</i><br><b>Riktig svar:</b><br>P-takken – Depolarisering av atriene<br>QRS-komplekset – Depolarisering av ventriklene<br>T-takken – Repolarisering av ventriklene<br><br>Manuelt rettet i WISEflow. Automatisk rettet i Inspera. 0,5 poeng per riktig, 2 poeng for alle riktige"
   }
  ],
  "fill": [
@@ -237,13 +258,6 @@
    "q": "Gjør rede for hvordan elektriske impulser sprer seg i hjertemuskulaturen og hvilken effekt disse impulsene har på hjertemuskulaturen. Redegjørelsen skal også inkludere plasseringen av de anatomiske strukturene som er involvert i denne prosessen.",
    "a": "<i>Sensorveiledning (NOKUT april 2018, oppgave 1e, 6,0 poeng):</i><br>Sinusknuten (SA-knuten, sinoatrialknuten) er en ansamling av spesialiserte hjertemuskelceller i veggen av høyre atrium som gir opphav til en spontan elektrisk impuls. (1 poeng)<br>Den elektriske impulsen sprer seg fra muskelcelle til muskelcelle i forkamrene (atriene), og dette utløser sammentrekning av atriene. (1 poeng)<br>AV-knuten (atrioventrikulærknuten) er en ansamling av spesialiserte hjertemuskelceller i overgangen mellom atriene og ventriklene. Den overfører den elektriske impulsen til ventrikkelskilleveggen via His-bunten. (1 poeng) His-bunten behøver ikke å tas med for at det skal regnes som fullgodt svar.<br>Herfra er to spesialiserte muskelbunter, høyre og venstre ledningsgren, ansvarlige for å videreformidle impulser til samtlige muskelceller i høyre og venstre ventrikkel.<br>Noen studenter kan bruke begrepet Purkinjefibrer i stedet for høyre og venstre ledningsgren i tråd med fagbeskrivelsen. Dette må også godtas. (1 poeng)<br>Den elektriske impulsen blir litt forsinket (0,1 - 0,2 sekunder) når den passerer gjennom AV- knuten. Dette innebærer at atriene først trekker seg sammen og pumper blod ned i ventriklene, før den påfølgende ventrikkelkontraksjonen sørger for å pumpe blodet videre opp og ut i aorta og lungearterien / truncus pulmonalis. En forsinkelse i AV-knuten er gunstig for å sikre tilstrekkelig fylling av ventriklene før de trekker seg sammen. (2 poeng)",
    "src": "NOKUT apr. 2018, oppg. 1e",
-   "exonly": true
-  },
-  {
-   "q": "Et EKG beskriver den elektriske aktiviteten i hjertet. Hva representerer P-takken, QRS-komplekset\nog T-takken?\nDepolarisering av Depolarisering av Repolarisering av\natriene ventriklene ventriklene\nP-takken\nQRS-komplekset\nT-takken",
-   "a": "<i>Sensorveiledning (NOKUT august 2022, oppgave 6, 2,0 poeng):</i><br><b>Riktig svar:</b><br>P-takken – Depolarisering av atriene<br>QRS-komplekset – Depolarisering av ventriklene<br>T-takken – Repolarisering av ventriklene<br><br>Manuelt rettet i WISEflow. Automatisk rettet i Inspera. 0,5 poeng per riktig, 2 poeng for alle riktige",
-   "img": "img/eksx_2022-08_6.jpg",
-   "src": "NOKUT aug. 2022, oppg. 6",
    "exonly": true
   }
  ]

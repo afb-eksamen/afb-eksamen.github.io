@@ -104,6 +104,19 @@
    "correct": 1,
    "expl": "Vasodilatasjon gir mer varmt blod fra kjernen til området.",
    "src": "NOKUT apr. 2023, oppg. 43"
+  },
+  {
+   "q": "Hvilken celletype skiller ut histamin?",
+   "options": [
+    "Mastceller",
+    "Nøytrofile granulocytter",
+    "Makrofager",
+    "Eosinofile granulocytter"
+   ],
+   "correct": 0,
+   "src": "NOKUT des. 2022, oppg. 24",
+   "exonly": true,
+   "expl": "Sensorveiledning (NOKUT desember 2022, oppgave 24, 1,0 poeng): Riktig svar: Mastceller"
   }
  ],
  "tf": [
@@ -181,12 +194,6 @@
    "q": "Beskriv funksjonen til mastceller ved en lokal inflammasjon.",
    "a": "<i>Sensorveiledning (NOKUT april 2022, oppgave 9, 4,0 poeng):</i><br>Mastceller skiller ut histamin (1 poeng), som fører til dilatasjon av arterioler og dermed økt blodstrøm. (1 poeng) Histamin gjør endotelet i kapillærene mer gjennomtrengelig (kapillærlekkasje) (1 poeng) for væske, monocytter, nøytrofile granulocytter og plasmaproteiner. (1 poeng)",
    "src": "NOKUT apr. 2022, oppg. 9",
-   "exonly": true
-  },
-  {
-   "q": "Hvilken celletype skiller ut histamin?",
-   "a": "<i>Sensorveiledning (NOKUT desember 2022, oppgave 24, 1,0 poeng):</i><br><b>Riktig svar:</b><br>Mastceller",
-   "src": "NOKUT des. 2022, oppg. 24",
    "exonly": true
   },
   {

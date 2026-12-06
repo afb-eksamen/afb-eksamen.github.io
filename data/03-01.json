@@ -200,6 +200,57 @@
    "expl": "Riktig svar ifølge sensorveiledningen: På ribosomene.",
    "src": "NOKUT des. 2023, oppg. 35",
    "exonly": true
+  },
+  {
+   "q": "I hvilket område (1–7) foregår aerob metabolisme?",
+   "options": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6",
+    "7"
+   ],
+   "correct": 6,
+   "src": "NOKUT apr. 2024, oppg. 30",
+   "img": "img/eksx_2024-04_30.jpg",
+   "exonly": true,
+   "expl": "Sensorveiledning (NOKUT april 2024, oppgave 30, 1,0 poeng): Riktig svar: 7: Mitokondrie Automatisk rettet Riktig svar: 7 Tallene skal ikke randomiseres"
+  },
+  {
+   "q": "I hvilket område (1–7) foregår translasjon av mRNA?",
+   "options": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6",
+    "7"
+   ],
+   "correct": 1,
+   "src": "NOKUT apr. 2024, oppg. 31",
+   "img": "img/eksx_2024-04_31.jpg",
+   "exonly": true,
+   "expl": "Sensorveiledning (NOKUT april 2024, oppgave 31, 1,0 poeng): Riktig svar: 2: Ribosomer Automatisk rettet Riktig svar: 2 Tallene skal ikke randomiseres."
+  },
+  {
+   "q": "I hvilket område (1–7) foregår produksjon av proteiner?",
+   "options": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6",
+    "7"
+   ],
+   "correct": 1,
+   "src": "NOKUT apr. 2024, oppg. 32",
+   "img": "img/eksx_2024-04_32.jpg",
+   "exonly": true,
+   "expl": "Sensorveiledning (NOKUT april 2024, oppgave 32, 1,0 poeng): Riktig svar: 2: Ribosomer Riktig svar: 2 Tallene skal ikke randomiseres."
   }
  ],
  "match": [
@@ -231,27 +282,6 @@
   }
  ],
  "open": [
-  {
-   "q": "I hvilket område (1-7) foregår aerob metabolisme?",
-   "a": "<i>Sensorveiledning (NOKUT april 2024, oppgave 30, 1,0 poeng):</i><br><b>Riktig svar:</b><br>7: Mitokondrie<br><br>Automatisk rettet Riktig svar: 7 Tallene skal ikke randomiseres",
-   "img": "img/eksx_2024-04_30.jpg",
-   "src": "NOKUT apr. 2024, oppg. 30",
-   "exonly": true
-  },
-  {
-   "q": "I hvilket område (1-7) foregår translasjon av mRNA?",
-   "a": "<i>Sensorveiledning (NOKUT april 2024, oppgave 31, 1,0 poeng):</i><br><b>Riktig svar:</b><br>2: Ribosomer<br><br>Automatisk rettet Riktig svar: 2 Tallene skal ikke randomiseres.",
-   "img": "img/eksx_2024-04_31.jpg",
-   "src": "NOKUT apr. 2024, oppg. 31",
-   "exonly": true
-  },
-  {
-   "q": "I hvilket område (1-7) foregår produksjon av proteiner?",
-   "a": "<i>Sensorveiledning (NOKUT april 2024, oppgave 32, 1,0 poeng):</i><br><b>Riktig svar:</b><br>2: Ribosomer<br><br>Riktig svar: 2 Tallene skal ikke randomiseres.",
-   "img": "img/eksx_2024-04_32.jpg",
-   "src": "NOKUT apr. 2024, oppg. 32",
-   "exonly": true
-  },
   {
    "q": "Beskriv hovedfunksjonen til følgende celleorganeller/cellestrukturer:<br>i. Cellekjerne<br>ii. Ribosomer<br>iii. Lysosomer",
    "a": "<i>Sensorveiledning (NOKUT desember 2018, oppgave 1a, 3 poeng):</i><br>i. <b>Cellekjerne:</b> Inneholder arvestoffet DNA, som inneholder oppskriftene på proteiner (1 poeng).<br>ii. <b>Ribosomer:</b> Her foregår proteinsyntesen – proteindannelsen (1 poeng).<br>iii. <b>Lysosomer:</b> Cellens «renholdsverk». Bryter ned makromolekyler som cellen ikke har bruk for. Andre begreper som ødelagte cellekomponenter eller mikroorganismer (f.eks. hos fagocytter) gir også poeng (1 poeng).",

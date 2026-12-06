@@ -118,6 +118,21 @@
    "expl": "Riktig svar ifølge sensorveiledningen: A.",
    "src": "NOKUT apr. 2017, oppg. 5.15",
    "exonly": true
+  },
+  {
+   "q": "I hvilket organ (1–5) skilles glukagon ut ved lav blodglukose?",
+   "options": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5"
+   ],
+   "correct": 3,
+   "src": "NOKUT des. 2021, oppg. 12",
+   "img": "img/eksx_2021-12_12.jpg",
+   "exonly": true,
+   "expl": "Sensorveiledning (NOKUT desember 2021, oppgave 12, 1,0 poeng): Automatisk rettet. Alternativ 4 er riktig."
   }
  ],
  "fill": [
@@ -182,13 +197,6 @@
    "q": "I hvilket organ produseres insulin?",
    "a": "<i>Sensorveiledning (NOKUT august 2020, oppgave 4a, 1,0 poeng):</i><br>I bukspyttkjertelen (pankreas).",
    "src": "NOKUT aug. 2020, oppg. 4a",
-   "exonly": true
-  },
-  {
-   "q": "I hvilket organ (1-5) skilles glukagon ut ved lav blodglukose?",
-   "a": "<i>Sensorveiledning (NOKUT desember 2021, oppgave 12, 1,0 poeng):</i><br>Automatisk rettet. Alternativ 4 er riktig.",
-   "img": "img/eksx_2021-12_12.jpg",
-   "src": "NOKUT des. 2021, oppg. 12",
    "exonly": true
   },
   {

@@ -27,7 +27,7 @@
   },
   {
    "q": "Fosterutviklingens perioder",
-   "a": "<b>Celledelingsperioden</b> → <b>embryonalperioden</b> (uke 2–6) → <b>fosterperioden</b>."
+   "a": "<b>Celledelingsperioden</b> → <b>embryonalperioden</b> (ca. uke 3–8) → <b>fosterperioden</b>."
   },
   {
    "q": "Brystets oppbygning",
@@ -106,7 +106,7 @@
    "q": "Hvilket utsagn er riktig?",
    "options": [
     "FSH øker kortisol",
-    "LH gir mer østrogen og progesteron",
+    "LH hemmer eggløsningen",
     "Prolaktin gir utdriving av melk",
     "Oksytocin gir sammentrekning av livmoren under fødsel"
    ],
@@ -197,12 +197,12 @@
  "open": [
   {
    "q": "Beskriv to av morkakens funksjoner.",
-   "a": "<i>Sensorveiledning (NOKUT april 2022, oppgave 30, 2 poeng):</i><br>Oppgaven: «Beskriv to av funksjonene til morkaken/placenta.»<br>Studenten skal beskrive to av de følgende funksjonene:<br>• Gassutveksling mellom morens og fosterets blod. Diffusjon av CO2 fra fosterets blod til morens blod. Diffusjon av O2 fra morens blod til fosterets blod.<br>• Det skjer et opptak av næring og andre stoffer fra morens blod til fosterets blod<br>• Det skjer en utskillelse av avfallsstoffer fra fosterets blod til morens blod<br>• Det produseres hormoner (hCG og østrogener)<br>• Placenta kan blokkere for giftige stoffer<br>• Placenta kan blokkere for mikroorganismer",
+   "a": "<i>Sensorveiledning (NOKUT april 2022, oppgave 30, 2 poeng):</i><br><b>Svar:</b><br>Studenten skal beskrive to av de følgende funksjonene:<br>• Gassutveksling mellom morens og fosterets blod. Diffusjon av CO2 fra fosterets blod til morens blod. Diffusjon av O2 fra morens blod til fosterets blod.<br>• Det skjer et opptak av næring og andre stoffer fra morens blod til fosterets blod<br>• Det skjer en utskillelse av avfallsstoffer fra fosterets blod til morens blod<br>• Det produseres hormoner (hCG og østrogener)<br>• Placenta kan blokkere for giftige stoffer<br>• Placenta kan blokkere for mikroorganismer",
    "src": "NOKUT aug. 2018; apr. 2022, oppg. 30; apr. 2024"
   },
   {
    "q": "Beskriv det som skjer i fødselens tre faser.",
-   "a": "<i>Sensorveiledning (NOKUT desember 2024, oppgave 49, 3 poeng):</i><br>Oppgaven: «Beskriv det som skjer i fødselens tre faser.»<br>Åpningstiden: Livmorhalsen utvides, slik at åpningen blir stor nok til at barnet kan fødes. (1 poeng) Utdrivningstiden: Barnet fødes ved hjelp av kraftige kontraksjoner av livmoren (rier) og kontraksjon av kvinnens bukmuskler. (1 poeng) Etterbyrdstiden: Tiden etter at barnet er født og til placenta støtes ut. (1 poeng)",
+   "a": "<i>Sensorveiledning (NOKUT desember 2024, oppgave 49, 3 poeng):</i><br><b>Svar:</b><br>Åpningstiden: Livmorhalsen utvides, slik at åpningen blir stor nok til at barnet kan fødes. (1 poeng) Utdrivningstiden: Barnet fødes ved hjelp av kraftige kontraksjoner av livmoren (rier) og kontraksjon av kvinnens bukmuskler. (1 poeng) Etterbyrdstiden: Tiden etter at barnet er født og til placenta støtes ut. (1 poeng)",
    "src": "NOKUT des. 2024, oppg. 49; aug. 2020"
   },
   {

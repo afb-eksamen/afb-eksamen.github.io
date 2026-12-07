@@ -63,7 +63,7 @@ window.QZ.push(...[
 "h": "NOKUT apr. 2018",
 "img": "img/eks_ore_apr18.jpg",
 "q": "Fyll inn: Hva heter struktur *4–6* på figuren av _øret_, og hva gjør de?",
-"c": "4: {{^Ambolten|ambolt|incus|stigboyle|stapes|oreknokl}}. Overfører og forsterker svingningene til det ovale vinduet.\n5: {{^Hørsels- og likevektsnerven|vestibulocochlear|horselsnerv|horsels og likevekt|nerve}}. Den 8. hjernenerven. Leder signaler fra sneglehuset og likevektsorganet til hjernen.\n6: {{^Sneglehuset|snegle|cochlea|koklea!nerve|vestibulo}}. Inneholder hårcellene som omdanner lyd til nerveimpulser.",
+"c": "4: {{^Ambolten|ambolt|incus!stigboyle|stapes|hammer}}. Overfører og forsterker svingningene til det ovale vinduet.\n5: {{^Hørsels- og likevektsnerven|vestibulocochlear|horselsnerv|horsels og likevekt|nerve}}. Den 8. hjernenerven. Leder signaler fra sneglehuset og likevektsorganet til hjernen.\n6: {{^Sneglehuset|snegle|cochlea|koklea!nerve|vestibulo}}. Inneholder hårcellene som omdanner lyd til nerveimpulser.",
 "d": "4: Ambolten / stigbøylen (øreknoklene) · 5: Hørsels- og likevektsnerven (n. vestibulocochlearis) · 6: Sneglehuset (cochlea)"
 },
 {
@@ -184,8 +184,8 @@ window.QZ.push(...[
 "h": "NOKUT apr. 2017",
 "img": "img/eks_nyre_apr17.jpg",
 "q": "Fyll inn: Hva heter struktur *1–3* på figuren av _nyren_, og hva gjør de?",
-"c": "1: {{^Nyrebarken|nyrebark|cortex|korteks|bark!marg|medulla|bekken|pelvis}}. Ytre del av nyren. Her ligger glomeruli.\n2: {{^Nyremargen|nyremarg|medulla|pyramide|marg!bark|cortex}}. Indre del med Henles sløyfer og samlerør.\n3: {{^Nyrearterien|nyrearteri|arteria renalis|a renalis|renalis arteri!ven|nyreven|vena}}. Fører oksygenrikt blod fra aorta til nyren.",
-"d": "1: Nyrebarken (cortex) · 2: Nyremargen (medulla, nyrepyramide) · 3: Nyrearterien (a. renalis)"
+"c": "1: {{^Nyremargen|nyremarg|medulla|pyramide|nyrepyramide|marg!bark|cortex}}. Indre del (nyrepyramidene) med Henles sløyfer og samlerør.\n2: {{^Nyrekapselen|nyrekapsel|kapsel|nyrebark|nyrebarken|cortex|bark!marg|medulla}}. Bindevevshinnen ytterst rundt nyren (nyrebarken godtas også).\n3: {{^Nyrearterien|nyrearteri|arteria renalis|a renalis|renalis arteri!ven|nyreven|vena}}. Fører oksygenrikt blod fra aorta til nyren.",
+"d": "1: Nyremargen (medulla, nyrepyramide) · 2: Nyrekapselen (nyrebarken/cortex godtas) · 3: Nyrearterien (a. renalis)"
 },
 {
 "t": "Nyrer",
@@ -193,8 +193,8 @@ window.QZ.push(...[
 "h": "NOKUT apr. 2017",
 "img": "img/eks_nyre_apr17.jpg",
 "q": "Fyll inn: Hva heter struktur *4–6* på figuren av _nyren_, og hva gjør de?",
-"c": "4: {{^Nyrevenen|nyreven|vena renalis|v renalis!arteri|bekken|pelvis}}. Fører blodet fra nyren til nedre hulvene.\n5: {{^Nyrebekkenet|nyrebekken|pelvis renalis|pelvis!bark|cortex|ven|vena|nyreven}}. Samler urinen fra nyrekalkene.\n6: {{^Urinlederen|urinleder|ureter!urethra|urinror}}. Fører urinen ned til urinblæren.",
-"d": "4: Nyrevenen (v. renalis) · 5: Nyrebekkenet (pelvis renalis) · 6: Urinlederen (ureter)"
+"c": "4: {{^Nyrebekkenet|nyrebekken|pelvis renalis|pelvis!bark|cortex|ven|vena|nyreven}}. Samler urinen fra nyrekalkene og leder den til urinlederen.\n5: {{^Nyrekalk|nyrekalken|nyrekalker|calyx|calyces|kalk!bekken|pelvis}}. Samler urinen fra spissen av nyrepyramidene.\n6: {{^Urinlederen|urinleder|ureter!urethra|urinror}}. Fører urinen ned til urinblæren.",
+"d": "4: Nyrebekkenet (pelvis renalis) · 5: Nyrekalk (calyx) · 6: Urinlederen (ureter)"
 },
 {
 "t": "Nyrer",
@@ -211,8 +211,8 @@ window.QZ.push(...[
 "h": "NOKUT aug. 2017–2019",
 "img": "img/eks_nefron.jpg",
 "q": "Fyll inn: Hva heter struktur *1–4* på figuren av _nefronet_, og hva gjør de?",
-"c": "1: {{^Arteriol}}. Afferent arteriol fører blod inn til glomerulus, efferent arteriol fører det ut.\n2: {{^Proksimale tubulus|proksimal|proximal!distal}}. Tar tilbake det meste av vann, salter, all glukose og aminosyrer.\n3: {{^Arteriol}}. Afferent arteriol fører blod inn til glomerulus, efferent arteriol fører det ut.\n4: {{^Henles sløyfe|henle}}. Lager høy osmolaritet i nyremargen, slik at urinen kan konsentreres.",
-"d": "1: Arteriol (afferent / efferent) · 2: Proksimale tubulus · 3: Arteriol (afferent / efferent) · 4: Henles sløyfe"
+"c": "1: {{^Fraførende arteriol|fraforende arteriol|efferent arteriol|efferent|fraforende|arteriol!tilforende|afferent}}. Fører blodet ut fra glomerulus.\n2: {{^Distale tubulus|distal!proksimal|proximal}}. Finjusterer Na⁺ og K⁺ (aldosteron) og vann (ADH). Den ligger inntil arteriolene ved glomerulus.\n3: {{^Tilførende arteriol|tilforende arteriol|afferent arteriol|afferent|tilforende|arteriol!fraforende|efferent}}. Fører blodet inn til glomerulus.\n4: {{^Henles sløyfe|henle}}. Lager høy osmolaritet i nyremargen, slik at urinen kan konsentreres.",
+"d": "1: Fraførende (efferent) arteriol · 2: Distale tubulus · 3: Tilførende (afferent) arteriol · 4: Henles sløyfe"
 },
 {
 "t": "Nyrer",
@@ -220,8 +220,8 @@ window.QZ.push(...[
 "h": "NOKUT aug. 2017–2019",
 "img": "img/eks_nefron.jpg",
 "q": "Fyll inn: Hva heter struktur *5–8* på figuren av _nefronet_, og hva gjør de?",
-"c": "5: {{^Bowmans kapsel|bowman}}. Omgir glomerulus og samler opp filtratet (primærurin).\n6: {{^Glomerulus|glomerul|kapillarnoste}}. Kapillærnøste der blodet filtreres over til Bowmans rom.\n7: {{^Distale tubulus|distal!proksimal}}. Finjusterer Na⁺ og K⁺ (aldosteron) og vann (ADH).\n8: {{^Samlerør|samleror}}. Samler urin fra mange nefroner. ADH styrer hvor mye vann som tas tilbake.",
-"d": "5: Bowmans kapsel · 6: Glomerulus · 7: Distale tubulus · 8: Samlerør"
+"c": "5: {{^Bowmans kapsel|bowman}}. Omgir glomerulus og samler opp filtratet (primærurin).\n6: {{^Glomerulus|glomerul|kapillarnoste}}. Kapillærnøste der blodet filtreres over til Bowmans rom.\n7: {{^Proksimale tubulus|proksimal|proximal!distal}}. Tar tilbake det meste av vann og salter, og all glukose og aminosyrer.\n8: {{^Samlerør|samleror}}. Samler urin fra mange nefroner. ADH styrer hvor mye vann som tas tilbake.",
+"d": "5: Bowmans kapsel · 6: Glomerulus · 7: Proksimale tubulus · 8: Samlerør"
 },
 {
 "t": "Fordøyelse",
@@ -247,8 +247,8 @@ window.QZ.push(...[
 "h": "NOKUT aug. 2020",
 "img": "img/eks_fordoy_aug20.jpg",
 "q": "Fyll inn: Hva heter struktur *7–9* på figuren av _fordøyelsessystemet_, og hva gjør de?",
-"c": "7: {{^Colon ascendens|ascendens|tykktarm|colon|kolon!transvers|descendens|sigmoid}}. Den oppadstigende delen av tykktarmen på høyre side.\n8: {{^Appendix|appendiks|blindtarmsvedheng|blindtarm}}. Lite vedheng på blindtarmen med lymfatisk vev.\n9: {{^Endetarmen|endetarm|rektum|rectum}}. Lagrer avføringen før tømming.",
-"d": "7: Colon ascendens (tykktarmen) · 8: Appendix (blindtarmsvedhenget) · 9: Endetarmen (rektum)"
+"c": "7: {{^Colon transversum|transversum|tversgående tykktarm|tverrgående tykktarm|tykktarm|tykktarmen|colon|kolon|ascendens!descendens|sigmoid}}. Den tverrgående delen av tykktarmen (sensorveiledningen godtar også «tykktarm/colon»).\n8: {{^Appendix|appendiks|blindtarmsvedheng|blindtarm}}. Lite vedheng på blindtarmen med lymfatisk vev.\n9: {{^Endetarmen|endetarm|rektum|rectum}}. Lagrer avføringen før tømming.",
+"d": "7: Colon transversum (tykktarmen) · 8: Appendix (blindtarmsvedhenget) · 9: Endetarmen (rektum)"
 },
 {
 "t": "Fordøyelse",
@@ -619,7 +619,7 @@ window.QZ.push(...[
 ]
 ],
 "n": 4,
-"d": "2, 4, 7 og 8 (proksimale tubulus, Henles sløyfe, distale tubulus og samlerør)",
+"d": "2, 4, 7 og 8 (distale tubulus, Henles sløyfe, proksimale tubulus og samlerør)",
 "e": "Mesteparten tas tilbake i proksimale tubulus. Finjusteringen med aldosteron og ADH skjer i distale tubulus og samlerør."
 },
 {

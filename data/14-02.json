@@ -92,7 +92,7 @@
     "1, 3, 5 og 6"
    ],
    "correct": 1,
-   "expl": "Reabsorpsjon skjer i tubulussystemet: proksimale tubulus, Henles sløyfe, distale tubulus og samlerør (2, 4, 7 og 8).",
+   "expl": "Reabsorpsjon skjer i tubulussystemet: distale tubulus (2), Henles sløyfe (4), proksimale tubulus (7) og samlerør (8).",
    "src": "NOKUT des. 2024, oppg. 29",
    "img": "img/eks_nefron_des24.jpg"
   },
@@ -105,7 +105,7 @@
     "1 og 3"
    ],
    "correct": 1,
-   "expl": "2 proksimale tubulus, 4 Henles sløyfe, 7 distale tubulus og 8 samlerør.",
+   "expl": "2 distale tubulus, 4 Henles sløyfe, 7 proksimale tubulus og 8 samlerør.",
    "src": "NOKUT des. 2022, oppg. 32",
    "img": "img/eks_nefron.jpg"
   },
@@ -298,7 +298,7 @@
    "q": "Navngi de åtte nummererte strukturene på figuren av nefronet. (4 p)",
    "src": "NOKUT aug. 2017, oppg. 3a; aug. 2018, oppg. 3a; aug. 2019, oppg. 3a",
    "img": "img/eks_nefron.jpg",
-   "a": "4 p etter antall riktige (8 gir 4 p, 6–7 gir 3 p, 4–5 gir 2 p, 2–3 gir 1 p):<br>1 og 3 <b>Arteriolene</b> (afferent og efferent arteriol)<br>2 <b>Proksimale tubulus</b><br>4 <b>Henles sløyfe</b><br>5 <b>Bowmans kapsel</b><br>6 <b>Glomerulus</b><br>7 <b>Distale tubulus</b><br>8 <b>Samlerør</b>"
+   "a": "4 p etter antall riktige (8 gir 4 p, 6–7 gir 3 p, 4–5 gir 2 p, 2–3 gir 1 p):<br>1 <b>Fraførende (efferent) arteriol</b><br>2 <b>Distale tubulus</b><br>3 <b>Tilførende (afferent) arteriol</b><br>4 <b>Henles sløyfe</b><br>5 <b>Bowmans kapsel</b><br>6 <b>Glomerulus</b><br>7 <b>Proksimale tubulus</b><br>8 <b>Samlerør</b>"
   }
  ],
  "tf": []

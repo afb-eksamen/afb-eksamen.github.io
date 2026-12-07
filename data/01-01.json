@@ -7,43 +7,35 @@
   },
   {
    "q": "Sagittalplan",
-   "a": "Deler kroppen i <b>høyre og venstre</b> del. Som en pil skutt inn forfra.",
-   "img": "img/sagittalplan.jpg"
+   "a": "Deler kroppen i <b>høyre og venstre</b> del. Som en pil skutt inn forfra."
   },
   {
    "q": "Frontalplan (koronalplan)",
-   "a": "Deler kroppen i <b>fremre og bakre</b> del. Parallelt med pannen.",
-   "img": "img/frontalplan.jpg"
+   "a": "Deler kroppen i <b>fremre og bakre</b> del. Parallelt med pannen."
   },
   {
    "q": "Transversalplan (horisontalplan)",
-   "a": "Deler kroppen i <b>øvre og nedre</b> del. Tverrsnitt, som på CT.",
-   "img": "img/horisontalplan.jpg"
+   "a": "Deler kroppen i <b>øvre og nedre</b> del. Tverrsnitt, som på CT."
   },
   {
    "q": "Medial / lateral",
-   "a": "<b>Nærmere / lenger fra midtlinjen.</b> Brystbeinet ligger medialt for kragebeinet.",
-   "img": "img/medial_lateral.jpg"
+   "a": "<b>Nærmere / lenger fra midtlinjen.</b> Brystbeinet ligger medialt for kragebeinet."
   },
   {
    "q": "Anterior / posterior",
-   "a": "<b>Foran / bak.</b> Brystbeinet ligger anteriort for hjertet.",
-   "img": "img/anterior_posterior.jpg"
+   "a": "<b>Foran / bak.</b> Brystbeinet ligger anteriort for hjertet."
   },
   {
    "q": "Ventral / dorsal",
-   "a": "<b>Buksiden / ryggsiden.</b> Hos mennesker det samme som anterior / posterior.",
-   "img": "img/ventral_dorsal.jpg"
+   "a": "<b>Buksiden / ryggsiden.</b> Hos mennesker det samme som anterior / posterior."
   },
   {
    "q": "Superior / inferior (kranial / kaudal)",
-   "a": "<b>Over / under</b> (mot hodet / mot halen).",
-   "img": "img/superior_inferior.jpg"
+   "a": "<b>Over / under</b> (mot hodet / mot halen)."
   },
   {
    "q": "Proksimal / distal",
-   "a": "<b>Nærmere / lenger fra festet</b> til kroppen. Brukes mest om armer og bein.",
-   "img": "img/proksimal_distal.jpg"
+   "a": "<b>Nærmere / lenger fra festet</b> til kroppen. Brukes mest om armer og bein."
   },
   {
    "q": "Dexter / sinister",
@@ -51,8 +43,7 @@
   },
   {
    "q": "Humerus (overarmsbeinet) ligger … for radius (spolebeinet)",
-   "a": "<b>Proksimalt.</b> Overarmsbeinet (humerus) er nærmere skulderen.",
-   "img": "img/humerus_radius.jpg"
+   "a": "<b>Proksimalt.</b> Overarmsbeinet (humerus) er nærmere skulderen."
   },
   {
    "q": "Clavicula (kragebeinet) ligger … for columna (ryggsøylen)",
@@ -72,28 +63,23 @@
   },
   {
    "q": "Midtsagittalplanet",
-   "a": "Sagittalplanet som deler kroppen i to <b>like</b> halvdeler.",
-   "img": "img/sagittalplan.jpg"
+   "a": "Sagittalplanet som deler kroppen i to <b>like</b> halvdeler."
   },
   {
    "q": "Eksempel: medial",
-   "a": "Brystbeinet (sternum) ligger <b>medialt</b> for kragebeinet (clavicula).",
-   "img": "img/medial_lateral.jpg"
+   "a": "Brystbeinet (sternum) ligger <b>medialt</b> for kragebeinet (clavicula)."
   },
   {
    "q": "Eksempel: anterior",
-   "a": "Brystbeinet (sternum) ligger <b>anteriort</b> for hjertet.",
-   "img": "img/ventral_dorsal.jpg"
+   "a": "Brystbeinet (sternum) ligger <b>anteriort</b> for hjertet."
   },
   {
    "q": "Eksempel: superior",
-   "a": "Hjertet ligger <b>superiort</b> for mellomgulvet (diafragma).",
-   "img": "img/superior_inferior.jpg"
+   "a": "Hjertet ligger <b>superiort</b> for mellomgulvet (diafragma)."
   },
   {
    "q": "Eksempel: distal",
-   "a": "Albuen er <b>distal</b> for skulderen.",
-   "img": "img/proksimal_distal.jpg"
+   "a": "Albuen er <b>distal</b> for skulderen."
   }
  ],
  "deep": [

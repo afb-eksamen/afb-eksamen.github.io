@@ -7,15 +7,15 @@
   },
   {
    "q": "Hemostasens tre trinn",
-   "a": "1 <b>Vasokonstriksjon</b> → 2 <b>blodplateplugg</b> → 3 <b>koagulasjon</b>.<img class=\"fimg\" src=\"img/hemostase_trinn.jpg\" alt=\"Hemostasens trinn: sammentrekning av blodkar, primær hemostase, sekundær hemostase og stabilt fibrinnettverk\">"
+   "a": "1 <b>Vasokonstriksjon</b> → 2 <b>blodplateplugg</b> → 3 <b>koagulasjon</b>."
   },
   {
    "q": "Blodplatepluggen",
-   "a": "Trombocytter treffer <b>kollagen</b>, aktiveres, blir klebrige og skiller ut stoffer (ADP, tromboksan) som aktiverer flere.<img class=\"fimg\" src=\"img/hemostase_trinn.jpg\" alt=\"Hemostasens trinn: sammentrekning av blodkar, primær hemostase, sekundær hemostase og stabilt fibrinnettverk\">"
+   "a": "Trombocytter treffer <b>kollagen</b>, aktiveres, blir klebrige og skiller ut stoffer (ADP, tromboksan) som aktiverer flere."
   },
   {
    "q": "Koagulasjonen",
-   "a": "Koagulasjonsfaktorene reagerer med hverandre i en kaskade, og plasmaproteinet <b>fibrinogen</b> blir til <b>fibrin</b>, som lager nett rundt pluggen.<img class=\"fimg\" src=\"img/hemostase_trinn.jpg\" alt=\"Hemostasens trinn: sammentrekning av blodkar, primær hemostase, sekundær hemostase og stabilt fibrinnettverk\">"
+   "a": "Koagulasjonsfaktorene reagerer med hverandre i en kaskade, og plasmaproteinet <b>fibrinogen</b> blir til <b>fibrin</b>, som lager nett rundt pluggen."
   },
   {
    "q": "Fibrinolyse",
@@ -27,7 +27,7 @@
   },
   {
    "q": "Primær og sekundær hemostase",
-   "a": "<b>Primær:</b> vasokonstriksjon + blodplateplugg. <b>Sekundær:</b> koagulasjon.<img class=\"fimg\" src=\"img/hemostase_trinn.jpg\" alt=\"Hemostasens trinn: sammentrekning av blodkar, primær hemostase, sekundær hemostase og stabilt fibrinnettverk\">"
+   "a": "<b>Primær:</b> vasokonstriksjon + blodplateplugg. <b>Sekundær:</b> koagulasjon."
   },
   {
    "q": "Endotelin",
@@ -43,7 +43,7 @@
   },
   {
    "q": "Blodkoagel består av",
-   "a": "Blodplateplugg + fibrin + erytrocytter.<br><br>(Fibrinnettet holder blodplatene og de røde blodcellene sammen til en fast propp.)<img class=\"fimg\" src=\"img/hemostase_trinn.jpg\" alt=\"Hemostasens trinn: sammentrekning av blodkar, primær hemostase, sekundær hemostase og stabilt fibrinnettverk\">"
+   "a": "Blodplateplugg + fibrin + erytrocytter.<br><br>(Fibrinnettet holder blodplatene og de røde blodcellene sammen til en fast propp.)"
   }
  ],
  "deep": [

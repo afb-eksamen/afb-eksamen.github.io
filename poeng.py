@@ -1,17 +1,17 @@
 import json, re
 P = json.load(open(__file__.rsplit('/', 1)[0] + '/poeng.json'))
 MND = dict(jan=1, feb=2, apr=4, mai=5, jun=6, aug=8, sep=9, okt=10, nov=11, des=12)
-RE = re.compile(r'(jan|feb|apr|mai|jun|aug|sep|okt|nov|des)\.?\s+(20\d\d)(?:[^;]*?oppg\.\s*(\d[\d.]*[a-h]?(?:\s*[–-]\s*[\d.]*[a-h]?)?))?')
+RE = re.compile(r'(jan|feb|apr|mai|jun|aug|sep|okt|nov|des)\.?\s+(20\d\d)(?:[^;]*?oppg\.\s*(\d[\d.]*[a-k]?(?:\s*[–-]\s*[\d.]*[a-k]?)?))?')
 
 def expand(lab):
     lab = re.sub(r'\(.*?\)', '', lab).strip().rstrip(',.')
     m = re.match(r'^(\d+)\.(\d+)\s*[–-]\s*(\d+)\.(\d+)$', lab)
     if m: return [f'{m[1]}.{i}' for i in range(int(m[2]), int(m[4]) + 1)]
-    m = re.match(r'^(\d+)([a-h])\s*[–-]\s*([a-h])$', lab)
+    m = re.match(r'^(\d+)([a-k])\s*[–-]\s*([a-k])$', lab)
     if m: return [m[1] + chr(c) for c in range(ord(m[2]), ord(m[3]) + 1)]
     m = re.match(r'^(\d+)\s*[–-]\s*(\d+)$', lab)
     if m: return [str(i) for i in range(int(m[1]), int(m[2]) + 1)]
-    m = re.match(r'^(\d+(?:\.\d+)?[a-h]?)', lab)
+    m = re.match(r'^(\d+(?:\.\d+)?[a-k]?)', lab)
     return [m[1]] if m else []
 
 def points(src):

@@ -64,7 +64,7 @@ main{max-width:1400px;margin:0 auto;padding:22px max(2.5vw,14px) 60px}
 .btn.kan[aria-pressed=true]{background:var(--hl);border-color:#a9bd00;color:#3a0300}
 .btn.star[aria-pressed=true]{color:#bd0100;border-color:#bd0100}
 .count{color:var(--mute);font-size:14px;margin-left:auto;white-space:nowrap}
-.card.flip:has(.aimg:not([hidden])){min-height:min(68vh,540px)}
+.card.flip:has(.back .aimg:not([hidden])),.card:not(.flip):has(.front .aimg:not([hidden])){min-height:min(68vh,540px)}
 .stage{display:grid;place-items:center;perspective:1600px;margin-top:clamp(32px,6vw,88px)}
 .card{width:min(760px,100%);min-height:min(48vh,360px);position:relative;transform-style:preserve-3d;transition:transform .45s cubic-bezier(.2,.7,.3,1);cursor:pointer}
 .card.flip{transform:rotateY(180deg)}
@@ -300,6 +300,7 @@ label.chk{display:flex!important;flex-direction:row;align-items:center;gap:8px;f
 .ctrl.main .btn.pri{min-width:120px}
 .ctrl.tools{gap:2px 4px;margin-top:6px}
 .tl{background:none;border:0;padding:8px 10px;border-radius:8px;color:var(--mute);font-size:14px;font-weight:500;cursor:pointer}
+.card.drophot .face{outline:3px dashed var(--red);outline-offset:-6px}
 .tl.imgadd{display:inline-flex;align-items:center;gap:6px;color:var(--red)}.tl.imgadd:hover{background:rgba(212,0,0,.07)}.tl.imgadd:focus-within{outline:2px solid var(--blue);outline-offset:2px}
 .tl:hover{background:var(--soft);color:var(--ink)}.tl.on{background:var(--hlbg);color:var(--ink);font-weight:600}
 .tl[aria-pressed=true]{color:var(--ink);font-weight:600}
@@ -382,13 +383,13 @@ label.chk{display:flex!important;flex-direction:row;align-items:center;gap:8px;f
 @media(max-width:300px){body nav a{font-size:11px!important;padding:8px 2px!important}}
 .pause{position:fixed;z-index:60;right:18px;bottom:18px;width:min(420px,calc(100vw - 24px));background:rgba(255,250,242,.55);-webkit-backdrop-filter:blur(14px) saturate(1.3);backdrop-filter:blur(14px) saturate(1.3);border:1px solid rgba(255,255,255,.6);border-radius:24px;box-shadow:0 18px 40px -20px rgba(60,10,0,.35);padding:16px 18px 16px 10px;display:flex;gap:14px;align-items:center;transform:translateY(24px) scale(.96);opacity:0;transition:transform .45s cubic-bezier(.2,.9,.3,1.3),opacity .3s}
 .pause.on{transform:none;opacity:1}
-.pause .pzem{width:110px;height:110px;flex:none;display:grid;place-items:center;font-size:78px;line-height:1;animation:pbob 2.6s ease-in-out infinite}
+.pause img{width:150px;height:150px;object-fit:contain;flex:none;animation:pbob 2.6s ease-in-out infinite}
 .pause p{margin:0;padding-right:18px;font-size:16px;line-height:1.4;color:var(--ink,#3a0300);font-weight:600}
 .pause .btn{padding:8px 16px;font-size:14px;min-height:0}
 .pause .px{position:absolute;top:6px;right:8px;border:0;background:none;font-size:20px;line-height:1;color:var(--mute);cursor:pointer;padding:6px}
 @keyframes pbob{0%,100%{transform:translateY(0) rotate(-2deg)}50%{transform:translateY(-6px) rotate(2deg)}}
-@media(max-width:600px){.pause{left:12px;right:12px;bottom:12px;width:auto}.pause .pzem{width:84px;height:84px;font-size:60px}}
-@media(prefers-reduced-motion:reduce){.pause,.pause .pzem{transition:none;animation:none}}
+@media(max-width:600px){.pause{left:12px;right:12px;bottom:12px;width:auto}.pause img{width:118px;height:118px}}
+@media(prefers-reduced-motion:reduce){.pause,.pause img{transition:none;animation:none}}
 .zhide{margin:0 0 0 auto;background:none;border:0;padding:6px 0;color:var(--mute);font-size:14px;cursor:pointer;text-decoration:underline;text-underline-offset:3px}.zhide:hover{color:var(--red)}.zhidnote{margin:-4px 0 12px;font-size:14px;color:var(--mute)}.linkbtn{background:none;border:0;padding:0;color:#5f7000;font:inherit;font-weight:600;text-decoration:underline;cursor:pointer}
 .ztbw{margin:12px 0 4px;overflow-x:auto}.ztb{border-collapse:collapse;font-size:13px;line-height:1.3;width:100%}.ztb th{text-align:left;font-weight:700;padding:4px 8px 4px 0;border-bottom:1px solid #ddd;white-space:nowrap}.ztb td{padding:3px 8px 3px 0;border-bottom:1px solid #eee;vertical-align:top}.ztb td:nth-child(4){white-space:nowrap;text-align:right;padding-right:12px}.ztb th:nth-child(4){text-align:right;padding-right:12px}.ztbn{font-size:12px;font-style:italic;color:var(--mute);margin:6px 0 0!important}
 @media(max-width:600px){.ztb{font-size:12px}.ztb th:nth-child(3),.ztb td:nth-child(3){display:none}.ztb td:nth-child(2){min-width:92px}.ztb td:last-child{min-width:96px}.ztb td,.ztb th{padding-right:6px!important}.ztb td:nth-child(2){min-width:84px}}
@@ -589,19 +590,19 @@ function deck(){let c=allCards();if(S.ch)c=c.filter(x=>x.ch==S.ch);if(S.ch&&S.se
 function vFlash(){
  const d=deck();if(S.i>=d.length)S.i=Math.max(0,d.length-1);const c=d[S.i];const nDue=(()=>{let a=allCards();if(S.ch)a=a.filter(x=>x.ch==S.ch);if(S.ch&&S.sec>=0)a=a.filter(x=>x.si==S.sec);return dueCount(a)})();
  app.innerHTML=`<div class="bar">${chapterSel(true)}${S.ch?secSel():''}<div class="seg" role="group" aria-label="Utvalg">${[['rep',`Repeter${nDue?` <span class="duen">${nDue}</span>`:''}`],['alle','Alle'],['ikke','Ikke lært'],['stjerne',STARSVG],['mine','Mine kort']].map(([v,l])=>`<button data-m="${v}" aria-pressed="${S.mode==v}"${v=='stjerne'?' aria-label="Stjernemerkede kort" title="Stjernemerkede kort"':''}>${l}</button>`).join('')}</div></div>
- ${c?`<div class="stage"><div class="card ${S.flip?'flip':''} ${known.has(c.id)?'known':''}" id="card" tabindex="0" role="button" aria-label="Snu kortet"><div class="face front"><span class="lab">${c.ch?c.ch+". ":""}${esc(c.cht)} · ${esc(c.sec)}${c.edited?" · redigert av deg":""}</span><div class="q">${c.q}</div><span class="hint">Trykk for å snu</span></div><div class="face back"><span class="lab">Svar</span><div class="a">${c.a}</div><img class="aimg" id="aimg" alt="Eget bilde" hidden></div></div></div>
+ ${c?`<div class="stage"><div class="card ${S.flip?'flip':''} ${known.has(c.id)?'known':''}" id="card" tabindex="0" role="button" aria-label="Snu kortet"><div class="face front"><span class="lab">${c.ch?c.ch+". ":""}${esc(c.cht)} · ${esc(c.sec)}${c.edited?" · redigert av deg":""}</span><div class="q">${c.q}</div><img class="aimg" id="qimg" alt="Eget bilde" hidden><span class="hint">Trykk for å snu</span></div><div class="face back"><span class="lab">Svar</span><div class="a">${c.a}</div><img class="aimg" id="aimg" alt="Eget bilde" hidden></div></div></div>
  <div class="prog"><i style="width:${(S.i+1)/d.length*100}%"></i></div><div class="count c2">${S.i+1} / ${d.length}</div>
  <div class="ctrl main" id="navrow"><button class="btn" id="prev" aria-label="Forrige kort">←</button><button class="btn pri" id="flipB">${S.flip?'Snu tilbake':'Snu'}</button><button class="btn" id="next" aria-label="Neste kort">→</button></div>
  <div class="raterow" id="raterow" ${S.flip?'':'hidden'}><div class="rbtns">${[['Kan ikke','r0',0],['Usikker','r1',1],['Kan','r2',2]].map(([l,cl,r])=>`<button class="rb ${cl}" data-rate="${r}" title="Kommer igjen om ${ivLabel(c.id,r)}"><b>${l}</b></button>`).join('')}</div></div>
- <div class="ctrl tools"><button class="tl star" id="star" aria-pressed="${stars.has(c.id)}" aria-label="Stjernemerk" title="Stjernemerk">${stars.has(c.id)?STARSVG:STARSVG0}</button><button class="tl" id="shuf">Stokk</button><button class="tl" id="edit">Rediger</button><label class="tl imgadd" title="Legg til et eget bilde på baksiden av kortet"><svg viewBox="0 0 24 24" width="19" height="19" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M14 4H6a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-7"/><circle cx="9" cy="9.5" r="1.6"/><path d="M20 16l-4.5-4.5L6 20"/><path d="M19 2.5v6M16 5.5h6"/></svg><span>Legg til bilde</span><input type="file" accept="image/*" id="fimgIn" hidden></label><button class="tl" id="newc">+ Nytt kort</button></div>`
+ <div class="ctrl tools"><button class="tl star" id="star" aria-pressed="${stars.has(c.id)}" aria-label="Stjernemerk" title="Stjernemerk">${stars.has(c.id)?STARSVG:STARSVG0}</button><button class="tl" id="shuf">Stokk</button><button class="tl" id="edit">Rediger</button><label class="tl imgadd" title="Legg til et eget bilde på baksiden av kortet"><svg viewBox="0 0 24 24" width="19" height="19" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M14 4H6a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-7"/><circle cx="9" cy="9.5" r="1.6"/><path d="M20 16l-4.5-4.5L6 20"/><path d="M19 2.5v6M16 5.5h6"/></svg><span>Legg til bilde</span><input type="file" accept="image/*" id="fimgIn" hidden></label><button class="tl" id="fimgDel" hidden>Fjern bildet</button><button class="tl" id="newc">+ Nytt kort</button></div>`
  :`<div class="empty">${S.mode=='ikke'?'Du kan alle kortene i dette utvalget. Bra jobbet!':S.mode=='stjerne'?'Ingen stjernemerkede kort her ennå.':S.mode=='mine'?'Du har ikke laget eller redigert noen kort her ennå.':S.mode=='rep'?repEmpty():'Ingen kort her ennå.'}<p><button class="btn pri" id="newc">+ Lag et nytt kort</button></p></div>`}${S.mode=='mine'?`<p class="acctp">${acctLine()}</p>`:''}`;
  bindSel(vFlash);
  app.querySelectorAll('[data-m]').forEach(b=>b.onclick=()=>{S.mode=b.dataset.m;S.i=0;S.flip=false;save();vFlash()});
  $('#newc').onclick=()=>openEditor(null);
- if(!c)return;
+ if(!c){FLASHPASTE=null;return}
  $('#edit').onclick=()=>openEditor(c);
  persist();
- const flip=()=>{S.flip=!S.flip;$('#card').classList.toggle('flip',S.flip);$('#flipB').textContent=S.flip?'Snu tilbake':'Snu';$('#raterow').hidden=!S.flip;if(S.flip)requestAnimationFrame(()=>{const r=$('#raterow').getBoundingClientRect();if(r.bottom>innerHeight)window.scrollBy({top:r.bottom-innerHeight+12,behavior:'smooth'})})};
+ const flip=()=>{S.flip=!S.flip;$('#card').classList.toggle('flip',S.flip);$('#flipB').textContent=S.flip?'Snu tilbake':'Snu';$('#raterow').hidden=!S.flip;if(window.FLBL)FLBL();if(S.flip)requestAnimationFrame(()=>{const r=$('#raterow').getBoundingClientRect();if(r.bottom>innerHeight)window.scrollBy({top:r.bottom-innerHeight+12,behavior:'smooth'})})};
  
  app.querySelectorAll('[data-rate]').forEach(b=>b.onclick=()=>{rate(c.id,+b.dataset.rate);S.flip=false;if(S.mode=='rep'||(S.mode=='ikke'&&known.has(c.id)))vFlash();else go(1);const cd=$('#card');if(cd){const t=cd.getBoundingClientRect().top;if(t<0)window.scrollBy({top:t-12,behavior:'smooth'})}});
  $('#card').onclick=e=>{if(e.target.closest('details'))return;flip()};$('#flipB').onclick=flip;
@@ -609,16 +610,20 @@ function vFlash(){
  if($('#kan'))$('#kan').onclick=()=>{known.has(c.id)?known.delete(c.id):known.add(c.id);save();if(S.mode=='ikke'&&known.has(c.id)){S.flip=false;vFlash()}else vFlash()};
  $('#star').onclick=()=>{stars.has(c.id)?stars.delete(c.id):stars.add(c.id);save();vFlash()};
  $('#shuf').onclick=()=>{S.order=shuffle(deck().map(x=>x.id));S.i=0;S.flip=false;vFlash()};
- const key='f:'+c.id,img=$('#aimg'),undo=null;
- const draw=async()=>{if(URLS[key]){URL.revokeObjectURL(URLS[key]);delete URLS[key]}const l=await imgsFor(key),x=l[l.length-1];if(!img.isConnected)return;
-  const def=c.img&&!HIDEIMG.has(c.id);if(x){const u=URL.createObjectURL(x.blob);URLS[key]=u;img.src=u;img.hidden=false}else if(def){img.src=c.img;img.hidden=false}else{img.hidden=true;img.removeAttribute('src')}};
- const take=async files=>{const f=[...files].find(x=>x&&x.type&&x.type.startsWith('image/'));if(!f)return;const old=await imgsFor(key);for(const o of old.slice(0,Math.max(0,old.length-4)))await delImg(o.id);await addImg(key,f);await draw();if(!S.flip)flip()};
-  draw();
- {const fi=$('#fimgIn');if(fi){fi.onchange=e=>{const fs=[...e.target.files];e.target.value='';take(fs).then(()=>{const sp=fi.parentNode.querySelector('span');if(sp&&!img.hidden)sp.textContent='Bytt bilde'})};imgsFor(key).then(l=>{const sp=fi.parentNode.querySelector('span');if(sp&&(l.length||(c.img&&!HIDEIMG.has(c.id))))sp.textContent='Bytt bilde'})}}
+ const SIDES={a:{key:'f:'+c.id,img:$('#aimg')},q:{key:'fq:'+c.id,img:$('#qimg')}},defA=()=>c.img&&!HIDEIMG.has(c.id),side=()=>S.flip?'a':'q';
+ const drawS=async k=>{const o=SIDES[k];if(URLS[o.key]){URL.revokeObjectURL(URLS[o.key]);delete URLS[o.key]}const l=await imgsFor(o.key),x=l[l.length-1];if(!o.img.isConnected)return;
+  if(x){const u=URL.createObjectURL(x.blob);URLS[o.key]=u;o.img.src=u;o.img.hidden=false}else if(k=='a'&&defA()){o.img.src=c.img;o.img.hidden=false}else{o.img.hidden=true;o.img.removeAttribute('src')}};
+ const lbl=async()=>{const fi=$('#fimgIn');if(!fi)return;const k=side(),l=await imgsFor(SIDES[k].key);const sp=fi.parentNode.querySelector('span'),del=$('#fimgDel');if(!sp)return;sp.textContent=(l.length||(k=='a'&&defA())?'Bytt bilde':'Legg til bilde')+(k=='q'?' på forsiden':' på baksiden');if(del)del.hidden=!l.length};
+ window.FLBL=lbl;
+ const take=async(files,k=side())=>{const f=[...files].find(x=>x&&x.type&&x.type.startsWith('image/'));if(!f)return;const o=SIDES[k],old=await imgsFor(o.key);for(const z of old.slice(0,Math.max(0,old.length-4)))await delImg(z.id);await addImg(o.key,f);await drawS(k);lbl();toast(k=='q'?'Bildet er lagt til på forsiden.':'Bildet er lagt til på baksiden.')};
+ drawS('a');drawS('q');lbl();FLASHPASTE=take;
+ {const fi=$('#fimgIn');if(fi)fi.onchange=e=>{const fs=[...e.target.files];e.target.value='';take(fs)};const del=$('#fimgDel');if(del)del.onclick=async()=>{const k=side();await clearImgs(SIDES[k].key);await drawS(k);lbl()};
+  const cd=$('#card');cd.addEventListener('dragover',e=>{if(dragImg(e)){e.preventDefault();cd.classList.add('drophot')}});cd.addEventListener('dragleave',()=>cd.classList.remove('drophot'));cd.addEventListener('drop',async e=>{if(!dragImg(e))return;e.preventDefault();cd.classList.remove('drophot');const fs=await dropToBlob(e.dataTransfer);if(fs.length)take(fs)})}
 }
 function repEmpty(){const all=allCards().filter(c=>SRS[c.id]&&(!S.ch||c.ch==S.ch));if(!all.length)return 'Ingen kort å repetere ennå. Snu et kort og trykk Kan ikke, Usikker eller Kan. Da kommer kortet tilbake her når det er tid for å repetere.';
  const nx=Math.min(...all.map(c=>SRS[c.id].d));const m=nx-Date.now();const t=m<3600e3?Math.max(1,Math.round(m/60e3))+' minutter':m<DAY?Math.round(m/3600e3)+' timer':Math.round(m/DAY)+' dager';return `Ferdig for nå! Ingen kort å repetere i dette utvalget. Neste kort kommer om ${t}.`}
 let FLASHPASTE=null,FLASHDROP=null,DRAGN=0;
+document.addEventListener('paste',e=>{if(view()!='flashcards'||!FLASHPASTE||document.querySelector('dialog[open]')||(e.target.closest&&e.target.closest('input,textarea,[contenteditable]')))return;const fs=[...(e.clipboardData?.items||[])].filter(i=>i.type.startsWith('image/')).map(i=>i.getAsFile());if(fs.length){e.preventDefault();FLASHPASTE(fs)}});
 const dragImg=e=>{const t=[...(e.dataTransfer?.types||[])];return t.includes('Files')||t.includes('text/uri-list')||t.includes('text/html')};
 async function dropToBlob(dt){const fs=[...(dt.files||[])].filter(f=>f.type.startsWith('image/'));if(fs.length)return fs;let u=dt.getData('text/uri-list')||'';if(!u){const h=dt.getData('text/html')||'';const m=h.match(/<img[^>]+src=["']([^"']+)/i);if(m)u=m[1]}u=u.split('\n').find(x=>x&&!x.startsWith('#'))||'';if(!u)return [];try{const r=await fetch(u);const b=await r.blob();if(b.type.startsWith('image/'))return [b]}catch(err){}toast('Kunne ikke hente bildet fra nettsiden. Lagre det først, eller høyreklikk → Kopier bilde og lim inn.');return []}
 
@@ -860,15 +865,15 @@ window.AFBHOOK={
  toast:m=>toast(m),esc:x=>esc(x)
 };
 /* ---------- Pausemeldinger ---------- */
-const PAUSE=[{id:'sjokolade',at:30,em:'🍫',alt:'Sjokoladebiter',t:'Pause-tid! Ta en sjokoladebit, så husker du mer etterpå 🍫',b:'Nam! 🍫'},
- {id:'katt',at:60,em:'🐱',alt:'Glad katt',t:'Se på DEG! Hver time nå gjør eksamen litt lettere 💛',b:'Det er jeg! 💛'},
- {id:'te',at:90,em:'☕',alt:'En varm kopp te',t:'Feil er bare hjernen som lærer. DU klarer dette! ☕',b:'Det skal jeg!'}];
+const PAUSE=[{id:'sjokolade',at:30,img:'img/pause/sjokolade.webp',alt:'Sjokoladebiter',t:'Pause-tid! Ta en sjokoladebit, så husker du mer etterpå 🍫',b:'Nam! 🍫'},
+ {id:'katt',at:60,img:'img/pause/katt.webp',alt:'Glad katt som strekker armene i været',t:'Se på DEG! Hver time nå gjør eksamen litt lettere 💛',b:'Det er jeg! 💛'},
+ {id:'te',at:90,img:'img/pause/te.webp',alt:'En varm kopp med appelsinskiver',t:'Feil er bare hjernen som lærer. DU klarer dette! ☕',b:'Det skal jeg!'}];
 const PZ=(()=>{const d=new Date().toISOString().slice(0,10);let x=store.get('pause',null);if(!x||x.d!==d)x={d,s:0,c:0,shown:[]};x.c=x.c||0;return x})();
 let pzAct=Date.now(),pzWrong=0;['pointerdown','keydown','scroll','touchstart'].forEach(e=>addEventListener(e,()=>{pzAct=Date.now()},{passive:true}));
 function pzBusy(){return (typeof EXM!='undefined'&&EXM&&EXM.stage=='run')||document.querySelector('.pause')||document.querySelector('dialog[open]')}
 function pzShow(id,again){const m=PAUSE.find(x=>x.id==id);if(!m||(!again&&PZ.shown.includes(id))||pzBusy())return false;if(!PZ.shown.includes(id))PZ.shown.push(id);store.set('pause',PZ);
  const el=document.createElement('div');el.className='pause';el.setAttribute('role','status');el.setAttribute('aria-live','polite');
- el.innerHTML=`<button class="px" aria-label="Lukk">×</button><div class="pzem" role="img" aria-label="${esc(m.alt)}">${m.em}</div><p>${esc(m.t)}</p>`;
+ el.innerHTML=`<button class="px" aria-label="Lukk">×</button><img src="${m.img}" alt="${esc(m.alt)}"><p>${esc(m.t)}</p>`;
  document.body.appendChild(el);requestAnimationFrame(()=>requestAnimationFrame(()=>el.classList.add('on')));
  const close=()=>{el.classList.remove('on');setTimeout(()=>el.remove(),400)};el.querySelector('.px').onclick=close;const ms=Math.max(9000,m.t.split(/\s+/).length*450+4500);let h=setTimeout(close,ms);el.onmouseenter=()=>clearTimeout(h);el.onmouseleave=()=>{h=setTimeout(close,2500)};return true}
 setInterval(()=>{if(document.visibilityState!='visible')return;PZ.s+=15;store.set('pause',PZ);const due=PAUSE.find(m=>m.id!='katt'&&PZ.s>=m.at*60&&!PZ.shown.includes(m.id));if(due&&pzShow(due.id))return;const hr=Math.floor(PZ.s/3600);if(hr>(PZ.h||0)&&pzShow('katt',true)){PZ.h=hr;store.set('pause',PZ)}},15e3);

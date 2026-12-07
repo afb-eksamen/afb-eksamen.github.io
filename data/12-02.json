@@ -88,6 +88,33 @@
    "expl": "Riktig svar ifølge sensorveiledningen: Oksygenmetning er et mål på hvor stor prosentandel av jernatomene i hemoglobinet som har bundet oksygen.",
    "src": "NOKUT apr. 2024, oppg. 11",
    "exonly": true
+  },
+  {
+   "q": "Figuren illustrerer sammenhengen mellom oksygentrykk i plasma og oksygenmetning i hvile. Partialtrykket av oksygen i plasma stiger fra 11 til 13 kPa. Hva skjer da med andelen av jernatomene på hemoglobinmolekylene som har oksygen bundet til seg?",
+   "options": [
+    "Den stiger fra ca. 80 % til 90 %",
+    "Den synker fra ca. 99 % til 90%",
+    "Det blir ingen endring",
+    "Den synker fra 100 % til ca. 97 %"
+   ],
+   "correct": 2,
+   "expl": "Kurven er flat mellom 11 og 13 kPa: hemoglobinet er nesten fullt mettet, så metningen endres ikke.",
+   "src": "NOKUT apr. 2021, oppg. 55",
+   "exonly": true,
+   "img": "img/eksx_2021-04_55.jpg"
+  },
+  {
+   "q": "Hvilket utsagn om blodets gassinnhold er riktig?",
+   "options": [
+    "Blodet som strømmer til lungekapillærene, kommer fra systemkretsløpet og har lav konsentrasjon av karbondioksid",
+    "Blodet som strømmer til lungekapillærene, har høy konsentrasjon av karbondioksid og lav konsentrasjon av oksygen",
+    "Blodet som strømmer fra systemkretsløpet til lungene har høy konsentrasjon av oksygen.",
+    "Blodet som strømmer i lungearterien har høy konsentrasjon av oksygen"
+   ],
+   "correct": 1,
+   "expl": "Fasit fra NOKUTs sensorveiledning.",
+   "src": "NOKUT aug. 2021, oppg. 56",
+   "exonly": true
   }
  ],
  "tf": [
@@ -169,6 +196,18 @@
    "q": "Definer begrepet oksygenmetning.",
    "a": "<i>Sensorveiledning (NOKUT april 2023, oppgave 11, 1,0 poeng):</i><br>Oksygenmetning er et mål på hvor stor prosentandel av jernatomene i hemoglobinet som har bundet oksygen. (1 poeng)",
    "src": "NOKUT apr. 2023, oppg. 11",
+   "exonly": true
+  },
+  {
+   "q": "Beskriv hva som menes med oksygenmetning.",
+   "a": "<i>Sensorveiledning (NOKUT august 2018, oppgave 2d, 2 poeng):</i><br><b>Svar:</b><br>Oksygenmetning er et mål for hvor stor prosentandel av jernatomene i hemoglobin som har bundet til seg oksygen.",
+   "src": "NOKUT aug. 2018, oppg. 2d",
+   "exonly": true
+  },
+  {
+   "q": "Beskriv hvordan mesteparten av oksygenet transporteres i blodet.",
+   "a": "<i>Sensorveiledning (NOKUT august 2019, oppgave 5e, 2 poeng):</i><br><b>Svar:</b><br>Nesten alt oksygenet (98,5 %) transporteres bundet til hemoglobin i erytrocyttene. (1 poeng)<br>Hvert hemoglobinmolekyl har fire jernatomer som binder hvert sitt oksygenmolekyl. (1 poeng)<br>Det er ikke forventet at det angis prosentandel nøyaktig, men det bør fremkomme i besvarelsen at det meste av oksygenet transporteres bundet til hemoglobin.",
+   "src": "NOKUT aug. 2019, oppg. 5e",
    "exonly": true
   }
  ]

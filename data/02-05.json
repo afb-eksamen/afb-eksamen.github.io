@@ -183,6 +183,19 @@
    "expl": "Riktig svar ifølge sensorveiledningen: Lite ATP og mye laktat.",
    "src": "NOKUT des. 2025, oppg. 44",
    "exonly": true
+  },
+  {
+   "q": "Hvilket utsagn om cellens energiomsetning er riktig?",
+   "options": [
+    "Aerob metabolisme produserer oksygen",
+    "Både aerob og anaerob metabolisme produserer ATP",
+    "Anaerob metabolisme krever oksygen",
+    "Anaerob metabolisme forgår i mitokondriene"
+   ],
+   "correct": 1,
+   "expl": "Fasit fra NOKUTs sensorveiledning.",
+   "src": "NOKUT aug. 2017, oppg. 5.4",
+   "exonly": true
   }
  ],
  "fill": [

@@ -178,6 +178,53 @@
      false
     ]
    ]
+  },
+  {
+   "q": "Ta utgangspunkt i figuren. Utsagn om menstruasjonssyklusen",
+   "src": "NOKUT apr. 2021, oppg. 14",
+   "exonly": true,
+   "img": "img/eks_mens.jpg",
+   "items": [
+    [
+     "Nivået av FSH stiger fra dag 15 til dag 28 i menstruasjonssyklusen",
+     false
+    ],
+    [
+     "Nivået av progesteron er lavt fra dag 1 til dag 10 i menstruasjonssyklusen",
+     true
+    ],
+    [
+     "Nivået av østrogen er stabilt i hele menstruasjonssyklusen",
+     false
+    ],
+    [
+     "Nivået av LH er på sitt høyeste rett før eggløsning",
+     true
+    ]
+   ]
+  },
+  {
+   "q": "Utsagn om menstruasjonssyklus",
+   "src": "NOKUT aug. 2021, oppg. 2",
+   "exonly": true,
+   "items": [
+    [
+     "Utskillelsen av østrogen er størst under menstruasjonsblødningen",
+     false
+    ],
+    [
+     "Progesteronutskillelsen stanser rett etter eggløsningen",
+     false
+    ],
+    [
+     "Progesteronutskillelsen er størst under menstruasjonsblødningen",
+     false
+    ],
+    [
+     "Utskillelsen av østrogen øker frem mot eggløsningen",
+     true
+    ]
+   ]
   }
  ]
 }

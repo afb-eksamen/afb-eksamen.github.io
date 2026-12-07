@@ -126,6 +126,35 @@
    "expl": "Riktig svar ifølge sensorveiledningen: Prolaktin fremmer produksjon av brystmelk i melkekjertlene.",
    "src": "NOKUT apr. 2022, oppg. 28",
    "exonly": true
+  },
+  {
+   "q": "Hvilket utsagn er riktig?",
+   "options": [
+    "Prolaktin fremmer produksjon av brystmelk i melkekjertlene",
+    "Oksytocin produseres i epitelet i melkekjertlene",
+    "Oksytocin hemmer produksjon av brystmelk i melkekjertlene",
+    "Prolaktin fremmer at melk drives ut av brystet under amming"
+   ],
+   "correct": 0,
+   "expl": "Fasit fra NOKUTs sensorveiledning.",
+   "src": "NOKUT apr. 2021, oppg. 59",
+   "exonly": true
+  },
+  {
+   "q": "I hvilken anatomisk struktur (1- 6) skjer vanligvis befruktningen?",
+   "options": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6"
+   ],
+   "correct": 1,
+   "expl": "2 = egglederen. Befruktningen skjer vanligvis i egglederen.",
+   "src": "NOKUT apr. 2021, oppg. 67",
+   "exonly": true,
+   "img": "img/eksx_2021-04_65.jpg"
   }
  ],
  "match": [
@@ -230,6 +259,12 @@
    "q": "Nevn én av funksjonene til morkaken/placenta",
    "a": "<i>Sensorveiledning (NOKUT april 2024, oppgave 35, 1,0 poeng):</i><br>En av følgende funksjoner:<br>• Fungerer som fosterets lunger/ gassutveksling mellom morens og fosterets blod.<br>• Fungerer som fosterets mage-tarmkanal/ opptak av næringsstoffer og andre stoffer (f.eks. antistoffer) fra morens blod.<br>• Fungerer som fosterets nyrer/ utskillelse/overføring av avfallsstoffer fra fosterets blod til morens blod.<br>• Er en viktig endokrin kjertel/ produksjon av hormoner (hCG og østrogener).",
    "src": "NOKUT apr. 2024, oppg. 35",
+   "exonly": true
+  },
+  {
+   "q": "Nevn fire av funksjonene til morkaken/placenta.",
+   "a": "<i>Sensorveiledning (NOKUT august 2018, oppgave 3e, 2 poeng):</i><br><b>Svar:</b><br>Skal nevne fire av følgende funksjoner:<br>• gassutveksling mellom morens og fosterets blod<br>• opptak av næring og andre stoffer fra morens blod<br>• utskillelse av avfallsstoffer fra fosterets blod til morens blod<br>• produksjon av hCG (humant choriongonadotropin)<br>• produksjon av østrogener<br>Ved sensur gis 0,5 poeng for hvert riktige punkt. Maksimalt 2 poeng.",
+   "src": "NOKUT aug. 2018, oppg. 3e",
    "exonly": true
   }
  ]

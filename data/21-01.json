@@ -57,6 +57,19 @@
    "correct": 3,
    "expl": "",
    "src": "NOKUT aug. 2019, oppg. 7.4"
+  },
+  {
+   "q": "Hvilket utsagn om muskler er riktig?",
+   "options": [
+    "M. biceps brachii består av glatt muskulatur",
+    "Muskulaturen i urinblære og blodårer har tverrstripet utseende",
+    "Skjelettmuskulatur er styrt av det autonome nervesystemet",
+    "M. quadriceps femoris er styrt av det somatisk-motoriske nervesystemet"
+   ],
+   "correct": 3,
+   "expl": "Fasit fra NOKUTs sensorveiledning.",
+   "src": "NOKUT aug. 2021, oppg. 60",
+   "exonly": true
   }
  ],
  "match": [

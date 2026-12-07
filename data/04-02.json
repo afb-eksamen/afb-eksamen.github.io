@@ -90,6 +90,19 @@
    "expl": "Fasit fra NOKUTs sensorveiledning.n befruktet eggcelle med 46 kromosomer.",
    "src": "NOKUT aug. 2022, oppg. 46",
    "exonly": true
+  },
+  {
+   "q": "Hva er en zygote?",
+   "options": [
+    "En befruktet diploid celle med 46 kromosomer",
+    "En befruktet haploid celle med 23 kromosomer",
+    "En befruktet diploid celle med 23 kromosomer",
+    "En befruktet haploid celle med 46 kromosomer"
+   ],
+   "correct": 0,
+   "expl": "Fasit fra NOKUTs sensorveiledning.",
+   "src": "NOKUT aug. 2017, oppg. 5.2",
+   "exonly": true
   }
  ]
 }

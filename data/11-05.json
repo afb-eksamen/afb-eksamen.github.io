@@ -115,6 +115,19 @@
    "expl": "Fasit fra NOKUTs sensorveiledning.",
    "src": "NOKUT des. 2018, oppg. 7.5",
    "exonly": true
+  },
+  {
+   "q": "Hvilken reguleringsmekanisme kan bidra til å gjenopprette blodtrykket etter et blodtrykksfall?",
+   "options": [
+    "Økt sympatisk aktivitet til arteriolene som vil øke den totale perifere motstanden",
+    "Økt parasympatisk aktivitet til hjertet som vil redusere hjertefrekvensen",
+    "Økt sympatisk aktivitet til hjertet som vil redusere hjertets minuttvolum",
+    "Økt parasympatisk aktivitet til blodårene som vil øke blodårenes diameter"
+   ],
+   "correct": 0,
+   "expl": "Fasit fra NOKUTs sensorveiledning.",
+   "src": "NOKUT aug. 2021, oppg. 83",
+   "exonly": true
   }
  ],
  "match": [
@@ -207,6 +220,18 @@
    "q": "Baroreseptorene i aortabuen og arteria carotis registrerer endringer i kroppens blodtrykk. Gjør rede for hvordan nervesystemet bidrar til å regulere kroppens blodtrykk dersom baroreseptorene registrerer at blodtrykket er for lavt.",
    "a": "<i>Sensorveiledning (NOKUT august 2020, oppgave 2d, 5,0 poeng):</i><br>• Nerveimpulser sendes fra baroreseptorene til sirkulasjonssenteret i hjernestammen. (1 poeng)<br>• Informasjonen fra baroreseptorene registreres og analyseres i sirkulasjonssenteret. (1 poeng)<br>• Det sendes ut sympatiske nerveimpulser som øker hjertefrekvensen, øker hjertets kontraktilitet og slagvolum (1 poeng) og gir sammentrekning av blodårer (vasokonstriksjon). (1 poeng)<br>• I tillegg stimulerer det sympatiske nervesystemet binyremargens utskillelse av adrenalin som har samme virkning på hjertet og blodårer som sympatiske nerveimpulser. (1 poeng)",
    "src": "NOKUT aug. 2020, oppg. 2d",
+   "exonly": true
+  },
+  {
+   "q": "Gjør rede for hvordan det autonome nervesystemet bidrar til å regulere kroppens blodtrykk.",
+   "a": "<i>Sensorveiledning (NOKUT august 2017, oppgave 1c, 6 poeng):</i><br><b>Svar:</b><br>Baroreseptorer i aortabuen og delingsstedet for arteria carotis registrerer endringer i kroppens blodtrykk. Nerveimpulser sendes til sirkulasjonssenteret i hjernestammen (medulla oblongata), som sender ut impulser via det autonome nervesystemet.<br>Parasympatiske nerveimpulser senker hjertefrekvensen, og sympatiske nerveimpulser øker hjertefrekvensen, øker hjertets kontraktilitet og slagvolum, gir vasokonstriksjon og stimulerer binyremargens utskillelse av adrenalin som har samme virkning på hjertet og blodårer som sympatiske nerveimpulser. (6 poeng)",
+   "src": "NOKUT aug. 2017, oppg. 1c",
+   "exonly": true
+  },
+  {
+   "q": "Gjør rede for hvordan nervesystemet bidrar til å regulere kroppens blodtrykk.",
+   "a": "<i>Sensorveiledning (NOKUT august 2019, oppgave 1e, 6 poeng):</i><br><b>Svar:</b><br>Baroreseptorer i aortabuen og arteria carotis registrerer endringer i kroppens blodtrykk. (1 poeng)<br>Nerveimpulser sendes fra baroreseptorene til sirkulasjonssenteret i hjernestammen, som sender ut impulser via det autonome nervesystemet. (1 poeng)<br>Parasympatiske nerveimpulser senker hjertefrekvensen. (1 poeng)<br>Sympatiske nerveimpulser øker hjertefrekvensen, øker hjertets kontraktilitet og slagvolum og gir sammentrekning av blodårer (vasokonstriksjon). (2 poeng)<br>I tillegg stimulerer det sympatiske nervesystemet binyremargens utskillelse av adrenalin som har samme virkning på hjertet og blodårer som sympatiske nerveimpulser. (1 poeng)<br>Det forventes ikke at studenten har med noe om sympatisk stimulering av reninutskillelsen.",
+   "src": "NOKUT aug. 2019, oppg. 1e",
    "exonly": true
   }
  ]

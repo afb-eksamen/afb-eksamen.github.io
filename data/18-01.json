@@ -101,6 +101,45 @@
    "correct": 3,
    "expl": "Utvidede hudårer gir økt varmetap og senker kroppstemperaturen.",
    "src": "NOKUT des. 2019, oppg. 7.9"
+  },
+  {
+   "q": "Hvilken mekanisme kan begrense varmetap fra kroppen?",
+   "options": [
+    "Økning av blodstrømmen til huden",
+    "Økning av blodstrømmen til temperaturreguleringssenteret",
+    "Reduksjon av blodstrømmen til temperaturreguleringssenteret",
+    "Reduksjon av blodstrømmen til huden"
+   ],
+   "correct": 3,
+   "expl": "Fasit fra NOKUTs sensorveiledning.",
+   "src": "NOKUT aug. 2017, oppg. 5.13",
+   "exonly": true
+  },
+  {
+   "q": "Hvilken mekanisme kan øke varmetapet fra kroppen?",
+   "options": [
+    "Reduksjon av blodstrømmen til huden",
+    "Reduksjon av blodstrømmen til temperaturreguleringssenteret",
+    "Økning av blodstrømmen til temperaturreguleringssenteret",
+    "Økning av blodstrømmen til huden"
+   ],
+   "correct": 3,
+   "expl": "Fasit fra NOKUTs sensorveiledning.",
+   "src": "NOKUT aug. 2018, oppg. 7.6",
+   "exonly": true
+  },
+  {
+   "q": "Nedenfor er det fire utsagn om temperaturreguleringen:\n1. Svetting gjør at kroppstemperaturen reduseres\n2. Når vi svetter, reduseres fordampningen fra huden\n3. Når blodårer i huden utvider seg, reduseres varmetapet\n4. Kroppstemperaturen reduseres ved at blodårer i huden utvider seg\nHvilke to utsagn er riktige?",
+   "options": [
+    "Utsagn 1 og utsagn 2",
+    "Utsagn 2 og utsagn 3",
+    "Utsagn 1 og utsagn 4",
+    "Utsagn 3 og utsagn 4"
+   ],
+   "correct": 2,
+   "expl": "Fasit fra NOKUTs sensorveiledning.",
+   "src": "NOKUT aug. 2019, oppg. 7.10",
+   "exonly": true
   }
  ],
  "tf": [

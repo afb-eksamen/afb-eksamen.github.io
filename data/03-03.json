@@ -1,9 +1,84 @@
-{"title":"Ioner i og utenfor cellen","flash":[
-{"q":"Hvilket ion dominerer ekstracellulært?","a":"<b>Na⁺</b> (også i plasma). Ellers Cl⁻, HCO₃⁻, Ca²⁺."},
-{"q":"Hvilket ion dominerer intracellulært?","a":"<b>K⁺</b>. Ellers Mg²⁺, fosfat og negativt ladde proteiner."},
-{"q":"Hva opprettholder forskjellen mellom Na⁺ og K⁺?","a":"<b>Na⁺-K⁺-pumpen</b> i cellemembranen, som bruker ATP."},
-{"q":"Huskeregel for Na⁺ og K⁺","a":"«Salt hav utenfor, kalium-hav inni.» <b>Na⁺ = ute, K⁺ = inne.</b>"}],
-"deep":[{"title":"Ioner inne og ute","fig":"ioner","body":"<table><tr><th></th><th>Ekstracellulært (ECV, plasma)</th><th>Intracellulært (ICV)</th></tr><tr><td>Dominerende kation</td><td><b>Na⁺</b></td><td><b>K⁺</b></td></tr><tr><td>Andre</td><td>Cl⁻, HCO₃⁻, Ca²⁺</td><td>Mg²⁺, fosfat, proteiner</td></tr></table><p>Forskjellen er grunnlaget for membranpotensialet og nerveimpulser.</p>"}],
-"quiz":[{"q":"Hvilket ion dominerer i ekstracellulærvæsken?","options":["Na⁺","Fe²⁺","K⁺","Cl⁻"],"correct":0,"expl":"Na⁺ ute, K⁺ inne.","src":"NOKUT des. 2020"},
-{"q":"Hvor opprettholdes forskjellen i konsentrasjon av Na⁺ og K⁺?","options":["I cellekjernen","I cellemembranen","I mitokondriene","I ribosomene"],"correct":1,"expl":"Na⁺-K⁺-pumpen sitter i cellemembranen.","src":"NOKUT des. 2020"},
-{"q":"Hvilket utsagn er riktig?","options":["Na⁺ og K⁺ kan ikke passere gjennom cellemembranen","Na⁺ dominerer ekstracellulært og K⁺ intracellulært","Na⁺-K⁺-pumpen forbruker ikke energi","Det er samme konsentrasjon av Na⁺ og K⁺ på begge sider"],"correct":1,"expl":"Pumpen bruker ATP for å holde forskjellen.","src":"NOKUT des. 2016, oppg. 5.2"}]}
+{
+ "title": "Ioner i og utenfor cellen",
+ "flash": [
+  {
+   "q": "Hvilket ion dominerer ekstracellulært?",
+   "a": "<b>Na⁺</b> (også i plasma). Ellers Cl⁻, HCO₃⁻, Ca²⁺."
+  },
+  {
+   "q": "Hvilket ion dominerer intracellulært?",
+   "a": "<b>K⁺</b>. Ellers Mg²⁺, fosfat og negativt ladde proteiner."
+  },
+  {
+   "q": "Hva opprettholder forskjellen mellom Na⁺ og K⁺?",
+   "a": "<b>Na⁺-K⁺-pumpen</b> i cellemembranen, som bruker ATP."
+  },
+  {
+   "q": "Huskeregel for Na⁺ og K⁺",
+   "a": "«Salt hav utenfor, kalium-hav inni.» <b>Na⁺ = ute, K⁺ = inne.</b>"
+  }
+ ],
+ "deep": [
+  {
+   "title": "Ioner inne og ute",
+   "fig": "ioner",
+   "body": "<table><tr><th></th><th>Ekstracellulært (ECV, plasma)</th><th>Intracellulært (ICV)</th></tr><tr><td>Dominerende kation</td><td><b>Na⁺</b></td><td><b>K⁺</b></td></tr><tr><td>Andre</td><td>Cl⁻, HCO₃⁻, Ca²⁺</td><td>Mg²⁺, fosfat, proteiner</td></tr></table><p>Forskjellen er grunnlaget for membranpotensialet og nerveimpulser.</p>"
+  }
+ ],
+ "quiz": [
+  {
+   "q": "Hvilket ion dominerer i ekstracellulærvæsken?",
+   "options": [
+    "Na⁺",
+    "Fe²⁺",
+    "K⁺",
+    "Cl⁻"
+   ],
+   "correct": 0,
+   "expl": "Na⁺ ute, K⁺ inne.",
+   "src": "NOKUT des. 2020"
+  },
+  {
+   "q": "Hvor opprettholdes forskjellen i konsentrasjon av Na⁺ og K⁺?",
+   "options": [
+    "I cellekjernen",
+    "I cellemembranen",
+    "I mitokondriene",
+    "I ribosomene"
+   ],
+   "correct": 1,
+   "expl": "Na⁺-K⁺-pumpen sitter i cellemembranen.",
+   "src": "NOKUT des. 2020"
+  },
+  {
+   "q": "Hvilket utsagn er riktig?",
+   "options": [
+    "Na⁺ og K⁺ kan ikke passere gjennom cellemembranen",
+    "Na⁺ dominerer ekstracellulært og K⁺ intracellulært",
+    "Na⁺-K⁺-pumpen forbruker ikke energi",
+    "Det er samme konsentrasjon av Na⁺ og K⁺ på begge sider"
+   ],
+   "correct": 1,
+   "expl": "Pumpen bruker ATP for å holde forskjellen.",
+   "src": "NOKUT des. 2016, oppg. 5.2"
+  },
+  {
+   "q": "I hvilken del (1-8) av cellen opprettholdes forskjellen i konsentrasjon av Na+ og K+ mellom cellens inn- og utside?",
+   "options": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6",
+    "7",
+    "8"
+   ],
+   "correct": 1,
+   "expl": "2 = cellemembranen, med Na⁺/K⁺-pumpen.",
+   "src": "NOKUT apr. 2021, oppg. 110",
+   "exonly": true,
+   "img": "img/eksx_2021-04_108.jpg"
+  }
+ ]
+}

@@ -36,6 +36,32 @@
    "correct": 1,
    "expl": "",
    "src": "NOKUT aug. 2017; aug. 2018"
+  },
+  {
+   "q": "Hvilket utsagn om svettekjertler er riktig?",
+   "options": [
+    "Svettekjertlene stimuleres av det parasympatiske nervesystemet",
+    "Svetting er viktig for kroppens evne til å regulere temperatur",
+    "Svette bidrar til hudens infeksjonsforsvar ved å øke pH på huden",
+    "Svette består av rent vann"
+   ],
+   "correct": 1,
+   "expl": "Fasit fra NOKUTs sensorveiledning.",
+   "src": "NOKUT aug. 2017, oppg. 5.7",
+   "exonly": true
+  },
+  {
+   "q": "Hvilken påstand er riktig?",
+   "options": [
+    "Svettekjertlene stimuleres av det parasympatiske nervesystemet",
+    "Svetting er viktig for kroppens evne til å regulere temperatur",
+    "Svette bidrar til hudens infeksjonsforsvar ved å øke pH på huden",
+    "Svette består bare av vann"
+   ],
+   "correct": 1,
+   "expl": "Fasit fra NOKUTs sensorveiledning.",
+   "src": "NOKUT aug. 2018, oppg. 7.5",
+   "exonly": true
   }
  ],
  "open": [

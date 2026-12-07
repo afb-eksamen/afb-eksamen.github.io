@@ -98,6 +98,48 @@
    "correct": 2,
    "expl": "",
    "src": "NOKUT apr. 2021; des. 2023, oppg. 13"
+  },
+  {
+   "q": "I hvilken del av EKG foregår depolariseringen av ventriklene?",
+   "options": [
+    "QRS",
+    "P",
+    "T",
+    "T til P"
+   ],
+   "correct": 0,
+   "expl": "Fasit fra NOKUTs sensorveiledning.",
+   "src": "NOKUT apr. 2021, oppg. 37",
+   "exonly": true,
+   "img": "img/eksx_2021-04_37.jpg"
+  },
+  {
+   "q": "Hvilken del av EKG –kurven svarer til depolariseringen av atriene?",
+   "options": [
+    "P",
+    "QRS",
+    "S til T",
+    "T"
+   ],
+   "correct": 0,
+   "expl": "Fasit fra NOKUTs sensorveiledning.",
+   "src": "NOKUT apr. 2021, oppg. 40",
+   "exonly": true,
+   "img": "img/eksx_2021-04_37.jpg"
+  },
+  {
+   "q": "Hvilken del av EKG-kurven svarer til impulsoverføringen i AV-knuten?",
+   "options": [
+    "P til Q",
+    "Q til S",
+    "S til T",
+    "T til P"
+   ],
+   "correct": 0,
+   "expl": "Fasit fra NOKUTs sensorveiledning.",
+   "src": "NOKUT apr. 2021, oppg. 43",
+   "exonly": true,
+   "img": "img/eksx_2021-04_37.jpg"
   }
  ],
  "tf": [
@@ -258,6 +300,12 @@
    "q": "Gjør rede for hvordan elektriske impulser sprer seg i hjertemuskulaturen og hvilken effekt disse impulsene har på hjertemuskulaturen. Redegjørelsen skal også inkludere plasseringen av de anatomiske strukturene som er involvert i denne prosessen.",
    "a": "<i>Sensorveiledning (NOKUT april 2018, oppgave 1e, 6,0 poeng):</i><br>Sinusknuten (SA-knuten, sinoatrialknuten) er en ansamling av spesialiserte hjertemuskelceller i veggen av høyre atrium som gir opphav til en spontan elektrisk impuls. (1 poeng)<br>Den elektriske impulsen sprer seg fra muskelcelle til muskelcelle i forkamrene (atriene), og dette utløser sammentrekning av atriene. (1 poeng)<br>AV-knuten (atrioventrikulærknuten) er en ansamling av spesialiserte hjertemuskelceller i overgangen mellom atriene og ventriklene. Den overfører den elektriske impulsen til ventrikkelskilleveggen via His-bunten. (1 poeng) His-bunten behøver ikke å tas med for at det skal regnes som fullgodt svar.<br>Herfra er to spesialiserte muskelbunter, høyre og venstre ledningsgren, ansvarlige for å videreformidle impulser til samtlige muskelceller i høyre og venstre ventrikkel.<br>Noen studenter kan bruke begrepet Purkinjefibrer i stedet for høyre og venstre ledningsgren i tråd med fagbeskrivelsen. Dette må også godtas. (1 poeng)<br>Den elektriske impulsen blir litt forsinket (0,1 - 0,2 sekunder) når den passerer gjennom AV- knuten. Dette innebærer at atriene først trekker seg sammen og pumper blod ned i ventriklene, før den påfølgende ventrikkelkontraksjonen sørger for å pumpe blodet videre opp og ut i aorta og lungearterien / truncus pulmonalis. En forsinkelse i AV-knuten er gunstig for å sikre tilstrekkelig fylling av ventriklene før de trekker seg sammen. (2 poeng)",
    "src": "NOKUT apr. 2018, oppg. 1e",
+   "exonly": true
+  },
+  {
+   "q": "Hjertet kan overvåkes ved hjelp av EKG (elektrokardiogram). Hva er det EKG registrerer? Beskriv hva P-takken, QRS-komplekset og T-takken i et normalt EKG representerer.",
+   "a": "<i>Sensorveiledning (NOKUT august 2018, oppgave 1c, 4 poeng):</i><br><b>Svar:</b><br>EKG registrerer den elektriske aktiviteten i hjertet. (1 poeng)<br>Dersom studenten svarer at EKG registrerer hjerterytmen, godkjennes dette.<br>P-takken: depolarisering av atriene. (1 poeng)<br>Dersom noen svarer elektrisk impuls som sprer seg i hjertets forkamre (atriene), godkjennes dette og gir full uttelling.<br>Hvis noen kun skriver om den påfølgende atriekontraksjonen, gir det bare 0,5 poeng.<br>QRS-komplekset: depolarisering av ventriklene. (1 poeng)<br>Dersom noen svarer elektrisk impuls som sprer seg i hjertekamrene (ventriklene), godkjennes dette og gir full uttelling.<br>Hvis noen kun skriver om den påfølgende ventrikkelkontraksjonen, gir det bare 0,5 poeng. (Det skjer også en repolarisering av atriene, men dette forventes ikke i svaret)<br>T-takken: repolarisering av ventriklene. (1 poeng)",
+   "src": "NOKUT aug. 2018, oppg. 1c",
    "exonly": true
   }
  ]

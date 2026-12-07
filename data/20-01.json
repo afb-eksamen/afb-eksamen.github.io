@@ -472,6 +472,13 @@
   {
    "src": "NOKUT apr. 2021; des. 2020",
    "text": "Radius ligger [distalt|proksimalt|kranialt] for humerus. Lårhalsen ligger [lateralt|medialt|superiort] for lårbeinshodet. Humerus ligger [proksimalt|distalt|lateralt] for radius. Clavicula ligger [ventralt|dorsalt|medialt] for columna og [superiort|inferiort|caudalt] for sternum."
+  },
+  {
+   "q": "Fyll inn riktig ord.",
+   "text": "Lårhalsen ligger [lateralt|medialt|superiort] for lårbeinshodet.",
+   "src": "NOKUT apr. 2021, oppg. 64",
+   "exonly": true,
+   "expl": "Fasit fra NOKUTs sensorveiledning."
   }
  ],
  "open": [
@@ -515,6 +522,12 @@
    "src": "NOKUT des. 2017, oppg. 4b",
    "exonly": true,
    "pri": 1
+  },
+  {
+   "q": "Nevn fire eksempler på rørknokler. Du kan bruke norske og/eller latinske benevnelser.",
+   "a": "<i>Sensorveiledning (NOKUT august 2019, oppgave 5b, 2 poeng):</i><br><b>Svar:</b><br>Studenten kan velge fire av følgende knokler:<br>• Overarmsbeinet/humerus<br>• Spolebeinet/radius<br>• Albubeinet/ulna<br>• Mellomhåndsknokler/metakarpalknokler/metakarper<br>• Fingerknokler/falanger<br>• Lårbeinet/femur<br>• Skinnebeinet/tibia<br>• Leggbeinet/fibula<br>• Mellomfotsknokler/ metatarsalknokler/metatarser<br>• Tåknokler/falanger<br>Det gis følgende poengfordeling:<br>0 - 1 riktige gir 0 poeng<br>2 - 3 riktige gir 1 poeng<br>4 riktige gir 2 poeng<br>Dersom studenten nevner flere enn fire eksempler skal bare de fire første vurderes.",
+   "src": "NOKUT aug. 2019, oppg. 5b",
+   "exonly": true
   }
  ],
  "quiz": [
@@ -529,6 +542,19 @@
    "correct": 2,
    "expl": "Fasit fra NOKUTs sensorveiledning.",
    "src": "NOKUT des. 2016, oppg. 5.15",
+   "exonly": true
+  },
+  {
+   "q": "Hvor er humerus?",
+   "options": [
+    "I overarmen",
+    "I underarmen",
+    "På låret",
+    "På leggen"
+   ],
+   "correct": 0,
+   "expl": "Fasit fra NOKUTs sensorveiledning.",
+   "src": "NOKUT aug. 2017, oppg. 5.16",
    "exonly": true
   }
  ]

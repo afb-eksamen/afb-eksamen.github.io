@@ -75,6 +75,19 @@
    "src": "NOKUT des. 2022, oppg. 29",
    "exonly": true,
    "expl": "Sensorveiledning (NOKUT desember 2022, oppgave 29, 1,0 poeng): Riktig svar: m. quadriceps femoris"
+  },
+  {
+   "q": "Hvilket utsagn om kneleddet er riktig?",
+   "options": [
+    "Meniskene ligger mellom femur og tibia",
+    "Kneleddet er leddet mellom humerus og ulna",
+    "Korsbåndene er det samme som mediale og laterale sideligament",
+    "Patella er plassert på baksiden av kneleddet"
+   ],
+   "correct": 0,
+   "expl": "Fasit fra NOKUTs sensorveiledning.",
+   "src": "NOKUT aug. 2021, oppg. 59",
+   "exonly": true
   }
  ],
  "open": [

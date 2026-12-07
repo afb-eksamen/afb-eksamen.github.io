@@ -108,6 +108,19 @@
    "expl": "Fasit fra NOKUTs sensorveiledning.ellemembranen inneholder fosfolipider.",
    "src": "NOKUT des. 2023, oppg. 37",
    "exonly": true
+  },
+  {
+   "q": "Fosfolipidene i cellemembranen ligger i to lag. Hvordan er de organisert?",
+   "options": [
+    "De hydrofobe delene av fosfolipidene ligger mot hverandre",
+    "De hydrofile delene av fosfolipidene ligger mot hverandre",
+    "De hydrofobe delene av fosfolipidene peker mot intracellulærvæsken",
+    "De hydrofobe delene av fosfolipidene peker mot ekstracellulærvæsken"
+   ],
+   "correct": 0,
+   "expl": "Fasit fra NOKUTs sensorveiledning.",
+   "src": "NOKUT apr. 2021, oppg. 116",
+   "exonly": true
   }
  ]
 }

@@ -57,6 +57,52 @@
    "correct": 3,
    "expl": "",
    "src": "NOKUT aug. 2021, oppg. 58"
+  },
+  {
+   "q": "Hvilket område (1-6) ligger mest ventralt?",
+   "options": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6"
+   ],
+   "correct": 5,
+   "expl": "6 = virvellegemet, som ligger mest ventralt (fremst).",
+   "src": "NOKUT apr. 2021, oppg. 48",
+   "exonly": true,
+   "img": "img/eksx_2021-04_48.jpg"
+  },
+  {
+   "q": "I hvilket plan vises ryggvirvelen på illustrasjonen?",
+   "options": [
+    "Transversalplanet",
+    "Frontalplanet",
+    "Sagittalplanet",
+    "Medianplanet"
+   ],
+   "correct": 0,
+   "expl": "Fasit fra NOKUTs sensorveiledning.",
+   "src": "NOKUT apr. 2021, oppg. 50",
+   "exonly": true,
+   "img": "img/eksx_2021-04_50.jpg"
+  },
+  {
+   "q": "I hvilket område (1-6) finner vi spinalkanalen?",
+   "options": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6"
+   ],
+   "correct": 2,
+   "expl": "3 = virvelhullet/spinalkanalen (canalis vertebralis).",
+   "src": "NOKUT apr. 2021, oppg. 52",
+   "exonly": true,
+   "img": "img/eksx_2021-04_48.jpg"
   }
  ],
  "tf": [
@@ -153,6 +199,34 @@
     "Leddtagg / processus articularis"
    ],
    "expl": "Sensorveiledning: 1B – 2E – 3D – 4C – 5F – 6A. Leddtagg (G) skal ikke brukes. 6 riktige gir 3 poeng, 4–5 gir 2, 2–3 gir 1."
+  },
+  {
+   "q": "Sett inn riktig anatomisk struktur til riktig tall (1–5).",
+   "src": "NOKUT aug. 2021, oppg. 7",
+   "exonly": true,
+   "img": "img/eksx_2021-08_7.jpg",
+   "pairs": [
+    [
+     "1",
+     "Processus spinosus / ryggtagg"
+    ],
+    [
+     "2",
+     "Processus transversus / tverrtagg"
+    ],
+    [
+     "3",
+     "Foramen vertebrale / virvelhull"
+    ],
+    [
+     "4",
+     "Nucleus pulposus / bløt kjerne"
+    ],
+    [
+     "5",
+     "Anulus fibrosus / bruskring"
+    ]
+   ]
   }
  ],
  "open": [

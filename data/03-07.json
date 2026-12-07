@@ -75,6 +75,19 @@
    "expl": "Fasit fra NOKUTs sensorveiledning.",
    "src": "NOKUT des. 2017, oppg. 7.3",
    "exonly": true
+  },
+  {
+   "q": "Hva menes med homeostase?",
+   "options": [
+    "Celledifferensiering",
+    "Biologisk mangfold i kroppen",
+    "Stabilt indre miljø i kroppen",
+    "Blodstansning"
+   ],
+   "correct": 2,
+   "expl": "Fasit fra NOKUTs sensorveiledning.",
+   "src": "NOKUT aug. 2019, oppg. 7.2",
+   "exonly": true
   }
  ],
  "fill": [

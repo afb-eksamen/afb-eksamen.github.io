@@ -85,6 +85,19 @@
    "correct": 3,
    "expl": "Grå substans består av cellekropper, dendritter og synapser. Hvit substans består av myeliniserte aksoner.",
    "src": "NOKUT apr. 2025, oppg. 18"
+  },
+  {
+   "q": "Hva består grå substans av?",
+   "options": [
+    "Myeliniserte aksoner",
+    "Avfall fra nervecellene",
+    "Fettvev og bindevev",
+    "Cellekropper og synapser"
+   ],
+   "correct": 3,
+   "expl": "Fasit fra NOKUTs sensorveiledning.",
+   "src": "NOKUT aug. 2021, oppg. 71",
+   "exonly": true
   }
  ],
  "open": [

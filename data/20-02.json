@@ -182,6 +182,19 @@
    "expl": "Riktig svar ifølge sensorveiledningen: Rørknoklenes lengdevekst skjer i epifyseskivene helt til de forbeines («lukkes»).",
    "src": "NOKUT apr. 2024, oppg. 40",
    "exonly": true
+  },
+  {
+   "q": "Hvilket utsagn om rørknokler er riktig?",
+   "options": [
+    "Lengdeveksten i en rørknokkel skjer i diafysen",
+    "Rørknokler inneholder ikke spongiøst beinvev",
+    "Rørknokler har epifyser, diafyse og marghule",
+    "Hos voksne finnes rød beinmarg først og fremst i rørknoklene"
+   ],
+   "correct": 2,
+   "expl": "Fasit fra NOKUTs sensorveiledning.",
+   "src": "NOKUT aug. 2021, oppg. 97",
+   "exonly": true
   }
  ],
  "tf": [
@@ -285,6 +298,24 @@
    "q": "Beskriv hvilken funksjon epifyseskivene i rørknoklene har før puberteten.",
    "a": "<i>Sensorveiledning (NOKUT desember 2017, oppgave 4d, 2,0 poeng):</i><br>Rørknoklenes lengdevekst skjer i epifyseskivene til epifyseskivene forbeines («lukkes») etter puberteten. (2 poeng)",
    "src": "NOKUT des. 2017, oppg. 4d",
+   "exonly": true
+  },
+  {
+   "q": "Nevn funksjonen/funksjonene til:\ni) osteoblaster\nii) osteoklaster",
+   "a": "<i>Sensorveiledning (NOKUT august 2018, oppgave 5a, 2 poeng):</i><br><b>Svar:</b><br>i) Osteblaster bidrar til nydanning av beinvev.<br>ii) Osteoklaster bryter ned og former beinvev.",
+   "src": "NOKUT aug. 2018, oppg. 5a",
+   "exonly": true
+  },
+  {
+   "q": "Beskriv hvordan en rørknokkel er bygd opp.",
+   "a": "<i>Sensorveiledning (NOKUT august 2018, oppgave 5b, 4 poeng):</i><br><b>Svar:</b><br>• leddhode/epifyse i begge ender av knokkelen<br>• vekstsone/epifyseskive mellom diafyse og epifyse<br>• skaft/diafyse (midtstykket mellom epifyseskivene)<br>• kompakt bein ytterst<br>• spongiøst bein innvendig<br>• marghule innerst<br>• beinhinne/periost utenpå knokkelen<br>• leddbrusk på leddflatene",
+   "src": "NOKUT aug. 2018, oppg. 5b",
+   "exonly": true
+  },
+  {
+   "q": "Beskriv hvordan en rørknokkel er bygd opp.",
+   "a": "<i>Sensorveiledning (NOKUT august 2019, oppgave 5a, 4 poeng):</i><br><b>Svar:</b><br>Studenten bør ha med følgende momenter:<br>• leddhode/epifyse i begge ender av knokkelen<br>• vekstsone/epifyseskive mellom diafyse og epifyse<br>• skaft/diafyse (midtstykket mellom epifyseskivene)<br>• kompakt bein ytterst<br>• spongiøst bein innvendig<br>• marghule innerst<br>• beinhinne/periost utenpå knokkelen<br>• leddbrusk på leddflatene<br>Det gis følgende poengfordeling: 1 - 2 momenter gir 1 poeng 3 - 4 momenter gir 2 poeng 5 - 6 momenter gir 3 poeng 7 - 8 momenter gir 4 poeng",
+   "src": "NOKUT aug. 2019, oppg. 5a",
    "exonly": true
   }
  ]

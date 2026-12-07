@@ -122,5 +122,30 @@
    "src": "NOKUT aug. 2020, oppg. 3a",
    "exonly": true
   }
+ ],
+ "tf": [
+  {
+   "q": "Veien et nervesignal følger fra motorisk hjernebark til en skjelettmuskel",
+   "src": "NOKUT aug. 2021, oppg. 22",
+   "exonly": true,
+   "items": [
+    [
+     "Nervebanen krysser til motsatt side i ryggmargen",
+     false
+    ],
+    [
+     "Nervecelle i nervebanen danner synapse med motorisk nervecelle i ryggmargen",
+     true
+    ],
+    [
+     "Nervesignaler i motoriske nerveceller går ut av ryggmargen via fremre nerverot",
+     true
+    ],
+    [
+     "De motoriske nervecellene som danner synapser med muskelceller, har acetylkolin som nevrotransmitter",
+     true
+    ]
+   ]
+  }
  ]
 }

@@ -262,6 +262,58 @@
    "expl": "Fasit fra NOKUTs sensorveiledning.ndocytose innebærer at stoffer transporteres fra ekstracellulærvæsken og inn i cellen.",
    "src": "NOKUT des. 2022, oppg. 51",
    "exonly": true
+  },
+  {
+   "q": "Hvilken av disse transportformene over cellemembranen krever ikke energi?",
+   "options": [
+    "Endocytose",
+    "Eksocytose",
+    "Osmose",
+    "Transport ved hjelp av natrium/kalium-pumpen"
+   ],
+   "correct": 2,
+   "expl": "Fasit fra NOKUTs sensorveiledning.",
+   "src": "NOKUT aug. 2017, oppg. 5.1",
+   "exonly": true
+  },
+  {
+   "q": "Hvilken transportform over cellemembranen krever energi?",
+   "options": [
+    "Passiv transport",
+    "Aktiv transport",
+    "Diffusjon",
+    "Osmose"
+   ],
+   "correct": 1,
+   "expl": "Fasit fra NOKUTs sensorveiledning.",
+   "src": "NOKUT aug. 2018, oppg. 7.3",
+   "exonly": true
+  },
+  {
+   "q": "Hvilket utsagn er riktig?",
+   "options": [
+    "Stoffer fra ekstracellulærvæsken fraktes inn i cellen ved endocytose",
+    "Lysosomer har enzymer som kan bygge opp igjen ødelagte proteiner",
+    "Fagocytose er en form for eksocytose",
+    "Fagocytose er viktig for utskillelsen av store molekyler"
+   ],
+   "correct": 0,
+   "expl": "Fasit fra NOKUTs sensorveiledning.",
+   "src": "NOKUT apr. 2021, oppg. 60",
+   "exonly": true
+  },
+  {
+   "q": "Ved hvilken transportform flyttes oksygen og karbondioksid mellom blod og celler?",
+   "options": [
+    "Aktiv transport",
+    "Osmose",
+    "Eksocytose",
+    "Diffusjon"
+   ],
+   "correct": 3,
+   "expl": "Fasit fra NOKUTs sensorveiledning.",
+   "src": "NOKUT apr. 2021, oppg. 113",
+   "exonly": true
   }
  ],
  "fill": [
@@ -276,6 +328,45 @@
    "a": "<i>Sensorveiledning (NOKUT desember 2025, oppgave 45, 2,0 poeng):</i><br>Aktiv transport er en energikrevende transport (0,5 poeng) Passiv transport krever ikke energi (0,5 poeng)<br>0,5 poeng for riktig eksempel på aktiv transport 0,5 poeng for riktig eksempel på passiv transport",
    "src": "NOKUT des. 2025, oppg. 45",
    "exonly": true
+  },
+  {
+   "q": "Forklar hva diffusjon er.",
+   "a": "<i>Sensorveiledning (NOKUT august 2019, oppgave 2c, 2 poeng):</i><br><b>Svar:</b><br>Diffusjon er passiv transport/foregår uten bruk av energi. (1 poeng)<br>Diffusjon foregår ved at atomer eller molekyler i gasser eller væsker beveger seg fra områder med høy konsentrasjon til områder med lav konsentrasjon. (1 poeng)<br>Dersom studenten bruker «stoffer» istedenfor atomer og molekyler godtas dette som fullverdig svar.",
+   "src": "NOKUT aug. 2019, oppg. 2c",
+   "exonly": true
+  }
+ ],
+ "match": [
+  {
+   "q": "Marker om aktiv eller passiv transport passer for alternativene om transport gjennom cellemembranen.",
+   "src": "NOKUT apr. 2021, oppg. 8",
+   "exonly": true,
+   "pairs": [
+    [
+     "Krever energi",
+     "Aktiv transport"
+    ],
+    [
+     "Transport fra lav konsentrasjon til høy konsentrasjon",
+     "Aktiv transport"
+    ],
+    [
+     "Diffusjon",
+     "Passiv transport"
+    ],
+    [
+     "Endo- og eksocytose",
+     "Aktiv transport"
+    ],
+    [
+     "Transport av O₂ og CO₂ gjennom cellemembran",
+     "Passiv transport"
+    ],
+    [
+     "Transport av ioner gjennom ionekanaler",
+     "Passiv transport"
+    ]
+   ]
   }
  ]
 }

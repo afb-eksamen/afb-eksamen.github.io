@@ -70,6 +70,19 @@
    "expl": "Fasit fra NOKUTs sensorveiledning.",
    "src": "NOKUT des. 2018, oppg. 7.3",
    "exonly": true
+  },
+  {
+   "q": "Hvor i sentralnervesystemet er kroppens temperatursenter plassert?",
+   "options": [
+    "I hjernestammen",
+    "I hypotalamus",
+    "I hypofysen",
+    "I talamus"
+   ],
+   "correct": 1,
+   "expl": "Fasit fra NOKUTs sensorveiledning.",
+   "src": "NOKUT aug. 2021, oppg. 68",
+   "exonly": true
   }
  ],
  "tf": [

@@ -143,6 +143,19 @@
    "expl": "Riktig svar ifølge sensorveiledningen: Mengden urin som produseres per tidsenhet.",
    "src": "NOKUT des. 2023, oppg. 23",
    "exonly": true
+  },
+  {
+   "q": "Hva er definisjonen på diurese?",
+   "options": [
+    "Mengden urin som produseres per tidsenhet",
+    "Mengden vann som reabsorberes i nyrene per døgn",
+    "Mengden urin i blæra",
+    "Mengden råurin som filtreres i nefronet"
+   ],
+   "correct": 0,
+   "expl": "Fasit fra NOKUTs sensorveiledning.",
+   "src": "NOKUT apr. 2021, oppg. 33",
+   "exonly": true
   }
  ],
  "tf": [

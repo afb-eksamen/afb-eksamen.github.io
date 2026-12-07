@@ -193,6 +193,27 @@
    "src": "NOKUT des. 2023, oppg. 3",
    "exonly": true,
    "pri": 1
+  },
+  {
+   "q": "Ventilasjon deles inn i to faser: inspirasjon og ekspirasjon. Forklar hva som skjer i hver av disse to fasene ved ventilasjon i hvile.",
+   "a": "<i>Sensorveiledning (NOKUT august 2017, oppgave 2d, 5 poeng):</i><br><b>Svar:</b><br>Følgende bør være med for full uttelling:<br>Inspirasjon skjer ved at inspirasjonsmusklene (diafragma og de ytre interkostalmusklene) kontraherer (trekkes sammen), og volumet i thorax øker. Utvidelse av thorax fører til at de elastiske lungene utvider seg (bronkiene, bronkiolene og alveolene spiles ut og får et større volum). Dette skaper et undertrykk som gjør at luft suges inn i luftveiene. (3 poeng)<br>Ekspirasjon skjer når inspirasjonsmusklene slapper av. Elastisiteten i lungevevet medfører at lungene trekkes sammen, slik at det blir et overtrykk i alveolene og luft presses ut. (2 poeng)",
+   "src": "NOKUT aug. 2017, oppg. 2d",
+   "exonly": true
+  }
+ ],
+ "quiz": [
+  {
+   "q": "Hvilket utsagn om ekspirasjon er riktig?",
+   "options": [
+    "Ved ekspirasjon transporteres luften fra omgivelsene ned til alveolene",
+    "Ved ekspirasjon transporteres luften ut som følge av kontraksjon av diafragma",
+    "Ekspirasjon er en passiv prosess i hvile",
+    "Ekspirasjon oppstår som følge av undertrykk i alveolene"
+   ],
+   "correct": 2,
+   "expl": "Fasit fra NOKUTs sensorveiledning.",
+   "src": "NOKUT aug. 2021, oppg. 54",
+   "exonly": true
   }
  ]
 }

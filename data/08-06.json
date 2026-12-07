@@ -133,6 +133,58 @@
    "img": "img/eksx_2021-12_12.jpg",
    "exonly": true,
    "expl": "Sensorveiledning (NOKUT desember 2021, oppgave 12, 1,0 poeng): Automatisk rettet. Alternativ 4 er riktig."
+  },
+  {
+   "q": "Hva skjer som følge av at insulin skilles ut?",
+   "options": [
+    "Blodsukkeret går ned",
+    "Blodsukkeret stiger",
+    "Glukagonutskillelsen øker",
+    "Glykogen brytes ned til glukose"
+   ],
+   "correct": 0,
+   "expl": "Fasit fra NOKUTs sensorveiledning.",
+   "src": "NOKUT aug. 2018, oppg. 7.7",
+   "exonly": true
+  },
+  {
+   "q": "Hva skjer som følge av at insulin skilles ut i blodet?",
+   "options": [
+    "Glykogenlageret i leveren øker",
+    "Blodglukose øker",
+    "Glukagonutskillelsen øker",
+    "Glykogennedbrytningen øker"
+   ],
+   "correct": 0,
+   "expl": "Fasit fra NOKUTs sensorveiledning.",
+   "src": "NOKUT aug. 2019, oppg. 7.6",
+   "exonly": true
+  },
+  {
+   "q": "Hvilken funksjon passer for insulin?",
+   "options": [
+    "Øker blodglukosen ved at mer glukose blir absorbert fra tarmen",
+    "Stimulerer til lagring av glukose som glukagon i lever og muskler",
+    "Senker blodglukosen ved at mindre glukose blir absorbert fra tarmen",
+    "Stimulerer til lagring av glukose som glykogen i lever og muskler"
+   ],
+   "correct": 3,
+   "expl": "Fasit fra NOKUTs sensorveiledning.",
+   "src": "NOKUT apr. 2021, oppg. 71",
+   "exonly": true
+  },
+  {
+   "q": "Hva skjer når insulin skilles ut?",
+   "options": [
+    "Blodglukosen synker",
+    "Blodglukosen stiger",
+    "Glukagonutskillelsen øker",
+    "Glykogen brytes ned til blodglukose"
+   ],
+   "correct": 0,
+   "expl": "Fasit fra NOKUTs sensorveiledning.",
+   "src": "NOKUT aug. 2021, oppg. 86",
+   "exonly": true
   }
  ],
  "fill": [
@@ -233,6 +285,12 @@
    "q": "Beskriv hvor, og i hvilke celler i kroppen insulin produseres.",
    "a": "<i>Sensorveiledning (NOKUT desember 2025, oppgave 23, 2,0 poeng):</i><br>Skal beskrive at insulin produseres i bukspyttkjertelen (1 poeng), i β-cellene (0,5 poeng) og i de langerhanske øyene (0,5 poeng)",
    "src": "NOKUT des. 2025, oppg. 23",
+   "exonly": true
+  },
+  {
+   "q": "Nevn et hormon som reduserer blodglukose.",
+   "a": "<i>Sensorveiledning (NOKUT august 2019, oppgave 4d, 1 poeng):</i><br><b>Svar:</b><br>Det eneste hormonet som reduserer blodglukose er insulin.",
+   "src": "NOKUT aug. 2019, oppg. 4d",
    "exonly": true
   }
  ],

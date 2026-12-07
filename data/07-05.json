@@ -122,6 +122,62 @@
    "correct": 2,
    "expl": "Hårcellene på basilarmembranen registrerer ulike frekvenser. Hørselsbarken ligger i tinninglappen.",
    "src": "NOKUT des. 2019, oppg. 7.7"
+  },
+  {
+   "q": "Hvilken anatomisk struktur (1- 4) bidrar til å utligne trykket i mellomøret?",
+   "options": [
+    "1",
+    "2",
+    "3",
+    "4"
+   ],
+   "correct": 2,
+   "expl": "3 = øretrompeten, som utligner trykket i mellomøret.",
+   "src": "NOKUT aug. 2021, oppg. 116",
+   "exonly": true,
+   "img": "img/eksx_2021-08_116.jpg"
+  },
+  {
+   "q": "Hvilken anatomisk struktur overfører vibrasjoner til det indre øret?",
+   "options": [
+    "1",
+    "2",
+    "3",
+    "4"
+   ],
+   "correct": 0,
+   "expl": "1 = stigbøylen (mellomøreknoklene) overfører vibrasjonene til det ovale vinduet og det indre øret.",
+   "src": "NOKUT aug. 2021, oppg. 117",
+   "exonly": true,
+   "img": "img/eksx_2021-08_116.jpg"
+  },
+  {
+   "q": "Hvilken anatomisk struktur danner skillet mellom det ytre øret og mellomøret?",
+   "options": [
+    "1",
+    "2",
+    "3",
+    "4"
+   ],
+   "correct": 3,
+   "expl": "4 = trommehinnen skiller ytre øre fra mellomøret.",
+   "src": "NOKUT aug. 2021, oppg. 118",
+   "exonly": true,
+   "img": "img/eksx_2021-08_116.jpg"
+  },
+  {
+   "q": "I hvilken anatomisk struktur er sansecellene knyttet til hørselen plassert?",
+   "options": [
+    "1",
+    "2",
+    "3",
+    "4"
+   ],
+   "correct": 1,
+   "expl": "2 = sneglehuset (cochlea), der hørselssansecellene sitter.",
+   "src": "NOKUT aug. 2021, oppg. 119",
+   "exonly": true,
+   "img": "img/eksx_2021-08_116.jpg"
   }
  ],
  "open": [
@@ -169,6 +225,18 @@
    "q": "Du hører på en podcast. Forklar hvordan lyden ledes gjennom øret og omformes til nerveimpulser som ledes til hørselsbarken.",
    "a": "<i>Sensorveiledning (NOKUT april 2022, oppgave 41, 4,0 poeng):</i><br>Følgende momenter bør være med:<br>• Lydbølger ledes inn gjennom ytre øregang og skaper vibrasjoner i trommehinnen (1 poeng)<br>• Vibrasjonene forplanter seg via mellomøreknoklene (hammeren, ambolten og stigbøylen) til det ovale vinduet (1 poeng)<br>• Vibrasjonene skaper bevegelse i væsken i sneglehuset. Dette stimulerer sanseceller (hårceller) på basilarmembranen (1 poeng),<br>• noe som medfører at det ledes nerveimpulser gjennom hørselsnerven og videre til hørselsbarken i hjernen (1 poeng)",
    "src": "NOKUT apr. 2022, oppg. 41",
+   "exonly": true
+  },
+  {
+   "q": "Beskriv hvordan et lydsignal ledes fra omgivelsene og inn til hjernen.",
+   "a": "<i>Sensorveiledning (NOKUT august 2017, oppgave 4f, 4 poeng):</i><br><b>Svar:</b><br>Følgende momenter bør være med:<br>- Inn gjennom ytre øregang<br>- Vibrasjoner i trommehinnen<br>- Vibrasjonene forplanter seg via mellomøreknoklene (hammer, ambolt og stigbøyle) til det ovale vinduet<br>- Bevegelse i væsken i sneglehuset – dette stimulerer sanseceller (hårceller) på basilarmembranen, som medfører at det ledes nerveimpulser gjennom hørselsnerven til hørselsbarken i hjernen",
+   "src": "NOKUT aug. 2017, oppg. 4f",
+   "exonly": true
+  },
+  {
+   "q": "Hvor er likevektsorganet plassert?",
+   "a": "<i>Sensorveiledning (NOKUT august 2019, oppgave 6d, 1 poeng):</i><br><b>Svar:</b><br>Studenten skal nevne at likevektsorganet er plassert i det indre øret.",
+   "src": "NOKUT aug. 2019, oppg. 6d",
    "exonly": true
   }
  ],

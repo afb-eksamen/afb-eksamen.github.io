@@ -134,6 +134,67 @@
    "expl": "Riktig svar ifølge sensorveiledningen: I ovariene.",
    "src": "NOKUT des. 2023, oppg. 41",
    "exonly": true
+  },
+  {
+   "q": "Hvilket utsagn er riktig?",
+   "options": [
+    "Egglederne danner en forbindelse mellom uterus og vagina",
+    "Uterus og vagina er plassert ventralt for urinblæren og urethra",
+    "Befruktningen av en eggcelle skjer i cervix uteri",
+    "Livmortappen er plassert i den nederste delen av cervix uteri"
+   ],
+   "correct": 3,
+   "expl": "Fasit fra NOKUTs sensorveiledning.",
+   "src": "NOKUT apr. 2021, oppg. 57",
+   "exonly": true
+  },
+  {
+   "q": "Hvilken anatomisk struktur (1- 6) produserer eggceller?",
+   "options": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6"
+   ],
+   "correct": 0,
+   "expl": "1 = eggstokken (ovariet) produserer eggceller.",
+   "src": "NOKUT apr. 2021, oppg. 65",
+   "exonly": true,
+   "img": "img/eksx_2021-04_65.jpg"
+  },
+  {
+   "q": "Hvilken anatomisk struktur (1- 6) bidrar til vekst og utvikling av fosteret?",
+   "options": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6"
+   ],
+   "correct": 2,
+   "expl": "3 = livmoren (uterus).",
+   "src": "NOKUT apr. 2021, oppg. 66",
+   "exonly": true,
+   "img": "img/eksx_2021-04_65.jpg"
+  },
+  {
+   "q": "Hvilken anatomisk struktur (1- 6) mottar sædceller og er fødselskanal?",
+   "options": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6"
+   ],
+   "correct": 3,
+   "expl": "4 = skjeden (vagina).",
+   "src": "NOKUT apr. 2021, oppg. 68",
+   "exonly": true,
+   "img": "img/eksx_2021-04_65.jpg"
   }
  ],
  "match": [

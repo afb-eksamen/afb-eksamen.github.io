@@ -133,6 +133,38 @@
    "expl": "Riktig svar ifølge sensorveiledningen: Pulmonalklaffen og aortaklaffen.",
    "src": "NOKUT apr. 2024, oppg. 10",
    "exonly": true
+  },
+  {
+   "q": "Hvilket av alternativene (1-6) hindrer tilbakestrøm av blod i systolen?",
+   "options": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6"
+   ],
+   "correct": 1,
+   "expl": "2 = trikuspidalklaffen. AV-klaffene lukkes i systolen og hindrer at blodet strømmer tilbake til atriene.",
+   "src": "NOKUT apr. 2021, oppg. 36",
+   "exonly": true,
+   "img": "img/eksx_2021-04_36.jpg"
+  },
+  {
+   "q": "Hvilket av alternativene (1-6) hindrer tilbakestrøm av blod i diastolen?",
+   "options": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6"
+   ],
+   "correct": 2,
+   "expl": "3 = pulmonalklaffen. Seilklaffene (aorta- og pulmonalklaffen) lukkes i diastolen og hindrer tilbakestrøm til ventriklene.",
+   "src": "NOKUT apr. 2021, oppg. 42",
+   "exonly": true,
+   "img": "img/eksx_2021-04_36.jpg"
   }
  ],
  "open": [
@@ -163,6 +195,24 @@
    "q": "Nevn hvilke to klaffer som er åpne når ventriklene kontraherer og pumper blod ut i kretsløpene.",
    "a": "<i>Sensorveiledning (NOKUT desember 2024, oppgave 6, 1,0 poeng):</i><br>Pulmonalklaffen (0.5 poeng) og aortaklaffen (0.5 poeng)",
    "src": "NOKUT des. 2024, oppg. 6",
+   "exonly": true
+  },
+  {
+   "q": "Nevn hvilke blodårer hjertemuskelen (myokard) får sin blodforsyning fra. Nevn også hvor disse blodårene går av fra aorta.",
+   "a": "<i>Sensorveiledning (NOKUT august 2018, oppgave 1b, 3 poeng):</i><br><b>Svar:</b><br>Hjertemuskelen får sin blodforsyning fra høyre koronararterie/kransarterie (a. coronaria dextra) og venstre koronararterie/kransarterie (a. coronaria sinistra). (2 poeng)<br>De går av fra aorta/hovedpulsåren rett over aortaklaffen. (1 poeng)",
+   "src": "NOKUT aug. 2018, oppg. 1b",
+   "exonly": true
+  },
+  {
+   "q": "Nevn hvilke blodårer som forsyner hjertemuskelen (myokard) med blod.",
+   "a": "<i>Sensorveiledning (NOKUT august 2019, oppgave 1c, 2 poeng):</i><br><b>Svar:</b><br>Hjertemuskelen får sin blodforsyning fra høyre kransarterie/koronararterie (a. coronaria dextra) (1 poeng) og venstre kransarterie/koronararterie (a. coronaria sinistra) (1 poeng).",
+   "src": "NOKUT aug. 2019, oppg. 1c",
+   "exonly": true
+  },
+  {
+   "q": "Nevn når i hjertesyklusen myokard i ventriklene får sin blodforsyning.",
+   "a": "<i>Sensorveiledning (NOKUT august 2019, oppgave 1d, 1 poeng):</i><br><b>Svar:</b><br>I diastolen (ventriklenes fyllingsfase).",
+   "src": "NOKUT aug. 2019, oppg. 1d",
    "exonly": true
   }
  ],

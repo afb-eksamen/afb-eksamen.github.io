@@ -150,6 +150,32 @@
    "expl": "Riktig svar ifølge sensorveiledningen: På yttersiden av skulderleddet.",
    "src": "NOKUT apr. 2023, oppg. 18",
    "exonly": true
+  },
+  {
+   "q": "Hvilken av disse funksjonene har musculus quadriceps femoris?",
+   "options": [
+    "Fleksjon i kneet",
+    "Ekstensjon i hofta",
+    "Abduksjon i hofta",
+    "Ekstensjon i kneet"
+   ],
+   "correct": 3,
+   "expl": "Fasit fra NOKUTs sensorveiledning.",
+   "src": "NOKUT aug. 2017, oppg. 5.17",
+   "exonly": true
+  },
+  {
+   "q": "Hvor er musculus deltoideus plassert?",
+   "options": [
+    "På nedre del av magen",
+    "På over- og yttersiden av skulderleddet",
+    "På ytre og øvre del av setet",
+    "På baksiden av låret"
+   ],
+   "correct": 1,
+   "expl": "Fasit fra NOKUTs sensorveiledning.",
+   "src": "NOKUT aug. 2019, oppg. 7.7",
+   "exonly": true
   }
  ],
  "match": [
@@ -241,6 +267,13 @@
   {
    "src": "NOKUT des. 2020; apr. 2021; apr. 2022",
    "text": "M. triceps brachii gir [ekstensjon|fleksjon|adduksjon] i albuen. M. trapezius ligger [dorsalt|lateralt|kaudalt] for m. pectoralis major. M. rectus abdominis gir [fleksjon|ekstensjon|abduksjon] i columna. M. quadriceps femoris gir [ekstensjon|fleksjon|rotasjon] i kneet."
+  },
+  {
+   "q": "Fyll inn riktig ord.",
+   "text": "M. quadriceps femoris skaper [ekstensjon|fleksjon|rotasjon|abduksjon] i kneleddet.",
+   "src": "NOKUT apr. 2021, oppg. 51",
+   "exonly": true,
+   "expl": "Fasit fra NOKUTs sensorveiledning."
   }
  ],
  "open": [

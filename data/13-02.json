@@ -346,6 +346,19 @@
    "expl": "Riktig svar ifølge sensorveiledningen: Makrofager og nøytrofile granulocytter.",
    "src": "NOKUT aug. 2022, oppg. 16",
    "exonly": true
+  },
+  {
+   "q": "Hvilke blodceller fagocytterer kroppsfremmed materiale ved en betennelse?",
+   "options": [
+    "Mastceller og plasmaceller",
+    "B- og T-lymfocytter",
+    "Makrofager og nøytrofile granulocytter",
+    "Trombocytter og erytrocytter"
+   ],
+   "correct": 2,
+   "expl": "Fasit fra NOKUTs sensorveiledning.",
+   "src": "NOKUT aug. 2019, oppg. 7.5",
+   "exonly": true
   }
  ],
  "match": [
@@ -466,6 +479,37 @@
   {
    "q": "Hva er lymfocytter? Nevn de ulike typene.",
    "a": "Lymfocytter er hvite blodceller som står for det spesifikke (ervervede) immunforsvaret og kan danne hukommelse.<br>• <b>B-lymfocytter</b> blir til plasmaceller som lager antistoffer.<br>• <b>T-lymfocytter</b>: T-hjelpeceller styrer immunresponsen, og T-drepeceller dreper virusinfiserte celler og kreftceller.<br>• <b>NK-celler</b> dreper infiserte celler og kreftceller, men hører til det uspesifikke forsvaret."
+  },
+  {
+   "q": "Nevn funksjonen til følgende hvite blodceller\ni) makrofager\nii) nøytrofile granulocytter\niii) B-lymfocytter",
+   "a": "<i>Sensorveiledning (NOKUT august 2017, oppgave 3e, 3 poeng):</i><br><b>Svar:</b><br>Makrofager fagocytter mikroorganismer, vevsrester (døde celler) og fremmed materiale.<br>Nøytrofile granulocytter fagocytterer hovedsakelig bakterier.<br>B-lymfocytter lager antistoffer (immunglobuliner).",
+   "src": "NOKUT aug. 2017, oppg. 3e",
+   "exonly": true
+  }
+ ],
+ "tf": [
+  {
+   "q": "Celletyper som fagocytterer ved en betennelse",
+   "items": [
+    [
+     "Nøytrofile granulocytter",
+     true
+    ],
+    [
+     "B-lymfocytter",
+     false
+    ],
+    [
+     "Makrofager",
+     true
+    ],
+    [
+     "Trombocytter",
+     false
+    ]
+   ],
+   "src": "NOKUT aug. 2021, oppg. 64",
+   "exonly": true
   }
  ]
 }

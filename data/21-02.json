@@ -133,6 +133,19 @@
    "expl": "Fasit fra NOKUTs sensorveiledning.n motorisk nervecelle og de muskelfibrene nervecellen kontrollerer.",
    "src": "NOKUT aug. 2022, oppg. 39",
    "exonly": true
+  },
+  {
+   "q": "Hva er en motorisk enhet?",
+   "options": [
+    "En nervefiber og den ene muskelfiberen som nervefiberen sender signal til",
+    "En nervefiber og de muskelfibrene som denne nervefiberen sender signal til",
+    "Flere muskelfibre og de nervefibrene som disse sender signal til",
+    "En muskelfiber og de nervefibrene som sender signal til den"
+   ],
+   "correct": 1,
+   "expl": "Fasit fra NOKUTs sensorveiledning.",
+   "src": "NOKUT aug. 2021, oppg. 70",
+   "exonly": true
   }
  ],
  "open": [
@@ -168,6 +181,24 @@
    "q": "Nevn hvilken nevrotransmitter som overfører nerveimpulser fra motorisk nervecelle til skjelettmuskelcelle.",
    "a": "<i>Sensorveiledning (NOKUT april 2026, oppgave 14, 1,0 poeng):</i><br><b>Svar:</b><br>Acetylkolin. (1 poeng)",
    "src": "NOKUT apr. 2026, oppg. 14",
+   "exonly": true
+  },
+  {
+   "q": "Hva mener vi med en motorisk enhet?",
+   "a": "<i>Sensorveiledning (NOKUT august 2018, oppgave 6e, 2 poeng):</i><br><b>Svar:</b><br>En motorisk nervecelle med tilhørende muskelceller/muskelfibrer",
+   "src": "NOKUT aug. 2018, oppg. 6e",
+   "exonly": true
+  },
+  {
+   "q": "Beskriv funksjonen til aktin og myosin i en muskelcelle.",
+   "a": "<i>Sensorveiledning (NOKUT august 2018, oppgave 6g, 2 poeng):</i><br><b>Svar:</b><br>Aktin og myosin forskyves i forhold til hverandre ved muskelkontraksjon, og dette forkorter muskelen.",
+   "src": "NOKUT aug. 2018, oppg. 6g",
+   "exonly": true
+  },
+  {
+   "q": "Hva skjer med mengden aktin og myosin i en muskelcelle ved styrketrening?",
+   "a": "<i>Sensorveiledning (NOKUT august 2018, oppgave 6h, 1 poeng):</i><br><b>Svar:</b><br>Mengden aktin og myosin øker.",
+   "src": "NOKUT aug. 2018, oppg. 6h",
    "exonly": true
   }
  ]

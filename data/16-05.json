@@ -111,6 +111,19 @@
    "expl": "Riktig svar ifølge sensorveiledningen: I duodenum.",
    "src": "NOKUT des. 2021, oppg. 35",
    "exonly": true
+  },
+  {
+   "q": "Hvilket utsagn om enzymer som kan spalte næringsstoffer er riktig?",
+   "options": [
+    "I leveren produseres enzymene lipase og amylase",
+    "I leveren produseres enzymene sekretin og pepsin",
+    "I bukspyttkjertelen produseres enzymene lipase og amylase",
+    "I bukspyttkjertelen produseres enzymene sekretin og pepsin"
+   ],
+   "correct": 2,
+   "expl": "Fasit fra NOKUTs sensorveiledning.",
+   "src": "NOKUT aug. 2017, oppg. 5.10",
+   "exonly": true
   }
  ],
  "match": [
@@ -198,6 +211,12 @@
    "q": "Pankreas sin eksokrine funksjon er å produsere og skille ut bukspytt. Nevn hva bukspytt inneholder, og hvilke funksjoner de ulike komponentene i bukspyttet har.",
    "a": "<i>Sensorveiledning (NOKUT desember 2017, oppgave 6c, 4,0 poeng):</i><br>- amylase - spalter karbohydrater (1 poeng)<br>- proteaser (blant annet trypsin) - spalter proteiner (1 poeng)<br>- lipase - spalter fett (1 poeng)<br>- hydrogenkarbonat (HCO3-)/bikarbonat - nøytraliserer saltsyre fra ventrikkelen (1 poeng)<br>Det forventes ikke at nukleaser er med i svaret.",
    "src": "NOKUT des. 2017, oppg. 6c",
+   "exonly": true
+  },
+  {
+   "q": "Beskriv fire av leverens funksjoner.",
+   "a": "<i>Sensorveiledning (NOKUT august 2018, oppgave 4c, 4 poeng):</i><br><b>Svar:</b><br>• produserer plasmaproteiner som albumin, koagulasjonsfaktorer, proteiner i komplementsystemet, jernbindende proteiner m.fl.<br>• inneholder enzymer som omformer (metaboliserer) og inaktiverer mange stoffer, som for eksempel hormoner, legemidler og giftstoffer<br>• fettløselige stoffer (for eksempel bilirubin) gjøres vannløselige (konjugering) og kan dermed skilles ut via urin eller galle<br>• produserer kolesterol som transporteres i blodet ved hjelp av lipoproteiner, blant annet LDL (low density lipoprotein) og HDL (high density lipoprotein)<br>• produserer gallesalter fra kolesterol<br>• viktig lager for glykogen<br>• viktig lager for fettstoffer<br>• frigjør glukose fra glykogenlagrene ved behov for å opprettholde stabil blodglukose<br>• ved mangel på glukose i blodet danner leveren ketonlegemer som nervecellene kan bruke til energiproduksjon<br>• ved behov kan aminosyrer omdannes til glukose (glukoneogenese)<br>• produserer galle som deltar i nedbryting og opptak av fettstoffer<br>Dersom fire av leverens funksjoner er tilstrekkelig beskrevet, gir dette 4 poeng. Dersom man på tilfredsstillende måte beskriver andre funksjoner enn dem som er omtalt ovenfor, må dette også godtas.",
+   "src": "NOKUT aug. 2018, oppg. 4c",
    "exonly": true
   }
  ]

@@ -165,6 +165,37 @@
      "Sympatisk"
     ]
    ]
+  },
+  {
+   "q": "Skyldes virkningene økt sympatisk eller økt parasympatisk aktivitet?",
+   "src": "NOKUT aug. 2021, oppg. 21",
+   "exonly": true,
+   "pairs": [
+    [
+     "Utvidete pupiller",
+     "Økt sympatisk aktivitet"
+    ],
+    [
+     "Redusert hjertefrekvens",
+     "Økt parasympatisk aktivitet"
+    ],
+    [
+     "Økt kontraksjonskraft i hjertets ventrikler",
+     "Økt sympatisk aktivitet"
+    ],
+    [
+     "Redusert peristaltikk i tarmkanalen",
+     "Økt sympatisk aktivitet"
+    ],
+    [
+     "Økt sekresjon fra fordøyelseskjertler",
+     "Økt parasympatisk aktivitet"
+    ],
+    [
+     "Utvidete bronkier",
+     "Økt sympatisk aktivitet"
+    ]
+   ]
   }
  ],
  "fill": [
@@ -183,6 +214,24 @@
    "q": "Beskriv hvilken innvirkning det sympatiske nervesystemet har på:\n\ni.   pupillene\nii.   spyttkjertlene\niii.   hjertet\niv.    fordøyelsessystemet",
    "a": "<i>Sensorveiledning (NOKUT desember 2019, oppgave 3b, 4 poeng):</i><br>i. Pupillene: utvider/dilaterer pupillene (1 poeng)<br>ii. Spyttkjertlene: produserer sparsomt, tyktflytende spytt (reduserer spyttproduksjonen/spyttsekresjonen) (1 poeng)<br>iii. Hjertet: øker hjertefrekvensen/pulsen og kontraktiliteten/kontraksjonskraften/pumpekraften (1 poeng)<br>iv. Fordøyelsessystemet: reduserer motilitet/tarmbevegelser/peristaltikk og sekresjon (1 poeng)<br>I punkt iii. og iv. må begge momenter være med for å få 1 poeng. Dersom ett moment er beskrevet i begge punktene, gis til sammen 1 poeng.",
    "src": "NOKUT des. 2019, oppg. 3b"
+  },
+  {
+   "q": "Nevn hvilke innvirkninger det sympatiske og det parasympatiske nervesystemet har på:\ni) pupillene\nii) spyttkjertlene\niii) hjertet\niv) fordøyelseskanalen",
+   "a": "<i>Sensorveiledning (NOKUT august 2017, oppgave 4d, 4 poeng):</i><br><b>Svar:</b><br>Her skal man nevne virkningene de to systemene har på ulike organer/strukturer. Ved sensur gir korrekt kunnskap om effekt på hvert organ 1 poeng. Det må være rom for noe forskjellige måter å ordlegge seg på her, for eksempel som følger:<br>• <b>Pupillene:</b> sympatisk – pupillene utvides/dilateres. Parasympatisk – pupillene trekkes sammen (innsnevres)/konstringeres<br>• <b>Spyttkjertlene:</b> sympatisk – reduserer spyttproduksjonen (spyttsekresjonen). Parasympatisk – øker spyttproduksjonen (spyttsekresjonen)<br>• <b>Hjertet:</b> sympatisk – øker hjertefrekvens (slagfrekvens) og pumpekraft (kontraksjonskraft/kontraktilitet). Parasympatisk – reduserer hjertefrekvens (slagfrekvens)<br>• <b>Fordøyelseskanalen:</b> sympatisk – reduserer peristaltikk (motilitet) og reduserer sekresjon. Parasympatisk – øker peristaltikk (motilitet) og øker sekresjon",
+   "src": "NOKUT aug. 2017, oppg. 4d",
+   "exonly": true
+  },
+  {
+   "q": "Nevn hvilken virkning det parasympatiske nervesystemet har på: (4 poeng)\ni. pupillene\nii. spyttkjertlene\niii. hjertet\niv. fordøyelseskanalen",
+   "a": "<i>Sensorveiledning (NOKUT august 2019, oppgave 6b, 4 poeng):</i><br><b>Svar:</b><br>Pupillene: Pupillene blir mindre (innsnevres)<br>Spyttkjertlene: Øker spyttsekresjonen (spyttproduksjonen)<br>Hjertet: Reduserer hjertefrekvens (slagfrekvens)<br>Fordøyelseskanalen: Øker aktiviteten (peristaltikk (motilitet) og sekresjon)",
+   "src": "NOKUT aug. 2019, oppg. 6b",
+   "exonly": true
+  },
+  {
+   "q": "Nevn hvilken hjernenerve som leder parasympatiske nervefibrer til hjertet.",
+   "a": "<i>Sensorveiledning (NOKUT august 2019, oppgave 6c, 1 poeng):</i><br><b>Svar:</b><br>Nervus vagus/hjernenerve X",
+   "src": "NOKUT aug. 2019, oppg. 6c",
+   "exonly": true
   }
  ]
 }

@@ -170,6 +170,20 @@
    "correct": 1,
    "expl": "Albuen ligger distalt for skulderen, og brystbeinet ligger medialt for kragebeinet.",
    "src": "NOKUT des. 2019, oppg. 7.10"
+  },
+  {
+   "q": "I hvilket plan vises hjertet på illustrasjonen?",
+   "options": [
+    "Frontalplanet",
+    "Transversalplanet",
+    "Sagittalplanet",
+    "Medianplanet"
+   ],
+   "correct": 0,
+   "expl": "Fasit fra NOKUTs sensorveiledning.",
+   "src": "NOKUT apr. 2021, oppg. 46",
+   "exonly": true,
+   "img": "img/eksx_2021-04_46.jpg"
   }
  ],
  "tf": [
@@ -289,6 +303,20 @@
    "text": "M. trapezius ligger [dorsalt|lateralt|kaudalt|medialt] for m. pectoralis major.",
    "expl": "<i>Sensorveiledning (NOKUT april 2022, oppgave 48, 1,0 poeng):</i><br><b>Riktig svar:</b><br>m. trapezius ligger <b>dorsalt</b> for m. pectoralis major.",
    "exonly": true
+  },
+  {
+   "q": "Fyll inn riktig ord.",
+   "text": "Os ulna ligger [distalt|transversalt|medialt|proksimalt] for os scapula",
+   "src": "NOKUT apr. 2021, oppg. 49",
+   "exonly": true,
+   "expl": "Fasit fra NOKUTs sensorveiledning."
+  },
+  {
+   "q": "Fyll inn riktig ord.",
+   "text": "Os radius ligger [distalt|proksimalt|kranialt] for os humerus.",
+   "src": "NOKUT apr. 2021, oppg. 63",
+   "exonly": true,
+   "expl": "Fasit fra NOKUTs sensorveiledning."
   }
  ],
  "match": [

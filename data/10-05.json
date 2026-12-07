@@ -129,6 +129,19 @@
    "correct": 3,
    "expl": "Sympatikus øker hjertemuskulaturens kontraksjonskraft (kontraktilitet), så mer blod pumpes ut per slag.",
    "src": "NOKUT apr. 2025, oppg. 3"
+  },
+  {
+   "q": "Hva er betegnelsen på produktet av hjertefrekvens (HF) og slagvolum (SV)?",
+   "options": [
+    "Minuttvolum",
+    "Tidevolum",
+    "Volumbuffer",
+    "Volumandelen"
+   ],
+   "correct": 0,
+   "expl": "Fasit fra NOKUTs sensorveiledning.",
+   "src": "NOKUT apr. 2021, oppg. 45",
+   "exonly": true
   }
  ],
  "tf": [

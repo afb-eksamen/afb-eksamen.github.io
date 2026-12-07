@@ -121,7 +121,7 @@
  "tf": [
   {
    "q": "Utsagn om betennelsesreaksjonen",
-   "src": "NOKUT apr. 2021, oppg. 24; des. 2020, oppg. 15; apr. 2021, oppg. 23",
+   "src": "NOKUT apr. 2021, oppg. 24; des. 2020, oppg. 15",
    "items": [
     [
      "Histamin fører til vasokonstriksjon",
@@ -146,6 +146,29 @@
     [
      "Nøytrofile granulocytter skiller ut histamin",
      false
+    ],
+    [
+     "Fagocytose hemmes av proteiner i komplementsystemet",
+     false
+    ],
+    [
+     "Mastceller skiller ut histamin",
+     true
+    ]
+   ]
+  },
+  {
+   "q": "Utsagn om det medfødte immunforsvaret",
+   "src": "NOKUT apr. 2021, oppg. 23",
+   "exonly": true,
+   "items": [
+    [
+     "Makrofager fagocytterer ulike kroppsfremmede partikler",
+     true
+    ],
+    [
+     "Nøytrofile granulocytter fagocytterer ulike bakterier",
+     true
     ],
     [
      "Fagocytose hemmes av proteiner i komplementsystemet",

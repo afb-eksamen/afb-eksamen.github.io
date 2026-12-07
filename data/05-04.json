@@ -109,6 +109,71 @@
    "correct": 3,
    "expl": "",
    "src": "NOKUT des. 2023, oppg. 54"
+  },
+  {
+   "q": "Hvor finner man hovedsakelig tverrstripet muskulatur?",
+   "options": [
+    "I luftveiene",
+    "I fordøyelseskanalen",
+    "I blodårer",
+    "I bevegelsesapparatet"
+   ],
+   "correct": 3,
+   "expl": "Fasit fra NOKUTs sensorveiledning.",
+   "src": "NOKUT aug. 2017, oppg. 5.3",
+   "exonly": true
+  },
+  {
+   "q": "Hvor finner vi i hovedsak den tverrstripete muskulaturen i kroppen?",
+   "options": [
+    "I luftveiene",
+    "I fordøyelseskanalen",
+    "I blodårene",
+    "I bevegelsesapparatet"
+   ],
+   "correct": 3,
+   "expl": "Fasit fra NOKUTs sensorveiledning.",
+   "src": "NOKUT aug. 2018, oppg. 7.4",
+   "exonly": true
+  },
+  {
+   "q": "Hvor finner vi i hovedsak den tverrstripete muskulaturen i kroppen?",
+   "options": [
+    "I luftveiene",
+    "I fordøyelseskanalen",
+    "I blodårene",
+    "I bevegelsesapparatet"
+   ],
+   "correct": 3,
+   "expl": "Fasit fra NOKUTs sensorveiledning.",
+   "src": "NOKUT apr. 2021, oppg. 117",
+   "exonly": true
+  },
+  {
+   "q": "Hvor finner vi i hovedsak den tverrstripete muskulaturen i kroppen?",
+   "options": [
+    "I luftveiene",
+    "I fordøyelseskanalen",
+    "I blodårene",
+    "I bevegelsesapparatet"
+   ],
+   "correct": 3,
+   "expl": "Fasit fra NOKUTs sensorveiledning.",
+   "src": "NOKUT aug. 2021, oppg. 57",
+   "exonly": true
+  },
+  {
+   "q": "Hvilket utsagn om vev i hjertet er riktig?",
+   "options": [
+    "Hjertet har flere typer vev",
+    "Hjertet er bygget opp av én type vev",
+    "Hjertet har ingen vev",
+    "Hjertet er bygget av ett vev med ulike celletyper"
+   ],
+   "correct": 0,
+   "expl": "Fasit fra NOKUTs sensorveiledning.",
+   "src": "NOKUT aug. 2021, oppg. 111",
+   "exonly": true
   }
  ]
 }

@@ -99,6 +99,32 @@
    "expl": "Riktig svar ifølge sensorveiledningen: I tynntarmen.",
    "src": "NOKUT des. 2023, oppg. 45",
    "exonly": true
+  },
+  {
+   "q": "Hvor skjer hovedsakelig absorbsjon av næringsstoffer?",
+   "options": [
+    "I magesekken",
+    "I tynntarmen",
+    "I tykktarmen",
+    "I endetarmen"
+   ],
+   "correct": 1,
+   "expl": "Fasit fra NOKUTs sensorveiledning.",
+   "src": "NOKUT aug. 2017, oppg. 5.8",
+   "exonly": true
+  },
+  {
+   "q": "Hvor skjer hovedsakelig absorpsjon av næringsstoffer?",
+   "options": [
+    "I magesekken",
+    "I tynntarmen",
+    "I tykktarmen",
+    "I endetarmen"
+   ],
+   "correct": 1,
+   "expl": "Fasit fra NOKUTs sensorveiledning.",
+   "src": "NOKUT aug. 2021, oppg. 61",
+   "exonly": true
   }
  ],
  "match": [
@@ -152,6 +178,12 @@
    "q": "Beskriv tykktarmens funksjoner.",
    "a": "<i>Sensorveiledning (NOKUT april 2018, oppgave 6b, 2,0 poeng):</i><br>Tykktarmen (colon) absorberer Na+ og mesteparten av vannet som ikke er tatt opp i tynntarmen (1 poeng)",
    "src": "NOKUT apr. 2018, oppg. 6b",
+   "exonly": true
+  },
+  {
+   "q": "Beskriv den anatomiske oppbygningen av veggen i tynntarmen.",
+   "a": "<i>Sensorveiledning (NOKUT august 2018, oppgave 4a, 4 poeng):</i><br><b>Svar:</b><br>• Tarmveggen består av fire lag (mukosa, submukosa, muscularis og serosa)<br>• Tarmveggen inneholder blodårer og lymfekar<br>• Slimhinnen har folder, tarmtotter og mikrovilli<br>• Tarmveggen inneholder glatt muskulatur<br>Det forventes ikke at studenten navngir lagene i tarmveggen.",
+   "src": "NOKUT aug. 2018, oppg. 4a",
    "exonly": true
   }
  ]

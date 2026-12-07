@@ -149,6 +149,117 @@
    "expl": "Riktig svar ifølge sensorveiledningen: Pungen er viktig for temperaturregulering av testiklene.",
    "src": "NOKUT aug. 2022, oppg. 29",
    "exonly": true
+  },
+  {
+   "q": "Hvor modnes og lagres sædcellene?",
+   "options": [
+    "I testiklene",
+    "I bitestiklene",
+    "I prostata",
+    "I sædblærene"
+   ],
+   "correct": 1,
+   "expl": "Fasit fra NOKUTs sensorveiledning.",
+   "src": "NOKUT aug. 2017, oppg. 5.14",
+   "exonly": true
+  },
+  {
+   "q": "Hvor foregår sædcelleproduksjonen?",
+   "options": [
+    "I sædkanaler i testiklene",
+    "I epitelceller i bitestiklene",
+    "I kjertelvev i prostata",
+    "I kanaler i sædblærene"
+   ],
+   "correct": 0,
+   "expl": "Fasit fra NOKUTs sensorveiledning.",
+   "src": "NOKUT aug. 2019, oppg. 7.8",
+   "exonly": true
+  },
+  {
+   "q": "Hvilket utsagn er riktig?",
+   "options": [
+    "Pungen er viktig for temperaturreguleringen av testiklene",
+    "Bitestiklene er plassert under testiklene",
+    "Sædblærene er plassert i pungen",
+    "Sæd og urin transporteres ut gjennom to ulike rør i penis"
+   ],
+   "correct": 0,
+   "expl": "Fasit fra NOKUTs sensorveiledning.",
+   "src": "NOKUT apr. 2021, oppg. 56",
+   "exonly": true
+  },
+  {
+   "q": "Hvilken anatomisk struktur (1-8) produserer sædceller?",
+   "options": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6",
+    "7",
+    "8"
+   ],
+   "correct": 0,
+   "expl": "1 = testikkelen produserer sædceller.",
+   "src": "NOKUT aug. 2021, oppg. 46",
+   "exonly": true,
+   "img": "img/eksx_2021-08_46.jpg"
+  },
+  {
+   "q": "Hvilken anatomisk struktur (1-8) transporterer sædceller fra epididymis?",
+   "options": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6",
+    "7",
+    "8"
+   ],
+   "correct": 3,
+   "expl": "4 = sædlederen transporterer sædceller fra bitestikkelen.",
+   "src": "NOKUT aug. 2021, oppg. 47",
+   "exonly": true,
+   "img": "img/eksx_2021-08_46.jpg"
+  },
+  {
+   "q": "Hvilken anatomisk struktur (1-8) danner sekret som nøytraliserer pH i skjeden?",
+   "options": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6",
+    "7",
+    "8"
+   ],
+   "correct": 6,
+   "expl": "7 = prostata danner sekret som bidrar til å nøytralisere pH i skjeden.",
+   "src": "NOKUT aug. 2021, oppg. 48",
+   "exonly": true,
+   "img": "img/eksx_2021-08_46.jpg"
+  },
+  {
+   "q": "Hvilken anatomisk struktur (1-8) modner og lagrer sædceller?",
+   "options": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6",
+    "7",
+    "8"
+   ],
+   "correct": 7,
+   "expl": "8 = bitestikkelen (epididymis) modner og lagrer sædceller.",
+   "src": "NOKUT aug. 2021, oppg. 49",
+   "exonly": true,
+   "img": "img/eksx_2021-08_46.jpg"
   }
  ],
  "match": [
@@ -332,6 +443,30 @@
    "src": "NOKUT des. 2024, oppg. 50",
    "exonly": true,
    "expl": "<i>Sensorveiledning (NOKUT desember 2024, oppgave 50, 2,0 poeng):</i><br><b>Riktig svar:</b><br>Viktig for temperaturregulering av testes – Skrotum<br>Produserer spermier og testosteron – Testes<br>Danner sekret som stimulerer spermienes halebevegelser – Prostata<br>Transport av sædceller til vagina – Penis<br><br>Automatisk rettet. 0.5 poeng pr riktig svar."
+  },
+  {
+   "q": "Finn riktig funksjon til hver av de anatomiske strukturene.",
+   "src": "NOKUT aug. 2018, oppg. 3c",
+   "exonly": true,
+   "pairs": [
+    [
+     "Bitestikler",
+     "Lagring og modning av sædceller"
+    ],
+    [
+     "Sædleder",
+     "Transport av sædceller ved sæduttømming"
+    ],
+    [
+     "Prostata",
+     "Produksjon av sekret som bidrar til å stimulere sædcellenes bevegelser"
+    ],
+    [
+     "Testikler",
+     "Sædcelleproduksjon og testosteronutskillelse"
+    ]
+   ],
+   "expl": "Sensorveiledning: 1C, 2D, 3B og 4A. 0,5 poeng for hver riktige kobling."
   }
  ],
  "open": [
@@ -345,6 +480,12 @@
    "src": "NOKUT des. 2016, oppg. 4e",
    "img": "img/eks_mann.jpg",
    "a": "<i>Sensorveiledning (NOKUT desember 2016, oppgave 4e, 4 poeng):</i><br><b>Svar:</b><br><br>1. Testikkel/testis<br>2. Urinrør/uretra<br>3. Svamplegeme. Her godtas også penis som riktig svar.<br>4. Sædleder/ductus deferens<br>5. Urinblære/vesica urinaria<br>6. Sædblære/vesicula seminalis<br>7. Blærehalskjertel/prostata<br>8. Bitestikkel/epididymis<br>Hvert riktig svar gir 0,5 poeng. (Maksimalt 4 poeng)"
+  },
+  {
+   "q": "Nevn fire av funksjonene til testosteron.",
+   "a": "<i>Sensorveiledning (NOKUT august 2018, oppgave 3d, 2 poeng):</i><br><b>Svar:</b><br>Skal nevne fire av følgende funksjoner:<br>• utvikling av primære mannlige kjønnskarakteristika<br>• utvikling av sekundære mannlige kjønnskarakteristika (i pubertet)<br>• muskeloppbygging (proteinsyntese)<br>• lengdevekst i pubertet<br>• stimulerer seksualdrift<br>• stimulerer spermieproduksjon<br>• påvirker hjernens utvikling og funksjon<br>• påvirker til maskulin atferd<br>Ved sensur gis 0,5 poeng for hvert riktige punkt. Maksimalt 2 poeng.",
+   "src": "NOKUT aug. 2018, oppg. 3d",
+   "exonly": true
   }
  ]
 }

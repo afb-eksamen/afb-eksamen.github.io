@@ -169,6 +169,71 @@
    "expl": "Fasit fra NOKUTs sensorveiledning.drenalin øker hjertefrekvensen og hjertets slagvolum.",
    "src": "NOKUT apr. 2023, oppg. 38",
    "exonly": true
+  },
+  {
+   "q": "Hvilken funksjon passer for glukagon?",
+   "options": [
+    "Stimulerer proteinsyntesen",
+    "Stimulerer nedbrytning av glykogen i lever",
+    "Stimulerer syntesen av triglyserider",
+    "Stimulerer glukosenedbrytning i nyrene"
+   ],
+   "correct": 1,
+   "expl": "Fasit fra NOKUTs sensorveiledning.",
+   "src": "NOKUT apr. 2021, oppg. 72",
+   "exonly": true
+  },
+  {
+   "q": "Hvilket utsagn om adrenalin er riktig?",
+   "options": [
+    "Virker på tverrstripet muskulatur i luftveiene slik at de kontraheres",
+    "Virker på glatt muskulatur i luftveiene slik at de kontraheres",
+    "Øker motstanden i arteriolene i skjelettmuskulatur",
+    "Øker hjertets frekvens og slagvolum"
+   ],
+   "correct": 3,
+   "expl": "Fasit fra NOKUTs sensorveiledning.",
+   "src": "NOKUT apr. 2021, oppg. 76",
+   "exonly": true
+  },
+  {
+   "q": "Hvilket utsagn om adrenalin er riktig?",
+   "options": [
+    "Adrenalin forsterker effekten av det parasympatiske nervesystemet",
+    "Adrenalin reduserer blodglukosen",
+    "Adrenalin øker hjertefrekvensen og hjertets slagvolum",
+    "Adrenalin reduserer fettsyrekonsentrasjonen i blodet"
+   ],
+   "correct": 2,
+   "expl": "Fasit fra NOKUTs sensorveiledning.",
+   "src": "NOKUT aug. 2021, oppg. 65",
+   "exonly": true
+  },
+  {
+   "q": "Hvilket utsagn om adrenalin er riktig?",
+   "options": [
+    "Adrenalin produseres i binyrebarken",
+    "Adrenalin hemmer glykogennedbrytningen i muskelceller og leverceller",
+    "Økt frisetting av adrenalin øker hjertefrekvens og kontraktilitet i hjertet",
+    "Hypofysen regulerer binyremargens utskillelse av adrenalin"
+   ],
+   "correct": 2,
+   "expl": "Fasit fra NOKUTs sensorveiledning.",
+   "src": "NOKUT aug. 2021, oppg. 87",
+   "exonly": true
+  },
+  {
+   "q": "Hvilket utsagn om kortisol er riktig?",
+   "options": [
+    "Kortisol stimulerer proteinsyntesen",
+    "Kortisol stimulerer nedbryting av proteiner",
+    "Kortisol øker reabsorpsjonen av vann i nyrene",
+    "Kortisol stimulerer betennelsesprosessen"
+   ],
+   "correct": 1,
+   "expl": "Fasit fra NOKUTs sensorveiledning.",
+   "src": "NOKUT aug. 2021, oppg. 89",
+   "exonly": true
   }
  ],
  "tf": [
@@ -272,6 +337,24 @@
    "q": "Nevn to hormoner som øker blodglukose.",
    "a": "<i>Sensorveiledning (NOKUT august 2020, oppgave 4b, 2,0 poeng):</i><br>To av følgende skal nevnes: Glukagon, adrenalin, kortisol og veksthormon (1 poeng per riktig hormon)<br>Dersom studenten velger å nevne flere enn to hormoner vurderes kun de to førstnevnte.",
    "src": "NOKUT aug. 2020, oppg. 4b",
+   "exonly": true
+  },
+  {
+   "q": "Nevn hvilken virkning følgende hormoner har på glukosenivået i blodet:\ni) insulin\nii) glukagon\niii) adrenalin\niv) kortisol",
+   "a": "<i>Sensorveiledning (NOKUT august 2017, oppgave 3d, 4 poeng):</i><br><b>Svar:</b><br>Insulin reduserer glukosenivået.<br>Glukagon, adrenalin og kortisol øker glukosenivået.",
+   "src": "NOKUT aug. 2017, oppg. 3d",
+   "exonly": true
+  },
+  {
+   "q": "Beskriv hvilken virkning hormonet adrenalin har på luftveiene.",
+   "a": "<i>Sensorveiledning (NOKUT august 2018, oppgave 2c, 2 poeng):</i><br><b>Svar:</b><br>Adrenalin forsterker effekten av det sympatiske nervesystemet og bidrar dermed til å dilatere luftveiene (den glatte muskulaturen i luftveiene slapper av og luftveiene utvides).",
+   "src": "NOKUT aug. 2018, oppg. 2c",
+   "exonly": true
+  },
+  {
+   "q": "Nevn tre hormoner som øker blodglukose.",
+   "a": "<i>Sensorveiledning (NOKUT august 2019, oppgave 4e, 2 poeng):</i><br><b>Svar:</b><br>Studenten kan velge tre av følgende hormoner:<br>Glukagon, kortisol, adrenalin, veksthormon (GH).<br>Det gis følgende poengfordeling:<br>1 - 2 riktige gir 1 poeng<br>3 riktige gir 2 poeng<br>Dersom studenten nevner flere enn tre hormoner skal bare de tre første vurderes.",
+   "src": "NOKUT aug. 2019, oppg. 4e",
    "exonly": true
   }
  ],

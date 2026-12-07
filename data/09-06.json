@@ -239,6 +239,12 @@
    "src": "NOKUT des. 2022, oppg. 11",
    "exonly": true,
    "pri": 1
+  },
+  {
+   "q": "Gjør rede for hvordan gassutvekslingen foregår mellom alveoler og lungekapillærer.",
+   "a": "<i>Sensorveiledning (NOKUT august 2019, oppgave 2d, 5 poeng):</i><br><b>Svar:</b><br>Forskjeller i partialtrykk/konsentrasjon av O₂ og CO₂ mellom alveolluften og blodet i lungekapillærene, er en forutsetning for gassutvekslingen. (1 poeng)<br>I alveolene er konsentrasjonen av O₂ høyere enn i lungekapillærene, derfor diffunderer O₂ fra alveolene til lungekapillærene, inntil likevekt av gassen er nådd. (1 poeng)<br>Konsentrasjonen av CO₂ er høyere i lungekapillærene enn i alveolene, derfor diffunderer CO₂ fra lungekapillærene til alveolene, inntil likevekt av gassen er nådd. (1 poeng)<br>Kort diffusjonsavstand mellom alveoler og kapillærer er en forutsetning for tilstrekkelig diffusjon. (1 poeng)<br>Størrelsen på diffusjonsflaten har betydning. (1 poeng)",
+   "src": "NOKUT aug. 2019, oppg. 2d",
+   "exonly": true
   }
  ]
 }

@@ -251,6 +251,42 @@
    "img": "img/eksx_2024-04_32.jpg",
    "exonly": true,
    "expl": "Sensorveiledning (NOKUT april 2024, oppgave 32, 1,0 poeng): Riktig svar: 2: Ribosomer Riktig svar: 2 Tallene skal ikke randomiseres."
+  },
+  {
+   "q": "Hvilket område (1-8) i cellen inneholder hoveddelen av arvestoffet DNA?",
+   "options": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6",
+    "7",
+    "8"
+   ],
+   "correct": 0,
+   "expl": "1 = cellekjernen, som inneholder hoveddelen av DNA.",
+   "src": "NOKUT apr. 2021, oppg. 108",
+   "exonly": true,
+   "img": "img/eksx_2021-04_108.jpg"
+  },
+  {
+   "q": "I hvilket område (1-8) i cellen foregår aerob glukosemetabolisme?",
+   "options": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6",
+    "7",
+    "8"
+   ],
+   "correct": 4,
+   "expl": "5 = mitokondrie. Her foregår den aerobe glukosemetabolismen.",
+   "src": "NOKUT apr. 2021, oppg. 109",
+   "exonly": true,
+   "img": "img/eksx_2021-04_108.jpg"
   }
  ],
  "match": [

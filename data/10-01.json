@@ -101,6 +101,38 @@
    "img": "img/eksx_2021-12_20.jpg",
    "exonly": true,
    "expl": "Sensorveiledning (NOKUT desember 2021, oppgave 20, 1,0 poeng): Automatisk rettet. Riktig alternativ: 3"
+  },
+  {
+   "q": "Hvilket av alternativene (1-6) mottar blod fra venstre ventrikkel?",
+   "options": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6"
+   ],
+   "correct": 5,
+   "expl": "6 = aorta, som mottar blod fra venstre ventrikkel.",
+   "src": "NOKUT apr. 2021, oppg. 39",
+   "exonly": true,
+   "img": "img/eksx_2021-04_36.jpg"
+  },
+  {
+   "q": "Hvilket av alternativene (1-6) leder blod til venstre atrium?",
+   "options": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6"
+   ],
+   "correct": 4,
+   "expl": "5 = lungevenene, som leder oksygenrikt blod til venstre atrium.",
+   "src": "NOKUT apr. 2021, oppg. 44",
+   "exonly": true,
+   "img": "img/eksx_2021-04_36.jpg"
   }
  ],
  "open": [

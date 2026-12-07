@@ -123,6 +123,32 @@
    "expl": "Fasit fra NOKUTs sensorveiledning.uodenum, jejunum og ileum.",
    "src": "NOKUT des. 2025, oppg. 41",
    "exonly": true
+  },
+  {
+   "q": "Hvor blir galle tømt ut i mage/tarm-kanalen?",
+   "options": [
+    "I ventrikkelen",
+    "I duodenum",
+    "I jejunum",
+    "I ileum"
+   ],
+   "correct": 1,
+   "expl": "Fasit fra NOKUTs sensorveiledning.",
+   "src": "NOKUT aug. 2017, oppg. 5.9",
+   "exonly": true
+  },
+  {
+   "q": "Hvor blir galle tømt ut i mage-tarmkanalen?",
+   "options": [
+    "I ventrikkelen",
+    "I duodenum",
+    "I jejunum",
+    "I ileum"
+   ],
+   "correct": 1,
+   "expl": "Fasit fra NOKUTs sensorveiledning.",
+   "src": "NOKUT aug. 2021, oppg. 62",
+   "exonly": true
   }
  ],
  "open": [

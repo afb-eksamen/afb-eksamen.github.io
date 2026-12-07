@@ -89,6 +89,19 @@
    "correct": 0,
    "expl": "N. facialis (hjernenerve VII) styrer de mimiske musklene.",
    "src": "NOKUT apr. 2025, oppg. 20"
+  },
+  {
+   "q": "Hvilken hjernenerve innerverer de mimiske musklene i ansiktet?",
+   "options": [
+    "Nervus facialis",
+    "Nervus trigeminus",
+    "Nervus vagus",
+    "Nervus phrenicus"
+   ],
+   "correct": 0,
+   "expl": "Fasit fra NOKUTs sensorveiledning.",
+   "src": "NOKUT aug. 2021, oppg. 66",
+   "exonly": true
   }
  ],
  "match": [

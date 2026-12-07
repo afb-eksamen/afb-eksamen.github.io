@@ -98,6 +98,19 @@
    "expl": "Riktig svar ifølge sensorveiledningen: I halsregionen.",
    "src": "NOKUT apr. 2024, oppg. 27",
    "exonly": true
+  },
+  {
+   "q": "Hvilket utsagn om pleura er riktig?",
+   "options": [
+    "Hulen mellom de to pleurahinnene er fylt av små mengder blodig væske",
+    "Pleura er en glatt hinne som omgir hver lunge samt utsiden av thorax",
+    "Pleura gjør at gassdiffusjonen i lungene foregår friksjonsfritt",
+    "Pleura sikrer at respirasjonsbevegelsene kan skje nærmest uten friksjon"
+   ],
+   "correct": 3,
+   "expl": "Fasit fra NOKUTs sensorveiledning.",
+   "src": "NOKUT aug. 2021, oppg. 53",
+   "exonly": true
   }
  ],
  "fill": [
@@ -129,6 +142,12 @@
    "q": "Beskriv pleurahinnen og funksjonen til pleurahinnen og pleurahulen ved inspirasjon.",
    "a": "<i>Sensorveiledning (NOKUT april 2024, oppgave 2, 4,0 poeng):</i><br>Pleurahinnen har to lag. Det ytre laget er festet til brystveggen og diafragma, det indre er festet til lungenes overflate. (1 poeng) I pleurahulen mellom pleuralagene et det et tynt væskesjikt. (0,5 poeng) Væsken gir adhesjonskrefter mellom pleurahinnene, slik at de henger tett sammen. (0,5 poeng) Derfor følger lungene med og utvides når brysthulen utvides ved inspirasjon. (1 poeng) Pleuravæsken gir også friksjonsfri bevegelse av lungene. (1 poeng)",
    "src": "NOKUT apr. 2024, oppg. 2",
+   "exonly": true
+  },
+  {
+   "q": "Beskriv pleurahinnens beliggenhet og funksjon.",
+   "a": "<i>Sensorveiledning (NOKUT august 2017, oppgave 2c, 4 poeng):</i><br><b>Svar:</b><br>Indre og ytre lag/blad av pleura (lungehinnen, brysthinnen) omgir hver lunge. De to lagene er festet i henholdsvis lungenes overflate og i brystveggen og diafragma.<br>Pleuravæsken gjør at ytre og indre lag av pleura kan gli nesten friksjonsfritt mot hverandre og gi mulighet til ventilasjonsbevegelsen slik at lungene utvides. Når brysthulen utvides vil det ytre laget av pleura trekke med seg det indre laget pga. adhesjonskrefter/sammenklebing mellom de to bladene.",
+   "src": "NOKUT aug. 2017, oppg. 2c",
    "exonly": true
   }
  ]

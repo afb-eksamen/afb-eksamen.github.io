@@ -142,6 +142,32 @@
    "expl": "Riktig svar ifølge sensorveiledningen: Fast bindevev finnes særlig i sener og leddbånd.",
    "src": "NOKUT des. 2024, oppg. 16",
    "exonly": true
+  },
+  {
+   "q": "Hvilket utsagn om støttevev er riktig?",
+   "options": [
+    "Bruskvev inneholder rikelig med blodårer",
+    "Løst bindevev gir mekanisk styrke til sener og leddbånd",
+    "Bruskvev er slitesterkt og har stor mekanisk styrke",
+    "Fettvev består av fast bindevev"
+   ],
+   "correct": 2,
+   "expl": "Fasit fra NOKUTs sensorveiledning.",
+   "src": "NOKUT aug. 2021, oppg. 95",
+   "exonly": true
+  },
+  {
+   "q": "Hvilket av alternativene inneholder mest kollagen?",
+   "options": [
+    "Løst bindevev",
+    "Nervevev",
+    "Sener og hinner",
+    "Skjelettmuskulatur og hjertemuskulatur"
+   ],
+   "correct": 2,
+   "expl": "Fasit fra NOKUTs sensorveiledning.",
+   "src": "NOKUT aug. 2021, oppg. 112",
+   "exonly": true
   }
  ],
  "fill": [

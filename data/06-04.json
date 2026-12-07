@@ -137,6 +137,49 @@
    "a": "<i>Sensorveiledning (NOKUT desember 2021, oppgave 17, 3,0 poeng):</i><br>Blod-hjernebarrieren er en barriere som hindrer uønskede stoffer å passere fra blodet i kapillærene i hjernen og over til hjernevevet og spinalvæsken. (1 poeng) Vannløselige stoffer kan ikke diffundere over barrieren. (1 poeng) Fettløselige stoffer diffunderer over barrieren. (1 poeng)",
    "src": "NOKUT des. 2021, oppg. 17",
    "exonly": true
+  },
+  {
+   "q": "Beskriv blod/hjerne-barrierens funksjon.",
+   "a": "<i>Sensorveiledning (NOKUT august 2017, oppgave 4b, 2 poeng):</i><br><b>Svar:</b><br>Beskytter hjernevev og spinalvæsken mot uønskede stoffer i blodet.",
+   "src": "NOKUT aug. 2017, oppg. 4b",
+   "exonly": true
+  },
+  {
+   "q": "Hvor finner vi cerebrospinalvæsken?",
+   "a": "<i>Sensorveiledning (NOKUT august 2018, oppgave 6c, 2 poeng):</i><br><b>Svar:</b><br>I hjernens ventrikler (1 poeng) og i subaraknoidalrommet (rommet mellom pia mater og araknoidea). (1 poeng)<br>Dersom studenten i stedet for å skrive subaraknoidalrommet, nevner at cerebrospinalvæsken omgir hjernen og ryggmargen, må dette også godtas.",
+   "src": "NOKUT aug. 2018, oppg. 6c",
+   "exonly": true
+  },
+  {
+   "q": "Nevn én av funksjonene til cerebrospinalvæsken.",
+   "a": "<i>Sensorveiledning (NOKUT august 2018, oppgave 6d, 1 poeng):</i><br><b>Svar:</b><br>Det er tilstrekkelig å nevne én av følgende:<br>• Beskytter hjernen mot slag og støt<br>• Regulerer trykket i hjernen; en volumbuffer<br>• Ernæringsfunksjon/stoffskiftefunksjon",
+   "src": "NOKUT aug. 2018, oppg. 6d",
+   "exonly": true
+  }
+ ],
+ "tf": [
+  {
+   "q": "Blod-hjernebarrieren",
+   "src": "NOKUT aug. 2021, oppg. 23",
+   "exonly": true,
+   "items": [
+    [
+     "Barrieren hindrer uønskede stoffer i å komme inn i hjernevevet",
+     true
+    ],
+    [
+     "Vannløselige stoffer kan diffundere fritt over blod-hjernebarrieren",
+     false
+    ],
+    [
+     "Fettløselige stoffer kan ikke diffundere over blod-hjernebarrieren",
+     false
+    ],
+    [
+     "Tette celleforbindelser mellom endotelcellene bidrar til barrieren",
+     true
+    ]
+   ]
   }
  ]
 }

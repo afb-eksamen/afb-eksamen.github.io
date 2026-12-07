@@ -141,6 +141,19 @@
    "expl": "Fasit fra NOKUTs sensorveiledning.t område av DNA som koder for et protein.",
    "src": "NOKUT des. 2022, oppg. 47",
    "exonly": true
+  },
+  {
+   "q": "Hvor i cellen produseres proteiner?",
+   "options": [
+    "På ribosomene",
+    "I mitokondriene",
+    "I lysosomene",
+    "I golgiapparatet"
+   ],
+   "correct": 0,
+   "expl": "Fasit fra NOKUTs sensorveiledning.",
+   "src": "NOKUT aug. 2018, oppg. 7.1",
+   "exonly": true
   }
  ],
  "match": [

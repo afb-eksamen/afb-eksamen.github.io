@@ -124,6 +124,20 @@
    "expl": "Punkt 2: der trykket i venstre ventrikkel (grønn) blir høyere enn trykket i aorta (rød). Punkt 1 er der mitralklaffen lukkes, 3 der aortaklaffen lukkes (dikrot hakk) og 4 der mitralklaffen åpnes.",
    "src": "NOKUT apr. 2021, oppg. 38",
    "img": "img/eks_syklus.jpg"
+  },
+  {
+   "q": "Bruk figuren til å svare på spørsmålet. Figuren viser trykkendringer gjennom en hjertesyklus. Den røde kurven viser trykket i aorta. Den grønne kurven viser trykket i venstre ventrikkel. Den gule kurven viser trykket i venstre atrium. Ved hvilket punkt (1-4) starter lukking av aortaklaffen?",
+   "options": [
+    "1",
+    "2",
+    "3",
+    "4"
+   ],
+   "correct": 2,
+   "expl": "Aortaklaffen lukkes når trykket i venstre ventrikkel faller under trykket i aorta (punkt 3).",
+   "src": "NOKUT apr. 2021, oppg. 41",
+   "exonly": true,
+   "img": "img/eks_syklus.jpg"
   }
  ],
  "open": [

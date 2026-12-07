@@ -254,6 +254,18 @@
    "q": "Hva mangler i reaksjonslikningen under? CO2 + H2O ↔ H2CO3 ↔ H+ + …………",
    "a": "<i>Sensorveiledning (NOKUT desember 2019, oppgave 2e, 1 poeng):</i><br>Det er HCO3- som mangler.",
    "src": "NOKUT des. 2019, oppg. 2e"
+  },
+  {
+   "q": "Hva er en syre?",
+   "a": "<i>Sensorveiledning (NOKUT august 2017, oppgave 2e, 1 poeng):</i><br><b>Svar:</b><br>En syre er stoff som kan avgi H+ (Hydrogen-ioner).",
+   "src": "NOKUT aug. 2017, oppg. 2e",
+   "exonly": true
+  },
+  {
+   "q": "Hva er normalverdien for pH i blodet?",
+   "a": "<i>Sensorveiledning (NOKUT august 2017, oppgave 2f, 1 poeng):</i><br><b>Svar:</b><br>Normalverdi for pH i blodet er 7,35-7,45. Verdien 7,4 godkjennes også.",
+   "src": "NOKUT aug. 2017, oppg. 2f",
+   "exonly": true
   }
  ]
 }

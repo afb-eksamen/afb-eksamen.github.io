@@ -148,6 +148,36 @@
    "src": "NOKUT des. 2023, oppg. 11",
    "exonly": true,
    "expl": "<i>Sensorveiledning (NOKUT desember 2023, oppgave 11, 2,0 poeng):</i><br><b>Riktig svar:</b><br>a. carotis communis – Hals<br>a. brachialis – Albue<br>a. femoralis – Lyske<br>a. dorsalis pedis – Fotrygg<br><br>Automatisk rettet 0.5 poeng per riktig"
+  },
+  {
+   "q": "Hvor i kroppen finner vi arteriene? Koble hver arterie med riktig sted. Ett av stedene skal ikke brukes. (4 p)",
+   "src": "NOKUT des. 2019, oppg. 1b",
+   "pairs": [
+    [
+     "A. tibialis posterior",
+     "I leggen"
+    ],
+    [
+     "A. renalis",
+     "I buken"
+    ],
+    [
+     "A. cerebri media",
+     "I hjernen"
+    ],
+    [
+     "A. carotis communis",
+     "På halsen"
+    ],
+    [
+     "A. radialis",
+     "I underarmen"
+    ]
+   ],
+   "extra": [
+    "I låret"
+   ],
+   "expl": "Sensorveiledning: A4 – B5 – C3 – D1 – E2. «I låret» skal ikke brukes. 5 riktige gir 4 poeng, 4 gir 3, 3 gir 2, 2 gir 1."
   }
  ],
  "open": [
@@ -161,11 +191,6 @@
    "src": "NOKUT des. 2025, oppg. 1",
    "img": "img/eks_arterier_des25.jpg",
    "a": "<i>Sensorveiledning (NOKUT desember 2025, oppgave 1, 2 poeng):</i><br><b>Svar:</b><br>1: Arteria iliaca communis<br>2: Arteria brachialis<br>3: Arteria carotis / Arteria carotis communis<br>4: Arteria femoralis"
-  },
-  {
-   "q": "Hvor i kroppen finner vi arteriene A-E? Skriv svaret i listeform ved å kombinere hver bokstav (A-E) med ett tall (1-6). Merk at ett av tallene (1-6) ikke skal brukes.\n\nA. Arteria tibialis posterior\nB. Arteria renalis\nC. Arteria cerebri media\nD. Arteria carotis communis\nE. Arteria radialis\n\n1. På halsen\n2. I underarmen\n3. I hjernen\n4. I leggen\n5. I buken\n6. I låret",
-   "a": "<i>Sensorveiledning (NOKUT desember 2019, oppgave 1b, 4 poeng):</i><br>A4 – B5 – C3 – D1 – E2 6 skal ikke brukes.<br>0 - 1 riktige gir 0 poeng<br>2 riktige gir 1 poeng<br>3 riktige gir 2 poeng<br>4 riktige gir 3 poeng<br>5 riktige gir 4 poeng",
-   "src": "NOKUT des. 2019, oppg. 1b"
   },
   {
    "q": "Nevn det latinske navnet på tre (3) arterier der det er mulig å palpere puls, og nevn hvor på kroppen disse arteriene er plassert.",

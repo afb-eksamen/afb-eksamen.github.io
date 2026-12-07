@@ -118,6 +118,41 @@
      "Virvellegeme / corpus vertebralis"
     ]
    ]
+  },
+  {
+   "q": "Illustrasjonen viser en ryggvirvel (vertebra) med tilhørende mellomvirvelskive (discus intervertebralis). Koble tallene (1–6) med riktig struktur. Ett av navnene skal ikke brukes. (3 p)",
+   "src": "NOKUT des. 2019, oppg. 4c",
+   "img": "img/eks19d_4c.jpg",
+   "pairs": [
+    [
+     "1",
+     "Ryggtagg / processus spinosus"
+    ],
+    [
+     "2",
+     "Tverrtagg / processus transversus"
+    ],
+    [
+     "3",
+     "Virvelkanal / foramen vertebrale"
+    ],
+    [
+     "4",
+     "Bruskring / anulus fibrosus"
+    ],
+    [
+     "5",
+     "Bløt kjerne / nucleus pulposus"
+    ],
+    [
+     "6",
+     "Virvellegeme / corpus vertebralis"
+    ]
+   ],
+   "extra": [
+    "Leddtagg / processus articularis"
+   ],
+   "expl": "Sensorveiledning: 1B – 2E – 3D – 4C – 5F – 6A. Leddtagg (G) skal ikke brukes. 6 riktige gir 3 poeng, 4–5 gir 2, 2–3 gir 1."
   }
  ],
  "open": [
@@ -125,12 +160,6 @@
    "q": "Nevn hvilken type leddforbindelse mellomvirvelskivene i ryggsøylen er.",
    "a": "<i>Sensorveiledning (NOKUT april 2025, oppgave 45, 1 poeng):</i><br>Mellomvirvelskivene er bruskforbindelser (1 poeng). Dersom studenten skriver uekte ledd godtas dette også.",
    "src": "NOKUT apr. 2025, oppg. 45"
-  },
-  {
-   "q": "Illustrasjonen nedenfor viser en ryggvirvel (vertebra) med tilhørende mellomvirvelskive (discus intervertebralis). Navngi strukturene på figuren. Skriv svaret på listeform ved å kombinere hvert tall (1-6) med en bokstav (A-G). Merk at en av bokstavene (A-G) ikke skal brukes.\n\nA. Virvellegeme/corpus vertebralis\nB. Ryggtagg/processus spinosus\nC. Bruskring/fiberbrusk/anulus fibrosus/annulus fibrosus\nD. Virvelhull/virvelkanalen /spinalkanalen/foramen vertebrale/canalis vertebralis\nE. Tverrtagg/processus transversus\nF. Geleaktig, bløt kjerne/nucleus pulposus\nG. Leddtagg/processus articularis",
-   "a": "<i>Sensorveiledning (NOKUT desember 2019, oppgave 4c, 3 poeng):</i><br>Riktig svar er: 1B – 2E – 3D – 4C – 5F – 6A Beskrivelse G skal ikke brukes.<br>0 - 1 riktig gir 0 poeng<br>2 - 3 riktige gir 1 poeng<br>4 - 5 riktige gir 2 poeng<br>6 riktige gir 3 poeng",
-   "src": "NOKUT des. 2019, oppg. 4c",
-   "img": "img/eks19d_4c.jpg"
   },
   {
    "q": "Beskriv en av funksjonene til mellomvirvelskivene.",

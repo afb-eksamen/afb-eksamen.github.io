@@ -44,6 +44,7 @@ button{cursor:pointer}
 :focus-visible{outline:3px solid var(--blue);outline-offset:2px}
 .top{background:var(--band);color:#fff;padding:clamp(70px,9vw,150px) max(2.5vw,14px) 0;position:relative;overflow:hidden;isolation:isolate}
 .top::before{content:"";position:absolute;inset:0;z-index:-1;background:url(header.jpg) center 25%/cover no-repeat;mix-blend-mode:multiply;opacity:.75}
+@media(min-width:701px){.top::after{content:"";position:absolute;inset:0;z-index:-1;pointer-events:none;background:linear-gradient(to bottom,rgba(40,0,0,0) 30%,rgba(40,0,0,.55) 78%,rgba(30,0,0,.78) 100%)}}
 
 .top::after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(to top,rgba(30,0,0,.55) 0%,rgba(30,0,0,.25) 35%,rgba(30,0,0,0) 75%);pointer-events:none}
 .top .in{max-width:1400px;margin:0 auto;display:flex;flex-direction:column;align-items:flex-start}

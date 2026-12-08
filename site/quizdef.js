@@ -1823,7 +1823,16 @@ window.QZ.push(...[
 "sur",
 "surt",
 "for surt",
-"under"
+"under",
+"mye h",
+"mer h",
+"okt h",
+"hoy h",
+"mange h",
+"h+ oker",
+"h+ stiger",
+"overskudd av h",
+"opphopning av h"
 ],
 [
 "ph",
@@ -1833,7 +1842,7 @@ window.QZ.push(...[
 ]
 ],
 "n": 2,
-"d": "For lav pH i blodet (under 7,35).",
+"d": "For lav pH i blodet (under 7,35), altså for mye H⁺.",
 "e": "",
 "h": "Definisjon",
 "x": [

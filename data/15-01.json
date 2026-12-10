@@ -111,7 +111,7 @@
  "open": [
   {
    "q": "Beskriv fire måter kroppen taper vann på.",
-   "a": "<i>Sensorveiledning (NOKUT desember 2023, oppgave 25, 2 poeng):</i><br><b>Svar:</b><br>Måter kroppen kan tape vann:<br>• fordampning av vann via luftveiene<br>• fordampning og svette fra huden<br>• utskilling av vann via nyrene<br>• tap av vann i avføringen<br>0,5 p per riktig svar.",
+   "a": "<i>Sensorveiledning (NOKUT desember 2023, oppgave 25, 2 poeng):</i><br>Måter kroppen kan tape vann:<br>• fordampning av vann via luftveiene<br>• fordampning og svette fra huden<br>• utskilling av vann via nyrene<br>• tap av vann i avføringen<br>0,5 p per riktig svar.",
    "src": "NOKUT aug. 2019; apr. 2022; des. 2023, oppg. 25"
   },
   {
@@ -122,13 +122,13 @@
   },
   {
    "q": "Nevn to måter kroppen kan få tilført vann på.",
-   "a": "<i>Sensorveiledning (NOKUT august 2019, oppgave 3c, 2 poeng):</i><br><b>Svar:</b><br>• vann tilført i mat og drikke<br>• vann dannet gjennom metabolisme i cellene",
+   "a": "<i>Sensorveiledning (NOKUT august 2019, oppgave 3c, 2 poeng):</i><br>• vann tilført i mat og drikke<br>• vann dannet gjennom metabolisme i cellene",
    "src": "NOKUT aug. 2019, oppg. 3c",
    "exonly": true
   },
   {
    "q": "Nevn to måter kroppen kan avgi vann på.",
-   "a": "<i>Sensorveiledning (NOKUT august 2019, oppgave 3d, 2 poeng):</i><br><b>Svar:</b><br>Studenten kan velge to av følgende:<br>• fordampning av vann via luftveiene<br>• fordampning og svette fra huden<br>• utskilling av vann via nyrene<br>• utskilling av vann i avføringen<br>Dersom studenten nevner flere enn to måter skal bare de to første vurderes.",
+   "a": "<i>Sensorveiledning (NOKUT august 2019, oppgave 3d, 2 poeng):</i><br>To av disse:<br>• fordampning av vann via luftveiene<br>• fordampning og svette fra huden<br>• utskilling av vann via nyrene<br>• utskilling av vann i avføringen<br>Dersom studenten nevner flere enn to måter skal bare de to første vurderes.",
    "src": "NOKUT aug. 2019, oppg. 3d",
    "exonly": true
   }

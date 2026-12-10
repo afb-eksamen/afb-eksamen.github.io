@@ -151,19 +151,19 @@
  "open": [
   {
    "q": "Beskriv hvordan en skjelettmuskel forkortes.",
-   "a": "<i>Sensorveiledning (NOKUT desember 2022, oppgave 28, 1 poeng):</i><br><b>Svar:</b><br>Myosin «griper tak» i aktin slik at aktin og myosin forskyves i forhold til hverandre og derved forkortes muskelen. (1 poeng)",
+   "a": "<i>Sensorveiledning (NOKUT desember 2022, oppgave 28, 1 poeng):</i><br>Myosin «griper tak» i aktin slik at aktin og myosin forskyves i forhold til hverandre og derved forkortes muskelen. (1 poeng)",
    "src": "NOKUT aug. 2018; des. 2018; des. 2022, oppg. 28"
   },
   {
    "q": "Nevn en energikilde skjelettmuskulatur kan bruke til å lage ATP.",
-   "a": "<i>Sensorveiledning (NOKUT desember 2023, oppgave 53, 1 poeng):</i><br><b>Svar:</b><br>Kreatinfosfat, glukose (fra blodet/glykogenlager) eller fettsyrer.",
+   "a": "<i>Sensorveiledning (NOKUT desember 2023, oppgave 53, 1 poeng):</i><br>Kreatinfosfat, glukose (fra blodet/glykogenlager) eller fettsyrer.",
    "src": "NOKUT des. 2023, oppg. 53"
   },
   {
    "q": "Skissen viser en motorisk enhet. Navngi de fem nummererte strukturene. (3 p)",
    "src": "NOKUT aug. 2020, oppg. 3b",
    "img": "img/eks_motorisk_aug20.jpg",
-   "a": "<i>Sensorveiledning (NOKUT august 2020, oppgave 3b, 3 poeng):</i><br><b>Svar:</b><br>1. Dendritter<br>2. Akson/nervefiber, eventuelt ranviersk innsnøring/innsnevring i myelinskjeden<br>3. Myelin<br>4. Nerveende/ aksonende (synapser/synapsepunkter/motorisk endeplate godtas)<br>5. Muskelcelle/ muskelfiber (sarkomer godtas)<br>1- 2 rett gir 1 poeng<br>3- 4 rett 2 poeng 5 rett gir 3 poeng"
+   "a": "<i>Sensorveiledning (NOKUT august 2020, oppgave 3b, 3 poeng):</i><br>1. Dendritter<br>2. Akson/nervefiber, eventuelt ranviersk innsnøring/innsnevring i myelinskjeden<br>3. Myelin<br>4. Nerveende/ aksonende (synapser/synapsepunkter/motorisk endeplate godtas)<br>5. Muskelcelle/ muskelfiber (sarkomer godtas)<br>1- 2 rett gir 1 poeng<br>3- 4 rett 2 poeng 5 rett gir 3 poeng"
   },
   {
    "q": "Muskelceller inneholder proteinene aktin og myosin. Beskriv hvordan disse proteinene samvirker ved muskelkontraksjon.",
@@ -179,25 +179,25 @@
   },
   {
    "q": "Nevn hvilken nevrotransmitter som overfører nerveimpulser fra motorisk nervecelle til skjelettmuskelcelle.",
-   "a": "<i>Sensorveiledning (NOKUT april 2026, oppgave 14, 1,0 poeng):</i><br><b>Svar:</b><br>Acetylkolin. (1 poeng)",
+   "a": "<i>Sensorveiledning (NOKUT april 2026, oppgave 14, 1,0 poeng):</i><br>Acetylkolin. (1 poeng)",
    "src": "NOKUT apr. 2026, oppg. 14",
    "exonly": true
   },
   {
    "q": "Hva mener vi med en motorisk enhet?",
-   "a": "<i>Sensorveiledning (NOKUT august 2018, oppgave 6e, 2 poeng):</i><br><b>Svar:</b><br>En motorisk nervecelle med tilhørende muskelceller/muskelfibrer",
+   "a": "<i>Sensorveiledning (NOKUT august 2018, oppgave 6e, 2 poeng):</i><br>En motorisk nervecelle med tilhørende muskelceller/muskelfibrer",
    "src": "NOKUT aug. 2018, oppg. 6e",
    "exonly": true
   },
   {
    "q": "Beskriv funksjonen til aktin og myosin i en muskelcelle.",
-   "a": "<i>Sensorveiledning (NOKUT august 2018, oppgave 6g, 2 poeng):</i><br><b>Svar:</b><br>Aktin og myosin forskyves i forhold til hverandre ved muskelkontraksjon, og dette forkorter muskelen.",
+   "a": "<i>Sensorveiledning (NOKUT august 2018, oppgave 6g, 2 poeng):</i><br>Aktin og myosin forskyves i forhold til hverandre ved muskelkontraksjon, og dette forkorter muskelen.",
    "src": "NOKUT aug. 2018, oppg. 6g",
    "exonly": true
   },
   {
    "q": "Hva skjer med mengden aktin og myosin i en muskelcelle ved styrketrening?",
-   "a": "<i>Sensorveiledning (NOKUT august 2018, oppgave 6h, 1 poeng):</i><br><b>Svar:</b><br>Mengden aktin og myosin øker.",
+   "a": "<i>Sensorveiledning (NOKUT august 2018, oppgave 6h, 1 poeng):</i><br>Mengden aktin og myosin øker.",
    "src": "NOKUT aug. 2018, oppg. 6h",
    "exonly": true
   }

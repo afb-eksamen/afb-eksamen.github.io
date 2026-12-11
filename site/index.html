@@ -920,6 +920,6 @@ addEventListener('hashchange',route);
 Promise.all([fetch('data.json').then(r=>r.json()),Promise.resolve({}),idb()]).then(([d,f])=>{D=d;FIG=f;if(S.ch&&!D.chapters.find(c=>c.n==S.ch&&(c.sections||[]).length))S.ch=0;route()}).catch(e=>{app.innerHTML='<div class="empty">Klarte ikke å laste kortene. Prøv å laste siden på nytt.</div>'});
 }
 </script>
-<script src="fb.js?v=20261205"></script>
+<script src="fb.js?v=20261211"></script>
 </body>
 </html>

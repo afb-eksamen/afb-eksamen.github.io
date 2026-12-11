@@ -86,7 +86,7 @@ function openAuth(mode){mode=mode||'login';
 }
 function openAccount(){const u=FB.user;
  const d=dlg(`<form method="dialog"><h2>Min bruker</h2><p>${esc(u.displayName||'')}${u.displayName?'<br>':''}<span class="small">${esc(u.email||'')}</span></p>
-  <p class="small">Kortene du kan, stjerner, egne og redigerte kort og hvor du slapp, lagres på brukeren din. Egne bilder på kortene lagres bare i denne nettleseren.</p>
+  <p class="small">Alt du gjør følger med når du logger inn på mobil, nettbrett eller en annen PC: statistikk, svar på eksamensoppgaver og <i>Skriv svaret</i>, kortene du kan, stjerner, egne og redigerte kort og hvor du slapp.<br><br>Unntaket er bilder du selv legger til på kortene. De lagres bare på enheten der du la dem til.</p>
   <div class="edrow"><button class="btn" value="ok">Lukk</button><span style="flex:1"></span><button class="btn danger" type="button" data-out>Logg ut</button></div></form>`);
  d.querySelector('[data-out]').onclick=async()=>{await saveUser();await A.signOut(auth);d.close();H().toast('Du er logget ut.')};
 }

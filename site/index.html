@@ -402,7 +402,7 @@ label.chk{display:flex!important;flex-direction:row;align-items:center;gap:8px;f
 <script src="quizfyll.js?v=20261211c"></script>
 <script src="quizlang.js?v=20261205e"></script>
 <script src="quizdef.js?v=20261208a"></script>
-<script>window.goatcounter={path:function(){return location.pathname+(location.hash&&location.hash!='#toggle-goatcounter'?location.hash:'')}};window.addEventListener('hashchange',function(){var g=window.goatcounter;if(g&&g.count&&location.hash!='#toggle-goatcounter')g.count({path:location.pathname+location.hash})});</script>
+<script>/* Én telling per besøk (stien er alltid /site), så tallet i GoatCounter er antall besøkende, ikke antall sidevisninger. Hvilke deler av siden som brukes, telles som hendelser. */(function(){var N={flashcards:'Flashcards',eksamen:'Eksamen',skriv:'Skriv svaret',statistikk:'Statistikk'},seen={};function ev(){var h=(location.hash||'').replace('#','').split(/[?&/ %]/)[0]||'flashcards',g=window.goatcounter;if(!N[h]||seen[h]||!g||!g.count)return;seen[h]=1;g.count({path:'del-'+h,title:'Brukte '+N[h],event:true})}window.goatcounter={path:function(){return '/site'},allow_local:false};window.addEventListener('hashchange',ev);window.addEventListener('load',function(){setTimeout(ev,1500)})})();</script>
 <script data-goatcounter="https://afb-eksamen.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
 <script src="firebase-config.js"></script>
 <script>

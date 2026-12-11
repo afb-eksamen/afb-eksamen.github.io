@@ -26,7 +26,7 @@ function userDoc(){return F.doc(db,'users',FB.user.uid)}
 function cardsCol(){return F.collection(db,'users',FB.user.uid,'cards')}
 
 FB.queue=()=>{if(!FB.user)return;clearTimeout(saveT);saveT=setTimeout(saveUser,1200)};
-async function saveUser(){if(!FB.user)return;const s=H().snapshot();const body={known:s.known,stars:s.stars,state:s.state,stateT:s.stateT||Date.now(),srs:s.srs||{},stat:s.stat||{},hideimg:s.hideimg||[],zst:s.zst||null,qa:s.qa||{}};
+async function saveUser(){if(!FB.user)return;const s=H().snapshot();const body={known:s.known,stars:s.stars,state:s.state,stateT:s.stateT||Date.now(),srs:s.srs||{},stat:s.stat||{},imgs:s.imgs||{},hideimg:s.hideimg||[],zst:s.zst||null,qa:s.qa||{}};
  const j=JSON.stringify(body);if(j==lastSaved)return;lastSaved=j;
  try{await F.setDoc(userDoc(),{...body,updated:F.serverTimestamp()},{merge:true})}catch(e){lastSaved='';console.warn(e)}}
 let lastFetch=0;
@@ -36,6 +36,11 @@ document.addEventListener('visibilitychange',()=>{if(document.hidden)flush();els
 window.addEventListener('pagehide',flush);window.addEventListener('focus',refresh);
 FB.putCard=async(id,body)=>{await F.setDoc(F.doc(db,'users',FB.user.uid,'cards',id),body)};
 FB.delCard=async id=>{await F.deleteDoc(F.doc(db,'users',FB.user.uid,'cards',id))};
+/* Egne bilder lagres som egne dokumenter med id som starter på «~», så de ikke lastes sammen med kortene */
+const imgDoc=k=>F.doc(db,'users',FB.user.uid,'cards','~img_'+String(k).replace(/\//g,'_'));
+FB.putImg=async(k,body)=>{await F.setDoc(imgDoc(k),body)};
+FB.getImg=async k=>{const s=await F.getDoc(imgDoc(k));return s.exists()?s.data():null};
+FB.delImg=async k=>{await F.deleteDoc(imgDoc(k))};
 
 async function onUser(u){
  if(unsubCards){unsubCards();unsubCards=null}
@@ -46,7 +51,7 @@ async function onUser(u){
   lastFetch=Date.now();const snap=await F.getDoc(userDoc());const d=snap.exists()?snap.data():null;
   H().applyUser(d);
   let first=true;
-  unsubCards=F.onSnapshot(cardsCol(),qs=>{
+  unsubCards=F.onSnapshot(F.query(cardsCol(),F.where(F.documentId(),'<','~')),qs=>{
    const list=qs.docs.map(x=>({...x.data(),_id:x.id}));
    const local=H().setCards(list);
    if(first){first=false;const have=new Set(list.map(x=>x._id));const miss=local.filter(x=>!have.has(x._id));
@@ -86,7 +91,7 @@ function openAuth(mode){mode=mode||'login';
 }
 function openAccount(){const u=FB.user;
  const d=dlg(`<form method="dialog"><h2>Min bruker</h2><p>${esc(u.displayName||'')}${u.displayName?'<br>':''}<span class="small">${esc(u.email||'')}</span></p>
-  <p class="small">Alt du gjør følger med når du logger inn på mobil, nettbrett eller en annen PC: statistikk, svar på eksamensoppgaver og <i>Skriv svaret</i>, kortene du kan, stjerner, egne og redigerte kort og hvor du slapp.<br><br>Unntaket er bilder du selv legger til på kortene. De lagres bare på enheten der du la dem til.</p>
+  <p class="small">Alt du gjør følger med når du logger inn på mobil, nettbrett eller en annen PC: statistikk, svar på eksamensoppgaver og <i>Skriv svaret</i>, kortene du kan, stjerner, egne og redigerte kort og hvor du slapp.<br><br>Bilder du legger til på kortene, gjøres litt mindre og lagres også på brukeren din.</p>
   <div class="edrow"><button class="btn" value="ok">Lukk</button><span style="flex:1"></span><button class="btn danger" type="button" data-out>Logg ut</button></div></form>`);
  d.querySelector('[data-out]').onclick=async()=>{await saveUser();await A.signOut(auth);d.close();H().toast('Du er logget ut.')};
 }

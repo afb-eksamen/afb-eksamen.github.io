@@ -22,6 +22,17 @@ let A,F,auth,db,unsubCards=null,saveT=null,lastSaved='';
  au.onAuthStateChanged(auth,u=>onUser(u));
 }catch(e){console.warn('Firebase kunne ikke lastes',e)}})();
 
+/* Tilbakemeldinger: alle kan sende (anonymt), bare eieren kan lese */
+const OWNER='josefinegjertsen@gmail.com';
+FB.sendFeedback=async(stars,text)=>{await F.addDoc(F.collection(db,'feedback'),{stars:stars,text:String(text||'').slice(0,1500),t:F.serverTimestamp()})};
+const isOwner=()=>FB.user&&String(FB.user.email||'').toLowerCase()==OWNER;
+async function openFeedback(){const d=dlg(`<form method="dialog"><h2>Tilbakemeldinger</h2><p class="small" data-sum>Henter …</p><ul class="fbl" data-l></ul><div class="edrow"><button class="btn" value="ok">Lukk</button></div></form>`);
+ try{const qs=await F.getDocs(F.query(F.collection(db,'feedback'),F.orderBy('t','desc'),F.limit(500)));const L=qs.docs.map(x=>x.data());
+  const avg=L.length?L.reduce((a,x)=>a+(+x.stars||0),0)/L.length:0,cnt=[0,0,0,0,0];L.forEach(x=>{if(x.stars>=1&&x.stars<=5)cnt[x.stars-1]++});
+  d.querySelector('[data-sum]').innerHTML=L.length?`<b>${L.length}</b> tilbakemeldinger · snitt <b>${String(avg.toFixed(1)).replace('.',',')}</b> av 5 stjerner<br>${cnt.map((c,i)=>`${i+1}★: ${c}`).reverse().join(' · ')}`:'Ingen tilbakemeldinger ennå.';
+  d.querySelector('[data-l]').innerHTML=L.map(x=>{const dt=x.t&&x.t.toDate?x.t.toDate():null;return `<li><span class="st">${'★'.repeat(+x.stars||0)}${'☆'.repeat(5-(+x.stars||0))}</span> <span class="small">${dt?dt.toLocaleString('nb-NO',{day:'numeric',month:'short',year:'numeric',hour:'2-digit',minute:'2-digit'}):''}</span>${x.text?`<p>${esc(x.text)}</p>`:''}</li>`}).join('')}
+ catch(e){console.warn(e);d.querySelector('[data-sum]').textContent=e&&e.code=='permission-denied'?'Ingen tilgang. Sjekk at reglene i Firestore er oppdatert.':'Klarte ikke å hente tilbakemeldingene.'}}
+
 function userDoc(){return F.doc(db,'users',FB.user.uid)}
 function cardsCol(){return F.collection(db,'users',FB.user.uid,'cards')}
 
@@ -92,7 +103,8 @@ function openAuth(mode){mode=mode||'login';
 function openAccount(){const u=FB.user;
  const d=dlg(`<form method="dialog"><h2>Min bruker</h2><p>${esc(u.displayName||'')}${u.displayName?'<br>':''}<span class="small">${esc(u.email||'')}</span></p>
   <p class="small">Alt du gjør følger med når du logger inn på mobil, nettbrett eller en annen PC: statistikk, svar på eksamensoppgaver og <i>Skriv svaret</i>, kortene du kan, stjerner, egne og redigerte kort og hvor du slapp.<br><br>Bilder du legger til på kortene, gjøres litt mindre og lagres også på brukeren din.</p>
-  <div class="edrow"><button class="btn" value="ok">Lukk</button><span style="flex:1"></span><button class="btn danger" type="button" data-out>Logg ut</button></div></form>`);
+  ${isOwner()?'<p><button class="btn" type="button" data-fb>Se tilbakemeldinger</button></p>':''}<div class="edrow"><button class="btn" value="ok">Lukk</button><span style="flex:1"></span><button class="btn danger" type="button" data-out>Logg ut</button></div></form>`);
+ const fbb=d.querySelector('[data-fb]');if(fbb)fbb.onclick=()=>{d.close();openFeedback()};
  d.querySelector('[data-out]').onclick=async()=>{await saveUser();await A.signOut(auth);d.close();H().toast('Du er logget ut.')};
 }
 })();

@@ -79,7 +79,7 @@
     "120 ml"
    ],
    "correct": 1,
-   "expl": "",
+   "expl": "Slagvolum (SV) = endediastolisk volum (EDV) − endesystolisk volum (ESV).<br>SV = 120 ml − 60 ml = <b>60 ml</b>.<br>EDV er blodet i ventrikkelen rett før kontraksjon, ESV er det som er igjen etterpå. Differansen er det som pumpes ut per slag.",
    "src": "NOKUT apr. 2021, oppg. 47"
   },
   {
@@ -91,7 +91,7 @@
     "8000 ml"
    ],
    "correct": 1,
-   "expl": "",
+   "expl": "Minuttvolum (MV) = slagvolum (SV) × hjertefrekvens (HF).<br>MV = 80 ml × 75 slag/min = <b>6000 ml/min</b> (6 liter per minutt).",
    "src": "NOKUT des. 2020"
   },
   {

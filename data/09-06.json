@@ -94,7 +94,7 @@
     "ca. 96 %"
    ],
    "correct": 3,
-   "expl": "",
+   "expl": "Les av oksygendissosiasjonskurven: ved 12 kPa (normalt arterielt blod) er kurven flat, og hemoglobinet er nesten fullt mettet: <b>ca. 96–97 %</b>.<br>Svaralternativene med kPa er feil enhet: metning oppgis i prosent.",
    "src": "NOKUT des. 2020"
   },
   {
@@ -106,7 +106,7 @@
     "ca. 96 %"
    ],
    "correct": 1,
-   "expl": "",
+   "expl": "Kurven er flat over ca. 8 kPa (hemoglobinet holder seg nesten fullt mettet), men blir bratt under <b>ca. 8 kPa</b>. Der faller metningen raskt, og O₂ frigis lett til vevet.",
    "src": "NOKUT des. 2020"
   },
   {
@@ -131,7 +131,7 @@
     "Ca. 5 %"
    ],
    "correct": 0,
-   "expl": "",
+   "expl": "Les av oksygendissosiasjonskurven: under ca. 8 kPa er kurven bratt. Ved 5 kPa er metningen <b>ca. 70 %</b>.",
    "src": "NOKUT apr. 2021, oppg. 54"
   },
   {
@@ -143,7 +143,7 @@
     "Ca. 80 %"
    ],
    "correct": 3,
-   "expl": "",
+   "expl": "Les av oksygendissosiasjonskurven: under ca. 8 kPa er kurven bratt. Ved 6 kPa er metningen <b>ca. 80 %</b>.",
    "src": "NOKUT apr. 2022; apr. 2024"
   },
   {

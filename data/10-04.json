@@ -76,7 +76,7 @@
    "pts": 1.0
   },
   {
-   "q": "Når starter åpningen av aortaklaffen (trykkurve-figuren)?",
+   "q": "Figuren viser trykkendringer gjennom en hjertesyklus. Den røde kurven viser trykket i aorta, den grønne trykket i venstre ventrikkel og den gule trykket i venstre atrium. Når starter åpningen av aortaklaffen?",
    "options": [
     "Når trykket i venstre atrium er høyest",
     "Når trykket i venstre ventrikkel blir høyere enn i aorta",
@@ -86,7 +86,8 @@
    "correct": 1,
    "expl": "I figuren er dette punkt 2.",
    "src": "NOKUT des. 2024; aug. 2022; apr. 2021",
-   "pts": 0.5
+   "pts": 0.5,
+   "img": "img/eks_syklus.jpg"
   },
   {
    "q": "Figuren viser trykkendringer gjennom en hjertesyklus. Den røde kurven viser trykket i aorta, den grønne trykket i venstre ventrikkel og den gule trykket i venstre atrium. Ved hvilket punkt (1–4) starter åpningen av aortaklaffen?",

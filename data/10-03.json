@@ -72,7 +72,7 @@
     "Ventriklene skal tømmes"
    ],
    "correct": 0,
-   "expl": "Forsinkelsen i AV-knuten gir forkamrene tid til å trekke seg sammen og fylle hjertekamrene ferdig før kamrene kontraherer.",
+   "expl": "Forsinkelsen i AV-knuten gir atriene tid til å trekke seg sammen og fylle ventriklene ferdig før ventriklene kontraherer.",
    "src": "NOKUT aug. 2021, oppg. 80"
   },
   {
@@ -84,7 +84,7 @@
     "T til P"
    ],
    "correct": 0,
-   "expl": "P = depolarisering av forkamrene, PQ = overføring gjennom AV-knuten, QRS = depolarisering av hjertekamrene, T = repolarisering av hjertekamrene.",
+   "expl": "P = depolarisering av atriene, PQ = overføring gjennom AV-knuten, QRS = depolarisering av ventriklene, T = repolarisering av ventriklene.",
    "src": "NOKUT des. 2020",
    "pts": 1.0
   },
@@ -97,7 +97,7 @@
     "PQ-tiden"
    ],
    "correct": 2,
-   "expl": "P = depolarisering av forkamrene, PQ = overføring gjennom AV-knuten, QRS = depolarisering av hjertekamrene, T = repolarisering av hjertekamrene.",
+   "expl": "P = depolarisering av atriene, PQ = overføring gjennom AV-knuten, QRS = depolarisering av ventriklene, T = repolarisering av ventriklene.",
    "src": "NOKUT apr. 2021; des. 2023, oppg. 13"
   },
   {
@@ -109,7 +109,7 @@
     "T til P"
    ],
    "correct": 0,
-   "expl": "P = depolarisering av forkamrene, PQ = overføring gjennom AV-knuten, QRS = depolarisering av hjertekamrene, T = repolarisering av hjertekamrene.",
+   "expl": "P = depolarisering av atriene, PQ = overføring gjennom AV-knuten, QRS = depolarisering av ventriklene, T = repolarisering av ventriklene.",
    "src": "NOKUT apr. 2021, oppg. 37",
    "exonly": true,
    "img": "img/eksx_2021-04_37.jpg"
@@ -123,7 +123,7 @@
     "T"
    ],
    "correct": 0,
-   "expl": "P = depolarisering av forkamrene, PQ = overføring gjennom AV-knuten, QRS = depolarisering av hjertekamrene, T = repolarisering av hjertekamrene.",
+   "expl": "P = depolarisering av atriene, PQ = overføring gjennom AV-knuten, QRS = depolarisering av ventriklene, T = repolarisering av ventriklene.",
    "src": "NOKUT apr. 2021, oppg. 40",
    "exonly": true,
    "img": "img/eksx_2021-04_37.jpg"
@@ -137,7 +137,7 @@
     "T til P"
    ],
    "correct": 0,
-   "expl": "P = depolarisering av forkamrene, PQ = overføring gjennom AV-knuten, QRS = depolarisering av hjertekamrene, T = repolarisering av hjertekamrene.",
+   "expl": "P = depolarisering av atriene, PQ = overføring gjennom AV-knuten, QRS = depolarisering av ventriklene, T = repolarisering av ventriklene.",
    "src": "NOKUT apr. 2021, oppg. 43",
    "exonly": true,
    "img": "img/eksx_2021-04_37.jpg"

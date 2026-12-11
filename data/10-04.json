@@ -47,7 +47,7 @@
     "Når mitralklaffen er åpen"
    ],
    "correct": 1,
-   "expl": "Når hjertekamrene pumper (systole), er lommeklaffene (aorta- og pulmonalklaffen) åpne og AV-klaffene (trikuspidal og mitral) lukket.",
+   "expl": "Når ventriklene pumper (systole), er lommeklaffene (aorta- og pulmonalklaffen) åpne og AV-klaffene (trikuspidal og mitral) lukket.",
    "src": "NOKUT aug. 2021, oppg. 81"
   },
   {
@@ -71,7 +71,7 @@
     "Pulmonal og trikuspidal"
    ],
    "correct": 2,
-   "expl": "Når hjertekamrene pumper (systole), er lommeklaffene (aorta- og pulmonalklaffen) åpne og AV-klaffene (trikuspidal og mitral) lukket.",
+   "expl": "Når ventriklene pumper (systole), er lommeklaffene (aorta- og pulmonalklaffen) åpne og AV-klaffene (trikuspidal og mitral) lukket.",
    "src": "NOKUT apr. 2024; des. 2024",
    "pts": 1.0
   },

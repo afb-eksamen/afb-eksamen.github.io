@@ -52,7 +52,8 @@
    ],
    "correct": 0,
    "expl": "",
-   "src": "NOKUT des. 2020"
+   "src": "NOKUT des. 2020",
+   "pts": 1.0
   },
   {
    "q": "Hvilket utsagn om angiotensin II er riktig?",
@@ -134,7 +135,8 @@
  "fill": [
   {
    "src": "NOKUT des. 2025; des. 2022",
-   "text": "Ved lavt blodtrykk i afferent arteriol skilles det ut renin. Det gir [mer|mindre] angiotensin II, og arteriolene [kontraherer|dilaterer]. Det skilles også ut mer [aldosteron|angiotensinogen], som gjør at nyrene [reabsorberer|skiller ut] mer Na⁺ og vann."
+   "text": "Ved lavt blodtrykk i afferent arteriol skilles det ut renin. Det gir [mer|mindre] angiotensin II, og arteriolene [kontraherer|dilaterer]. Det skilles også ut mer [aldosteron|angiotensinogen], som gjør at nyrene [reabsorberer|skiller ut] mer Na⁺ og vann.",
+   "pts": 2.0
   },
   {
    "src": "NOKUT apr. 2021, oppg. 2",

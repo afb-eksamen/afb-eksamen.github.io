@@ -100,7 +100,8 @@
    ],
    "correct": 0,
    "expl": "",
-   "src": "NOKUT des. 2022; aug. 2017; apr. 2021"
+   "src": "NOKUT des. 2022; aug. 2017; apr. 2021",
+   "pts": 1.0
   },
   {
    "q": "Hvor er m. deltoideus?",
@@ -112,7 +113,8 @@
    ],
    "correct": 3,
    "expl": "",
-   "src": "NOKUT apr. 2023; aug. 2019"
+   "src": "NOKUT apr. 2023; aug. 2019",
+   "pts": 1.0
   },
   {
    "q": "Hvilken bevegelse gir m. gluteus medius?",
@@ -266,7 +268,8 @@
  "fill": [
   {
    "src": "NOKUT des. 2020; apr. 2021; apr. 2022",
-   "text": "M. triceps brachii gir [ekstensjon|fleksjon|adduksjon] i albuen. M. trapezius ligger [dorsalt|lateralt|kaudalt] for m. pectoralis major. M. rectus abdominis gir [fleksjon|ekstensjon|abduksjon] i columna. M. quadriceps femoris gir [ekstensjon|fleksjon|rotasjon] i kneet."
+   "text": "M. triceps brachii gir [ekstensjon|fleksjon|adduksjon] i albuen. M. trapezius ligger [dorsalt|lateralt|kaudalt] for m. pectoralis major. M. rectus abdominis gir [fleksjon|ekstensjon|abduksjon] i columna. M. quadriceps femoris gir [ekstensjon|fleksjon|rotasjon] i kneet.",
+   "pts": 1.0
   },
   {
    "q": "Fyll inn riktig ord.",

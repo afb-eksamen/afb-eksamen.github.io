@@ -56,7 +56,8 @@
    ],
    "correct": 0,
    "expl": "",
-   "src": "NOKUT des. 2020"
+   "src": "NOKUT des. 2020",
+   "pts": 1.0
   },
   {
    "q": "Hva er glomeruli?",
@@ -198,7 +199,8 @@
      "Filtrasjon fra blodet",
      "Glomerulus"
     ]
-   ]
+   ],
+   "pts": 1.0
   },
   {
    "q": "Koble sammen beskrivelser av funksjoner i nefronet og hvor det skjer. Alle må være riktige for å få poeng.",

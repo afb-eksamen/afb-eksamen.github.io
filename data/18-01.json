@@ -52,7 +52,8 @@
    ],
    "correct": 3,
    "expl": "",
-   "src": "NOKUT des. 2020"
+   "src": "NOKUT des. 2020",
+   "pts": 1.0
   },
   {
    "q": "Mest varmetap hos en som ligger på kaldt underlag?",
@@ -64,7 +65,8 @@
    ],
    "correct": 0,
    "expl": "",
-   "src": "NOKUT des. 2020"
+   "src": "NOKUT des. 2020",
+   "pts": 1.0
   },
   {
    "q": "Hvilken beskrivelse passer til varmeledning?",

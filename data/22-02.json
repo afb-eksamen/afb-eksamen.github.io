@@ -73,7 +73,8 @@
    ],
    "correct": 0,
    "expl": "",
-   "src": "NOKUT apr. 2021; aug. 2022"
+   "src": "NOKUT apr. 2021; aug. 2022",
+   "pts": 1.0
   },
   {
    "q": "Hvor produseres sædcellene?",
@@ -309,7 +310,8 @@
      "Transport ved sæduttømming",
      "Sædledere"
     ]
-   ]
+   ],
+   "pts": 2.0
   },
   {
    "q": "Koble de nummererte strukturene på illustrasjonen med riktig anatomisk navn. (2 p)",

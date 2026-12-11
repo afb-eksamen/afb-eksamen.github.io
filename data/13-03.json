@@ -90,7 +90,8 @@
    ],
    "correct": 2,
    "expl": "Fagocytter = makrofager + nøytrofile granulocytter.",
-   "src": "NOKUT apr. 2017; aug. 2019; aug. 2022"
+   "src": "NOKUT apr. 2017; aug. 2019; aug. 2022",
+   "pts": 1.0
   },
   {
    "q": "Hva forårsaker rødme og varme ved lokal inflammasjon i huden?",

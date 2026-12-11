@@ -495,7 +495,8 @@
  "fill": [
   {
    "src": "NOKUT apr. 2021; des. 2020",
-   "text": "Radius ligger [distalt|proksimalt|kranialt] for humerus. Lårhalsen ligger [lateralt|medialt|superiort] for lårbeinshodet. Humerus ligger [proksimalt|distalt|lateralt] for radius. Clavicula ligger [ventralt|dorsalt|medialt] for columna og [superiort|inferiort|caudalt] for sternum."
+   "text": "Radius ligger [distalt|proksimalt|kranialt] for humerus. Lårhalsen ligger [lateralt|medialt|superiort] for lårbeinshodet. Humerus ligger [proksimalt|distalt|lateralt] for radius. Clavicula ligger [ventralt|dorsalt|medialt] for columna og [superiort|inferiort|caudalt] for sternum.",
+   "pts": 1.0
   },
   {
    "q": "Fyll inn riktig ord.",

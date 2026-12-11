@@ -60,7 +60,8 @@
    ],
    "correct": 1,
    "expl": "Økt trykk i vevsvæsken presser mer væske inn i lymfekapillærene. (I originaloppgaven sto «redusert proteinosmotisk trykk i plasma», som også gir mer lymfe. Det alternativet er derfor byttet ut, så bare ett svar er riktig.)",
-   "src": "NOKUT des. 2020"
+   "src": "NOKUT des. 2020",
+   "pts": 1.0
   },
   {
    "q": "Hvilket utsagn om albumin er riktig?",

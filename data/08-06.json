@@ -68,7 +68,8 @@
    ],
    "correct": 3,
    "expl": "",
-   "src": "NOKUT des. 2020"
+   "src": "NOKUT des. 2020",
+   "pts": 1.0
   },
   {
    "q": "Du glemmer å spise under eksamen. Hvilket hormon skilles etter hvert ut?",
@@ -80,7 +81,8 @@
    ],
    "correct": 3,
    "expl": "",
-   "src": "NOKUT des. 2020"
+   "src": "NOKUT des. 2020",
+   "pts": 1.0
   },
   {
    "q": "Hva er én av virkningene av glukagon?",

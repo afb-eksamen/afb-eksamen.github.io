@@ -44,7 +44,8 @@
    ],
    "correct": 2,
    "expl": "Innsiden er negativ.",
-   "src": "NOKUT des. 2021; des. 2023; aug. 2022"
+   "src": "NOKUT des. 2021; des. 2023; aug. 2022",
+   "pts": 1.0
   },
   {
    "q": "Hva innebærer det at cellemembranen er semipermeabel?",

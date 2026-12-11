@@ -85,7 +85,8 @@
    ],
    "correct": 0,
    "expl": "",
-   "src": "NOKUT des. 2020"
+   "src": "NOKUT des. 2020",
+   "pts": 1.0
   },
   {
    "q": "Hvilken del av EKG viser depolariseringen av ventriklene?",
@@ -213,7 +214,8 @@
      "Steg 6",
      "Myokardcellene i ventriklene"
     ]
-   ]
+   ],
+   "pts": 3
   },
   {
    "q": "(Figur av hjertet med ledningssystemet) Koble de ulike delene av hjertets elektriske ledningssystem til riktig tall (1–5). (2 p)",

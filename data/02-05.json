@@ -201,7 +201,8 @@
  "fill": [
   {
    "src": "NOKUT des. 2020",
-   "text": "Anaerob metabolisme foregår i [cytosol|plasma|mitokondriene]. Her brytes [glukose|laktose|glukagon] ned til pyruvat. Dersom det ikke er oksygen til stede, brytes pyruvat videre ned til [laktat|laktose|laktase]. Aerob metabolisme foregår i [mitokondriene|plasma|cytosol]. Her brytes pyruvat ned til [H₂O og CO₂|H⁺ og HCO₃⁻|CO₂ og H⁺] når oksygen er til stede. Ved aerob metabolisme dannes [betydelig mer|betydelig mindre] ATP enn ved anaerob metabolisme."
+   "text": "Anaerob metabolisme foregår i [cytosol|plasma|mitokondriene]. Her brytes [glukose|laktose|glukagon] ned til pyruvat. Dersom det ikke er oksygen til stede, brytes pyruvat videre ned til [laktat|laktose|laktase]. Aerob metabolisme foregår i [mitokondriene|plasma|cytosol]. Her brytes pyruvat ned til [H₂O og CO₂|H⁺ og HCO₃⁻|CO₂ og H⁺] når oksygen er til stede. Ved aerob metabolisme dannes [betydelig mer|betydelig mindre] ATP enn ved anaerob metabolisme.",
+   "pts": 3.0
   }
  ],
  "open": [

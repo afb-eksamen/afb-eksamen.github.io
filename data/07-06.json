@@ -109,7 +109,8 @@
    ],
    "correct": 3,
    "expl": "",
-   "src": "NOKUT des. 2020"
+   "src": "NOKUT des. 2020",
+   "pts": 1.0
   },
   {
    "q": "Hvorfor kan man ikke se farger i mørket?",
@@ -121,7 +122,8 @@
    ],
    "correct": 0,
    "expl": "",
-   "src": "NOKUT des. 2020"
+   "src": "NOKUT des. 2020",
+   "pts": 1.0
   },
   {
    "q": "(Figur av øyet) Hvilket tall (1–12) peker på hornhinnen/cornea?",

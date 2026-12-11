@@ -68,7 +68,8 @@
    ],
    "correct": 2,
    "expl": "",
-   "src": "NOKUT aug. 2021; apr. 2017; apr. 2018; aug. 2022"
+   "src": "NOKUT aug. 2021; apr. 2017; apr. 2018; aug. 2022",
+   "pts": 1.0
   },
   {
    "q": "Hvilken påstand om acidose er riktig?",
@@ -80,7 +81,8 @@
    ],
    "correct": 1,
    "expl": "",
-   "src": "NOKUT des. 2020"
+   "src": "NOKUT des. 2020",
+   "pts": 1.0
   },
   {
    "q": "Hvilket utsagn om regulering av ventilasjonen er riktig?",

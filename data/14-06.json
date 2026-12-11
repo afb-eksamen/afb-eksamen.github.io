@@ -52,7 +52,8 @@
    ],
    "correct": 0,
    "expl": "",
-   "src": "NOKUT des. 2016; apr. 2024"
+   "src": "NOKUT des. 2016; apr. 2024",
+   "pts": 1.0
   },
   {
    "q": "Når urinblæren er tom, er den indre lukkemuskelen i urinrøret kontrahert for å hindre urin i å renne ut av blæren. Hva stimulerer til kontraksjon av den indre lukkemuskelen?",
@@ -114,7 +115,8 @@
      "Kontraherer viljestyrt ytre lukkemuskel",
      "Somatisk-motorisk"
     ]
-   ]
+   ],
+   "pts": 2.0
   },
   {
    "q": "Hvilken virkning har de ulike delene av nervesystemet ved regulering av vannlating?",

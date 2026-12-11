@@ -64,7 +64,8 @@
    ],
    "correct": 0,
    "expl": "",
-   "src": "NOKUT des. 2020"
+   "src": "NOKUT des. 2020",
+   "pts": 1.0
   },
   {
    "q": "Hvilken påstand om acidose er riktig (respirasjon)?",
@@ -76,7 +77,8 @@
    ],
    "correct": 1,
    "expl": "",
-   "src": "NOKUT des. 2020"
+   "src": "NOKUT des. 2020",
+   "pts": 1.0
   },
   {
    "q": "Hvilket utsagn om syre-base-regulering i nyrene er riktig?",

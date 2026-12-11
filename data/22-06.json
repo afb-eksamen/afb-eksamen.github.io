@@ -88,7 +88,8 @@
    ],
    "correct": 0,
    "expl": "",
-   "src": "NOKUT apr. 2021; apr. 2022"
+   "src": "NOKUT apr. 2021; apr. 2022",
+   "pts": 1.0
   },
   {
    "q": "Hvilket hormon gir økt produksjon av brystmelk?",
@@ -112,7 +113,8 @@
    ],
    "correct": 3,
    "expl": "Fasiten er lest ut fra faget.",
-   "src": "NOKUT des. 2020"
+   "src": "NOKUT des. 2020",
+   "pts": 1.0
   },
   {
    "q": "Hvilket utsagn om hormoners virkning er riktig?",

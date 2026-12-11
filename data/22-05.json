@@ -52,7 +52,8 @@
    ],
    "correct": 0,
    "expl": "",
-   "src": "NOKUT des. 2020"
+   "src": "NOKUT des. 2020",
+   "pts": 1.0
   },
   {
    "q": "Når er progesteronproduksjonen høyest?",
@@ -154,7 +155,8 @@
      "Corpus luteum lager lite progesteron",
      false
     ]
-   ]
+   ],
+   "pts": 2
   },
   {
    "q": "Ta utgangspunkt i figuren",

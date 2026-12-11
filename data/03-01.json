@@ -117,7 +117,8 @@
    ],
    "correct": 1,
    "expl": "Ribosomene oversetter mRNA til protein.",
-   "src": "NOKUT apr. 2022; apr. 2024"
+   "src": "NOKUT apr. 2022; apr. 2024",
+   "pts": 1.0
   },
   {
    "q": "Hvor i cellen foregår anaerob metabolisme av glukose?",

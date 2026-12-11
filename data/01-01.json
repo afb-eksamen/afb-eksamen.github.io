@@ -279,15 +279,18 @@
  "fill": [
   {
    "src": "NOKUT des. 2020",
-   "text": "Humerus ligger [proksimalt|lateralt|distalt|sagittalt] for radius."
+   "text": "Humerus ligger [proksimalt|lateralt|distalt|sagittalt] for radius.",
+   "pts": 1.0
   },
   {
    "src": "NOKUT des. 2020",
-   "text": "Clavicula ligger [ventralt|medialt|dorsalt|koronalt] for columna."
+   "text": "Clavicula ligger [ventralt|medialt|dorsalt|koronalt] for columna.",
+   "pts": 1.0
   },
   {
    "src": "NOKUT des. 2020",
-   "text": "M. trapezius ligger [dorsalt|lateralt|kaudalt|medialt] for m. pectoralis major."
+   "text": "M. trapezius ligger [dorsalt|lateralt|kaudalt|medialt] for m. pectoralis major.",
+   "pts": 1.0
   },
   {
    "src": "NOKUT apr. 2022, oppg. 46",

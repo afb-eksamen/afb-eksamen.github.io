@@ -80,7 +80,8 @@
    ],
    "correct": 1,
    "expl": "0,5 × 16 = 8.",
-   "src": "NOKUT des. 2020"
+   "src": "NOKUT des. 2020",
+   "pts": 1.0
   },
   {
    "q": "TV 500 ml, dødrom 150 ml, frekvens 18. Alveolær ventilasjon?",

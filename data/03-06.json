@@ -52,7 +52,8 @@
    ],
    "correct": 0,
    "expl": "",
-   "src": "NOKUT des. 2021; aug. 2018; aug. 2022; des. 2023"
+   "src": "NOKUT des. 2021; aug. 2018; aug. 2022; des. 2023",
+   "pts": 1.0
   },
   {
    "q": "Hva er et gen?",
@@ -64,7 +65,8 @@
    ],
    "correct": 0,
    "expl": "",
-   "src": "NOKUT apr. 2017; aug. 2020; des. 2022"
+   "src": "NOKUT apr. 2017; aug. 2020; des. 2022",
+   "pts": 1.0
   },
   {
    "q": "Hvor i cellen dannes mRNA?",

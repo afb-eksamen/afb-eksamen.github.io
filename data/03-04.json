@@ -125,7 +125,8 @@
    ],
    "correct": 2,
    "expl": "Osmose er passiv.",
-   "src": "NOKUT aug. 2017; des. 2022"
+   "src": "NOKUT aug. 2017; des. 2022",
+   "pts": 1.0
   },
   {
    "q": "Hvilket utsagn er riktig?",
@@ -137,7 +138,8 @@
    ],
    "correct": 2,
    "expl": "Fagocytose er endocytose.",
-   "src": "NOKUT apr. 2018; des. 2022"
+   "src": "NOKUT apr. 2018; des. 2022",
+   "pts": 1.0
   },
   {
    "q": "Hvilken transportform over cellemembranen krever energi?",
@@ -319,7 +321,8 @@
  "fill": [
   {
    "src": "NOKUT des. 2020",
-   "text": "Diffusjon er en form for [passiv|aktiv] transport. Det innebærer at cellen [ikke bruker|bruker] energi. Forskjeller i [partialtrykk|metning] av CO₂ og O₂ er en forutsetning, og gassene går fra [høyt|lavt] til lavt inntil likevekt. Forutsetninger for optimal diffusjon er [kort|stor] avstand, [stort|lite] areal og [forskjell|likevekt] i partialtrykk."
+   "text": "Diffusjon er en form for [passiv|aktiv] transport. Det innebærer at cellen [ikke bruker|bruker] energi. Forskjeller i [partialtrykk|metning] av CO₂ og O₂ er en forutsetning, og gassene går fra [høyt|lavt] til lavt inntil likevekt. Forutsetninger for optimal diffusjon er [kort|stor] avstand, [stort|lite] areal og [forskjell|likevekt] i partialtrykk.",
+   "pts": 3.0
   }
  ],
  "open": [

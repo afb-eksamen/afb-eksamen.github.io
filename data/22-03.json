@@ -56,7 +56,8 @@
    ],
    "correct": 3,
    "expl": "",
-   "src": "NOKUT apr. 2021; aug. 2022"
+   "src": "NOKUT apr. 2021; aug. 2022",
+   "pts": 1.0
   },
   {
    "q": "Hva er uterus?",
@@ -80,7 +81,8 @@
    ],
    "correct": 0,
    "expl": "",
-   "src": "NOKUT des. 2023; des. 2022"
+   "src": "NOKUT des. 2023; des. 2022",
+   "pts": 1.0
   },
   {
    "q": "Hva er vulva?",

@@ -55,7 +55,7 @@
     "Øker blodglukose og hemmer immunsystemet"
    ],
    "correct": 3,
-   "expl": "",
+   "expl": "Kortisol kommer fra binyrebarken. Det øker blodglukosen (blant annet ved å bryte ned proteiner) og demper immunforsvar og betennelse.",
    "src": "NOKUT apr. 2021, oppg. 73; des. 2022"
   },
   {
@@ -67,7 +67,7 @@
     "Hormonene har samme virkning som det sympatiske nervesystemet"
    ],
    "correct": 3,
-   "expl": "",
+   "expl": "Binyremargen skiller ut adrenalin og noradrenalin, som virker som sympatikus. Kortisol og aldosteron kommer fra binyrebarken.",
    "src": "NOKUT apr. 2021, oppg. 75"
   },
   {
@@ -127,7 +127,7 @@
     "Kortisol stimulerer betennelsesprosessen"
    ],
    "correct": 1,
-   "expl": "Fasit fra NOKUTs sensorveiledning.",
+   "expl": "Kortisol bryter ned proteiner slik at aminosyrene kan brukes til å lage glukose. Det øker blodglukosen og demper betennelse.",
    "src": "NOKUT apr. 2017, oppg. 5.12",
    "exonly": true
   },
@@ -231,7 +231,7 @@
     "Kortisol stimulerer betennelsesprosessen"
    ],
    "correct": 1,
-   "expl": "Fasit fra NOKUTs sensorveiledning.",
+   "expl": "Kortisol bryter ned proteiner slik at aminosyrene kan brukes til å lage glukose. Det øker blodglukosen og demper betennelse.",
    "src": "NOKUT aug. 2021, oppg. 89",
    "exonly": true
   }

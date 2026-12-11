@@ -71,7 +71,7 @@
     "Talgkjertler er endokrine kjertler"
    ],
    "correct": 2,
-   "expl": "",
+   "expl": "Eksokrine kjertler skiller ut sekret gjennom en utførselsgang til en overflate, for eksempel svette og talg. Endokrine kjertler skiller ut hormoner direkte til blodet.",
    "src": "NOKUT apr. 2021; apr. 2017; des. 2017"
   },
   {
@@ -95,7 +95,7 @@
     "Epidermis består av flerlaget plateepitel"
    ],
    "correct": 3,
-   "expl": "",
+   "expl": "Epidermis er flerlaget plateepitel, som tåler slitasje. Tarmslimhinnen har enlaget sylinderepitel, og endotel er enlaget plateepitel.",
    "src": "NOKUT des. 2016, oppg. 5.4"
   },
   {
@@ -107,7 +107,7 @@
     "Endokrin kjertel"
    ],
    "correct": 0,
-   "expl": "",
+   "expl": "Eksokrine kjertler har utførselsgang og skiller ut sekret til en overflate. Endokrine kjertler mangler utførselsgang og skiller ut hormoner til blodet.",
    "src": "NOKUT apr. 2023, oppg. 52"
   },
   {
@@ -119,7 +119,7 @@
     "Overhuden"
    ],
    "correct": 2,
-   "expl": "Fasit fra NOKUTs sensorveiledning.",
+   "expl": "Tarmslimhinnen har enlaget sylinderepitel, som egner seg for absorpsjon og sekresjon. Overhuden har flerlaget plateepitel, og hjertet og blodårene er kledd med endotel.",
    "src": "NOKUT aug. 2021, oppg. 113",
    "exonly": true
   }

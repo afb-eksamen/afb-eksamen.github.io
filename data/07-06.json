@@ -108,7 +108,7 @@
     "Fjerne objekter: ciliarmuskelen må være avslappet"
    ],
    "correct": 3,
-   "expl": "",
+   "expl": "Fjernsyn: ciliarmuskelen er avslappet, trådene er stramme og linsen er flat. Nærsyn: ciliarmuskelen trekker seg sammen, trådene slakkes og linsen blir rundere og bryter lyset sterkere.",
    "src": "NOKUT des. 2020",
    "pts": 1.0
   },
@@ -121,7 +121,7 @@
     "Fordi man mangler vitamin A"
    ],
    "correct": 0,
-   "expl": "",
+   "expl": "Tappene gir fargesyn, men trenger mye lys. I mørket er det stavene som virker, og de gir bare svart-hvitt-syn.",
    "src": "NOKUT des. 2020",
    "pts": 1.0
   },

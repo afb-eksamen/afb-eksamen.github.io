@@ -103,7 +103,7 @@
     "Økt kontraksjonskraft"
    ],
    "correct": 3,
-   "expl": "",
+   "expl": "Sympatikus øker hjertets kontraktilitet (kontraksjonskraft), så mer blod tømmes ut per slag.",
    "src": "NOKUT aug. 2021, oppg. 79"
   },
   {
@@ -115,7 +115,7 @@
     "Blod pumpet ut av hjertet per slag"
    ],
    "correct": 0,
-   "expl": "",
+   "expl": "Minuttvolum = slagvolum × hjertefrekvens, regnet for én ventrikkel (ca. 5 L/min i hvile). Høyre og venstre ventrikkel pumper like mye.",
    "src": "NOKUT aug. 2021, oppg. 78"
   },
   {

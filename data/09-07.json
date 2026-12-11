@@ -55,7 +55,7 @@
     "Økt H⁺"
    ],
    "correct": 3,
-   "expl": "",
+   "expl": "Kjemoreseptorer registrerer økt H⁺ (lavere pH) og økt pCO₂, og respirasjonssenteret øker ventilasjonen.",
    "src": "NOKUT des. 2021, oppg. 3"
   },
   {
@@ -67,7 +67,7 @@
     "Talamus"
    ],
    "correct": 2,
-   "expl": "",
+   "expl": "Respirasjonssenteret ligger i medulla oblongata (den forlengede margen), som er en del av hjernestammen.",
    "src": "NOKUT aug. 2021; apr. 2017; apr. 2018; aug. 2022",
    "pts": 1.0
   },
@@ -80,7 +80,7 @@
     "Frekvensen reduseres, mindre CO₂ akkumuleres"
    ],
    "correct": 1,
-   "expl": "",
+   "expl": "Ved acidose er det for mye H⁺. Respirasjonen øker, mer CO₂ pustes ut, og pH stiger mot normalt.",
    "src": "NOKUT des. 2020",
    "pts": 1.0
   },
@@ -105,7 +105,7 @@
     "Reduseres"
    ],
    "correct": 0,
-   "expl": "",
+   "expl": "Økt pCO₂ gir mer H⁺ i blodet. Kjemoreseptorene registrerer det, og respirasjonssenteret øker frekvens og dybde.",
    "src": "NOKUT aug. 2022, oppg. 3"
   },
   {
@@ -117,7 +117,7 @@
     "Høy CO₂ i plasma"
    ],
    "correct": 3,
-   "expl": "",
+   "expl": "Den viktigste drivkraften for pusten er CO₂ i arterielt blod. Økt pCO₂ gir mer H⁺, som kjemoreseptorene registrerer, og ventilasjonen øker.",
    "src": "NOKUT des. 2023, oppg. 6"
   },
   {
@@ -129,7 +129,7 @@
     "I talamus"
    ],
    "correct": 2,
-   "expl": "Fasit fra NOKUTs sensorveiledning.",
+   "expl": "Respirasjonssenteret ligger i medulla oblongata (den forlengede margen), som er en del av hjernestammen.",
    "src": "NOKUT apr. 2017, oppg. 5.10",
    "exonly": true
   },
@@ -155,7 +155,7 @@
     "I talamus"
    ],
    "correct": 2,
-   "expl": "Fasit fra NOKUTs sensorveiledning.",
+   "expl": "Respirasjonssenteret ligger i medulla oblongata (den forlengede margen), som er en del av hjernestammen.",
    "src": "NOKUT aug. 2021, oppg. 67",
    "exonly": true
   }

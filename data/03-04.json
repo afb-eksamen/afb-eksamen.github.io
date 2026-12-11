@@ -88,7 +88,7 @@
     "Cellen krymper"
    ],
    "correct": 2,
-   "expl": "Vann går inn ved osmose.",
+   "expl": "Væsken utenfor er hypoton. Vann går ved osmose inn i cellen, mot høyest konsentrasjon av løste stoffer, og cellen sveller.",
    "src": "NOKUT aug. 2021, oppg. 115"
   },
   {
@@ -124,7 +124,7 @@
     "Na⁺-K⁺-pumpen"
    ],
    "correct": 2,
-   "expl": "Osmose er passiv.",
+   "expl": "Osmose er passiv transport av vann og bruker ikke ATP. Endocytose, eksocytose og Na⁺/K⁺-pumpen krever energi (ATP).",
    "src": "NOKUT aug. 2017; des. 2022",
    "pts": 1.0
   },
@@ -150,7 +150,7 @@
     "Endocytose"
    ],
    "correct": 3,
-   "expl": "Endocytose er aktiv.",
+   "expl": "Endocytose bruker ATP fordi cellemembranen må danne en blære rundt stoffet. Diffusjon og osmose er passiv transport og krever ikke energi.",
    "src": "NOKUT aug. 2020; aug. 2018"
   },
   {
@@ -222,7 +222,7 @@
     "Ved eksocytose transporteres stoffer fra utsiden til innsiden av en celle"
    ],
    "correct": 2,
-   "expl": "Fasit fra NOKUTs sensorveiledning.",
+   "expl": "Endo- betyr inn: ved endocytose tas stoffer inn i cellen i en blære av cellemembranen. Fagocytose er en form for endocytose. Eksocytose går ut av cellen.",
    "src": "NOKUT apr. 2018, oppg. 7.2",
    "exonly": true
   },
@@ -235,7 +235,7 @@
     "Endocytose"
    ],
    "correct": 3,
-   "expl": "Fasit fra NOKUTs sensorveiledning.",
+   "expl": "Endocytose bruker ATP fordi cellemembranen må danne en blære rundt stoffet. Diffusjon og osmose er passiv transport og krever ikke energi.",
    "src": "NOKUT aug. 2020, oppg. 7.1",
    "exonly": true
   },
@@ -261,7 +261,7 @@
     "Ved eksocytose transporteres stoffer fra utsiden til innsiden av en celle"
    ],
    "correct": 2,
-   "expl": "Fasit fra NOKUTs sensorveiledning.ndocytose innebærer at stoffer transporteres fra ekstracellulærvæsken og inn i cellen.",
+   "expl": "Endo- betyr inn: ved endocytose tas stoffer inn i cellen i en blære av cellemembranen. Fagocytose er en form for endocytose. Eksocytose går ut av cellen.",
    "src": "NOKUT des. 2022, oppg. 51",
    "exonly": true
   },
@@ -274,7 +274,7 @@
     "Transport ved hjelp av natrium/kalium-pumpen"
    ],
    "correct": 2,
-   "expl": "Fasit fra NOKUTs sensorveiledning.",
+   "expl": "Osmose er passiv transport av vann og bruker ikke ATP. Endocytose, eksocytose og Na⁺/K⁺-pumpen krever energi (ATP).",
    "src": "NOKUT aug. 2017, oppg. 5.1",
    "exonly": true
   },
@@ -287,7 +287,7 @@
     "Osmose"
    ],
    "correct": 1,
-   "expl": "Fasit fra NOKUTs sensorveiledning.",
+   "expl": "Aktiv transport flytter stoffer mot konsentrasjonsforskjellen og bruker ATP. Diffusjon og osmose er passiv transport.",
    "src": "NOKUT aug. 2018, oppg. 7.3",
    "exonly": true
   },
@@ -300,7 +300,7 @@
     "Fagocytose er viktig for utskillelsen av store molekyler"
    ],
    "correct": 0,
-   "expl": "Fasit fra NOKUTs sensorveiledning.",
+   "expl": "Endo- betyr inn: ved endocytose tas stoffer inn i cellen i en blære av cellemembranen. Fagocytose er en form for endocytose, ikke eksocytose.",
    "src": "NOKUT apr. 2021, oppg. 60",
    "exonly": true
   },

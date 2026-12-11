@@ -55,7 +55,7 @@
     "Mengden urin per tidsenhet"
    ],
    "correct": 3,
-   "expl": "",
+   "expl": "Diurese er mengden urin per tidsenhet (ca. 1,5 liter per døgn). Det som filtreres i glomerulus, er preurin (ca. 180 liter per døgn).",
    "src": "NOKUT aug. 2022; des. 2023; apr. 2021; apr. 2026, oppg. 35"
   },
   {
@@ -79,7 +79,7 @@
     "Sekresjonen"
    ],
    "correct": 0,
-   "expl": "",
+   "expl": "Kreatinin filtreres og reabsorberes nesten ikke. Høyt kreatinin i plasma betyr derfor at nyrene filtrerer dårligere.",
    "src": "NOKUT apr. 2023, oppg. 31"
   },
   {
@@ -91,7 +91,7 @@
     "1,5 liter"
    ],
    "correct": 0,
-   "expl": "",
+   "expl": "Ca. 180 liter preurin filtreres per døgn, men ca. 99 % reabsorberes, så bare ca. 1,5 liter blir urin.",
    "src": "NOKUT des. 2023, oppg. 19"
   },
   {
@@ -153,7 +153,7 @@
     "Mengden råurin som filtreres i nefronet"
    ],
    "correct": 0,
-   "expl": "Fasit fra NOKUTs sensorveiledning.",
+   "expl": "Diurese er mengden urin per tidsenhet (ca. 1,5 liter per døgn). Det som filtreres i glomerulus, er preurin (ca. 180 liter per døgn).",
    "src": "NOKUT apr. 2021, oppg. 33",
    "exonly": true
   }

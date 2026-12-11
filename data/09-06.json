@@ -68,7 +68,7 @@
     "Andel O₂ fritt løst i plasma"
    ],
    "correct": 0,
-   "expl": "",
+   "expl": "Metning er hvor stor andel (%) av bindingsstedene på jernatomene i hemoglobinet som har bundet O₂. Den bestemmes først og fremst av pO₂.",
    "src": "NOKUT des. 2020",
    "pts": 1.0
   },
@@ -81,7 +81,7 @@
     "Trykkforskjellen pCO₂–pO₂"
    ],
    "correct": 2,
-   "expl": "",
+   "expl": "Metningen bestemmes av pO₂ i plasma: jo høyere pO₂, jo mer O₂ binder seg til hemoglobinet (se dissosiasjonskurven).",
    "src": "NOKUT des. 2020",
    "pts": 1.0
   },

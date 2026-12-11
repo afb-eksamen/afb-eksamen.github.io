@@ -88,7 +88,7 @@
     "Nyrene"
    ],
    "correct": 3,
-   "expl": "",
+   "expl": "Nyrene styrer blodvolumet ved å regulere hvor mye salt og vann som skilles ut (blant annet via RAAS og ADH), og det bestemmer blodtrykket over tid.",
    "src": "NOKUT aug. 2021, oppg. 82"
   },
   {
@@ -100,7 +100,7 @@
     "Parasympatiske impulser øker blodårenes diameter"
    ],
    "correct": 2,
-   "expl": "",
+   "expl": "Ved blodtrykksfall øker sympatisk aktivitet: høyere hjertefrekvens og kontraksjonskraft gir større minuttvolum, og arteriolene trekker seg sammen så den totale perifere motstanden øker.",
    "src": "NOKUT des. 2018; aug. 2021",
    "pts": 1.0
   },
@@ -113,7 +113,7 @@
     "Parasympatiske nerveimpulser til blodårene øker blodårenes diameter"
    ],
    "correct": 2,
-   "expl": "Fasit fra NOKUTs sensorveiledning.",
+   "expl": "Ved blodtrykksfall øker sympatisk aktivitet: høyere hjertefrekvens og kontraksjonskraft gir større minuttvolum, og arteriolene trekker seg sammen så den totale perifere motstanden øker.",
    "src": "NOKUT des. 2018, oppg. 7.5",
    "exonly": true
   },
@@ -126,7 +126,7 @@
     "Økt parasympatisk aktivitet til blodårene som vil øke blodårenes diameter"
    ],
    "correct": 0,
-   "expl": "Fasit fra NOKUTs sensorveiledning.",
+   "expl": "Ved blodtrykksfall øker sympatisk aktivitet: arteriolene trekker seg sammen så den totale perifere motstanden øker, og hjertefrekvens og kontraksjonskraft øker.",
    "src": "NOKUT aug. 2021, oppg. 83",
    "exonly": true
   }

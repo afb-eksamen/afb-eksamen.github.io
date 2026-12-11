@@ -47,7 +47,7 @@
     "Pleura gir kort diffusjonsavstand"
    ],
    "correct": 0,
-   "expl": "",
+   "expl": "Det tynne væskelaget mellom pleurabladene holder lungene fast mot brystveggen, så lungene følger med når brysthulen utvides.",
    "src": "NOKUT apr. 2026, oppg. 8; aug. 2021"
   },
   {
@@ -59,7 +59,7 @@
     "Øke friksjonen"
    ],
    "correct": 1,
-   "expl": "",
+   "expl": "Det tynne væskelaget mellom pleurabladene holder lungene fast mot brystveggen, så de holdes utspilt og følger med når brysthulen utvides.",
    "src": "NOKUT aug. 2022, oppg. 4"
   },
   {
@@ -108,7 +108,7 @@
     "Pleura sikrer at respirasjonsbevegelsene kan skje nærmest uten friksjon"
    ],
    "correct": 3,
-   "expl": "Fasit fra NOKUTs sensorveiledning.",
+   "expl": "Pleurabladene har et tynt væskelag mellom seg, så lungene glir nesten uten friksjon mot brystveggen når vi puster.",
    "src": "NOKUT aug. 2021, oppg. 53",
    "exonly": true
   }

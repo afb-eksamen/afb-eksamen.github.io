@@ -67,7 +67,7 @@
     "Insulin øker lagrene av fettstoffer"
    ],
    "correct": 3,
-   "expl": "",
+   "expl": "Insulin er et oppbyggende (anabolt) hormon: det får cellene til å ta opp glukose og lagre energi som glykogen og fett.",
    "src": "NOKUT des. 2020",
    "pts": 1.0
   },
@@ -80,7 +80,7 @@
     "Glukagon"
    ],
    "correct": 3,
-   "expl": "",
+   "expl": "Lav blodglukose får bukspyttkjertelen til å skille ut glukagon, som får leveren til å bryte ned glykogen til glukose. Glykogen er lagringsformen, ikke et hormon.",
    "src": "NOKUT des. 2020",
    "pts": 1.0
   },

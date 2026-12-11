@@ -47,7 +47,7 @@
     "Enlaget plateepitel danner et slitesterkt lag"
    ],
    "correct": 1,
-   "expl": "",
+   "expl": "Huden har lav pH (sur), og talg og normalflora styrker barrieren mot sykdomsfremkallende mikrober.",
    "src": "NOKUT des. 2025, oppg. 47"
   },
   {
@@ -59,7 +59,7 @@
     "Talgproduksjonen svekker barrieren"
    ],
    "correct": 2,
-   "expl": "",
+   "expl": "Normalfloraen konkurrerer ut sykdomsfremkallende mikrober. Hudens lave pH og talgen styrker også barrieren.",
    "src": "NOKUT des. 2024; aug. 2022",
    "pts": 1.0
   },

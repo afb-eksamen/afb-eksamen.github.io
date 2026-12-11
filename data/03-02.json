@@ -43,7 +43,7 @@
     "Innsiden er positivt ladet i forhold til utsiden"
    ],
    "correct": 2,
-   "expl": "Innsiden er negativ.",
+   "expl": "Cellemembranen er et dobbeltlag av fosfolipider med proteiner i. Vann kan passere (osmose), og innsiden er negativt ladet i forhold til utsiden.",
    "src": "NOKUT des. 2021; des. 2023; aug. 2022",
    "pts": 1.0
   },
@@ -80,7 +80,7 @@
     "Cellemembranen sin innside er elektrisk positivt ladet i forhold til utsiden"
    ],
    "correct": 2,
-   "expl": "Fasit fra NOKUTs sensorveiledning.ellemembranen inneholder fosfolipider.",
+   "expl": "Cellemembranen er et dobbeltlag av fosfolipider med proteiner i. Vann kan passere (osmose), og innsiden er negativt ladet i forhold til utsiden.",
    "src": "NOKUT des. 2021, oppg. 38",
    "exonly": true
   },
@@ -93,7 +93,7 @@
     "Cellemembranen sin innside er elektrisk positivt ladet i forhold til utsiden"
    ],
    "correct": 2,
-   "expl": "Fasit fra NOKUTs sensorveiledning.ellemembranen inneholder fosfolipider.",
+   "expl": "Cellemembranen er et dobbeltlag av fosfolipider med proteiner i. Vann kan passere (osmose), og innsiden er negativt ladet i forhold til utsiden.",
    "src": "NOKUT aug. 2022, oppg. 48",
    "exonly": true
   },
@@ -106,7 +106,7 @@
     "Cellemembranen sin innside er elektrisk positivt ladet i forhold til utsiden"
    ],
    "correct": 2,
-   "expl": "Fasit fra NOKUTs sensorveiledning.ellemembranen inneholder fosfolipider.",
+   "expl": "Cellemembranen er et dobbeltlag av fosfolipider med proteiner i. Vann kan passere (osmose), og innsiden er negativt ladet i forhold til utsiden.",
    "src": "NOKUT des. 2023, oppg. 37",
    "exonly": true
   },
@@ -119,7 +119,7 @@
     "De hydrofobe delene av fosfolipidene peker mot ekstracellulærvæsken"
    ],
    "correct": 0,
-   "expl": "Fasit fra NOKUTs sensorveiledning.",
+   "expl": "De hydrofobe (vannskyende) fettsyrehalene vender mot hverandre inne i membranen. De hydrofile hodene vender ut mot væsken på begge sider.",
    "src": "NOKUT apr. 2021, oppg. 116",
    "exonly": true
   }

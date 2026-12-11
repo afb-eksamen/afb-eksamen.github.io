@@ -51,7 +51,7 @@
     "Fordampning"
    ],
    "correct": 3,
-   "expl": "",
+   "expl": "Når omgivelsene er varmere enn kroppen, kan kroppen ikke gi fra seg varme ved stråling eller ledning. Da er fordampning av svette den eneste måten, og lav luftfuktighet gjør den effektiv.",
    "src": "NOKUT des. 2020",
    "pts": 1.0
   },
@@ -64,7 +64,7 @@
     "Fordampning"
    ],
    "correct": 0,
-   "expl": "",
+   "expl": "Varmeledning er varmeoverføring ved direkte kontakt. Ligger man på et kaldt underlag, tapes mye varme den veien.",
    "src": "NOKUT des. 2020",
    "pts": 1.0
   },
@@ -113,7 +113,7 @@
     "Reduksjon av blodstrømmen til huden"
    ],
    "correct": 3,
-   "expl": "Fasit fra NOKUTs sensorveiledning.",
+   "expl": "Mindre blod til huden betyr mindre varme som når overflaten, så varmetapet blir mindre. Mer blod til huden øker varmetapet.",
    "src": "NOKUT aug. 2017, oppg. 5.13",
    "exonly": true
   },
@@ -126,7 +126,7 @@
     "Økning av blodstrømmen til huden"
    ],
    "correct": 3,
-   "expl": "Fasit fra NOKUTs sensorveiledning.",
+   "expl": "Mer blod til huden fører mer varme ut til overflaten, så varmetapet øker.",
    "src": "NOKUT aug. 2018, oppg. 7.6",
    "exonly": true
   },

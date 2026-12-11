@@ -47,7 +47,7 @@
     "Er et antistoff"
    ],
    "correct": 0,
-   "expl": "",
+   "expl": "Albumin er det vanligste plasmaproteinet. Det passerer i liten grad gjennom kapillærveggen og holder derfor på vann i blodet (det proteinosmotiske trykket).",
    "src": "NOKUT apr. 2021, oppg. 119; des. 2017"
   },
   {
@@ -59,7 +59,7 @@
     "Kolesterol"
    ],
    "correct": 2,
-   "expl": "",
+   "expl": "Albumin er det vanligste plasmaproteinet. Det passerer i liten grad gjennom kapillærveggen og holder derfor på vann i blodet.",
    "src": "NOKUT des. 2020",
    "pts": 1.0
   },
@@ -84,7 +84,7 @@
     "Albumin er et antistoff i blodbanen"
    ],
    "correct": 0,
-   "expl": "Fasit fra NOKUTs sensorveiledning.",
+   "expl": "Albumin er det vanligste plasmaproteinet. Det passerer i liten grad gjennom kapillærveggen og holder derfor på vann i blodet (det proteinosmotiske trykket).",
    "src": "NOKUT des. 2017, oppg. 7.6",
    "exonly": true
   }

@@ -72,7 +72,7 @@
     "Sæd og urin går i ulike rør i penis"
    ],
    "correct": 0,
-   "expl": "",
+   "expl": "Pungen holder testiklene noen grader under kroppstemperatur, som er nødvendig for sædcelleproduksjonen.",
    "src": "NOKUT apr. 2021; aug. 2022",
    "pts": 1.0
   },
@@ -85,7 +85,7 @@
     "I sædblærene"
    ],
    "correct": 0,
-   "expl": "",
+   "expl": "Sædcellene dannes i sædkanalene i testiklene, og modnes og lagres i bitestiklene.",
    "src": "NOKUT apr. 2017; aug. 2017; des. 2017; aug. 2019"
   },
   {
@@ -97,7 +97,7 @@
     "I sædblærene"
    ],
    "correct": 1,
-   "expl": "",
+   "expl": "Sædcellene dannes i sædkanalene i testiklene, og modnes og lagres i bitestiklene.",
    "src": "NOKUT apr. 2017; aug. 2017; des. 2017; aug. 2019"
   },
   {
@@ -121,7 +121,7 @@
     "I sædblærenes blodåresystem"
    ],
    "correct": 0,
-   "expl": "Fasit fra NOKUTs sensorveiledning.",
+   "expl": "Sædcellene dannes i sædkanalene i testiklene, og modnes og lagres i bitestiklene.",
    "src": "NOKUT apr. 2017, oppg. 5.16",
    "exonly": true
   },
@@ -134,7 +134,7 @@
     "I sædblærene"
    ],
    "correct": 0,
-   "expl": "Fasit fra NOKUTs sensorveiledning.",
+   "expl": "Sædcellene dannes i sædkanalene i testiklene, og modnes og lagres i bitestiklene.",
    "src": "NOKUT des. 2017, oppg. 7.10",
    "exonly": true
   },
@@ -160,7 +160,7 @@
     "I sædblærene"
    ],
    "correct": 1,
-   "expl": "Fasit fra NOKUTs sensorveiledning.",
+   "expl": "Sædcellene dannes i sædkanalene i testiklene, og modnes og lagres i bitestiklene.",
    "src": "NOKUT aug. 2017, oppg. 5.14",
    "exonly": true
   },
@@ -173,7 +173,7 @@
     "I kanaler i sædblærene"
    ],
    "correct": 0,
-   "expl": "Fasit fra NOKUTs sensorveiledning.",
+   "expl": "Sædcellene dannes i sædkanalene i testiklene, og modnes og lagres i bitestiklene.",
    "src": "NOKUT aug. 2019, oppg. 7.8",
    "exonly": true
   },
@@ -186,7 +186,7 @@
     "Sæd og urin transporteres ut gjennom to ulike rør i penis"
    ],
    "correct": 0,
-   "expl": "Fasit fra NOKUTs sensorveiledning.",
+   "expl": "Pungen holder testiklene noen grader under kroppstemperatur, som er nødvendig for sædcelleproduksjonen.",
    "src": "NOKUT apr. 2021, oppg. 56",
    "exonly": true
   },

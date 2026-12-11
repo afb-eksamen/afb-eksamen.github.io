@@ -68,7 +68,7 @@
     "En zygote inneholder 23 kromosomer"
    ],
    "correct": 2,
-   "expl": "",
+   "expl": "Meiose skjer bare når kjønnsceller dannes, og gir celler med 23 kromosomer (haploide). Mitose gir to like datterceller med 46 kromosomer (diploide).",
    "src": "NOKUT apr. 2022, oppg. 31"
   },
   {
@@ -92,7 +92,7 @@
     "En zygote inneholder 23 kromosomer og deler seg ved meiose"
    ],
    "correct": 1,
-   "expl": "Fasit fra NOKUTs sensorveiledning.",
+   "expl": "Mitose gir to like datterceller med 46 kromosomer (diploide). Meiose skjer bare når kjønnsceller dannes, og gir celler med 23 kromosomer (haploide).",
    "src": "NOKUT apr. 2018, oppg. 7.5",
    "exonly": true
   },
@@ -118,7 +118,7 @@
     "En zygote har 23 kromosomer og deler seg ved meiose"
    ],
    "correct": 1,
-   "expl": "Fasit fra NOKUTs sensorveiledning.",
+   "expl": "Mitose gir to like datterceller med 46 kromosomer (diploide). Meiose skjer bare når kjønnsceller dannes, og gir celler med 23 kromosomer (haploide).",
    "src": "NOKUT aug. 2019, oppg. 7.1",
    "exonly": true
   }

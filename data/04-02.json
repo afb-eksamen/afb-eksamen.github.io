@@ -51,7 +51,7 @@
     "En befruktet haploid celle med 46 kromosomer"
    ],
    "correct": 0,
-   "expl": "",
+   "expl": "Eggcelle (23 kromosomer) + sædcelle (23) gir en zygote med 46 kromosomer, altså diploid. Zygoten deler seg videre ved mitose.",
    "src": "NOKUT aug. 2017; aug. 2022"
   },
   {
@@ -87,7 +87,7 @@
     "En ubefruktet eggcelle med 46 kromosomer"
    ],
    "correct": 0,
-   "expl": "Fasit fra NOKUTs sensorveiledning.n befruktet eggcelle med 46 kromosomer.",
+   "expl": "Eggcelle (23 kromosomer) + sædcelle (23) gir en zygote med 46 kromosomer, altså diploid. Zygoten deler seg videre ved mitose.",
    "src": "NOKUT aug. 2022, oppg. 46",
    "exonly": true
   },
@@ -100,7 +100,7 @@
     "En befruktet haploid celle med 46 kromosomer"
    ],
    "correct": 0,
-   "expl": "Fasit fra NOKUTs sensorveiledning.",
+   "expl": "Eggcelle (23 kromosomer) + sædcelle (23) gir en zygote med 46 kromosomer, altså diploid. Zygoten deler seg videre ved mitose.",
    "src": "NOKUT aug. 2017, oppg. 5.2",
    "exonly": true
   }

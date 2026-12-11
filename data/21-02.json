@@ -70,7 +70,7 @@
     "En muskelfiber og nervefibrene til den"
    ],
    "correct": 1,
-   "expl": "",
+   "expl": "En motorisk enhet er én motorisk nervecelle og alle muskelfibrene den styrer. Hver muskelfiber styres av bare én nervecelle.",
    "src": "NOKUT aug. 2021; aug. 2018; aug. 2022",
    "pts": 1.0
   },
@@ -83,7 +83,7 @@
     "AKE gjør at sammentrekningen fortsetter"
    ],
    "correct": 2,
-   "expl": "",
+   "expl": "Aksjonspotensialet får sarkoplasmatisk retikulum til å frigjøre Ca²⁺, og det starter sammentrekningen. Acetylkolinesterase bryter ned acetylkolin, så sammentrekningen stopper.",
    "src": "NOKUT des. 2020",
    "pts": 1.0
   },
@@ -132,7 +132,7 @@
     "En gruppe muskelfibrer omgitt av en bindevevshinne"
    ],
    "correct": 2,
-   "expl": "Fasit fra NOKUTs sensorveiledning.n motorisk nervecelle og de muskelfibrene nervecellen kontrollerer.",
+   "expl": "En motorisk enhet er én motorisk nervecelle og alle muskelfibrene den styrer. Hver muskelfiber styres av bare én nervecelle.",
    "src": "NOKUT aug. 2022, oppg. 39",
    "exonly": true
   },
@@ -145,7 +145,7 @@
     "En muskelfiber og de nervefibrene som sender signal til den"
    ],
    "correct": 1,
-   "expl": "Fasit fra NOKUTs sensorveiledning.",
+   "expl": "En motorisk enhet er én motorisk nervecelle og alle muskelfibrene den styrer. Hver muskelfiber styres av bare én nervecelle.",
    "src": "NOKUT aug. 2021, oppg. 70",
    "exonly": true
   }

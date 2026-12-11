@@ -80,7 +80,7 @@
     "Både A og B"
    ],
    "correct": 0,
-   "expl": "",
+   "expl": "Blodtype B har B-antigen på erytrocyttene og antistoff mot A i plasma. Man har aldri antistoff mot sitt eget antigen.",
    "src": "NOKUT apr. 2026, oppg. 26; des. 2023"
   },
   {
@@ -92,7 +92,7 @@
     "B Rh−"
    ],
    "correct": 2,
-   "expl": "",
+   "expl": "Erytrocyttene har A- og B-antigen og mangler RhD. Mottakeren kan ikke ha anti-A eller anti-B, altså må hen ha blodtype AB. Rh-negative erytrocytter kan gis både til Rh− og Rh+.",
    "src": "NOKUT des. 2020"
   },
   {
@@ -115,7 +115,7 @@
     "Både antistoff A og antistoff B"
    ],
    "correct": 0,
-   "expl": "Fasit fra NOKUTs sensorveiledning.ntistoff A.",
+   "expl": "Blodtype B har B-antigen på erytrocyttene og antistoff mot A i plasma. Man har aldri antistoff mot sitt eget antigen.",
    "src": "NOKUT des. 2023, oppg. 18",
    "exonly": true
   }

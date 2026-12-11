@@ -80,7 +80,7 @@
     "Hos voksne er rød beinmarg mest i rørknoklene"
    ],
    "correct": 2,
-   "expl": "",
+   "expl": "Lengdeveksten skjer i epifyseskivene, ikke i diafysen. Rørknokler har kompakt bein ytterst og spongiøst bein i epifysene. Hos voksne finnes rød beinmarg mest i flate knokler.",
    "src": "NOKUT apr. 2018; aug. 2020; aug. 2021",
    "pts": 1.0
   },
@@ -118,7 +118,7 @@
     "Hovedsakelig i flate knokler"
    ],
    "correct": 3,
-   "expl": "",
+   "expl": "Hos voksne finnes rød, bloddannende beinmarg hovedsakelig i flate knokler som bekken, brystbein og ribbein. Marghulen i rørknoklene har gul beinmarg (fett).",
    "src": "NOKUT apr. 2023, oppg. 17"
   },
   {
@@ -155,7 +155,7 @@
     "Hos voksne finnes rød beinmarg først og fremst i rørknoklene"
    ],
    "correct": 2,
-   "expl": "Fasit fra NOKUTs sensorveiledning.",
+   "expl": "Lengdeveksten skjer i epifyseskivene, ikke i diafysen. Rørknokler har kompakt bein ytterst og spongiøst bein i epifysene. Hos voksne finnes rød beinmarg mest i flate knokler.",
    "src": "NOKUT aug. 2020, oppg. 7.5",
    "exonly": true
   },
@@ -168,7 +168,7 @@
     "Beinmargen"
    ],
    "correct": 0,
-   "expl": "Fasit fra NOKUTs sensorveiledning.pifyseskivene.",
+   "expl": "Lengdeveksten skjer i epifyseskivene (vekstbrusken mellom epifyse og diafyse). Når veksten er ferdig, forbeines skivene.",
    "src": "NOKUT des. 2023, oppg. 52",
    "exonly": true
   },
@@ -194,7 +194,7 @@
     "Hos voksne finnes rød beinmarg først og fremst i rørknoklene"
    ],
    "correct": 2,
-   "expl": "Fasit fra NOKUTs sensorveiledning.",
+   "expl": "Lengdeveksten skjer i epifyseskivene, ikke i diafysen. Rørknokler har kompakt bein ytterst og spongiøst bein i epifysene. Hos voksne finnes rød beinmarg mest i flate knokler.",
    "src": "NOKUT aug. 2021, oppg. 97",
    "exonly": true
   }

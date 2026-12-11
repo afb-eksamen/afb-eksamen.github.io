@@ -59,7 +59,7 @@
     "Blodårens lengde"
    ],
    "correct": 0,
-   "expl": "",
+   "expl": "Motstanden avhenger sterkest av diameteren: blir blodåren smalere, øker motstanden kraftig. Arteriolene endrer diameteren med glatt muskulatur.",
    "src": "NOKUT aug. 2021, oppg. 77"
   },
   {
@@ -71,7 +71,7 @@
     "Minuttvolumet synker, total perifer motstand synker"
    ],
    "correct": 2,
-   "expl": "Fasit fra NOKUTs sensorveiledning.",
+   "expl": "Blodtrykk = minuttvolum × total perifer motstand. Øker den ene mens den andre er uendret, stiger blodtrykket.",
    "src": "NOKUT apr. 2021, oppg. 53",
    "exonly": true
   }

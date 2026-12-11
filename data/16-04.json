@@ -67,7 +67,7 @@
     "Proteinnedbrytningen starter i munnhulen"
    ],
    "correct": 1,
-   "expl": "",
+   "expl": "Parietalcellene i magesekken skiller ut saltsyre og intrinsisk faktor. Intrinsisk faktor trengs for at vitamin B12 skal tas opp i siste del av tynntarmen (ileum). Hovedcellene skiller ut pepsinogen.",
    "src": "NOKUT apr. 2026, oppg. 41; des. 2021; apr. 2021; des. 2023"
   },
   {
@@ -79,7 +79,7 @@
     "Hovedcellene skiller ut HCO₃⁻"
    ],
    "correct": 0,
-   "expl": "",
+   "expl": "Parietalcellene skiller ut saltsyre (og intrinsisk faktor). Hovedcellene skiller ut pepsinogen, som blir til pepsin i det sure miljøet.",
    "src": "NOKUT des. 2016; aug. 2017"
   },
   {
@@ -91,7 +91,7 @@
     "Hovedcellene skiller ut bikarbonat (HCO3–) for å senke høy pH"
    ],
    "correct": 0,
-   "expl": "Fasit fra NOKUTs sensorveiledning.",
+   "expl": "Parietalcellene skiller ut saltsyre (og intrinsisk faktor). Hovedcellene skiller ut pepsinogen, som blir til pepsin i det sure miljøet.",
    "src": "NOKUT des. 2016, oppg. 5.7",
    "exonly": true
   },
@@ -130,7 +130,7 @@
     "Hovedcellene skiller ut bikarbonat (HCO₃⁻) for å senke høy pH"
    ],
    "correct": 0,
-   "expl": "Fasit fra NOKUTs sensorveiledning.",
+   "expl": "Parietalcellene skiller ut saltsyre (og intrinsisk faktor). Hovedcellene skiller ut pepsinogen, som blir til pepsin i det sure miljøet.",
    "src": "NOKUT aug. 2017, oppg. 5.12",
    "exonly": true
   },
@@ -143,7 +143,7 @@
     "Gastrin skilles ut fra vevet i tykktarmen"
    ],
    "correct": 1,
-   "expl": "Fasit fra NOKUTs sensorveiledning.",
+   "expl": "Parietalcellene i magesekken skiller ut saltsyre og intrinsisk faktor. Intrinsisk faktor trengs for at vitamin B12 skal tas opp i siste del av tynntarmen (ileum). Hovedcellene skiller ut pepsinogen.",
    "src": "NOKUT apr. 2021, oppg. 70",
    "exonly": true
   }

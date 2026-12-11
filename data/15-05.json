@@ -89,7 +89,7 @@
     "Ved acidose: mer H⁺ ut og HCO₃⁻ tilføres blodet"
    ],
    "correct": 3,
-   "expl": "",
+   "expl": "Ved acidose skiller nyrene ut mer H⁺ og tilfører blodet HCO₃⁻, som binder H⁺. Ved alkalose skjer det motsatte.",
    "src": "NOKUT aug. 2022, oppg. 27; des. 2022, oppg. 36"
   },
   {
@@ -101,7 +101,7 @@
     "Økt O₂-kapasitet"
    ],
    "correct": 0,
-   "expl": "",
+   "expl": "CO₂ + H₂O ⇄ H₂CO₃ ⇄ H⁺ + HCO₃⁻. Mer CO₂ gir mer H⁺, og pH synker.",
    "src": "NOKUT des. 2023, oppg. 26"
   }
  ],

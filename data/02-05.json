@@ -167,7 +167,7 @@
     "Lite laktat og mye ATP"
    ],
    "correct": 0,
-   "expl": "Riktig svar ifølge sensorveiledningen: Lite ATP og mye laktat.",
+   "expl": "",
    "src": "NOKUT des. 2023, oppg. 36",
    "exonly": true
   },
@@ -180,7 +180,7 @@
     "Lite laktat og mye ATP"
    ],
    "correct": 0,
-   "expl": "Riktig svar ifølge sensorveiledningen: Lite ATP og mye laktat.",
+   "expl": "",
    "src": "NOKUT des. 2025, oppg. 44",
    "exonly": true
   },
@@ -193,7 +193,7 @@
     "Anaerob metabolisme forgår i mitokondriene"
    ],
    "correct": 1,
-   "expl": "Fasit fra NOKUTs sensorveiledning.",
+   "expl": "",
    "src": "NOKUT aug. 2017, oppg. 5.4",
    "exonly": true
   }

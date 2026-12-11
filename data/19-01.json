@@ -87,7 +87,7 @@
     "Blodårer"
    ],
    "correct": 1,
-   "expl": "Fasit fra NOKUTs sensorveiledning.",
+   "expl": "",
    "src": "NOKUT des. 2018, oppg. 7.4",
    "exonly": true
   },
@@ -100,7 +100,7 @@
     "Fettvev"
    ],
    "correct": 3,
-   "expl": "Fasit fra NOKUTs sensorveiledning.",
+   "expl": "",
    "src": "NOKUT aug. 2020, oppg. 7.4",
    "exonly": true
   },
@@ -113,7 +113,7 @@
     "Er bygget opp av hyalin brusk dekket med en synovialhinne"
    ],
    "correct": 0,
-   "expl": "Fasit fra NOKUTs sensorveiledning.r bygget opp av flerlaget plateepitel (som består av keratinocytter), melanocytter og hornlag (med keratin).",
+   "expl": "",
    "src": "NOKUT aug. 2022, oppg. 19",
    "exonly": true
   }

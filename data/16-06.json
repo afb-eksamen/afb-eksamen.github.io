@@ -84,7 +84,7 @@
     "I endetarmen"
    ],
    "correct": 1,
-   "expl": "Riktig svar ifølge sensorveiledningen: I tynntarmen.",
+   "expl": "",
    "src": "NOKUT des. 2021, oppg. 32",
    "exonly": true
   },
@@ -97,7 +97,7 @@
     "I endetarmen"
    ],
    "correct": 1,
-   "expl": "Riktig svar ifølge sensorveiledningen: I tynntarmen.",
+   "expl": "",
    "src": "NOKUT des. 2023, oppg. 45",
    "exonly": true
   },
@@ -110,7 +110,7 @@
     "I endetarmen"
    ],
    "correct": 1,
-   "expl": "Fasit fra NOKUTs sensorveiledning.",
+   "expl": "",
    "src": "NOKUT aug. 2017, oppg. 5.8",
    "exonly": true
   },
@@ -123,7 +123,7 @@
     "I endetarmen"
    ],
    "correct": 1,
-   "expl": "Fasit fra NOKUTs sensorveiledning.",
+   "expl": "",
    "src": "NOKUT aug. 2021, oppg. 61",
    "exonly": true
   }

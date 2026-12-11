@@ -185,7 +185,7 @@
     "Golgiapparat"
    ],
    "correct": 2,
-   "expl": "Fasit fra NOKUTs sensorveiledning.",
+   "expl": "",
    "src": "NOKUT apr. 2017, oppg. 5.3",
    "exonly": true
   },
@@ -198,7 +198,7 @@
     "I golgiapparatet"
    ],
    "correct": 0,
-   "expl": "Riktig svar ifølge sensorveiledningen: På ribosomene.",
+   "expl": "",
    "src": "NOKUT des. 2023, oppg. 35",
    "exonly": true
   },
@@ -217,7 +217,7 @@
    "src": "NOKUT apr. 2024, oppg. 30",
    "img": "img/eksx_2024-04_30.jpg",
    "exonly": true,
-   "expl": "Sensorveiledning (NOKUT april 2024, oppgave 30, 1,0 poeng): Riktig svar: 7: Mitokondrie Automatisk rettet Riktig svar: 7 Tallene skal ikke randomiseres"
+   "expl": "7 = Mitokondrie."
   },
   {
    "q": "I hvilket område (1–7) foregår translasjon av mRNA?",
@@ -234,7 +234,7 @@
    "src": "NOKUT apr. 2024, oppg. 31",
    "img": "img/eksx_2024-04_31.jpg",
    "exonly": true,
-   "expl": "Sensorveiledning (NOKUT april 2024, oppgave 31, 1,0 poeng): Riktig svar: 2: Ribosomer Automatisk rettet Riktig svar: 2 Tallene skal ikke randomiseres."
+   "expl": "2 = Ribosomer."
   },
   {
    "q": "I hvilket område (1–7) foregår produksjon av proteiner?",
@@ -251,7 +251,7 @@
    "src": "NOKUT apr. 2024, oppg. 32",
    "img": "img/eksx_2024-04_32.jpg",
    "exonly": true,
-   "expl": "Sensorveiledning (NOKUT april 2024, oppgave 32, 1,0 poeng): Riktig svar: 2: Ribosomer Riktig svar: 2 Tallene skal ikke randomiseres."
+   "expl": "2 = Ribosomer."
   },
   {
    "q": "Hvilket område (1-8) i cellen inneholder hoveddelen av arvestoffet DNA?",

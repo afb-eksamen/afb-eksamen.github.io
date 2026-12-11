@@ -59,7 +59,7 @@
     "Blodstansing i et kapillær"
    ],
    "correct": 1,
-   "expl": "Fasit fra NOKUTs sensorveiledning.",
+   "expl": "",
    "src": "NOKUT apr. 2017, oppg. 5.4",
    "exonly": true
   },
@@ -72,7 +72,7 @@
     "Blodstansning"
    ],
    "correct": 2,
-   "expl": "Fasit fra NOKUTs sensorveiledning.",
+   "expl": "",
    "src": "NOKUT des. 2017, oppg. 7.3",
    "exonly": true
   },
@@ -85,7 +85,7 @@
     "Blodstansning"
    ],
    "correct": 2,
-   "expl": "Fasit fra NOKUTs sensorveiledning.",
+   "expl": "",
    "src": "NOKUT aug. 2019, oppg. 7.2",
    "exonly": true
   }

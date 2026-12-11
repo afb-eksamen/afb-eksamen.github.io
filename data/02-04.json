@@ -97,7 +97,7 @@
     "Alle nukleotidene i hele DNA-molekylet"
    ],
    "correct": 2,
-   "expl": "Fasit fra NOKUTs sensorveiledning.",
+   "expl": "",
    "src": "NOKUT aug. 2020, oppg. 7.2",
    "exonly": true
   },
@@ -110,7 +110,7 @@
     "Guanin"
    ],
    "correct": 0,
-   "expl": "Fasit fra NOKUTs sensorveiledning.",
+   "expl": "",
    "src": "NOKUT apr. 2021, oppg. 115",
    "exonly": true
   },
@@ -123,7 +123,7 @@
     "Et gen er alle nukleotidene i hele DNA-molekylet"
    ],
    "correct": 2,
-   "expl": "Fasit fra NOKUTs sensorveiledning.",
+   "expl": "",
    "src": "NOKUT aug. 2021, oppg. 94",
    "exonly": true
   }

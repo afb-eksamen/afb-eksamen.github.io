@@ -117,7 +117,7 @@
     "Reduserer frisetting av glukose fra leveren"
    ],
    "correct": 0,
-   "expl": "Fasit fra NOKUTs sensorveiledning.",
+   "expl": "",
    "src": "NOKUT apr. 2017, oppg. 5.15",
    "exonly": true
   },
@@ -134,7 +134,7 @@
    "src": "NOKUT des. 2021, oppg. 12",
    "img": "img/eksx_2021-12_12.jpg",
    "exonly": true,
-   "expl": "Sensorveiledning (NOKUT desember 2021, oppgave 12, 1,0 poeng): Automatisk rettet. Alternativ 4 er riktig."
+   "expl": "4 = bukspyttkjertelen (pankreas). Glukagon skilles ut fra alfacellene i de Langerhanske øyene."
   },
   {
    "q": "Hva skjer som følge av at insulin skilles ut?",
@@ -145,7 +145,7 @@
     "Glykogen brytes ned til glukose"
    ],
    "correct": 0,
-   "expl": "Fasit fra NOKUTs sensorveiledning.",
+   "expl": "",
    "src": "NOKUT aug. 2018, oppg. 7.7",
    "exonly": true
   },
@@ -158,7 +158,7 @@
     "Glykogennedbrytningen øker"
    ],
    "correct": 0,
-   "expl": "Fasit fra NOKUTs sensorveiledning.",
+   "expl": "",
    "src": "NOKUT aug. 2019, oppg. 7.6",
    "exonly": true
   },
@@ -171,7 +171,7 @@
     "Stimulerer til lagring av glukose som glykogen i lever og muskler"
    ],
    "correct": 3,
-   "expl": "Fasit fra NOKUTs sensorveiledning.",
+   "expl": "",
    "src": "NOKUT apr. 2021, oppg. 71",
    "exonly": true
   },
@@ -184,7 +184,7 @@
     "Glykogen brytes ned til blodglukose"
    ],
    "correct": 0,
-   "expl": "Fasit fra NOKUTs sensorveiledning.",
+   "expl": "",
    "src": "NOKUT aug. 2021, oppg. 86",
    "exonly": true
   }

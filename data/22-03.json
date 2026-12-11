@@ -120,7 +120,7 @@
     "Livmortappen er den nederste delen av cervix uteri"
    ],
    "correct": 3,
-   "expl": "Riktig svar ifølge sensorveiledningen: Livmortappen er den nederste delen av cervix uteri.",
+   "expl": "",
    "src": "NOKUT aug. 2022, oppg. 30",
    "exonly": true
   },
@@ -133,7 +133,7 @@
     "I vagina"
    ],
    "correct": 1,
-   "expl": "Riktig svar ifølge sensorveiledningen: I ovariene.",
+   "expl": "",
    "src": "NOKUT des. 2023, oppg. 41",
    "exonly": true
   },
@@ -146,7 +146,7 @@
     "Livmortappen er plassert i den nederste delen av cervix uteri"
    ],
    "correct": 3,
-   "expl": "Fasit fra NOKUTs sensorveiledning.",
+   "expl": "",
    "src": "NOKUT apr. 2021, oppg. 57",
    "exonly": true
   },

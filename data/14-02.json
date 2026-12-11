@@ -119,7 +119,7 @@
     "I distale tubulus"
    ],
    "correct": 3,
-   "expl": "Riktig svar ifølge sensorveiledningen: I distale tubulus.",
+   "expl": "",
    "src": "NOKUT des. 2024, oppg. 30",
    "exonly": true
   },
@@ -139,7 +139,7 @@
    "src": "NOKUT des. 2021, oppg. 21",
    "img": "img/eksx_2021-12_21.jpg",
    "exonly": true,
-   "expl": "Sensorveiledning (NOKUT desember 2021, oppgave 21, 1,0 poeng): Automatisk rettet. Riktig alternativ: 7"
+   "expl": ""
   },
   {
    "q": "Hvilket tall (1–8) peker på Henles sløyfe?",
@@ -157,7 +157,7 @@
    "src": "NOKUT des. 2021, oppg. 22",
    "img": "img/eksx_2021-12_22.jpg",
    "exonly": true,
-   "expl": "Sensorveiledning (NOKUT desember 2021, oppgave 22, 1,0 poeng): Automatisk rettet. Riktig alternativ: 4"
+   "expl": ""
   }
  ],
  "match": [

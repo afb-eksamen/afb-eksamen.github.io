@@ -3,11 +3,11 @@
  "flash": [
   {
    "q": "Motorisk nervebane fra hjernebarken til muskelen",
-   "a": "Impulsen starter i <b>motorisk hjernebark</b> (foran sentralfuren) → banen <b>krysser til motsatt side i hjernestammen</b> → <b>synapse i ryggmargen</b> (forhornet) med en motorisk nervecelle → går ut av ryggmargen gjennom <b>fremre (ventrale) nerverot</b> og videre i en perifer nerve → <b>synapse med muskelcellene</b>, med <b>acetylkolin</b> som nevrotransmitter."
+   "a": "Impulsen starter i <b>motorisk hjernebark</b> (foran sentralfuren) → banen <b>krysser til motsatt side i hjernestammen</b> → <b>synapse i ryggmargen</b> (forhornet) med en motorisk nervecelle → går ut av ryggmargen gjennom <b>fremre (ventrale) nerverot</b> og videre i en perifer nerve (motorisk nervefiber) → <b>synapse med muskelcellene</b>, med <b>acetylkolin</b> som nevrotransmitter."
   },
   {
    "q": "Sensorisk nervebane fra huden til hjernebarken",
-   "a": "<b>Sansereseptor i huden</b> registrerer stimulus → impulsen ledes i en <b>sensorisk nervecelle</b> i perifer nerve → inn i ryggmargen gjennom <b>bakre (dorsale) nerverot</b> → <b>synapse i ryggmargen eller hjernestammen</b> → banen <b>krysser til motsatt side</b> (i ryggmargen eller hjernestammen) → <b>synapse i talamus</b> → <b>sensorisk hjernebark</b> (bak sentralfuren)."
+   "a": "<b>Sansereseptor i huden</b> registrerer stimulus → impulsen ledes i en <b>sensorisk nervecelle</b> (nervefiberen går i en perifer nerve) → inn i ryggmargen gjennom <b>bakre (dorsale) nerverot</b> → <b>synapse i ryggmargen eller hjernestammen</b> → banen <b>krysser til motsatt side</b> (i ryggmargen eller hjernestammen) → <b>synapse i talamus</b> → <b>sensorisk hjernebark</b> (bak sentralfuren)."
   },
   {
    "q": "Hvorfor gir hjerneslag i venstre hjernehalvdel lammelse i høyre side?",

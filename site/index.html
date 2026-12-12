@@ -918,7 +918,7 @@ window.pauseDemo=pzShow;
 /* ---------- Puslespill: belønning for læring (prototype, bare eier ser det foreløpig) ---------- */
 const JIG={c:6,r:5,w:1200,h:720,N:30,imgs:['puzzle.jpg','puzzle2.jpg','puzzle3.jpg','puzzle4.jpg','puzzle5.jpg']}; // 30 brikker per puslespill; legg til flere bilder i imgs
 const JIGP=5,JIGTOT=JIG.N*JIGP;
-const JIGT=k=>Math.round(3*k+.03*k*k); // poeng som trengs for brikke nr. k totalt (1..150): 3, 6 … 1125
+const JIGT=k=>Math.round(3.5*k+.035*k*k); // poeng som trengs for brikke nr. k totalt (1..150): 3, 6 … 1125
 function jigPts(){const p={z:0,e:0,f:0,rep:0,tema:0};
  Object.values(STAT.z||{}).forEach(x=>{if((+x[1]||0)>=.999)p.z++;if((+x[1]||0)>=1.999)p.rep++});
  Object.values(STAT.e||{}).forEach(x=>{if((+x[2]||0)>=1)p.e++;if((+x[2]||0)>=2)p.rep++});

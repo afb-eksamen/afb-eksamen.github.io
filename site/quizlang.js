@@ -19,7 +19,7 @@ window.QZ.push(
   ["Sensorisk nervecelle (i en perifer nerve) leder signalet mot ryggmargen",["sensori","afferent","sansenerve"]],
   ["Inn i ryggmargen gjennom bakre (dorsale) nerverot",["bakre","dorsal","bakrot"]],
   ["Synapse(r) i ryggmargen",["synaps","mellomnevron","internevron","internnevron","koblingsnevron","omkobling"]],
-  ["Videre med en motorisk nervecelle",["motori","efferent"]],
+  ["Videre med en motorisk nervecelle",["motori","efferent","motornevron"]],
   ["Ut av ryggmargen gjennom fremre (ventrale) nerverot og videre i en perifer nerve",["fremre","framre","ventral","forhorn"]],
   ["Synapser med muskelcellene, som trekker seg sammen",["med muskel","muskel>sammen","muskl>sammen","sammentrek","kontrah","kontraksjon","nevromuskul","endeplate","acetylkolin","trekker seg sammen"]]],
  d:"Smertereseptorer i huden registrerer varmen → sensorisk nervecelle i en perifer nerve leder signalet inn i ryggmargen gjennom bakre (dorsale) nerverot → synapse(r) i ryggmargen → motorisk nervecelle leder signalet ut gjennom fremre (ventrale) nerverot og videre i en perifer nerve → synapser med muskelcellene, som trekker seg sammen, så hånden trekkes vekk.",

@@ -13,7 +13,7 @@ window.QZ.push(
   ["Den bindes til reseptorer på den postsynaptiske cellen",["reseptor"]],
   ["Ionekanaler i den postsynaptiske membranen åpnes",["ionekanal","kanal","natrium","depolari"]]],
  d:"Når aksjonspotensialet når aksonenden på den presynaptiske cellen, frigjøres nevrotransmitter fra vesikler ved eksocytose (utløst av at Ca²⁺ strømmer inn i aksonenden). Transmitteren diffunderer over synapsespalten og bindes til reseptorer på den postsynaptiske cellemembranen. Da åpnes ionekanaler (ligandstyrte) i den postsynaptiske membranen, og membranpotensialet endres. I en stimulerende synapse kan det utløse et nytt aksjonspotensial.",
- e:"Kalsiumionene frigjøres ikke i synapsen. De strømmer inn i aksonenden gjennom spenningsstyrte kalsiumkanaler, og det får vesiklene til å tømme seg. Det som åpnes på den postsynaptiske siden, er ligandstyrte ionekanaler (de åpnes når nevrotransmitteren binder seg). Da strømmer f.eks. Na⁺ inn, ikke Ca²⁺."},
+ e:"Kalsiumionene frigjøres ikke i synapsen. De strømmer inn i aksonenden gjennom spenningsstyrte kalsiumkanaler, og det får vesiklene til å smelte sammen med cellemembranen og tømme seg ut i synapsespalten. Det som åpnes på den postsynaptiske siden, er ligandstyrte ionekanaler (de åpnes når nevrotransmitteren binder seg). Da strømmer f.eks. Na⁺ inn, ikke Ca²⁺."},
 {t:"Nervesystemet",s:"Refleksbuen",lang:1,pts:5,src:"NOKUT 2019–2025, 5 ganger",
  q:"Langsvar: Du legger hånden på en varm plate og trekker den raskt til deg. Beskriv *refleksbuen*.",
  L:[["Smertereseptorer i huden registrerer varmen",["reseptor","sansecelle","nociseptor","sanseceller"]],

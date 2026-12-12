@@ -143,7 +143,7 @@ d(T, 'Blodet', 'anemi', [['lav', 'lite', 'for lite', 'mangel', 'redusert', 'neds
   'For lite hemoglobin (eller røde blodceller) i blodet, slik at blodet frakter mindre oksygen.',
   'Vanligste årsak er jernmangel, ofte på grunn av blodtap (f.eks. menstruasjon eller blødning i tarmen). Andre årsaker: mangel på vitamin B12 eller folat (f.eks. pernisiøs anemi ved for lite intrinsic factor), akutt eller langvarig blodtap, hemolyse (de røde blodcellene brytes ned for fort) og nyresvikt (for lite erytropoietin).')
 d(T, 'Immunforsvaret', 'et antistoff', [['protein', 'immunglobulin', 'molekyl'], ['antigen', 'binder', 'gjenkjenn'], ['plasmacell', 'b celle', 'b lymf']], 2,
-  'Et protein (immunglobulin) laget av plasmaceller som binder seg spesifikt til et antigen.')
+  'Et protein (immunglobulin) laget av B-lymfocytter som binder seg spesifikt til et antigen.')
 d(T, 'Immunforsvaret', 'inflammasjon (betennelse)', [['reaksjon', 'respons', 'forsvar', 'immun'], ['skade', 'infeksjon', 'vev', 'allergi', 'fjerne', 'fremmed', 'tilhel', 'repar', 'rodme', 'rødme', 'hevelse', 'varme', 'smerte']], 2,
   'Inflammasjon er en nyttig (men iblant overdreven) immunreaksjon som oppstår ved blant annet infeksjoner, vevsskader og allergiske reaksjoner. Inflammasjon fjerner fremmede organismer og dødt eller skadet vev. Overordnet mål ved inflammasjon er tilheling og reparasjon.')
 d(T, 'Immunforsvaret', 'en vaksine', [['svekket', 'drept', 'dod', 'død', 'ufarlig', 'del av', 'antigen', 'mrna'], ['immunrespons', 'hukommelse', 'immun', 'antistoff', 'beskytt']], 2,
@@ -202,8 +202,6 @@ d(T, 'Leveren', 'galle', [['lever', 'galleblaere'], ['fett'], ['emulg', 'sma dra
   'Væske fra leveren som emulgerer fettet (deler det i små dråper) slik at lipase virker bedre.')
 d(T, 'Magesekken', 'pepsin', [['enzym'], ['protein'], ['mage', 'ventrik']], 2,
   'Et enzym i magesekken som starter nedbrytningen av proteiner.')
-d(T, 'Fordøyelse', 'kymus', [['mat', 'grot', 'grøt', 'blanding', 'masse'], ['mage', 'magesaft', 'ventrik']], 2,
-  'Den grøtaktige blandingen av mat og magesaft som går fra magesekken til tolvfingertarmen.')
 
 T = 'Hud og temperatur'
 d(T, 'Huden', 'epidermis (overhuden)', [['ytterst', 'ytre', 'overhud', 'ovre', 'øverste', 'overste'], ['hud', 'lag', 'epitel', 'flerlaget']], 2,
@@ -228,8 +226,6 @@ d(T, 'Skjelettet', 'osteoporose', [['beinmasse', 'bentetthet', 'beintetthet', 'b
   'Beinskjørhet: redusert beinmasse slik at knoklene blir svake og lettere brekker.')
 d(T, 'Skjelettet', 'osteoblaster og osteoklaster', [['bygg', 'danner', 'lager', 'oppbygg', 'nytt'], ['bryt', 'nedbryt', 'resorb', 'fjern']], 2,
   'Osteoblaster bygger opp nytt beinvev. Osteoklaster bryter ned beinvev.')
-d(T, 'Muskler', 'en sarkomer', [['enhet', 'minste', 'del'], ['muskel', 'aktin', 'myosin', 'kontraksjon', 'z']], 2,
-  'Den minste kontraktile enheten i muskelfiberen, mellom to Z-skiver, med aktin og myosin.')
 d(T, 'Bevegelser', 'ekstensjon', [['strekk', 'rette', 'retter', 'større vinkel', 'storre vinkel', 'okes', 'øker']], 1,
   'Strekk i et ledd, slik at vinkelen blir større.')
 

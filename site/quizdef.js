@@ -1360,7 +1360,7 @@ window.QZ.push(...[
 ]
 ],
 "n": 2,
-"d": "Et protein (immunglobulin) laget av plasmaceller som binder seg spesifikt til et antigen.",
+"d": "Et protein (immunglobulin) laget av B-lymfocytter som binder seg spesifikt til et antigen.",
 "e": "",
 "h": "Definisjon"
 },
@@ -1994,29 +1994,6 @@ window.QZ.push(...[
 "h": "Definisjon"
 },
 {
-"t": "Fordøyelse",
-"s": "Fordøyelse",
-"q": "Hva er *kymus*?",
-"k": [
-[
-"mat",
-"grot",
-"grøt",
-"blanding",
-"masse"
-],
-[
-"mage",
-"magesaft",
-"ventrik"
-]
-],
-"n": 2,
-"d": "Den grøtaktige blandingen av mat og magesaft som går fra magesekken til tolvfingertarmen.",
-"e": "",
-"h": "Definisjon"
-},
-{
 "t": "Hud og temperatur",
 "s": "Huden",
 "q": "Hva er *epidermis (overhuden)*?",
@@ -2270,29 +2247,6 @@ window.QZ.push(...[
 ],
 "n": 2,
 "d": "Osteoblaster bygger opp nytt beinvev. Osteoklaster bryter ned beinvev.",
-"e": "",
-"h": "Definisjon"
-},
-{
-"t": "Muskel og skjelett",
-"s": "Muskler",
-"q": "Hva er *en sarkomer*?",
-"k": [
-[
-"enhet",
-"minste",
-"del"
-],
-[
-"muskel",
-"aktin",
-"myosin",
-"kontraksjon",
-"z"
-]
-],
-"n": 2,
-"d": "Den minste kontraktile enheten i muskelfiberen, mellom to Z-skiver, med aktin og myosin.",
 "e": "",
 "h": "Definisjon"
 },

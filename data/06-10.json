@@ -3,11 +3,11 @@
  "flash": [
   {
    "q": "Motorisk nervebane fra hjernebarken til muskelen",
-   "a": "Impulsen starter i <b>motorisk hjernebark</b> → banen <b>krysser til motsatt side i hjernestammen</b> → <b>synapse i ryggmargen</b> med en motorisk nervecelle → går ut av ryggmargen gjennom <b>fremre (ventrale) nerverot</b> og videre i en perifer nerve → <b>synapse med muskelcellene</b>, med <b>acetylkolin</b> som nevrotransmitter."
+   "a": "Impulsen starter i <b>motorisk hjernebark</b> (foran sentralfuren) → banen <b>krysser til motsatt side i hjernestammen</b> → <b>synapse i ryggmargen</b> (forhornet) med en motorisk nervecelle → går ut av ryggmargen gjennom <b>fremre (ventrale) nerverot</b> og videre i en perifer nerve → <b>synapse med muskelcellene</b>, med <b>acetylkolin</b> som nevrotransmitter."
   },
   {
    "q": "Sensorisk nervebane fra huden til hjernebarken",
-   "a": "<b>Sansereseptor i huden</b> registrerer stimulus → impulsen ledes i en <b>sensorisk nervecelle</b> i perifer nerve → inn i ryggmargen gjennom <b>bakre (dorsale) nerverot</b> → <b>synapse i ryggmargen eller hjernestammen</b> → banen <b>krysser til motsatt side</b> (i ryggmargen eller hjernestammen) → <b>synapse i talamus</b> → <b>sensorisk hjernebark</b>."
+   "a": "<b>Sansereseptor i huden</b> registrerer stimulus → impulsen ledes i en <b>sensorisk nervecelle</b> i perifer nerve → inn i ryggmargen gjennom <b>bakre (dorsale) nerverot</b> → <b>synapse i ryggmargen eller hjernestammen</b> → banen <b>krysser til motsatt side</b> (i ryggmargen eller hjernestammen) → <b>synapse i talamus</b> → <b>sensorisk hjernebark</b> (bak sentralfuren)."
   },
   {
    "q": "Hvorfor gir hjerneslag i venstre hjernehalvdel lammelse i høyre side?",
@@ -16,17 +16,22 @@
   {
    "id": "n3",
    "q": "Hvor krysser den sensoriske nervebanen til motsatt side?",
-   "a": "I <b>ryggmargen</b> eller i <b>hjernestammen</b>, avhengig av banen. Kryssingen skjer før synapsen i talamus."
+   "a": "De fleste sensoriske signaler krysser i <b>hjernestammen</b>. Signaler om <b>smerte og temperatur</b> krysser i <b>ryggmargen</b>."
   },
   {
    "id": "n4",
    "q": "Hvor har den sensoriske nervebanen synapser på veien til hjernebarken?",
-   "a": "I <b>ryggmargen eller hjernestammen</b>, og i <b>talamus</b> (koplingsstasjon), før impulsen når sensorisk hjernebark."
+   "a": "I <b>ryggmargen eller hjernestammen</b>, og i <b>talamus</b>. Talamus er en koplingsstasjon som sorterer signalene før de når sensorisk hjernebark."
   },
   {
    "id": "n5",
    "q": "Hva går gjennom fremre og bakre nerverot?",
    "a": "<b>Fremre (ventrale) nerverot:</b> motoriske nervefibrer ut av ryggmargen.<br><b>Bakre (dorsale) nerverot:</b> sensoriske nervefibrer inn i ryggmargen."
+  },
+  {
+   "id": "n6",
+   "q": "Hvor mange nerveceller leder signalet i en sensorisk og en motorisk nervebane?",
+   "a": "<b>Sensorisk:</b> tre nerveceller, med synapser i ryggmargen eller hjernestammen og i talamus.<br><b>Motorisk:</b> to nerveceller, med synapse i ryggmargen."
   }
  ],
  "deep": [

@@ -104,7 +104,7 @@ function openAuth(mode){mode=mode||'login';
 }
 function openAccount(){const u=FB.user;
  const d=dlg(`<form method="dialog"><h2>Min bruker</h2><p>${esc(u.displayName||'')}${u.displayName?'<br>':''}<span class="small">${esc(u.email||'')}</span></p>
-  <p class="small">Alt du gjør følger med når du logger inn på mobil, nettbrett eller en annen PC: statistikk, svar på eksamensoppgaver og <i>Skriv svaret</i>, kortene du kan, stjerner, egne og redigerte kort og hvor du slapp.<br><br>Bilder du legger til på kortene, gjøres litt mindre og lagres også på brukeren din.</p>
+  <p class="small">Alt du gjør følger med når du logger inn på mobil, nettbrett eller en annen PC: statistikk, svar på eksamensoppgaver og <i>Skriv svaret</i>, kortene du kan, stjerner, egne og redigerte kort og hvor du slapp.</p>
   ${isOwner()?'<p><button class="btn" type="button" data-fb>Se tilbakemeldinger</button></p>':''}<div class="edrow"><button class="btn" value="ok">Lukk</button><span style="flex:1"></span><button class="btn danger" type="button" data-out>Logg ut</button></div></form>`);
  const fbb=d.querySelector('[data-fb]');if(fbb)fbb.onclick=()=>{d.close();openFeedback()};
  d.querySelector('[data-out]').onclick=async()=>{await saveUser();await A.signOut(auth);d.close();H().toast('Du er logget ut.')};

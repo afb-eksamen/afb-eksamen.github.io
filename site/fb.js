@@ -10,7 +10,7 @@ const btn=document.getElementById('acctBtn');
 const ERR={'auth/invalid-email':'Ugyldig e-postadresse.','auth/missing-password':'Skriv inn et passord.','auth/weak-password':'Passordet må ha minst 6 tegn.',
  'auth/email-already-in-use':'Det finnes allerede en bruker med denne e-posten. Logg inn i stedet.','auth/invalid-credential':'Feil e-post eller passord.',
  'auth/wrong-password':'Feil e-post eller passord.','auth/user-not-found':'Fant ingen bruker med denne e-posten.','auth/too-many-requests':'For mange forsøk. Vent litt og prøv igjen.',
- 'auth/popup-closed-by-user':'Innloggingen ble avbrutt.','auth/unauthorized-domain':'Denne nettadressen er ikke godkjent i Firebase (Authentication → Settings → Authorized domains).',
+ 'auth/popup-closed-by-user':'Innloggingen ble avbrutt.','auth/popup-blocked':'Nettleseren stoppet innloggingsvinduet. Tillat popup-vinduer for siden og prøv igjen, eller logg inn med e-post.','auth/cancelled-popup-request':'Innloggingsvinduet ble lukket. Trykk én gang til på «Fortsett med Google».','auth/unauthorized-domain':'Denne nettadressen er ikke godkjent i Firebase (Authentication → Settings → Authorized domains).',
  'auth/network-request-failed':'Ingen nettverkstilkobling.'};
 const msg=e=>ERR[e&&e.code]||('Noe gikk galt'+(e&&e.code?` (${e.code})`:'')+'. Prøv igjen.');
 
@@ -93,7 +93,7 @@ function openAuth(mode){mode=mode||'login';
  const f=d.querySelector('form'),err=d.querySelector('#aErr');
  d.querySelector('[data-x]').onclick=()=>d.close();
  d.querySelector('[data-sw]').onclick=e=>{d.close();openAuth(e.target.dataset.sw)};
- d.querySelector('[data-g]').onclick=async()=>{err.textContent='';try{await A.signInWithPopup(auth,new A.GoogleAuthProvider());d.close();H().toast('Du er logget inn.')}catch(e){err.textContent=msg(e)}};
+ const gb=d.querySelector('[data-g]');gb.onclick=async()=>{if(gb.dataset.busy)return;gb.dataset.busy=1;gb.disabled=true;err.textContent='';try{await A.signInWithPopup(auth,new A.GoogleAuthProvider());d.close();H().toast('Du er logget inn.')}catch(e){if(e&&e.code==='auth/cancelled-popup-request'){if(!FB.user)err.textContent='Innloggingsvinduet ble lukket. Trykk én gang til på «Fortsett med Google».'}else err.textContent=msg(e)}finally{delete gb.dataset.busy;gb.disabled=false}};
  const rs=d.querySelector('[data-reset]');if(rs)rs.onclick=async()=>{const em=f.email.value.trim();if(!em){err.textContent='Skriv e-posten din først.';return}try{await A.sendPasswordResetEmail(auth,em);err.style.color='var(--ok)';err.textContent='Vi har sendt deg en e-post for å lage nytt passord.'}catch(e){err.style.color='';err.textContent=msg(e)}};
  f.onsubmit=async e=>{e.preventDefault();err.textContent='';const b=f.querySelector('[type=submit]');b.disabled=true;
   try{const em=f.email.value.trim(),pw=f.pw.value;

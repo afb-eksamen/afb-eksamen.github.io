@@ -2,28 +2,31 @@
  "title": "Nervebaner: motorisk og sensorisk",
  "flash": [
   {
-   "q": "Motorisk bane fra hjernen til muskelen (5 trinn)",
-   "a": "1) <b>Motorisk bark</b> 2) <b>krysser i hjernestammen</b> 3) <b>synapse i ryggmargen</b> (forhornet) 4) ut gjennom <b>fremre rot</b> og perifer nerve 5) <b>synapse med muskelen</b> (acetylkolin)."
+   "q": "Motorisk nervebane fra hjernebarken til muskelen",
+   "a": "Impulsen starter i <b>motorisk hjernebark</b> → banen <b>krysser til motsatt side i hjernestammen</b> → <b>synapse i ryggmargen</b> med en motorisk nervecelle → går ut av ryggmargen gjennom <b>fremre (ventrale) nerverot</b> og videre i en perifer nerve → <b>synapse med muskelcellene</b>, med <b>acetylkolin</b> som nevrotransmitter."
   },
   {
-   "q": "Sensorisk bane fra huden til hjernen",
-   "a": "Reseptor i huden → sensorisk nervecelle → <b>bakre rot</b> → synapse → <b>krysser</b> → <b>synapse i talamus</b> → <b>sensorisk bark</b> (parietallappen)."
+   "q": "Sensorisk nervebane fra huden til hjernebarken",
+   "a": "<b>Sansereseptor i huden</b> registrerer stimulus → impulsen ledes i en <b>sensorisk nervecelle</b> i perifer nerve → inn i ryggmargen gjennom <b>bakre (dorsale) nerverot</b> → <b>synapse i ryggmargen eller hjernestammen</b> → banen <b>krysser til motsatt side</b> (i ryggmargen eller hjernestammen) → <b>synapse i talamus</b> → <b>sensorisk hjernebark</b>."
   },
   {
    "q": "Hvorfor gir hjerneslag i venstre hjernehalvdel lammelse i høyre side?",
-   "a": "Den motoriske banen (<b>pyramidebanen</b>) krysser midtlinjen nederst i hjernestammen."
+   "a": "Den motoriske nervebanen <b>krysser til motsatt side i hjernestammen</b>. Motorisk hjernebark i venstre hjernehalvdel styrer derfor musklene i <b>høyre</b> side av kroppen."
   },
   {
-   "q": "Bakstrengsbanen",
-   "a": "Berøring: går opp i bakstrengen, synapse og <b>kryssing i hjernestammen</b>, via talamus til sensorisk bark."
+   "id": "n3",
+   "q": "Hvor krysser den sensoriske nervebanen til motsatt side?",
+   "a": "I <b>ryggmargen</b> eller i <b>hjernestammen</b>, avhengig av banen. Kryssingen skjer før synapsen i talamus."
   },
   {
-   "q": "Spinotalamisk bane",
-   "a": "Smerte og temperatur: synapse i bakhornet og <b>kryssing i ryggmargen</b>, så til talamus og sensorisk bark."
+   "id": "n4",
+   "q": "Hvor har den sensoriske nervebanen synapser på veien til hjernebarken?",
+   "a": "I <b>ryggmargen eller hjernestammen</b>, og i <b>talamus</b> (koplingsstasjon), før impulsen når sensorisk hjernebark."
   },
   {
-   "q": "Øvre og nedre motornevron",
-   "a": "<b>Øvre:</b> fra motorisk bark til forhornet. <b>Nedre:</b> fra forhornet via fremre rot til motorisk endeplate."
+   "id": "n5",
+   "q": "Hva går gjennom fremre og bakre nerverot?",
+   "a": "<b>Fremre (ventrale) nerverot:</b> motoriske nervefibrer ut av ryggmargen.<br><b>Bakre (dorsale) nerverot:</b> sensoriske nervefibrer inn i ryggmargen."
   }
  ],
  "deep": [

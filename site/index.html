@@ -949,7 +949,7 @@ function jigCard(){if(!JIGPRE&&!jigOwner()&&!jigAnon())return '';jigAutoStart();
  const defs=[...Array(N).keys()].map(i=>`<clipPath id="jg${i}"><path d="${jigPath(p,i)}"/></clipPath>`).join('');
  const pic=i=>img?`<image href="${img}" width="${JIG.w}" height="${JIG.h}" clip-path="url(#jg${i})"/>`:`<path d="${jigPath(p,i)}" class="jgph"/>`;
  const pcs=done&&img?`<image href="${img}" width="${JIG.w}" height="${JIG.h}" class="jgfull"/>`:[...Array(N).keys()].map(i=>got.has(i)?`<g class="jgp${fresh.has(i)?' jgnew':''}">${pic(i)}<path d="${jigPath(p,i)}" class="jgo"/></g>`:`<path d="${jigPath(p,i)}" class="jgl"/>`).join('');
- const prog=Math.round(100*(allDone?1:(pts.sum-JIGT(tot))/(JIGT(tot+1)-JIGT(tot))));
+ const prog=Math.max(0,Math.min(100,Math.round(100*(allDone?1:(pts.sum-JIGT(tot))/(JIGT(tot+1)-JIGT(tot))))));
  const open=jigOn()&&(()=>{try{return localStorage.getItem('afb.jigopen')!=='0'}catch(e){return true}})();
  const tabs=[...Array(JIGP).keys()].map(k=>`<button type="button" class="jgtab${k==p?' on':''}" ${k>cur?'disabled':''} onclick="jigView(${k})" aria-label="Puslespill ${k+1}${k>cur?', låst':''}">${k<cur||(k==cur&&allDone)?'✓':k+1}</button>`).join('');
  return`<div class="jgtop"><button type="button" class="jgstat" onclick="const h=document.querySelector('.sthead');if(h)h.scrollIntoView({behavior:'smooth',block:'start'})">Se fremgangen din <span aria-hidden="true">↓</span></button></div><details class="jig" ${open?'open':''} ontoggle="try{localStorage.setItem('afb.jigopen',this.open?'1':'0')}catch(e){}"><summary class="jighd"><span class="jigt">${JIGICO}<b>Bit for bit</b>${jigOn()?'':'<small class="jigreq">(krever bruker)</small>'}</span><span class="jigpill" title="Brikker i dette puslespillet">${have}/${N}</span></summary>

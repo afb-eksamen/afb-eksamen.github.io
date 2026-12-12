@@ -18,7 +18,7 @@ let A,F,auth,db,unsubCards=null,saveT=null,lastSaved='';
 (async()=>{try{
  const [app,au,fs]=await Promise.all([import(BASE+'firebase-app.js'),import(BASE+'firebase-auth.js'),import(BASE+'firebase-firestore.js')]);
  A=au;F=fs;const fbApp=app.initializeApp(CFG);auth=au.getAuth(fbApp);auth.languageCode='no';db=fs.getFirestore(fbApp);
- FB.ready=true;if(btn){btn.hidden=false;btn.onclick=()=>FB.user?openAccount():openAuth()}
+ FB.ready=true;if(btn){btn.onclick=()=>FB.user?openAccount():openAuth()}setTimeout(()=>{if(btn)btn.hidden=false},4000);
  au.onAuthStateChanged(auth,u=>onUser(u));
 }catch(e){console.warn('Firebase kunne ikke lastes',e)}})();
 
@@ -57,7 +57,7 @@ FB.delImg=async k=>{await F.deleteDoc(imgDoc(k))};
 
 async function onUser(u){
  if(unsubCards){unsubCards();unsubCards=null}
- FB.user=u||null;
+ FB.user=u||null;FB.authed=true;if(btn)btn.hidden=false;
  if(btn)btn.textContent=u?(u.displayName||u.email||'Min bruker').split(' ')[0]:'Logg inn';
  if(!u){try{H().setCards(JSON.parse(localStorage.getItem('afb.mine')||'[]'))}catch(e){}H().rerender();return}
  try{

@@ -958,12 +958,7 @@ function jigCard(){if(!JIGPRE&&!jigOwner())return ''; /* foreløpig bare eier; u
  <div class="jgtabs"><span class="small">Bilde ${p+1} av ${JIGP}</span><span>${tabs}</span></div>
  <div class="jgbody"><svg viewBox="0 0 ${JIG.w} ${JIG.h}" class="jigsvg" role="img" aria-label="Puslespill ${p+1}, ${have} av ${N} brikker"><defs>${defs}</defs><rect width="${JIG.w}" height="${JIG.h}" class="jgbg"/>${pcs}</svg><div class="jgside">
  ${!jigOn()?`<p class="jigleft">Lag bruker og logg inn for å samle brikker. Du får brikker for det du lærer i <i>Skriv svaret</i>, på eksamensoppgavene og med flashcardene, og det du allerede har gjort, teller med.</p>${window.FB&&FB.ready?'<p><button type="button" class="go jglogin" onclick="document.querySelector(\'#acctBtn\')?.click()">Logg inn</button></p>':''}`:allDone?`<p class="jigcong"><b>Gratulerer!</b> Du har lagt alle ${JIGP} puslespillene. Hver lille ting du lærte ble til disse bildene.</p>`:JIGDEMO!=null||p<cur?'':`<div class="jigbar" aria-hidden="true"><i style="width:${prog}%"></i></div><p class="jigleft"><b>${f1(left)}</b> poeng til neste brikke</p>`}
- ${JIGPRE?`<p class="small jigdemo">Forhåndsvisning: <input type="range" min="0" max="${JIGTOT}" value="${tot}" oninput="this.nextElementSibling.textContent=this.value+' brikker totalt'" onchange="jigDemo(+this.value)" aria-label="Vis antall brikker"> <span>${tot} brikker totalt</span></p>`:''}<details class="jighow"><summary>Hvordan får jeg brikker?</summary><ul>
-  <li><b>+1</b><span>Svar riktig på et nytt spørsmål</span></li>
-  <li><b>+1</b><span>Svar riktig igjen senere</span></li>
-  <li><b>+½</b><span>Husk et flashcard etter noen dager</span></li>
-  <li><b>+5</b><span>Nå 70 % i et tema</span></li></ul>
-  <p class="small">Gjelder <i>Skriv svaret</i>, eksamen og flashcards. Hver brikke koster litt mer enn den forrige, og brikker du har fått, beholder du.</p></details></div></div></details>`}
+ ${JIGPRE?`<p class="small jigdemo">Forhåndsvisning: <input type="range" min="0" max="${JIGTOT}" value="${tot}" oninput="this.nextElementSibling.textContent=this.value+' brikker totalt'" onchange="jigDemo(+this.value)" aria-label="Vis antall brikker"> <span>${tot} brikker totalt</span></p>`:''}</div></div></details>`}
 let jigAC=null;function jigSound(kind){try{jigAC=jigAC||new (window.AudioContext||window.webkitAudioContext)();const ac=jigAC;if(ac.state==='suspended')ac.resume();
  const notes=kind=='all'?[523.25,659.25,783.99,1046.5,1318.5]:kind=='done'?[523.25,659.25,783.99,1046.5]:[880,1318.5],t0=ac.currentTime+.02,gap=kind=='piece'?.07:.11;
  notes.forEach((f,i)=>{const o=ac.createOscillator(),g=ac.createGain();o.type='sine';o.frequency.value=f;const t=t0+i*gap,dur=kind=='piece'?.35:.6;

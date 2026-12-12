@@ -103,9 +103,9 @@ function openAuth(mode){mode=mode||'login';
  f.email.focus();
 }
 function openAccount(){const u=FB.user;
- const d=dlg(`<form method="dialog"><h2>Min bruker</h2><p>${esc(u.displayName||'')}${u.displayName?'<br>':''}<span class="small">${esc(u.email||'')}</span></p>
-  <p class="small">Alt du gjør følger med når du logger inn på mobil, nettbrett eller en annen PC: statistikk, svar på eksamensoppgaver og <i>Skriv svaret</i>, kortene du kan, stjerner, egne og redigerte kort og hvor du slapp.</p>
-  ${isOwner()?'<p><button class="btn" type="button" data-fb>Se tilbakemeldinger</button></p>':''}${window.jigAvail&&window.jigAvail()?`<p><button class="btn" type="button" data-jigt>${window.jigIsOn()?'Slå av':'Slå på'} puslespillet «Bit for bit»</button></p>${window.jigIsOn()?'<p><button class="btn" type="button" data-jig>Start «Bit for bit» på nytt</button></p>':''}`:''}<div class="edrow"><button class="btn" value="ok">Lukk</button><span style="flex:1"></span><button class="btn danger" type="button" data-out>Logg ut</button></div></form>`);
+ const d=dlg(`<form method="dialog"><h2>Min bruker</h2><p style="margin-bottom:6px">${esc(u.displayName||'')}${u.displayName?'<br>':''}<span class="small">${esc(u.email||'')}</span></p>
+  <p class="small" style="margin:0">Alt du gjør følger med når du logger inn på mobil, nettbrett eller en annen PC: statistikk, svar på eksamensoppgaver og <i>Skriv svaret</i>, kortene du kan, stjerner, egne og redigerte kort og hvor du slapp.</p>
+  <div style="display:flex;flex-direction:column;align-items:flex-start;gap:8px;margin:12px 0 16px">${isOwner()?'<button class="btn" type="button" data-fb>Se tilbakemeldinger</button>':''}${window.jigAvail&&window.jigAvail()?`<button class="btn" type="button" data-jigt>${window.jigIsOn()?'Slå av':'Slå på'} puslespillet «Bit for bit»</button>${window.jigIsOn()?'<button class="btn" type="button" data-jig>Start «Bit for bit» på nytt</button>':''}`:''}</div><div class="edrow"><button class="btn" value="ok">Lukk</button><span style="flex:1"></span><button class="btn danger" type="button" data-out>Logg ut</button></div></form>`);
  const fbb=d.querySelector('[data-fb]');if(fbb)fbb.onclick=()=>{d.close();openFeedback()};
  const jt=d.querySelector('[data-jigt]');if(jt)jt.onclick=()=>{window.jigSet(!window.jigIsOn());d.close()};
  const jg=d.querySelector('[data-jig]');if(jg)jg.onclick=()=>{if(window.jigReset(jg))d.close()};

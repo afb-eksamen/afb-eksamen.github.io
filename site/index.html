@@ -941,6 +941,6 @@ f.onsubmit=async e=>{e.preventDefault();const t=ta.value.trim();if(!n){say('Velg
  let last=0;try{last=+localStorage.getItem('afb.rateT')||0}catch(x){}if(Date.now()-last<60000){say('Du har nettopp sendt en tilbakemelding. Vent et minutt før du sender en ny.');return}
  if(!(window.FB&&FB.ready&&FB.sendFeedback)){say('Klarte ikke å sende akkurat nå. Prøv igjen om litt.');return}
  go.disabled=true;try{await FB.sendFeedback(n,t,nm.value.trim());try{localStorage.setItem('afb.rateT',Date.now())}catch(x){}n=0;paint(0);ta.value='';say('Takk for tilbakemeldingen!')}catch(x){console.warn(x);say('Klarte ikke å sende. Prøv igjen om litt.')}go.disabled=false}})();</script>
-<script src="fb.js?v=20261212a"></script>
+<script src="fb.js?v=20261212b"></script>
 </body>
 </html>

@@ -609,7 +609,7 @@ window.QZ.push(...[
 ]
 ],
 "n": 2,
-"d": "En kortvarig elektrisk impuls der membranen depolariseres (Na⁺ strømmer inn), som ledes langs aksonet.",
+"d": "Et aksjonspotensial er et kortvarig elektrisk signal som oppstår i nerve- og muskelceller når ladede ioner strømmer gjennom cellemembranen. Signalet gjør at celler kan sende raske beskjeder videre, som nerveimpulser langs et akson eller signaler som får muskler til å trekke seg sammen.",
 "e": "Følger alt-eller-intet-prinsippet: utløses når terskelverdien nås.",
 "h": "Definisjon"
 },

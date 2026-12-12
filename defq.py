@@ -71,7 +71,7 @@ d(T, 'Metabolisme', 'glykogen', [['lager', 'lagring', 'lagret', 'lagringsform', 
 
 T = 'Nervesystemet'
 d(T, 'Nervecellen', 'et aksjonspotensial', [['elektrisk', 'impuls', 'signal', 'spenning'], ['depolariser', 'na', 'natrium', 'akson', 'membran', 'alt eller intet', 'terskel']], 2,
-  'En kortvarig elektrisk impuls der membranen depolariseres (Na⁺ strømmer inn), som ledes langs aksonet.',
+  'Et aksjonspotensial er et kortvarig elektrisk signal som oppstår i nerve- og muskelceller når ladede ioner strømmer gjennom cellemembranen. Signalet gjør at celler kan sende raske beskjeder videre, som nerveimpulser langs et akson eller signaler som får muskler til å trekke seg sammen.',
   'Følger alt-eller-intet-prinsippet: utløses når terskelverdien nås.')
 d(T, 'Nervecellen', 'hvilemembranpotensialet', [['spenning', 'potensial', 'ladning', '70', 'mv'], ['hvile', 'ikke stimul', 'negativ', 'innsiden', 'over membran']], 2,
   'Spenningsforskjellen over cellemembranen når cellen er i ro, ca. −70 mV (innsiden negativ).')

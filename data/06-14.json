@@ -10,27 +10,26 @@
    "a": "Opp gjennom halsvirvlene. Forsyner <b>bakre</b> del: hjernestammen, lillehjernen (cerebellum), occipitallappen."
   },
   {
-   "q": "Willis' ring (circulus arteriosus)",
-   "a": "Ring av kar under hjernen som gir <b>reserve</b> hvis én åre tettes."
-  },
-  {
    "q": "A. cerebri anterior",
-   "a": "Innsiden av frontal- og parietallappen. Slag: lammelse mest i <b>beinet</b>."
+   "a": "Innsiden av frontal- og parietallappen. Slag: lammelse mest i <b>beinet</b>.",
+   "id": "3"
   },
   {
    "q": "A. cerebri media",
-   "a": "Sideflaten: motorisk/sensorisk bark for ansikt og arm, språkområdene. <b>Vanligst rammet</b> ved slag."
+   "a": "Sideflaten: motorisk/sensorisk bark for ansikt og arm, språkområdene. <b>Vanligst rammet</b> ved slag.",
+   "id": "4"
   },
   {
    "q": "A. cerebri posterior",
-   "a": "Occipitallappen (synsbarken). Slag: <b>synsfeltutfall</b>."
+   "a": "Occipitallappen (synsbarken). Slag: <b>synsfeltutfall</b>.",
+   "id": "5"
   }
  ],
  "deep": [
   {
    "title": "Fra halsen til hjernen",
    "fig": "hjerneblod",
-   "body": "<p>A. carotis communis → <b>a. carotis interna</b> (fremre del). <b>A. vertebralis</b> (bakre del). De kobles i <b>Willis' ring</b>, og derfra går a. cerebri <b>anterior</b>, <b>media</b> og <b>posterior</b>.</p><p class='tip'>A. cerebri media rammes oftest: lammelse i ansikt og arm på motsatt side, og språkvansker.</p>"
+   "body": "<p>A. carotis communis → <b>a. carotis interna</b> (fremre del). <b>A. vertebralis</b> (bakre del). Videre går a. cerebri <b>anterior</b>, <b>media</b> og <b>posterior</b>.</p><p class='tip'>A. cerebri media rammes oftest: lammelse i ansikt og arm på motsatt side, og språkvansker.</p>"
   }
  ],
  "open": [

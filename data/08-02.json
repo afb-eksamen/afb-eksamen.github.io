@@ -194,9 +194,14 @@
  ],
  "open": [
   {
-   "q": "Beskriv funksjonen til ADH og til oksytocin.",
-   "a": "<i>Sensorveiledning (NOKUT april 2026, oppgave 19, 1 poeng):</i><br>ADH (antidiuretisk hormon) øker reabsorpsjon av vann i distale tubuli (0,5 poeng) og samlerør i nyrene (0,5 poeng).<br><br><i>Sensorveiledning (NOKUT april 2026, oppgave 20, 2 poeng):</i><br>Oksytocin stimulerer sammentrekning av livmor (fødsel) (1 poeng) og stimulerer sekresjon av brystmelk (amming) (1 poeng).",
-   "src": "NOKUT apr. 2026, oppg. 19–20"
+   "q": "Beskriv funksjonen til ADH.",
+   "a": "<i>Sensorveiledning (NOKUT april 2026, oppgave 19, 1 poeng):</i><br>ADH (antidiuretisk hormon) øker reabsorpsjon av vann i distale tubuli (0,5 poeng) og samlerør i nyrene (0,5 poeng).",
+   "src": "NOKUT apr. 2026, oppg. 19"
+  },
+  {
+   "q": "Beskriv funksjonene til oksytocin.",
+   "a": "<i>Sensorveiledning (NOKUT april 2026, oppgave 20, 2 poeng):</i><br>Oksytocin stimulerer sammentrekning av livmor (fødsel) (1 poeng) og stimulerer sekresjon av brystmelk (amming) (1 poeng).",
+   "src": "NOKUT apr. 2026, oppg. 20"
   },
   {
    "q": "Beskriv to (2) funksjoner som hypotalamus har.",

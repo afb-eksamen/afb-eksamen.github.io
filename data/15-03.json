@@ -159,9 +159,14 @@
  ],
  "open": [
   {
-   "q": "Hva utløser renin, og hva er funksjonen til renin?",
-   "a": "<i>Sensorveiledning (NOKUT april 2026, oppgave 32, 1 poeng):</i> «Hva utløser økt utskillelse av renin fra nyrene?»<br>Renin frigjøres ved lavt blodtrykk.<br>Lav natriumkonsentrasjon eller sympatisk aktivering skal også gi uttelling.<br><br><i>Sensorveiledning (NOKUT april 2026, oppgave 33, 1 poeng):</i> «Hva er funksjonen til renin i renin-angiotensin-aldosteron systemet (RAAS)?»<br>Omdanner angiotensinogen til angiotensin I.",
-   "src": "NOKUT apr. 2026, oppg. 32–33"
+   "q": "Hva utløser økt utskillelse av renin fra nyrene?",
+   "a": "<i>Sensorveiledning (NOKUT april 2026, oppgave 32, 1 poeng):</i><br>Renin frigjøres ved lavt blodtrykk.<br>Lav natriumkonsentrasjon eller sympatisk aktivering skal også gi uttelling.",
+   "src": "NOKUT apr. 2026, oppg. 32"
+  },
+  {
+   "q": "Hva er funksjonen til renin i renin-angiotensin-aldosteron-systemet (RAAS)?",
+   "a": "<i>Sensorveiledning (NOKUT april 2026, oppgave 33, 1 poeng):</i><br>Omdanner angiotensinogen til angiotensin I.",
+   "src": "NOKUT apr. 2026, oppg. 33"
   },
   {
    "q": "Forklar hvordan aldosteron påvirker blodvolumet.",

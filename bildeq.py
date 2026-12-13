@@ -8,7 +8,7 @@ def fig(img, t, s, navn, src, items):
 # (nummer, fasit, godkjente svar, forklaring, [svar som gjør det feil])
 fig('celle', 'Cellebiologi', 'Cellen', 'cellen', 'NOKUT apr. 2022', [
  (1, 'Golgiapparatet', ['golgi'], 'Pakker, sorterer og sender ut proteiner i vesikler.'),
- (2, 'Ribosomer', ['ribosom'], 'Her skjer translasjonen: mRNA oversettes til protein.'),
+ (2, 'Ribosomer', ['ribosom'], 'Her skjer translasjonen: mRNA leses av tre og tre baser (kodoner), og tRNA kommer med riktig aminosyre til hvert kodon. Aminosyrene kobles sammen til en aminosyrekjede (protein).'),
  (3, 'DNA i cellekjernen', ['dna', 'kjerne', 'nukleus', 'kromatin', 'arvestoff'], 'Kjernen inneholder arvestoffet. Transkripsjonen skjer her.'),
  (4, 'Cellemembranen', ['cellemembran', 'plasmamembran', 'membran'], 'Dobbelt lag av fosfolipider som skiller cellen fra omgivelsene og styrer transporten inn og ut.'),
  (5, 'Lysosom', ['lysosom'], 'Inneholder fordøyelsesenzymer som bryter ned slitte celledeler og opptatt materiale.'),

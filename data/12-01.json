@@ -275,9 +275,14 @@
  ],
  "open": [
   {
-   "q": "Nevn de tre hovedgruppene blodceller (norsk og latin) og funksjonene deres.",
-   "a": "<i>Sensorveiledning (NOKUT august 2022, oppgave 12, 3 poeng):</i><br>• Erytrocytter (1 poeng)<br>• Leukocytter (1 poeng)<br>• Trombocytter (1 poeng)<br><br><i>Sensorveiledning (NOKUT august 2022, oppgave 13, 3 poeng):</i><br>• Erytrocytter/ røde blodceller. transporterer oksygen fra lungene til kroppens celler og karbondioksid fra cellene tilbake til lungealveolene (1 poeng)<br>• Leukocytter/ hvite blodceller deltar i infeksjonsforsvaret og fjerner døde celler og fremmede substanser (1 poeng)<br>• Trombocytter/ blodplater danner blodplateplugg som stanser en blødning midlertidig ved blodkarskade (1 poeng)",
-   "src": "NOKUT des. 2016; aug. 2022, oppg. 12–13; des. 2022; des. 2023"
+   "q": "Nevn de tre hovedgruppene blodceller (norsk og latin).",
+   "a": "<i>Sensorveiledning (NOKUT august 2022, oppgave 12, 3 poeng):</i><br>• Erytrocytter (1 poeng)<br>• Leukocytter (1 poeng)<br>• Trombocytter (1 poeng)",
+   "src": "NOKUT des. 2016; aug. 2022, oppg. 12; des. 2022; des. 2023"
+  },
+  {
+   "q": "Beskriv funksjonene til de tre hovedgruppene blodceller.",
+   "a": "<i>Sensorveiledning (NOKUT august 2022, oppgave 13, 3 poeng):</i><br>• Erytrocytter/ røde blodceller. transporterer oksygen fra lungene til kroppens celler og karbondioksid fra cellene tilbake til lungealveolene (1 poeng)<br>• Leukocytter/ hvite blodceller deltar i infeksjonsforsvaret og fjerner døde celler og fremmede substanser (1 poeng)<br>• Trombocytter/ blodplater danner blodplateplugg som stanser en blødning midlertidig ved blodkarskade (1 poeng)",
+   "src": "NOKUT aug. 2022, oppg. 13"
   },
   {
    "q": "Nevn åtte eksempler på hva blodet transporterer.",

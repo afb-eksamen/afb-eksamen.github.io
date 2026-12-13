@@ -212,9 +212,14 @@
    "src": "NOKUT des. 2018, oppg. 1c"
   },
   {
-   "q": "Beskriv cellens anaerobe metabolisme av glukose, og si hvor den aerobe metabolismen foregår. (3 p)",
-   "a": "<i>Sensorveiledning (NOKUT august 2020, oppgave 1f, 2 poeng):</i><br>Glukose brytes først ned til pyruvat/pyrodruesyre (i glykolysen). Dette gir litt ATP (netto 2 ATP per glukosemolekyl). (1poeng) Dersom det ikke er oksygen til stede, brytes pyruvat videre ned til laktat (melkesyre). (1 poeng)<br><br><i>Sensorveiledning (NOKUT august 2020, oppgave 1g, 1 poeng):</i><br>Mitokondriene. (1 poeng)",
-   "src": "NOKUT aug. 2020, oppg. 1f–g"
+   "q": "Beskriv cellens anaerobe metabolisme av glukose.",
+   "a": "<i>Sensorveiledning (NOKUT august 2020, oppgave 1f, 2 poeng):</i><br>Glukose brytes først ned til pyruvat/pyrodruesyre (i glykolysen). Dette gir litt ATP (netto 2 ATP per glukosemolekyl). (1poeng) Dersom det ikke er oksygen til stede, brytes pyruvat videre ned til laktat (melkesyre). (1 poeng)",
+   "src": "NOKUT aug. 2020, oppg. 1f"
+  },
+  {
+   "q": "Hvor i cellen foregår den aerobe metabolismen?",
+   "a": "<i>Sensorveiledning (NOKUT august 2020, oppgave 1g, 1 poeng):</i><br>Mitokondriene. (1 poeng)",
+   "src": "NOKUT aug. 2020, oppg. 1g"
   },
   {
    "q": "Beskriv aerob glukosemetabolisme i kroppens celler. (3 p)",

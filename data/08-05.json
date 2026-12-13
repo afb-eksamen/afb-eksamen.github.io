@@ -110,9 +110,14 @@
  ],
  "open": [
   {
-   "q": "Nevn én virkning av kalsitriol, og to måter kroppen får vitamin D på.",
-   "a": "<i>Sensorveiledning (NOKUT desember 2018, oppgave 6c, 1 poeng):</i><br>Forventer ett av følgende svar:<br>• Øker absorpsjonen av kalsium fra tarmen<br>• Øker plasmakonsentrasjonen av kalsium<br>Dersom noen skriver at vitamin D bidrar til mobilisering av kalsium fra beinvevet, så må dette også godkjennes.<br><br><i>Sensorveiledning (NOKUT desember 2018, oppgave 6d, 2 poeng):</i><br>• Vitamin D dannes i huden (fra kolesterol – må ikke være med i svaret for full uttelling) (1 poeng)<br>• Vitamin D kan inntas via kosten (1 poeng)",
-   "src": "NOKUT des. 2018, oppg. 6c–d"
+   "q": "Nevn én virkning av kalsitriol (aktivt vitamin D).",
+   "a": "<i>Sensorveiledning (NOKUT desember 2018, oppgave 6c, 1 poeng):</i><br>Forventer ett av følgende svar:<br>• Øker absorpsjonen av kalsium fra tarmen<br>• Øker plasmakonsentrasjonen av kalsium<br>Dersom noen skriver at vitamin D bidrar til mobilisering av kalsium fra beinvevet, så må dette også godkjennes.",
+   "src": "NOKUT des. 2018, oppg. 6c"
+  },
+  {
+   "q": "Nevn to måter kroppen får vitamin D på.",
+   "a": "<i>Sensorveiledning (NOKUT desember 2018, oppgave 6d, 2 poeng):</i><br>• Vitamin D dannes i huden (fra kolesterol – må ikke være med i svaret for full uttelling) (1 poeng)<br>• Vitamin D kan inntas via kosten (1 poeng)",
+   "src": "NOKUT des. 2018, oppg. 6d"
   }
  ]
 }

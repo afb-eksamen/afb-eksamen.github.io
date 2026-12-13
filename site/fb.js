@@ -24,14 +24,25 @@ let A,F,auth,db,unsubCards=null,saveT=null,lastSaved='';
 
 /* Tilbakemeldinger: alle kan sende (anonymt), bare eieren kan lese */
 const OWNER='josefinegjertsen@gmail.com';
-FB.sendFeedback=async(stars,text,name)=>{const d={stars:stars,text:String(text||'').slice(0,1500),t:F.serverTimestamp()};const nm=String(name||'').trim().slice(0,60);if(nm)d.name=nm;await F.addDoc(F.collection(db,'feedback'),d)};
+FB.sendFeedback=async(stars,text,name)=>{const d={stars:stars,text:String(text||'').slice(0,1500),t:F.serverTimestamp()};const nm=String(name||'').trim().slice(0,60);if(nm)d.name=nm;if(FB.user)d.uid=FB.user.uid;let r;try{r=await F.addDoc(F.collection(db,'feedback'),d)}catch(e){if(!d.uid)throw e;delete d.uid;r=await F.addDoc(F.collection(db,'feedback'),d)}try{const L=JSON.parse(localStorage.getItem('afb.myfb')||'[]');L.push(r.id);localStorage.setItem('afb.myfb',JSON.stringify(L.slice(-30)))}catch(e){}};
+/* Svar fra eieren: vises for den som sendte tilbakemeldingen */
+let fbReplyChecked='';
+async function checkReplies(){if(!db)return;const who=(FB.user&&FB.user.uid)||'-';if(fbReplyChecked==who)return;fbReplyChecked=who;const got=new Map();
+ let ids=[];try{ids=JSON.parse(localStorage.getItem('afb.myfb')||'[]')}catch(e){}
+ await Promise.all(ids.map(async id=>{try{const x=await F.getDoc(F.doc(db,'feedback',id));if(x.exists())got.set(id,x.data())}catch(e){}}));
+ if(FB.user){try{const qs=await F.getDocs(F.query(F.collection(db,'feedback'),F.where('uid','==',FB.user.uid)));qs.docs.forEach(x=>got.set(x.id,x.data()))}catch(e){}}
+ let seen={};try{seen=JSON.parse(localStorage.getItem('afb.fbseen')||'{}')}catch(e){}
+ const nyt=[...got.entries()].filter(([id,x])=>x.reply&&seen[id]!==x.reply);if(!nyt.length)return;
+ const d=dlg(`<form method="dialog"><h2>Svar på tilbakemeldingen din</h2>${nyt.map(([id,x])=>`<div class="fbreply">${x.text?`<p class="small">Du skrev: «${esc(x.text)}»</p>`:''}<p>${esc(x.reply).replace(/\n/g,'<br>')}</p></div>`).join('')}<div class="edrow"><button class="btn pri" value="ok">Takk!</button></div></form>`);
+ d.addEventListener('close',()=>{nyt.forEach(([id,x])=>seen[id]=x.reply);try{localStorage.setItem('afb.fbseen',JSON.stringify(seen))}catch(e){}})}
+FB.checkReplies=checkReplies;
 const isOwner=()=>FB.user&&String(FB.user.email||'').toLowerCase()==OWNER;
 async function openFeedback(){const d=dlg(`<form method="dialog"><h2>Tilbakemeldinger</h2><p class="small" data-sum>Henter …</p><ul class="fbl" data-l></ul><div class="edrow"><button class="btn" value="ok">Lukk</button></div></form>`);
  try{const qs=await F.getDocs(F.query(F.collection(db,'feedback'),F.orderBy('t','desc'),F.limit(500)));const L=qs.docs.map(x=>({...x.data(),_id:x.id}));
   const cnt=[0,0,0,0,0];L.forEach(x=>{if(x.stars>=1&&x.stars<=5)cnt[x.stars-1]++});
   const sum=()=>{const avg=L.length?L.reduce((a,x)=>a+(+x.stars||0),0)/L.length:0;d.querySelector('[data-sum]').innerHTML=L.length?`<b>${L.length}</b> ${L.length==1?'tilbakemelding':'tilbakemeldinger'} · snitt <b>${String(avg.toFixed(1)).replace('.',',')}</b> av 5 stjerner`:'Ingen tilbakemeldinger ennå.'};sum();
-  const ul=d.querySelector('[data-l]');ul.innerHTML=L.map(x=>{const dt=x.t&&x.t.toDate?x.t.toDate():null;return `<li><span class="st">${'★'.repeat(+x.stars||0)}${'☆'.repeat(5-(+x.stars||0))}</span> ${x.name?`<b class="fbname">${esc(x.name)}</b> `:'<span class="small">Anonym</span> · '}<span class="small">${dt?dt.toLocaleString('nb-NO',{day:'numeric',month:'short',year:'numeric',hour:'2-digit',minute:'2-digit'}):''}</span><button type="button" class="tl fbdel" data-del="${esc(x._id)}">Slett</button>${x.text?`<p>${esc(x.text)}</p>`:''}</li>`}).join('');
-  ul.onclick=async e=>{const b=e.target.closest('[data-del]');if(!b)return;if(!b.dataset.sure){b.dataset.sure=1;b.textContent='Trykk igjen for å slette';b.classList.add('sure');setTimeout(()=>{if(b.isConnected){delete b.dataset.sure;b.textContent='Slett';b.classList.remove('sure')}},4000);return}
+  const ul=d.querySelector('[data-l]');ul.innerHTML=L.map(x=>{const dt=x.t&&x.t.toDate?x.t.toDate():null;return `<li><span class="st">${'★'.repeat(+x.stars||0)}${'☆'.repeat(5-(+x.stars||0))}</span> ${x.name?`<b class="fbname">${esc(x.name)}</b> `:'<span class="small">Anonym</span> · '}<span class="small">${dt?dt.toLocaleString('nb-NO',{day:'numeric',month:'short',year:'numeric',hour:'2-digit',minute:'2-digit'}):''}</span><button type="button" class="tl fbdel" data-del="${esc(x._id)}">Slett</button>${x.text?`<p>${esc(x.text)}</p>`:''}<div class="fbans"><textarea rows="2" maxlength="1500" placeholder="Skriv et svar …" data-rt="${esc(x._id)}">${esc(x.reply||'')}</textarea><button type="button" class="btn" data-rep="${esc(x._id)}">${x.reply?'Oppdater svar':'Send svar'}</button><span class="small" data-rs="${esc(x._id)}">${x.reply?'Svar sendt.':(x.uid?'Personen er logget inn og ser svaret på brukeren sin.':'Personen ser svaret neste gang hen åpner siden på samme enhet.')}</span></div></li>`}).join('');
+  ul.onclick=async e=>{const rb=e.target.closest('[data-rep]');if(rb){const id=rb.dataset.rep,ta=ul.querySelector(`[data-rt="${id}"]`),st=ul.querySelector(`[data-rs="${id}"]`),v=ta.value.trim().slice(0,1500);if(!v){st.textContent='Skriv et svar først.';return}rb.disabled=true;st.textContent='Sender …';try{await F.updateDoc(F.doc(db,'feedback',id),{reply:v,rt:F.serverTimestamp()});st.textContent='Svar sendt.';rb.textContent='Oppdater svar'}catch(err){console.warn(err);st.textContent=err&&err.code=='permission-denied'?'Ingen tilgang. Reglene i Firestore må oppdateres.':'Klarte ikke å sende svaret.'}rb.disabled=false;return}const b=e.target.closest('[data-del]');if(!b)return;if(!b.dataset.sure){b.dataset.sure=1;b.textContent='Trykk igjen for å slette';b.classList.add('sure');setTimeout(()=>{if(b.isConnected){delete b.dataset.sure;b.textContent='Slett';b.classList.remove('sure')}},4000);return}
    b.disabled=true;try{await F.deleteDoc(F.doc(db,'feedback',b.dataset.del));const i=L.findIndex(x=>x._id==b.dataset.del);if(i>=0){L.splice(i,1);cnt.fill(0);L.forEach(x=>{if(x.stars>=1&&x.stars<=5)cnt[x.stars-1]++})}b.closest('li').remove();sum()}catch(err){console.warn(err);b.disabled=false;b.textContent='Klarte ikke å slette'}}}
  catch(e){console.warn(e);d.querySelector('[data-sum]').textContent=e&&e.code=='permission-denied'?'Ingen tilgang. Sjekk at reglene i Firestore er oppdatert.':'Klarte ikke å hente tilbakemeldingene.'}}
 
@@ -58,6 +69,7 @@ FB.delImg=async k=>{await F.deleteDoc(imgDoc(k))};
 async function onUser(u){
  if(unsubCards){unsubCards();unsubCards=null}
  FB.user=u||null;FB.authed=true;if(btn)btn.hidden=false;
+ setTimeout(()=>checkReplies().catch(()=>{}),2500);
  if(btn)btn.textContent=u?(u.displayName||u.email||'Min bruker').split(' ')[0]:'Logg inn';
  if(!u){try{H().setCards(JSON.parse(localStorage.getItem('afb.mine')||'[]'))}catch(e){}H().rerender();return}
  try{

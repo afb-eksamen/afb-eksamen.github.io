@@ -2,40 +2,39 @@
  "title": "Tykktarmen, endetarmen og bukhinnen",
  "flash": [
   {
+   "id": 0,
    "q": "Tykktarmens slimhinne",
-   "a": "<b>Ingen villi eller mikrovilli</b>, men krypter og <b>mange slimceller</b>."
+   "a": "<b>Ingen tarmtotter eller mikrovilli</b> (i motsetning til tynntarmen), men <b>mange slimproduserende celler</b>."
   },
   {
+   "id": 1,
    "q": "Tykktarmens funksjoner",
-   "a": "Tar opp <b>Na⁺ og vann</b>, bakterier lager <b>gass og vitamin K</b>, slimproduksjon, <b>lagrer avføring</b>."
+   "a": "• Tar opp noe <b>Na⁺ og vann</b>, så avføringen får passe konsistens<br>• <b>Bakterier</b> (normalflora) danner gass og <b>vitamin K</b>, som leveren trenger for å lage noen koagulasjonsfaktorer<br>• <b>Tarmbevegelser</b> frakter avføringen videre<br>• <b>Lagrer</b> avføring"
   },
   {
-   "q": "Hvor er det flest bakterier i tarmen?",
-   "a": "I <b>tykktarmen</b>.<br><br>(Bakteriene lager vitamin K og gass når de bryter ned fiber.)"
+   "id": 8,
+   "q": "Tynntarm og tykktarm",
+   "a": "<b>Tynntarmen</b>: tarmtotter og mikrovilli, tar opp næringsstoffer og det meste av vannet.<br><b>Tykktarmen</b>: ingen tarmtotter, mange slimceller, tar opp noe Na⁺ og vann, bakterier og lager avføring."
   },
   {
-   "q": "Taeniae (lengdebånd) og haustra",
-   "a": "Tre langsgående muskelbånd (<b>taeniae</b>) rynker tarmen til utposninger (<b>haustra</b>)."
+   "id": 5,
+   "q": "Tømming av endetarmen",
+   "a": "Når <b>endetarmen (rektum)</b> fylles, registrerer reseptorer i veggen strekket. Via refleksbuer slapper den <b>indre</b> lukkemuskelen av (ikke viljestyrt). Den <b>ytre</b> lukkemuskelen er <b>viljestyrt</b>, så vi kan velge når vi tømmer tarmen."
   },
   {
-   "q": "Massebevegelser",
-   "a": "Opptil 4 ganger daglig. Skyver avføringen mot endetarmen og gir trang."
-  },
-  {
-   "q": "Avføringsrefleksen",
-   "a": "Strekk i rektum (endetarmen) → refleks → <b>indre analsfinkter</b> (glatt) slapper av. <b>Ytre</b> (tverrstripet) er <b>viljestyrt</b>."
-  },
-  {
+   "id": 6,
    "q": "Bukhinnen (peritoneum)",
-   "a": "To lag: <b>parietalt</b> (bukveggen) og <b>visceralt</b> (organene). Peritonealhulen har litt glidevæske."
+   "a": "Kler <b>innsiden av bukhulen</b> (det <b>parietale</b> laget) og <b>overflaten av de fleste bukorganene</b> (det <b>viscerale</b> laget)."
   },
   {
+   "id": "n1",
+   "q": "Peritonealhulen",
+   "a": "Mellomrommet mellom det parietale og det viscerale laget av bukhinnen. Det er fylt av et <b>tynt lag væske</b>, så organene kan gli mot hverandre."
+  },
+  {
+   "id": 7,
    "q": "Krøset (mesenteriet)",
-   "a": "Fester tynntarmen til bakre bukvegg. Blodårer, lymfe og nerver går her."
-  },
-  {
-   "q": "Tynntarm vs. tykktarm",
-   "a": "Tynn: 3–5 m, villi, <b>absorpsjon</b>. Tykk: 1,5 m, krypter, <b>vann, Na⁺, vitamin K, lager</b>."
+   "a": "Fester <b>tynntarmen til bakre bukvegg</b>. Blodårer, lymfekar og nerver til tarmen går i krøset."
   }
  ],
  "deep": [

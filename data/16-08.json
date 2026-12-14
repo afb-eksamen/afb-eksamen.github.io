@@ -2,40 +2,39 @@
  "title": "Nedbrytning av karbohydrater, proteiner og fett",
  "flash": [
   {
-   "q": "Minste byggesteiner",
-   "a": "Karbohydrater → <b>monosakkarider</b>. Proteiner → <b>aminosyrer</b>. Fett → <b>monoglyserid og fettsyrer</b>."
+   "id": 0,
+   "q": "Hva brytes næringsstoffene ned til?",
+   "a": "<b>Karbohydrater</b> → monosakkarider (glukose, fruktose, galaktose)<br><b>Proteiner</b> → aminosyrer og små peptider<br><b>Fett (triglyserider)</b> → monoglyserider og frie fettsyrer"
   },
   {
-   "q": "Hvor starter fordøyelsen av karbohydrater, proteiner og fett?",
-   "a": "Karbohydrater: <b>munnen</b>. Proteiner: <b>magesekken</b>. Fett: <b>duodenum</b> (tolvfingertarmen)."
+   "id": 1,
+   "q": "Hvor starter nedbrytingen?",
+   "a": "<b>Karbohydrater</b>: i munnen (spyttamylase).<br><b>Proteiner</b>: i magesekken (pepsin).<br><b>Fett</b>: hovedsakelig i tolvfingertarmen (lipase fra bukspyttet)."
   },
   {
-   "q": "Karbohydrater steg for steg",
-   "a": "Spyttamylase (munn) → pankreasamylase (tynntarm) → epitelenzymer → <b>monosakkarider</b> → aktiv transport → blod → portvenen (v. portae)."
+   "id": 2,
+   "q": "Nedbryting og opptak av karbohydrater",
+   "a": "<b>Amylase</b> i spytt og bukspytt bryter ned polysakkarider (ikke fiber) til korte kjeder → <b>enzymer i tarmepitelet</b> bryter kjedene ned til monosakkarider → monosakkaridene tas opp i tarmepitelet → <b>blodet</b> → portvenen → leveren."
   },
   {
-   "q": "Proteiner steg for steg",
-   "a": "HCl og <b>pepsin</b> (magesekk) → <b>proteaser/trypsin</b> fra pankreas (bukspyttkjertelen) → epitelenzymer → <b>aminosyrer</b> → aktiv transport → portvenen (v. portae)."
+   "id": 3,
+   "q": "Nedbryting og opptak av proteiner",
+   "a": "<b>Saltsyre</b> denaturerer proteinene og omdanner pepsinogen til <b>pepsin</b>, som spalter dem til mindre peptider (magesekken) → <b>proteaser</b> fra bukspyttet (bl.a. trypsin) i tynntarmen → <b>enzymer i tarmepitelet</b> → små peptider og frie aminosyrer tas opp → <b>blodet</b> → portvenen → leveren."
   },
   {
-   "q": "Fett steg for steg",
-   "a": "<b>Gallesalter emulgerer</b> → <b>lipase</b> spalter → miceller → diffusjon inn i cellene → triglyserid igjen → <b>kylomikroner</b> → <b>lymfekaret</b>."
+   "id": 4,
+   "q": "Nedbryting og opptak av fett",
+   "a": "<b>Gallesalter</b> emulgerer fettet → <b>lipase</b> fra bukspyttet spalter triglyserider til monoglyserider og frie fettsyrer → sammen med gallesalter danner de <b>miceller</b>, som frakter dem til tarmepitelet → de diffunderer inn og settes sammen til <b>triglyserider</b> igjen → <b>kylomikroner</b> → <b>lymfekaret</b> → blodet i venene nær hjertet."
   },
   {
-   "q": "Hvorfor går fett i lymfen?",
-   "a": "Triglyserider er ikke vannløselige. Kylomikroner er for store for kapillærene og går i <b>lymfekaret</b> (lakteal)."
+   "id": 5,
+   "q": "Hvorfor går fett i lymfen og ikke rett i blodet?",
+   "a": "Triglyserider løses ikke i vann. De pakkes derfor sammen med kolesterol og proteiner til <b>kylomikroner</b>, som er for store til å gå inn i blodkapillærene. De går i stedet inn i <b>lymfekaret</b> i tarmtotten."
   },
   {
-   "q": "Hvordan går kylomikronene ut av tarmcellen?",
-   "a": "Ved <b>eksocytose</b> til lymfeårene.<br><br>(Kylomikronene er for store for blodkapillærene og går i lymfekaret (lakteal) i tarmtotten.)"
-  },
-  {
-   "q": "Hva spalter amylase?",
-   "a": "<b>Karbohydrater</b> (stivelse, ikke fiber)."
-  },
-  {
+   "id": 8,
    "q": "Kostfiber",
-   "a": "Karbohydrat som <b>ikke</b> spaltes av amylase og går ufordøyd gjennom."
+   "a": "Karbohydrater som <b>amylase og de andre enzymene våre ikke kan bryte ned</b>. Fiberet går ufordøyd til tykktarmen, der bakterier bryter ned noe av det."
   }
  ],
  "deep": [

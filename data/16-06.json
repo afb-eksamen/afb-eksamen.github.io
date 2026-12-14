@@ -2,44 +2,39 @@
  "title": "Tynntarmen og absorpsjon",
  "flash": [
   {
-   "q": "Hvor skjer det meste av absorpsjonen?",
-   "a": "I <b>tynntarmen</b>.<br><br>(Tynntarmen har villi og mikrovilli som gir en overflate på over 100 m².)"
+   "id": 1,
+   "q": "Hva gir tynntarmen stor absorpsjonsflate?",
+   "a": "Slimhinnen danner <b>folder</b> med <b>tarmtotter (villi)</b>. Tarmtottene er kledd med <b>sylinderepitel</b>, og hver epitelcelle har <b>mikrovilli</b> på overflaten. Til sammen gir det en svært stor flate for opptak av næringsstoffer."
   },
   {
-   "q": "Hva gir tynntarmen stor overflate?",
-   "a": "<b>Folder</b> → <b>tarmtotter</b> (villi) → <b>mikrovilli</b>. Over 100 m²."
+   "id": 2,
+   "q": "Hva finnes i hver tarmtott?",
+   "a": "<b>Blodkapillærer</b>, som tar opp vannløselige næringsstoffer (videre til portvenen), og et <b>lymfekar</b>, som tar opp fett i form av kylomikroner."
   },
   {
-   "q": "Hva er i hver tarmtott?",
-   "a": "<b>Blodkapillærer</b> (vannløselig → portvenen) og et <b>lymfekar</b> (fett som kylomikroner)."
+   "id": 0,
+   "q": "Hvorfor må maten brytes ned før den kan tas opp?",
+   "a": "Bare <b>små enheter</b> (monosakkarider, aminosyrer og små peptider, fettsyrer og monoglyserider) kan tas opp i tarmepitelet. Derfra går de videre til blodet eller lymfen."
   },
   {
-   "q": "Hvordan tas vannet opp?",
-   "a": "Ved <b>osmose</b>, sammen med næringsstoffene.<br><br>(Næringsstoffer og salter tas opp først, og vannet følger etter ved osmose.)"
+   "id": 3,
+   "q": "Hvordan tas vannet opp i tynntarmen?",
+   "a": "Ved <b>osmose</b>. Når næringsstoffer og salter tas opp, følger vannet etter. Det meste av væsken i tarmen tas opp i tynntarmen."
   },
   {
-   "q": "Jern",
-   "a": "Absorberes i tynntarmen (mest <b>duodenum</b>), fraktes bundet til protein, lagres i leveren."
+   "id": 7,
+   "q": "Tolvfingertarmen (duodenum)",
+   "a": "Første del av tynntarmen, ca. 25 cm. Her kommer <b>galle og bukspytt</b> inn gjennom papilla Vateri, og veggen skiller ut hormonene <b>sekretin og CCK</b>."
   },
   {
+   "id": 5,
    "q": "Vitamin B12",
-   "a": "Absorberes i <b>siste del av ileum</b> (krummtarmen) med <b>intrinsisk faktor</b>."
+   "a": "Absorberes i <b>siste del av ileum</b>. Effektivt opptak krever <b>intrinsisk faktor</b> fra magesekken."
   },
   {
-   "q": "Tynntarmens tre deler",
-   "a": "<b>Duodenum</b> (tolvfingertarmen) → <b>jejunum</b> (tomtarmen) → <b>ileum</b> (krummtarmen). Det meste av absorpsjonen skjer i jejunum, mens B12 og gallesalter tas opp i ileum."
-  },
-  {
-   "q": "Duodenum (tolvfingertarmen)",
-   "a": "Første 20–30 cm, retroperitonealt. Mottar galle og bukspytt. Lager <b>sekretin og CCK</b>."
-  },
-  {
-   "q": "Tynntarm vs. tykktarm: slimhinne",
-   "a": "Tynntarmen har <b>villi og mikrovilli</b>. Tykktarmen mangler dem, men har mange <b>slimceller</b>."
-  },
-  {
+   "id": 9,
    "q": "Pernisiøs anemi",
-   "a": "Mangler intrinsisk faktor → B12 tas ikke opp → anemi."
+   "a": "Mangel på <b>intrinsisk faktor</b> gjør at B12 tas dårlig opp i ileum. Det gir B12-mangel og anemi."
   }
  ],
  "deep": [

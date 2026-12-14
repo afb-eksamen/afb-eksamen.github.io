@@ -2,44 +2,59 @@
  "title": "Bukspytt, galle og leveren",
  "flash": [
   {
-   "q": "Pankreas (bukspyttkjertelen): eksokrin og endokrin",
-   "a": "<b>Eksokrin (98 %):</b> bukspytt til duodenum via pankreasgangen. <b>Endokrin (2 %):</b> insulin og glukagon til blodet."
+   "id": 0,
+   "q": "Bukspyttkjertelen (pankreas): eksokrin og endokrin",
+   "a": "<b>Eksokrin</b> (det meste av kjertelen): lager bukspytt, som går via pankreasgangen til tolvfingertarmen.<br><b>Endokrin</b> (de langerhanske øyene): lager insulin og glukagon til blodet."
   },
   {
-   "q": "Bukspyttets innhold",
-   "a": "<b>Amylase</b> (karbohydrater), <b>proteaser</b>/trypsin (proteiner), <b>lipase</b> (fett), <b>HCO₃⁻</b> (nøytraliserer syre)."
+   "id": 1,
+   "q": "Hva inneholder bukspyttet?",
+   "a": "• <b>Amylase</b>: spalter karbohydrater (ikke fiber)<br>• <b>Proteaser</b> (bl.a. trypsin): spalter proteiner<br>• <b>Lipase</b>: spalter triglyserider<br>• <b>HCO₃⁻</b>: nøytraliserer saltsyre fra magesekken"
   },
   {
-   "q": "Hvorfor fordøyer ikke pankreas (bukspyttkjertelen) seg selv?",
-   "a": "Proteasene skilles ut som <b>inaktive forstadier</b> (f.eks. trypsinogen)."
-  },
-  {
+   "id": 3,
    "q": "Leverens blodforsyning",
-   "a": "<b>A. hepatica</b> (O₂-rikt) og <b>v. portae</b> (næringsstoffer fra tarmen)."
+   "a": "• <b>Arteria hepatica</b>: oksygenrikt blod<br>• <b>Portvenen (vena portae)</b>: blod med vannløselige næringsstoffer fra tarmen"
   },
   {
-   "q": "Leverens funksjoner",
-   "a": "<b>Plasmaproteiner</b>, <b>avgifting</b>, <b>konjugering</b> (bilirubin), <b>kolesterol</b>, <b>galle</b>, <b>glykogenlager</b>, ketonlegemer, glukoneogenese, ammoniakk → <b>urea</b>, lagrer A, D, B12 og jern."
+   "id": 4,
+   "q": "Hva produserer leveren?",
+   "a": "• <b>Plasmaproteiner</b>: albumin, koagulasjonsfaktorer, proteiner i komplementsystemet, jernbindende proteiner<br>• <b>Kolesterol</b><br>• <b>Gallesalter</b> (av kolesterol) og <b>galle</b>"
   },
   {
+   "id": "n1",
+   "q": "Leveren og blodsukkeret",
+   "a": "• <b>Lagrer glykogen</b> og frigjør glukose ved behov, så blodsukkeret holdes stabilt<br>• Kan lage glukose av aminosyrer (<b>glukoneogenese</b>)<br>• Ved mangel på glukose lager den <b>ketonlegemer</b>, som nervecellene kan bruke til energi"
+  },
+  {
+   "id": "n2",
+   "q": "Leveren som «renseanlegg»",
+   "a": "• Enzymer <b>omformer og inaktiverer</b> hormoner, legemidler og giftstoffer<br>• <b>Konjugering</b>: fettløselige stoffer (f.eks. bilirubin) gjøres vannløselige, så de kan skilles ut i urin eller galle"
+  },
+  {
+   "id": "n4",
+   "q": "Leveren: omdanning og lagring",
+   "a": "• Omdanner <b>ammoniakk til urinstoff</b> (urea), som skilles ut med urinen<br>• <b>Lagrer</b> glykogen, jern, vitamin B12 og de fettløselige vitaminene (A, D, E og K)"
+  },
+  {
+   "id": "n3",
+   "q": "LDL og HDL",
+   "a": "Kolesterol fraktes i blodet med lipoproteiner.<br><b>LDL</b>: fra leveren <b>ut til cellene</b>.<br><b>HDL</b>: fra cellene <b>tilbake til leveren</b>."
+  },
+  {
+   "id": 5,
    "q": "Galleblæren",
-   "a": "Under leveren. <b>Lagrer og konsentrerer galle</b>. Trekker seg sammen ved <b>CCK</b> (fettrike måltider)."
+   "a": "Ligger <b>under leveren</b> og <b>lagrer galle</b>. Ved fettrike måltider trekker den seg sammen og tømmer gallen. Det skjer når hormonet <b>CCK</b> frigjøres fra veggen i tolvfingertarmen."
   },
   {
-   "q": "Hvor tømmes galle og bukspytt?",
-   "a": "I <b>duodenum</b> (papilla Vateri)."
+   "id": 6,
+   "q": "Hvordan kommer galle og bukspytt til tarmen?",
+   "a": "<b>Gallegangene</b> leder gallen fra leveren til galleblæren og derfra i den felles gallegangen (<b>ductus choledochus</b>). Den munner sammen med pankreasgangen (<b>ductus pancreaticus</b>) i <b>papilla Vateri</b> i tolvfingertarmen (duodenum)."
   },
   {
+   "id": 7,
    "q": "Gallesaltenes funksjon",
-   "a": "<b>Emulgerer fett</b> (små dråper) så lipase får større flate. Bryter ikke ned fett selv."
-  },
-  {
-   "q": "Enterohepatisk sirkulasjon",
-   "a": "Ca. 95 % av gallesaltene tas opp i siste del av <b>ileum</b> (krummtarmen) og går tilbake til leveren."
-  },
-  {
-   "q": "Gallestein i gallegangen",
-   "a": "Smerter, infeksjon, <b>gulsott</b> (mørk urin, lys avføring), evt. pankreatitt."
+   "a": "<b>Emulgerer fett</b>: deler det i små dråper, så lipase får større overflate å virke på. Danner også miceller som frakter fettsyrene til tarmepitelet. Gallesaltene bryter ikke ned fett selv."
   }
  ],
  "deep": [

@@ -2,36 +2,39 @@
  "title": "Munnhulen, spytt og svelging",
  "flash": [
   {
-   "q": "Tannens deler og lag",
-   "a": "<b>Krone, hals, rot</b>. Utenfra: <b>emalje</b> → <b>dentin</b> → <b>tannpulpa</b> (blodårer, nerver) → rotkanal. Festet i kjevebeinet, omgitt av tannkjøtt."
+   "id": 0,
+   "q": "Tannens oppbygning",
+   "a": "Delt i <b>krone, hals og rot</b>. Utenfra og inn: <b>emalje</b> → <b>dentin</b> → <b>tannpulpa</b> (blodårer og nerver), som fortsetter i <b>rotkanalen</b>. Tannen er festet i kjevebeinet og omgitt av tannkjøtt (gingiva)."
   },
   {
-   "q": "Tennenes og tungens funksjon",
-   "a": "<b>Tennene</b> knuser maten (større flate for enzymer). <b>Tungen</b> blander med spytt, former matbiten og skyver den mot svelget (pharynx)."
+   "id": 1,
+   "q": "Tennenes og tungens funksjoner",
+   "a": "<b>Tennene</b> deler og knuser maten (mekanisk nedbryting), slik at enzymene får større flate å virke på.<br><b>Tungen</b> blander maten med spytt, former den til en matbit og <b>skyver den bakover mot svelget</b>."
   },
   {
+   "id": 2,
    "q": "Spyttets funksjoner",
-   "a": "<b>Smører</b>, bløtgjør, letter svelging, <b>nøytraliserer syre</b>, <b>amylase</b> (stivelse), <b>lysozym og antistoffer</b>."
+   "a": "• <b>Smører</b> munnslimhinnen, bløtgjør maten og letter svelging<br>• <b>Nøytraliserer syre</b><br>• <b>Amylase</b> spalter polysakkarider (ikke fiber)<br>• <b>Lysozym og antistoffer</b> hemmer mikrobevekst"
   },
   {
-   "q": "Hvor mye spytt per døgn?",
-   "a": "Ca. <b>1–2 liter</b>, nøytralt.<br><br>(Mer spytt ved synet eller lukten av mat (parasympatisk), tørr munn ved stress (sympatisk).)"
+   "id": 4,
+   "q": "Hva skjer når vi svelger?",
+   "a": "Tungen skyver matbiten bakover, og <b>svelgrefleksen</b> (ikke viljestyrt) tar over: den bløte ganen stenger mot nesehulen, og <b>strupelokket (epiglottis)</b> dekker strupehodet, så maten ikke går i luftveiene."
   },
   {
-   "q": "Svelgerefleksen",
-   "a": "Stemmebåndene lukkes, <b>strupelokket</b> (epiglottis) dekker luftrøret (trachea), strupehodet (larynx) trekkes opp."
+   "id": 5,
+   "q": "Hvordan kommer maten fra munnhulen til magesekken?",
+   "a": "Ved hjelp av <b>reflekser</b> (svelgrefleksen) og <b>peristaltiske bevegelser</b> i spiserøret. Det virker også når man ligger eller står på hodet."
   },
   {
-   "q": "Hvordan kommer maten ned spiserøret (oesophagus)?",
-   "a": "<b>Reflekser og peristaltikk</b> (ikke tyngdekraften)."
+   "id": 6,
+   "q": "Overgangen mellom spiserøret og magesekken",
+   "a": "Muskulaturen her holder overgangen lukket mellom svelgingene og <b>hindrer at saltsyre</b> fra magesekken kommer opp i spiserøret (refluks)."
   },
   {
-   "q": "Nedre lukkemekanisme i spiserøret (oesophagus)",
-   "a": "Hindrer <b>saltsyre</b> i å komme opp (refluks)."
-  },
-  {
-   "q": "Spiserørets (oesophagus) epitel",
-   "a": "<b>Flerlaget plateepitel</b> (tåler slitasje). Ca. 25–30 cm, bak luftrøret (trachea)."
+   "id": 7,
+   "q": "Spiserøret (øsofagus)",
+   "a": "Ca. 25 cm langt rør bak luftrøret, gjennom mellomgulvet til magesekken. Kledd med <b>flerlaget plateepitel</b>, som tåler slitasje."
   }
  ],
  "deep": [

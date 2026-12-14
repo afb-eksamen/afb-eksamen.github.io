@@ -50,7 +50,7 @@ function userDoc(){return F.doc(db,'users',FB.user.uid)}
 function cardsCol(){return F.collection(db,'users',FB.user.uid,'cards')}
 
 FB.queue=()=>{if(!FB.user)return;clearTimeout(saveT);saveT=setTimeout(saveUser,1200)};
-async function saveUser(){if(!FB.user)return;const s=H().snapshot();const body={known:s.known,stars:s.stars,state:s.state,stateT:s.stateT||Date.now(),srs:s.srs||{},stat:s.stat||{},imgs:s.imgs||{},hideimg:s.hideimg||[],zst:s.zst||null,qa:s.qa||{}};
+async function saveUser(){if(!FB.user)return;const s=H().snapshot();const body={known:s.known,stars:s.stars,state:s.state,stateT:s.stateT||Date.now(),srs:s.srs||{},stat:s.stat||{},imgs:s.imgs||{},hideimg:s.hideimg||[],hidec:s.hidec||{},zst:s.zst||null,qa:s.qa||{}};
  const j=JSON.stringify(body);if(j==lastSaved)return;lastSaved=j;
  try{await F.setDoc(userDoc(),{...body,updated:F.serverTimestamp()},{merge:true})}catch(e){lastSaved='';console.warn(e)}}
 let lastFetch=0;

@@ -2,44 +2,44 @@
  "title": "Oppgaver, regulering og tarmveggen",
  "flash": [
   {
-   "q": "Fordøyelsens hovedoppgaver",
-   "a": "<b>Bryte ned</b> næringsstoffer med enzymer, <b>absorbere</b> byggesteiner, vitaminer, mineraler og vann, og <b>skille ut og ta opp</b> væske og elektrolytter."
+   "id": 0,
+   "q": "Fordøyelsessystemets hovedoppgaver",
+   "a": "1. <b>Bryte ned</b> karbohydrater, lipider, proteiner og nukleinsyrer ved hjelp av enzymer.<br>2. <b>Absorbere</b> monosakkarider, fettsyrer og kolesterol, aminosyrer, vitaminer, sporstoffer (bl.a. Fe²⁺), mineraler og vann.<br>3. <b>Skille ut og ta opp</b> væske og elektrolytter."
   },
   {
-   "q": "Hva regulerer fordøyelsen?",
-   "a": "Det <b>autonome</b> nervesystemet (parasympatikus øker, sympatikus hemmer), det <b>enteriske</b> nervesystemet og <b>hormoner</b>."
+   "id": 1,
+   "q": "Hva regulerer fordøyelseskanalens aktivitet?",
+   "a": "Det <b>autonome</b> nervesystemet (parasympatikus øker, sympatikus hemmer), det <b>enteriske</b> nervesystemet (nervenettet i tarmveggen) og <b>hormoner</b>. De regulerer bevegelser, sekresjon fra kjertlene og blodforsyningen."
   },
   {
-   "q": "Tarmveggens fire lag innenfra",
-   "a": "<b>Mukosa</b> → <b>submukosa</b> → <b>muscularis</b> (glatt muskel: indre ring, ytre langs) → <b>serosa</b>."
+   "id": 2,
+   "q": "Tarmveggens fire lag, innenfra og ut",
+   "a": "<b>Mukosa</b> (slimhinnen) → <b>submukosa</b> (løst bindevev med blodårer og nerver) → <b>muscularis</b> (glatt muskulatur, indre ringformet og ytre langsgående lag) → <b>serosa</b> (ytterste lag).<br><br>(Gjelder fra og med spiserøret til og med endetarmen.)"
   },
   {
+   "id": 3,
    "q": "Peristaltikk og segmentering",
-   "a": "<b>Peristaltikk</b>: bølger av sammentrekninger som <b>skyver innholdet framover</b>. <b>Segmentering</b>: ringformede sammentrekninger på flere steder samtidig som <b>blander</b> innholdet med fordøyelsessaftene uten å flytte det framover."
+   "a": "<b>Peristaltikk</b>: bølger av sammentrekninger som <b>skyver innholdet framover</b>.<br><b>Segmentering</b>: ringformede sammentrekninger flere steder samtidig, som <b>blander</b> innholdet med fordøyelsessaftene uten å flytte det framover."
   },
   {
+   "id": 9,
+   "q": "Hva gir bevegelsene i tarmen?",
+   "a": "<b>Glatt muskulatur</b> i tarmveggen (muscularis). Den styres av det <b>enteriske</b> nervesystemet, som kan drive peristaltikken på egen hånd, og justeres av det <b>autonome</b> nervesystemet."
+  },
+  {
+   "id": 4,
    "q": "Gastrin",
-   "a": "Fra magesekken ved strekk og mat → mer <b>saltsyre</b> og bevegelser."
+   "a": "Skilles ut til blodet fra hormonproduserende celler i magesekken når den <b>fylles med mat</b>. Øker produksjonen av <b>saltsyre</b> og magesekkens bevegelser."
   },
   {
+   "id": 5,
    "q": "Sekretin",
-   "a": "Fra duodenum (tolvfingertarmen) ved surt innhold → bukspytt med mye <b>HCO₃⁻</b>."
+   "a": "Skilles ut fra tolvfingertarmen (duodenum) når <b>surt mageinnhold</b> kommer dit. Får bukspyttkjertelen til å skille ut bukspytt med mye <b>HCO₃⁻</b>, som nøytraliserer syren. Bremser tømmingen av magesekken."
   },
   {
+   "id": 6,
    "q": "Kolecystokinin (CCK)",
-   "a": "Fra duodenum (tolvfingertarmen) ved fett og protein → <b>galleblæren</b> trekker seg sammen, pankreas (bukspyttkjertelen) skiller ut enzymer, magetømmingen bremses."
-  },
-  {
-   "q": "Hvor skjer over 90 % av absorpsjonen?",
-   "a": "I <b>tynntarmen</b>.<br><br>(Tynntarmen har en enorm overflate (folder, villi, mikrovilli).)"
-  },
-  {
-   "q": "Hvilket nervesystem regulerer magetømmingen?",
-   "a": "Det <b>autonome</b>.<br><br>(Parasympatikus øker tømmingen, sympatikus hemmer den. Hormoner som CCK og sekretin bremser den også.)"
-  },
-  {
-   "q": "Hvilket nervesystem bidrar til peristaltikken?",
-   "a": "Det <b>enteriske</b>.<br><br>(Nervenettet i tarmveggen kan styre peristaltikken selv. Det autonome nervesystemet justerer.)"
+   "a": "Skilles ut fra tolvfingertarmen (duodenum) når <b>fett og protein</b> kommer dit. Får <b>galleblæren</b> til å trekke seg sammen og bukspyttkjertelen til å skille ut enzymer. Bremser tømmingen av magesekken."
   }
  ],
  "deep": [

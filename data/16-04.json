@@ -2,52 +2,39 @@
  "title": "Magesekken",
  "flash": [
   {
-   "q": "Magesekkens viktigste funksjon",
-   "a": "<b>Midlertidig lager</b>, slik at tarmen får maten porsjonsvis. Elter og blander med magesaft."
+   "id": 0,
+   "q": "Magesekkens (ventrikkelens) funksjoner",
+   "a": "• <b>Midlertidig lager</b>, slik at tarmen får maten litt etter litt<br>• <b>Elter</b> maten og blander den med magesaft<br>• Skiller ut <b>saltsyre</b>, <b>pepsinogen</b>, <b>slim</b> og <b>intrinsisk faktor</b><br>• Skiller ut hormonet <b>gastrin</b>"
   },
   {
-   "q": "Hovedceller",
-   "a": "Skiller ut <b>pepsinogen</b> → <b>pepsin</b>, som spalter proteiner."
+   "id": 1,
+   "q": "Hovedcellene",
+   "a": "Skiller ut <b>pepsinogen</b>. Saltsyren omdanner det til <b>pepsin</b>, som spalter proteiner til mindre peptider."
   },
   {
-   "q": "Parietalceller",
-   "a": "Skiller ut <b>saltsyre</b> (pH 1–2) og <b>intrinsisk faktor</b>."
+   "id": 2,
+   "q": "Parietalcellene",
+   "a": "Skiller ut <b>saltsyre</b> (gir pH 1–2 i magesaften) og <b>intrinsisk faktor</b>."
   },
   {
+   "id": 3,
    "q": "Saltsyrens funksjoner",
-   "a": "Denaturerer proteiner, <b>dreper mikrober</b>, aktiverer pepsinogen til pepsin."
+   "a": "• Gir lav <b>pH (1–2)</b><br>• <b>Denaturerer</b> proteinene (endrer strukturen)<br>• <b>Ødelegger mikrober</b><br>• Omdanner <b>pepsinogen til pepsin</b>"
   },
   {
+   "id": 4,
    "q": "Intrinsisk faktor",
-   "a": "Binder <b>vitamin B12</b>, nødvendig for opptak i ileum (krummtarmen)."
+   "a": "Skilles ut av parietalcellene. Binder <b>vitamin B12</b> og er nødvendig for at B12 skal tas opp effektivt i siste del av <b>ileum</b>."
   },
   {
-   "q": "Hva beskytter slimhinnen mot syren?",
-   "a": "<b>Slim</b> og <b>HCO₃⁻</b>.<br><br>(Ved for lite beskyttelse (f.eks. ved bruk av NSAIDs eller Helicobacter-infeksjon) kan det bli magesår.)"
+   "id": 5,
+   "q": "Hva beskytter magesekkens slimhinne mot saltsyren?",
+   "a": "• <b>Slim</b> fra slimproduserende celler legger seg over slimhinnen.<br>• <b>HCO₃⁻</b> skilles ut til vevsvæsken og fraktes med kapillærene opp i slimhinnefoldene, der det nøytraliserer syre."
   },
   {
-   "q": "Sekretin",
-   "a": "Fra duodenum når surt mageinnhold kommer inn → bukspyttkjertelen skiller ut <b>HCO₃⁻</b> som nøytraliserer syren. Hemmer også tømmingen av magesekken."
-  },
-  {
-   "q": "Hva styrer tømmingen av magesekken?",
-   "a": "<b>Gastrin</b> fra magesekken øker bevegelsene og tømmingen. Fra duodenum hemmer <b>CCK</b> og <b>sekretin</b> tømmingen, så tynntarmen ikke får for mye surt og fettrikt innhold på en gang."
-  },
-  {
-   "q": "Hva bremser magetømmingen?",
-   "a": "<b>CCK og sekretin</b> fra duodenum (tolvfingertarmen) når fett og syre kommer dit."
-  },
-  {
-   "q": "Magesekkens fire deler",
-   "a": "<b>Cardia</b> (øvre magemunn), <b>fundus</b> (magesekkens kuppel), <b>corpus</b>, <b>antrum</b> (nedre del av magesekken) → pylorus (nedre magemunn)."
-  },
-  {
-   "q": "Felle: Lager magesekken lipase?",
-   "a": "Nei, lipase kommer fra <b>pankreas</b> (bukspyttkjertelen)."
-  },
-  {
-   "q": "Felle: Starter proteinnedbrytningen i munnen?",
-   "a": "Nei, i <b>magesekken</b> (pepsin)."
+   "id": 7,
+   "q": "Hva regulerer tømmingen av magesekken?",
+   "a": "En sammensatt prosess som påvirkes av <b>hvor full magesekken er</b>, <b>hormoner</b> (gastrin, CCK og sekretin), det <b>autonome</b> nervesystemet og <b>innholdet i tynntarmen</b>. Gastrin øker bevegelsene, mens CCK og sekretin bremser tømmingen."
   }
  ],
  "deep": [

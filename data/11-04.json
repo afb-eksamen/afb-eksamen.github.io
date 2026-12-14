@@ -2,44 +2,59 @@
  "title": "Blodtrykk og puls",
  "flash": [
   {
-   "q": "Hva er blodtrykk?",
-   "a": "Trykket blodet utøver mot blodårenes vegger, som <b>driver blodet fremover</b>. Normalt ca. <b>120/80 mmHg</b>."
+   "id": 0,
+   "q": "Blodtrykk (BT)",
+   "a": "Trykket blodet utøver mot veggen i blodårene. Normalt ca. <b>120/80 mmHg</b> hos voksne."
   },
   {
-   "q": "BT = ?",
-   "a": "<b>BT = MV × TPM</b> (minuttvolum × total perifer motstand)."
+   "id": 1,
+   "q": "Sammenhengen mellom BT, MV og TPM",
+   "a": "<b>BT = MV × TPM</b><br>(blodtrykk = minuttvolum × total perifer motstand)"
   },
   {
+   "id": 2,
    "q": "Systolisk og diastolisk blodtrykk",
-   "a": "<b>Systolisk:</b> høyeste trykk når ventriklene pumper (ca. 120). <b>Diastolisk:</b> laveste trykk når hjertet hviler (ca. 80)."
+   "a": "<b>Systolisk</b>: det høyeste trykket i arteriene, når ventriklene pumper ut blod (ca. 120 mmHg).<br><b>Diastolisk</b>: det laveste trykket, når ventriklene slapper av (ca. 80 mmHg)."
   },
   {
+   "id": 3,
    "q": "Total perifer motstand (TPM)",
-   "a": "Motstanden blodet møter, mest i <b>arteriolene</b>.<br><br>(Øker ved vasokonstriksjon og synker ved vasodilatasjon. BT = MV × TPM.)"
+   "a": "Motstanden blodet møter i kretsløpet, og den bestemmes mest av <b>arteriolene</b>."
   },
   {
+   "id": 4,
    "q": "Vasokonstriksjon i arteriolene",
-   "a": "Mindre diameter → <b>TPM øker</b> → <b>blodtrykket stiger</b>. Vevet får mindre blod."
+   "a": "Arteriolene blir trangere → <b>TPM øker</b> → <b>blodtrykket stiger</b>. Vevet bak får mindre blod."
   },
   {
+   "id": 5,
    "q": "Vasodilatasjon i arteriolene",
-   "a": "Større diameter → <b>TPM synker</b> → <b>blodtrykket synker</b>. Vevet får mer blod."
+   "a": "Arteriolene blir videre → <b>TPM synker</b> → <b>blodtrykket synker</b>. Vevet bak får mer blod."
   },
   {
-   "q": "Hva bidrar mest til motstanden i arteriolene?",
-   "a": "<b>Blodårens diameter.</b><br><br>(Liten endring i diameteren gir stor endring i motstanden. Halvert diameter gir ca. 16 ganger så stor motstand.)"
+   "id": 6,
+   "q": "Hvorfor gir små endringer i arteriolenes diameter store endringer i motstanden?",
+   "a": "Motstanden øker kraftig når diameteren minker. Halvert diameter gir rundt 16 ganger så stor motstand."
   },
   {
-   "q": "Lokal autoregulering av blodstrøm",
-   "a": "<b>Lav pO₂, høy pCO₂, lav pH</b> og varme gir <b>dilatasjon</b>, så aktivt vev får mer blod."
+   "id": "n1",
+   "q": "Hvordan reguleres blodstrømmen til de ulike organene?",
+   "a": "Ved at arteriolene trekker seg sammen eller utvider seg, styrt av:<br>• <b>Autonome nervesystemet</b> (sentral regulering)<br>• <b>Hormoner</b> (f.eks. adrenalin, angiotensin II)<br>• <b>Lokal autoregulering</b> i vevet"
   },
   {
-   "q": "Hva er puls?",
-   "a": "<b>Trykkbølgen</b> i arteriene når hjertet pumper blod ut. Normalt <b>60–100</b>/min."
+   "id": 7,
+   "q": "Lokal autoregulering av blodstrømmen",
+   "a": "Når vevet er aktivt (lav pO₂, høy pCO₂, lav pH, varme), <b>utvider arteriolene seg</b>, så vevet får mer blod."
   },
   {
-   "q": "Hvor kan puls palperes?",
-   "a": "<b>A. radialis</b> (håndleddet), <b>a. carotis communis</b> (halsen), <b>a. femoralis</b> (lysken), <b>a. poplitea</b> (knehasen), a. brachialis (overarmsarterien), a. temporalis (tinningarterien), a. tibialis posterior (bakre leggarterie), a. dorsalis pedis (fotryggarterien)."
+   "id": 8,
+   "q": "Puls",
+   "a": "En <b>trykkbølge</b> som brer seg langs arteriene hver gang hjertet trekker seg sammen. Normalt <b>60–100</b> slag/min hos voksne i hvile."
+  },
+  {
+   "id": 9,
+   "q": "Hvor kan pulsen kjennes?",
+   "a": "• <b>A. radialis</b> (håndleddet)<br>• <b>A. carotis communis</b> (halsen)<br>• <b>A. brachialis</b> (albuebøyen)<br>• <b>A. temporalis</b> (tinningen)<br>• <b>A. femoralis</b> (lysken)<br>• <b>A. poplitea</b> (knehasen)<br>• <b>A. tibialis posterior</b> (bak indre ankelknoke)<br>• <b>A. dorsalis pedis</b> (fotryggen)"
   }
  ],
  "deep": [

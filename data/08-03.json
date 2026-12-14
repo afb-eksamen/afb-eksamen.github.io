@@ -2,40 +2,44 @@
  "title": "Binyrene",
  "flash": [
   {
-   "q": "Binyrebarkens tre lag (utenfra)",
-   "a": "<b>Aldosteron</b> (salt) – <b>kortisol</b> (sukker) – <b>androgener</b> (sex). Margen: <b>adrenalin</b> (stress)."
+   "id": 0,
+   "q": "Binyrenes hormoner",
+   "a": "<b>Binyrebarken</b>: aldosteron, kortisol og androgener.<br><b>Binyremargen</b>: adrenalin (og noradrenalin)."
   },
   {
+   "id": 1,
    "q": "Aldosteron",
-   "a": "Øker <b>reabsorpsjon av Na⁺</b> (og vann) og <b>sekresjon av K⁺</b> i distale tubuli og samlerør. Utløses av angiotensin II og høyt K⁺."
+   "a": "Øker <b>reabsorpsjonen av Na⁺</b> (og dermed vann) og <b>sekresjonen av K⁺</b> i distale tubuli og samlerør i nyrene."
   },
   {
-   "q": "Kortisol: fire virkninger",
-   "a": "<b>Øker blodglukosen</b> (glukoneogenese), bryter ned <b>proteiner</b> og <b>fett</b>, <b>hemmer immunsystemet</b> (og DNA-syntese)."
+   "id": 2,
+   "q": "Kortisol: virkninger",
+   "a": "• <b>Øker blodglukosen</b> ved å øke glukoneogenesen i leveren<br>• Stimulerer nedbryting av <b>proteiner</b> og <b>fett</b><br>• <b>Hemmer immunsystemet</b><br>• Hemmer DNA-syntesen"
   },
   {
-   "q": "Felle: Stimulerer kortisol betennelse?",
-   "a": "Nei, kortisol <b>hemmer</b> betennelse.<br><br>(Derfor brukes kortisonpreparater (f.eks. prednisolon) mot astma, allergi og leddgikt.)"
+   "id": 3,
+   "q": "Stimulerer kortisol betennelse?",
+   "a": "Nei, kortisol <b>hemmer</b> immunsystemet og betennelse. Derfor brukes kortisonpreparater mot for eksempel astma og allergi."
   },
   {
+   "id": 4,
    "q": "Androgener fra binyrebarken",
-   "a": "Påvirker <b>seksualatferd hos kvinner</b>, kroppsbehåring."
+   "a": "Påvirker <b>seksualatferd hos kvinner</b>."
   },
   {
-   "q": "Adrenalins virkninger",
-   "a": "Øker <b>hjertefrekvens og slagvolum</b>, mest <b>vasokonstriksjon</b>, <b>utvider luftveiene</b>, bryter ned <b>glykogen</b> og <b>triglyserider</b>."
+   "id": 5,
+   "q": "Adrenalin: virkninger",
+   "a": "• Forsterker effektene av <b>sympatikus</b><br>• Øker <b>hjertefrekvensen</b> og hjertets kontraksjonskraft<br>• Gir hovedsakelig <b>vasokonstriksjon</b><br>• <b>Utvider luftveiene</b><br>• Bryter ned <b>glykogen</b> i leveren<br>• Bryter ned <b>triglyserider</b> i fettvev"
   },
   {
+   "id": 6,
    "q": "Hva styrer binyremargen?",
-   "a": "Det <b>sympatiske</b> nervesystemet (ikke hypofysen)."
+   "a": "Det <b>sympatiske</b> nervesystemet, ikke hypofysen."
   },
   {
+   "id": 7,
    "q": "Hvilke hormoner øker blodglukosen?",
-   "a": "<b>Glukagon, adrenalin, kortisol og veksthormon.</b> Bare insulin senker den."
-  },
-  {
-   "q": "Felles virkning av adrenalin og kortisol",
-   "a": "Begge <b>øker blodglukosen</b>.<br><br>(Begge er stresshormoner som sørger for nok glukose til hjernen og musklene.)"
+   "a": "<b>Glukagon, adrenalin og kortisol</b> (og veksthormon). Bare <b>insulin</b> senker den."
   }
  ],
  "deep": [

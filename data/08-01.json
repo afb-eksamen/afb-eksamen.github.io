@@ -2,56 +2,54 @@
  "title": "Hormoner og endokrine kjertler",
  "flash": [
   {
-   "q": "Hva er et hormon?",
-   "a": "Et <b>kjemisk signalstoff</b> fra endokrine kjertler som går med <b>blodet</b> og påvirker målceller med riktig reseptor."
+   "id": 0,
+   "q": "Hormon",
+   "a": "Et <b>signalstoff</b> som fraktes med <b>blodet</b> og påvirker nære eller fjerntliggende vev og organer. Det virker bare på celler som har <b>reseptorer</b> for hormonet (målceller)."
   },
   {
-   "q": "Hva er en målcelle?",
-   "a": "En celle som har <b>reseptorer</b> for hormonet.<br><br>(Eksempel: insulin virker på muskel-, fett- og leverceller fordi de har insulinreseptorer.)"
+   "id": 1,
+   "q": "Målcelle",
+   "a": "En celle som har <b>reseptorer</b> for et bestemt hormon.<br>Eksempel: insulin virker på muskel-, fett- og leverceller fordi de har insulinreseptorer."
   },
   {
-   "q": "Lokalt virkende (parakrine) hormoner",
-   "a": "Går via <b>vevsvæsken</b> til celler i nærheten. F.eks. histamin, prostaglandiner."
+   "id": 2,
+   "q": "Lokalt virkende hormoner",
+   "a": "Signalstoffer som går via <b>vevsvæsken</b> og påvirker celler i nærheten, for eksempel histamin og prostaglandiner."
   },
   {
-   "q": "Endokrin vs. eksokrin kjertel",
-   "a": "<b>Endokrin:</b> ingen utførselsgang, hormoner til blodet. <b>Eksokrin:</b> utførselsgang til en overflate."
+   "id": 3,
+   "q": "Endokrin og eksokrin kjertel",
+   "a": "<b>Endokrin</b>: produserer hormoner og skiller dem ut til blodet, uten utførselsgang.<br><b>Eksokrin</b>: skiller ut sekret gjennom en utførselsgang til en overflate (f.eks. svettekjertler, bukspyttet)."
   },
   {
-   "q": "Pankreas (bukspyttkjertelen): endokrin eller eksokrin?",
-   "a": "<b>Begge</b>: insulin og glukagon endokrint, enzymer (lipase, amylase, protease) eksokrint."
+   "id": 4,
+   "q": "Er bukspyttkjertelen endokrin eller eksokrin?",
+   "a": "<b>Begge deler.</b><br>Endokrin: insulin og glukagon til blodet.<br>Eksokrin: bukspytt med enzymer til tarmen."
   },
   {
-   "q": "Fettløselige hormoner",
-   "a": "Steroider (kortisol, kjønnshormoner, aldosteron) og T3/T4: reseptor <b>inne i cellen</b>, endrer genavlesning, <b>tregt</b>."
-  },
-  {
-   "q": "Vannløselige hormoner",
-   "a": "Proteinhormoner (insulin, glukagon, GH, ADH): reseptor <b>på overflaten</b>, sekundære budbringere, <b>raskt</b>."
-  },
-  {
-   "q": "Epifysen",
-   "a": "<b>Melatonin</b>: døgnrytme.<br><br>(Melatonin skilles ut når det er mørkt og gjør oss søvnige.)"
-  },
-  {
-   "q": "Skjoldkjertelen og biskjoldkjertlene",
-   "a": "Skjoldkjertelen <b>på halsen</b>: T3, T4. Biskjoldkjertlene bak den: <b>PTH</b> (kalsium)."
-  },
-  {
-   "q": "Hormoner fra nyrene",
-   "a": "<b>EPO</b>, <b>renin</b> og aktivt <b>vitamin D</b> (kalsitriol)."
-  },
-  {
-   "q": "Hormon fra hjertet",
-   "a": "<b>ANP</b>: mer Na⁺ og vann ut i urinen.<br><br>(Skilles ut når forkamrene strekkes av mye blod, og senker dermed blodvolum og blodtrykk.)"
-  },
-  {
-   "q": "Hormonsystemets fire hovedområder",
-   "a": "Omsetning av næringsstoffer, <b>vekst og utvikling</b>, <b>væske- og elektrolyttbalanse</b>, <b>forplantning</b>."
-  },
-  {
+   "id": 12,
    "q": "Hvor ligger de endokrine kjertlene?",
-   "a": "<b>Hypotalamus</b> og <b>hypofysen</b>: under storhjernen. <b>Epifysen</b>: midt i hjernen.<br><b>Skjoldkjertelen</b>: foran på halsen, med <b>biskjoldkjertlene</b> på baksiden.<br><b>Binyrene</b>: på toppen av nyrene. <b>Bukspyttkjertelen</b>: bak magesekken.<br><b>Eggstokkene</b>: i bekkenet. <b>Testiklene</b>: i pungen."
+   "a": "<b>Hypotalamus</b> og <b>hypofysen</b>: på undersiden av hjernen.<br><b>Epifysen</b>: midt i hjernen.<br><b>Skjoldkjertelen</b>: foran på halsen, med <b>biskjoldkjertlene</b> på baksiden.<br><b>Binyrene</b>: på toppen av nyrene.<br><b>Bukspyttkjertelen</b>: bak magesekken.<br><b>Eggstokkene</b>: i bekkenet. <b>Testiklene</b>: i pungen."
+  },
+  {
+   "id": "n1",
+   "q": "Andre organer som produserer hormoner",
+   "a": "<b>Leveren</b>, <b>nyrene</b> (f.eks. EPO, renin og kalsitriol), <b>mage-tarmkanalen</b> (f.eks. gastrin, sekretin, CCK) og <b>hjertet</b> (ANP)."
+  },
+  {
+   "id": 7,
+   "q": "Epifysen (corpus pineale)",
+   "a": "Lager <b>melatonin</b>, som skilles ut når det er mørkt og bidrar til å regulere døgnrytmen."
+  },
+  {
+   "id": 8,
+   "q": "Skjoldkjertelen og biskjoldkjertlene",
+   "a": "<b>Skjoldkjertelen</b> (glandula thyreoidea) foran på halsen lager <b>T3 og T4</b>.<br><b>Biskjoldkjertlene</b> (glandulae parathyreoideae) på baksiden lager <b>PTH</b>."
+  },
+  {
+   "id": 10,
+   "q": "Hormon fra hjertet",
+   "a": "<b>ANP</b> skilles ut når atriene strekkes av mye blod. Gir mer Na⁺ og vann i urinen, så blodvolumet og blodtrykket synker."
   }
  ],
  "deep": [

@@ -2,32 +2,44 @@
  "title": "Blodårenes oppbygning og funksjon",
  "flash": [
   {
+   "id": 0,
    "q": "Hva kler innsiden av alle blodårer?",
    "a": "<b>Endotel</b> (enlaget plateepitel)."
   },
   {
+   "id": 1,
    "q": "Arterier",
-   "a": "<b>Tykk vegg</b> med mye <b>elastiske fibre</b>. Leder blod fra hjertet under høyt trykk og <b>holder trykket oppe</b> i diastolen."
+   "a": "<b>Tykk vegg</b> med mye <b>elastiske fibre</b> og glatt muskulatur. Leder blod fra hjertet under høyt trykk. De elastiske fibrene gjør at trykket holdes oppe mellom slagene."
   },
   {
+   "id": 2,
    "q": "Arterioler",
-   "a": "Mye <b>glatt muskulatur</b>: «motstandsårer» som <b>regulerer blodtrykk og blodstrøm</b> til organene."
+   "a": "Relativt mye <b>glatt muskulatur</b> i forhold til størrelsen. Kan trekke seg sammen eller utvide seg og <b>regulerer dermed blodtrykket og blodstrømmen</b> til organene."
   },
   {
+   "id": 3,
    "q": "Kapillærer",
-   "a": "Bare <b>endotel + basalmembran</b>. <b>Utveksling</b> av stoffer."
+   "a": "Veggen består bare av <b>endotel og basalmembran</b>. Her skjer <b>utvekslingen</b> av stoffer mellom blodet og vevsvæsken."
   },
   {
+   "id": "n1",
+   "q": "Venoler",
+   "a": "Små vener som samler blodet fra kapillærene. Tynn vegg med lite eller ingen muskulatur."
+  },
+  {
+   "id": 4,
    "q": "Vener",
-   "a": "Tynn vegg, stor diameter, <b>klaffer</b> i armer og bein. Leder blod tilbake og er <b>blodreservoar</b>."
+   "a": "<b>Tynn vegg</b> med lite muskulatur og elastiske fibre, og stor diameter. Har <b>klaffer</b> (særlig i armer og bein). Leder blod tilbake til hjertet og fungerer som <b>blodreservoar</b>."
   },
   {
+   "id": 5,
    "q": "Hvor er det meste av blodvolumet?",
-   "a": "I det <b>venøse systemet</b>.<br><br>(Ca. 60–70 % av blodet er i venene. De fungerer som blodreservoar.)"
+   "a": "I <b>venene</b> (ca. 60–70 %)."
   },
   {
-   "q": "Felle: Regulerer de store arteriene blodstrømmen til organene?",
-   "a": "Nei, det gjør <b>arteriolene</b>.<br><br>(Arteriolene har mye glatt muskulatur og kan endre diameter, så de styrer hvor mye blod hvert organ får.)"
+   "id": 6,
+   "q": "Regulerer de store arteriene blodstrømmen til organene?",
+   "a": "Nei, det gjør <b>arteriolene</b>, som kan endre diameter."
   }
  ],
  "deep": [

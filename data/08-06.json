@@ -2,48 +2,44 @@
  "title": "Insulin og glukagon",
  "flash": [
   {
+   "id": 0,
    "q": "Hvor lages insulin og glukagon?",
-   "a": "I de <b>langerhanske øyene</b> i <b>bukspyttkjertelen</b>. Insulin i <b>β-celler</b>, glukagon i <b>α-celler</b>."
+   "a": "I de <b>langerhanske øyene</b> i bukspyttkjertelen.<br>Insulin i <b>β-cellene</b>, glukagon i <b>α-cellene</b>."
   },
   {
-   "q": "Når skilles insulin ut, og hva gjør det?",
-   "a": "Når blodglukosen <b>stiger</b>. <b>Senker</b> blodglukosen: glukoseopptak i muskel og fett, <b>glykogenlagring</b>, proteinsyntese, fettlagring."
+   "id": 1,
+   "q": "Insulin",
+   "a": "Skilles ut når blodglukosen <b>stiger</b>. Senker blodglukosen:<br>• Muskel- og fettceller <b>tar opp glukose</b><br>• Lagring av glukose som <b>glykogen</b> i lever og muskler<br>• Økt <b>proteinsyntese</b><br>• Økt dannelse og lagring av <b>triglyserider</b>"
   },
   {
-   "q": "Når skilles glukagon ut, og hva gjør det?",
-   "a": "Når blodglukosen er <b>lav</b> (faste). <b>Øker</b> blodglukosen: glykogen → glukose i leveren, <b>glukoneogenese</b>, fettnedbrytning."
+   "id": 2,
+   "q": "Glukagon",
+   "a": "Skilles ut når blodglukosen er <b>lav</b>. Øker blodglukosen:<br>• Bryter ned <b>glykogen til glukose</b> i leveren<br>• Stimulerer <b>glukoneogenesen</b> (glukose fra aminosyrer) i leveren<br>• Stimulerer <b>fettnedbryting</b>"
   },
   {
-   "q": "Du glemmer å spise under eksamen. Hvilket hormon skilles ut?",
-   "a": "<b>Glukagon.</b><br><br>(Lav blodglukose → alfacellene skiller ut glukagon → leveren bryter ned glykogen til glukose.)"
+   "id": 3,
+   "q": "Du har ikke spist på lenge. Hvilket hormon skilles ut?",
+   "a": "<b>Glukagon.</b> Lav blodglukose får α-cellene til å skille ut glukagon, og leveren bryter ned glykogen til glukose."
   },
   {
-   "q": "Hvordan kommer glukose inn i muskel- og fettceller?",
-   "a": "Insulin binder reseptoren → flere <b>GLUT4</b>-transportører i membranen → fasilitert diffusjon."
+   "id": 5,
+   "q": "Glykogen og glukagon",
+   "a": "<b>Glykogen</b> er lagret glukose. <b>Glukagon</b> er hormonet som får leveren til å bryte ned glykogenet."
   },
   {
-   "q": "Glykogen vs. glukagon",
-   "a": "<b>Glykogen</b> = lager av glukose. <b>Glukagon</b> = hormonet."
+   "id": 6,
+   "q": "Glykogenolyse og glukoneogenese",
+   "a": "<b>Glykogenolyse</b>: glykogen brytes ned til glukose.<br><b>Glukoneogenese</b>: ny glukose lages, for eksempel fra aminosyrer."
   },
   {
-   "q": "Glykogenolyse vs. glukoneogenese",
-   "a": "<b>Glykogenolyse:</b> glykogen → glukose. <b>Glukoneogenese:</b> ny glukose fra aminosyrer, glyserol, laktat."
+   "id": 7,
+   "q": "Virker glukagon på glykogenet i musklene?",
+   "a": "Nei. Muskelglykogen brukes bare av muskelen selv. Glukagon virker på <b>leveren</b>."
   },
   {
-   "q": "Virker glukagon på muskelglykogen?",
-   "a": "<b>Nei</b>. Muskelglykogen brukes bare av muskelen selv."
-  },
-  {
-   "q": "Diabetes type 1 vs. type 2",
-   "a": "<b>Type 1:</b> autoimmun, absolutt insulinmangel, insulin livsviktig. <b>Type 2:</b> nedsatt insulinfølsomhet, livsstil."
-  },
-  {
-   "q": "Normal fastende blodglukose",
-   "a": "Ca. <b>4–6 mmol/L</b>. Diabetes: fastende ≥ 7,0 eller HbA1c ≥ 48 mmol/mol."
-  },
-  {
-   "q": "Felle: Er insulin katabolt?",
-   "a": "Nei, insulin er <b>anabolt</b> (lagringshormonet). Glukagon er katabolt."
+   "id": 10,
+   "q": "Er insulin et lagringshormon eller et nedbrytingshormon?",
+   "a": "Et <b>lagringshormon</b> (anabolt). Glukagon fremmer nedbryting (katabolt)."
   }
  ],
  "deep": [

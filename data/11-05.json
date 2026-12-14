@@ -2,52 +2,59 @@
  "title": "Regulering av blodtrykket",
  "flash": [
   {
-   "q": "Hva kan kroppen «skru på» for å endre blodtrykket?",
-   "a": "<b>Hjertefrekvens</b>, <b>slagvolum</b>, <b>arteriolenes diameter</b> og på lang sikt <b>blodvolumet</b>."
+   "id": 0,
+   "q": "Hva kan kroppen endre for å regulere blodtrykket?",
+   "a": "<b>Hjertefrekvensen</b>, <b>slagvolumet</b>, <b>arteriolenes diameter</b> (TPM) og, på lengre sikt, <b>blodvolumet</b>."
   },
   {
-   "q": "Preload, kontraktilitet og afterload",
-   "a": "<b>Preload:</b> fylling (venøs retur). <b>Kontraktilitet:</b> muskelkraft. <b>Afterload:</b> trykket hjertet pumper mot."
+   "id": 3,
+   "q": "Nervesystemets regulering av blodtrykket",
+   "a": "<b>Baroreseptorer</b> i aortabuen og a. carotis registrerer blodtrykket<br>→ sender signaler til <b>sirkulasjonssenteret</b> i den forlengede marg (medulla oblongata)<br>→ sirkulasjonssenteret analyserer og justerer aktiviteten i sympatikus og parasympatikus."
   },
   {
-   "q": "Frank-Starling",
-   "a": "Mer blod inn (mer strekk) gir <b>kraftigere kontraksjon</b> og mer blod ut."
+   "id": 4,
+   "q": "Hva gjør sympatikus ved blodtrykksfall?",
+   "a": "• Øker <b>hjertefrekvensen</b> og hjertets <b>kontraksjonskraft</b><br>• Gir <b>vasokonstriksjon</b> i arteriolene (og venene)<br>• Får <b>binyremargen</b> til å skille ut adrenalin"
   },
   {
-   "q": "Blodtrykksrefleksen",
-   "a": "<b>Baroreseptorer</b> (aortabuen, a. carotis) → <b>sirkulasjonssenteret</b> i medulla oblongata (den forlengede marg) → autonome nervesystemet til hjertet, blodårene og binyremargen."
+   "id": 9,
+   "q": "Parasympatikus ved blodtrykksfall og blodtrykksstigning",
+   "a": "Parasympatikus virker på <b>hjertet</b> og senker hjertefrekvensen.<br>Ved blodtrykksfall <b>reduseres</b> aktiviteten, så hjertefrekvensen øker.<br>Ved høyt blodtrykk <b>øker</b> den."
   },
   {
-   "q": "Ved blodtrykksfall: hva gjør sympatikus?",
-   "a": "Øker <b>HF og kontraktilitet</b>, <b>vasokonstriksjon</b> i arterioler og vener, <b>adrenalin</b> fra binyremargen, mer <b>renin</b>."
+   "id": 5,
+   "q": "Utvider parasympatikus blodårene?",
+   "a": "Nei, parasympatikus virker nesten bare på hjertet. Arteriolene utvides når <b>sympatikus-aktiviteten avtar</b>."
   },
   {
-   "q": "Felle: Utvider parasympatikus blodårene?",
-   "a": "Nei. Parasympatikus virker nesten bare på hjertet. Arteriolene utvides fordi <b>sympatikus avtar</b>."
+   "id": "n1",
+   "q": "Adrenalin og blodtrykket",
+   "a": "Øker hjertefrekvensen og kontraksjonskraften, og gir hovedsakelig <b>vasokonstriksjon</b>. Blodtrykket stiger."
   },
   {
+   "id": "n2",
+   "q": "ADH og blodtrykket",
+   "a": "Øker <b>reabsorpsjonen av vann</b> i nyrene. Blodvolumet øker, og blodtrykket stiger. Gir også noe vasokonstriksjon."
+  },
+  {
+   "id": 6,
    "q": "RAAS steg for steg",
-   "a": "Lavt trykk → <b>renin</b> → angiotensinogen → angiotensin I → <b>ACE</b> → <b>angiotensin II</b> → vasokonstriksjon, aldosteron, ADH, tørst."
+   "a": "Lavt blodtrykk → nyrene skiller ut <b>renin</b><br>→ angiotensinogen blir til angiotensin I<br>→ <b>ACE</b> lager <b>angiotensin II</b><br>→ <b>vasokonstriksjon</b> og utskillelse av <b>aldosteron</b><br>→ aldosteron øker reabsorpsjonen av <b>Na⁺ og vann</b> i nyrene<br>→ blodvolumet og blodtrykket stiger."
   },
   {
-   "q": "Hvilket organ er viktigst for den langsiktige blodtrykksreguleringen?",
-   "a": "<b>Nyrene</b> (blodvolumet)."
+   "id": 7,
+   "q": "Hvilket organ er viktigst for å regulere blodtrykket på lang sikt?",
+   "a": "<b>Nyrene</b>, fordi de regulerer blodvolumet (via saltet og vannet i kroppen)."
   },
   {
+   "id": 8,
    "q": "Hormoner som gir arteriolkonstriksjon",
-   "a": "<b>Angiotensin II</b>, <b>adrenalin/noradrenalin</b> og <b>ADH</b>."
+   "a": "<b>Angiotensin II</b>, <b>adrenalin</b> (og noradrenalin) og <b>ADH</b>."
   },
   {
-   "q": "Ved blodtrykksfall: parasympatisk, sympatisk og renin",
-   "a": "Parasympatisk <b>reduseres</b>, sympatisk <b>øker</b>, renin <b>øker</b>."
-  },
-  {
+   "id": 10,
    "q": "Hvilke organer prioriteres ved blodtrykksfall?",
-   "a": "<b>Hjernen, hjertet</b> og arbeidende muskler (autoregulering). Hud, tarm og nyrer får mindre."
-  },
-  {
-   "q": "Ortostatisk hypotensjon",
-   "a": "Blod samles i beina når vi reiser oss raskt. Refleksen retter opp, men tregere hos eldre → svimmelhet."
+   "a": "<b>Hjernen og hjertet</b>. Huden, tarmen og nyrene får mindre blod."
   }
  ],
  "deep": [

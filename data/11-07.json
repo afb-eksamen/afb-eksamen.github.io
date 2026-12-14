@@ -2,44 +2,54 @@
  "title": "Kapillærutveksling og lymfe",
  "flash": [
   {
-   "q": "Hvordan utveksles stoffer i kapillærene?",
-   "a": "Ved <b>diffusjon</b> gjennom den tynne veggen. Blodceller og de fleste proteiner blir i blodet."
+   "id": 0,
+   "q": "Hvordan utveksles stoffer mellom kapillærene og vevsvæsken?",
+   "a": "Hovedsakelig ved <b>diffusjon</b> gjennom den tynne kapillærveggen. Blodceller og de fleste proteiner blir i blodet."
   },
   {
+   "id": 1,
    "q": "Hydrostatisk trykk i kapillærene",
-   "a": "Blodtrykket <b>presser væske ut</b>, mest i den arterielle enden."
+   "a": "Blodtrykket i kapillærene <b>presser væske ut</b> i vevet, mest i den arterielle enden."
   },
   {
-   "q": "Proteinosmotisk trykk",
-   "a": "Plasmaproteinene (særlig <b>albumin</b>) <b>trekker væske inn</b>, mest i den venøse enden."
+   "id": 2,
+   "q": "Proteinosmotisk (kolloidosmotisk) trykk",
+   "a": "Plasmaproteinene, særlig <b>albumin</b>, <b>trekker væske inn</b> i kapillærene, mest i den venøse enden."
   },
   {
+   "id": "n1",
+   "q": "Væskestrømmen gjennom kapillærveggen",
+   "a": "I den <b>arterielle enden</b> er det hydrostatiske trykket størst, og væske presses ut.<br>I den <b>venøse enden</b> er det proteinosmotiske trykket størst, og det meste av væsken trekkes inn igjen.<br>Overskuddet tas opp av <b>lymfekarene</b>."
+  },
+  {
+   "id": 3,
    "q": "Hvilket plasmaprotein betyr mest for væskefordelingen?",
-   "a": "<b>Albumin.</b><br><br>(Albumin trekker væske inn i kapillærene (proteinosmotisk trykk). Lavt albumin gir ødem.)"
+   "a": "<b>Albumin.</b>"
   },
   {
-   "q": "For lite albumin",
-   "a": "Lavere proteinosmotisk trykk → væske blir i vevet → <b>ødem</b>."
+   "id": 4,
+   "q": "Hva skjer ved for lite albumin i blodet?",
+   "a": "Det proteinosmotiske trykket synker, mindre væske trekkes tilbake til kapillærene, og det blir <b>ødem</b>."
   },
   {
+   "id": 5,
    "q": "Årsaker til ødem",
-   "a": "Økt hydrostatisk trykk (hjertesvikt), lavt albumin, eller svikt i lymfedrenasjen."
+   "a": "<b>Økt hydrostatisk trykk</b> i kapillærene (f.eks. hjertesvikt), <b>lavt albumin</b> eller svikt i <b>lymfedrenasjen</b>."
   },
   {
+   "id": 6,
    "q": "Lymfekapillærer",
-   "a": "Blindt avsluttede rør som tar opp overskuddsvæske og proteiner (<b>lymfe</b>)."
+   "a": "Tynnveggede, <b>blindt avsluttede</b> rør i vevet som tar opp overskuddsvæske og proteiner. Væsken kalles <b>lymfe</b>. Lymfekarene har klaffer, og lymfen passerer lymfeknuter."
   },
   {
+   "id": 7,
    "q": "Hvor føres lymfen tilbake til blodet?",
-   "a": "I de store <b>venene ved kragebeina</b> (v. subclavia). Ductus thoracicus (brystgangen) på venstre side."
+   "a": "Til de store venene <b>under kragebeina</b> (v. subclavia). Den største lymfegangen (ductus thoracicus) munner på venstre side."
   },
   {
+   "id": 8,
    "q": "Lymfesystemets funksjoner",
-   "a": "<b>Drenerer vevsvæske</b>, <b>immunforsvar</b> (lymfeknuter), <b>transporterer fett</b> (kylomikroner) fra tarmen."
-  },
-  {
-   "q": "Hva gir mer lymfevæske?",
-   "a": "<b>Økt hydrostatisk trykk i vevsvæsken.</b><br><br>(Mer væske presses ut av kapillærene enn som går tilbake, og lymfesystemet tar overskuddet.)"
+   "a": "• <b>Drenerer overskuddsvæske</b> fra vevet tilbake til blodet<br>• <b>Immunforsvar</b> (lymfeknutene)<br>• Frakter <b>fett</b> (kylomikroner) fra tarmen"
   }
  ],
  "deep": [

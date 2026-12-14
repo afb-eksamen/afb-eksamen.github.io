@@ -2,20 +2,24 @@
  "title": "Fysisk aktivitet, veneklaffer og muskelvenepumpen",
  "flash": [
   {
+   "id": 0,
    "q": "Sirkulasjonen ved fysisk aktivitet",
-   "a": "<b>Minuttvolumet øker</b>, mer blod til <b>skjelett- og hjertemuskulatur</b> og <b>huden</b> (varme), mindre til <b>tarm og nyrer</b>."
+   "a": "• <b>Minuttvolumet øker</b><br>• Mer blod til <b>skjelettmuskulatur og hjertemuskulatur</b>, for å gi mer O₂ og næring<br>• Mer blod til <b>huden</b>, for å kvitte seg med varme<br>• Mindre blod til tarmen og nyrene"
   },
   {
+   "id": 1,
    "q": "Veneklaffene",
-   "a": "Åpner seg mot hjertet og <b>hindrer tilbakestrøm</b>."
+   "a": "Klaffer i venene (særlig i armer og bein) som bare åpner seg mot hjertet og <b>hindrer at blodet strømmer tilbake</b>."
   },
   {
+   "id": 2,
    "q": "Muskelvenepumpen",
-   "a": "Når musklene kontraherer, <b>klemmes venene</b> og blodet <b>presses mot hjertet</b>."
+   "a": "Når skjelettmusklene trekker seg sammen, <b>klemmes venene</b> mellom dem, og blodet presses <b>mot hjertet</b>. Veneklaffene hindrer at det renner tilbake."
   },
   {
+   "id": 3,
    "q": "Hvorfor er bevegelse viktig for sengeliggende?",
-   "a": "Uten muskelvenepumpen samles blodet i beina, og faren for <b>blodpropp</b> øker."
+   "a": "Uten muskelvenepumpen samles blodet lettere i beina, og faren for <b>blodpropp</b> øker."
   }
  ],
  "deep": [

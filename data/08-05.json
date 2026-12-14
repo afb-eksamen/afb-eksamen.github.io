@@ -2,40 +2,34 @@
  "title": "Kalsium: PTH og vitamin D",
  "flash": [
   {
-   "q": "Hvor lages PTH, og når skilles det ut?",
-   "a": "I <b>biskjoldkjertlene</b> når Ca²⁺ i blodet er <b>lavt</b>. Reguleres direkte av Ca²⁺, ikke via hypofysen."
+   "id": 0,
+   "q": "PTH (paratyreoideahormon)",
+   "a": "Lages i <b>biskjoldkjertlene</b> og skilles ut når Ca²⁺ i blodet er <b>lavt</b>. Øker Ca²⁺ i blodet."
   },
   {
-   "q": "PTH: tre virkninger",
-   "a": "1) Øker <b>reabsorpsjon av Ca²⁺ i nyretubuli</b>. 2) <b>Frigjør Ca²⁺ fra beinvev</b> (osteoklaster). 3) Mer <b>kalsitriol</b> → mer opptak fra tarmen."
+   "id": 1,
+   "q": "PTH: virkninger",
+   "a": "1. Øker <b>reabsorpsjonen av kalsium</b> i nyretubuli.<br>2. Øker <b>frigjøringen av kalsium fra beinvev</b>."
   },
   {
-   "q": "PTH og fosfat",
-   "a": "PTH <b>hemmer</b> reabsorpsjonen av fosfat → fosfat i blodet <b>synker</b>."
+   "id": 3,
+   "q": "Hvordan får kroppen vitamin D?",
+   "a": "1. Det <b>dannes i huden</b> fra kolesterol når huden utsettes for <b>sollys</b>.<br>2. Fra <b>kosten</b>, for eksempel fet fisk og tran."
   },
   {
-   "q": "Hvordan får vi vitamin D?",
-   "a": "Dannes i <b>huden fra kolesterol</b> ved <b>sollys</b>, og fra <b>kosten</b> (fet fisk, tran)."
-  },
-  {
+   "id": 4,
    "q": "Hvor aktiveres vitamin D?",
-   "a": "Først i leveren, så i <b>nyrene</b> til <b>kalsitriol</b>.<br><br>(Det første trinnet skjer i leveren, det siste i nyrene, stimulert av PTH. Ved nyresvikt kan man få vitamin D-mangel.)"
+   "a": "I <b>nyrene</b>, der det omdannes til hormonet <b>kalsitriol</b>."
   },
   {
-   "q": "Kalsitriol",
-   "a": "Øker <b>opptaket av kalsium fra tarmen</b> → høyere plasmakalsium."
+   "id": 5,
+   "q": "Kalsitriol (aktivt vitamin D)",
+   "a": "Øker <b>opptaket av kalsium fra tarmen</b> og dermed plasmakonsentrasjonen av kalsium."
   },
   {
-   "q": "Ca²⁺ faller: hva skjer?",
-   "a": "Mer PTH → <b>utskilling av Ca²⁺ i urinen avtar</b>, mer fra bein, mer kalsitriol."
-  },
-  {
-   "q": "Kalsitonin",
-   "a": "Fra skjoldkjertelen, <b>senker</b> Ca²⁺. Liten praktisk betydning."
-  },
-  {
-   "q": "Rakitt",
-   "a": "Alvorlig vitamin D-mangel hos barn: myke, misformede knokler."
+   "id": 6,
+   "q": "Hva skjer når Ca²⁺ i blodet faller?",
+   "a": "Mer <b>PTH</b> skilles ut → mindre Ca²⁺ i urinen og mer Ca²⁺ frigjøres fra beinvev. Mer kalsitriol gir også mer opptak fra tarmen."
   }
  ],
  "deep": [

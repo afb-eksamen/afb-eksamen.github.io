@@ -2,64 +2,69 @@
  "title": "Hypotalamus og hypofysen",
  "flash": [
   {
-   "q": "Hvordan styrer hypotalamus forlappen?",
-   "a": "Med <b>releasing-hormoner</b> via et <b>portåresystem</b> (blod)."
+   "id": 0,
+   "q": "Hvordan styrer hypotalamus hypofysens forlapp?",
+   "a": "Hypotalamus lager <b>«releasing hormones»</b> som går med blodet til forlappen og stimulerer den til å skille ut sine hormoner."
   },
   {
-   "q": "Hvor lages hormonene som skilles ut fra baklappen?",
-   "a": "I <b>hypotalamus</b>. De sendes ned i nervefibrer og lagres i baklappen."
+   "id": 1,
+   "q": "Hvor lages hormonene fra hypofysens baklapp?",
+   "a": "I <b>hypotalamus</b>. De fraktes ned i nervefibrer og skilles ut fra baklappen."
   },
   {
+   "id": 2,
    "q": "Veksthormon (GH)",
-   "a": "<b>Lengdevekst</b> og <b>proteinsyntese</b>. Hos voksne øker det <b>blodglukosen</b>. Leveren lager IGF."
+   "a": "Fra forlappen. Stimulerer <b>lengdevekst</b> og <b>proteinsyntese</b>."
   },
   {
+   "id": 3,
    "q": "ACTH",
-   "a": "Øker <b>kortisol</b> fra binyrebarken.<br><br>(ACTH kommer fra hypofysens forlapp. Ved stress øker ACTH og dermed kortisol.)"
+   "a": "Fra forlappen. Øker utskillelsen av <b>kortisol</b> fra binyrebarken."
   },
   {
+   "id": 4,
    "q": "TSH",
-   "a": "Øker <b>T3 og T4</b> fra skjoldkjertelen.<br><br>(TSH kommer fra hypofysens forlapp og styres av TRH fra hypotalamus.)"
+   "a": "Fra forlappen. Øker utskillelsen av <b>T4 og T3</b> fra skjoldkjertelen."
   },
   {
+   "id": 5,
    "q": "FSH",
-   "a": "Kvinner: <b>eggmodning</b>, østrogen. Menn: <b>sædcelleproduksjon</b>."
+   "a": "Fra forlappen.<br>Kvinner: <b>eggmodning</b> og økt østrogenutskillelse.<br>Menn: produksjon og modning av <b>sædceller</b>."
   },
   {
+   "id": 6,
    "q": "LH",
-   "a": "Kvinner: <b>eggløsning</b>. Menn: <b>testosteron</b>.<br><br>(LH-toppen midt i syklusen utløser eggløsningen. Hos menn stimulerer LH Leydigcellene i testiklene.)"
+   "a": "Fra forlappen.<br>Kvinner: <b>eggløsning</b> og økt østrogen- og progesteronutskillelse.<br>Menn: økt <b>testosteronutskillelse</b>."
   },
   {
+   "id": 7,
    "q": "Prolaktin",
-   "a": "<b>Produksjon</b> av brystmelk.<br><br>(Prolaktin kommer fra hypofysens forlapp og øker etter fødselen. Oksytocin sørger for at melken drives ut.)"
+   "a": "Fra forlappen. Stimulerer <b>produksjonen av brystmelk</b>."
   },
   {
+   "id": 8,
    "q": "Oksytocin",
-   "a": "<b>Rier</b> under fødsel og <b>utdrivning</b> av brystmelk.<br><br>(Oksytocin lages i hypotalamus og skilles ut fra hypofysens baklapp. Gir positiv tilbakekobling under fødselen.)"
+   "a": "Fra baklappen. Stimulerer <b>sammentrekning av livmoren</b> under fødsel og <b>utdrivning av brystmelk</b> ved amming."
   },
   {
-   "q": "ADH",
-   "a": "Øker <b>reabsorpsjon av vann</b> i distale tubuli og samlerør. Mindre, mer konsentrert urin."
+   "id": 9,
+   "q": "ADH (antidiuretisk hormon)",
+   "a": "Fra baklappen. Øker <b>reabsorpsjonen av vann</b> i distale tubuli og samlerør. Regulerer dermed diuresen og osmolariteten i ekstracellulærvæsken, og gjør urinen mer konsentrert."
   },
   {
-   "q": "Negativ feedback: TRH–TSH–T3/T4",
-   "a": "Høy T3/T4 <b>hemmer</b> TSH fra hypofysen og TRH fra hypotalamus → T3/T4 synker."
+   "id": 10,
+   "q": "Negativ tilbakekobling: TRH, TSH og T3/T4",
+   "a": "Hypotalamus skiller ut TRH → hypofysens forlapp skiller ut TSH → skjoldkjertelen skiller ut T3/T4.<br>Høyt nivå av T3/T4 <b>hemmer</b> hypotalamus og hypofysen, så mindre TRH og TSH skilles ut."
   },
   {
-   "q": "For lite tyroksin: hva skjer med TSH?",
-   "a": "TSH <b>øker</b>.<br><br>(Negativ tilbakekobling: lite tyroksin gir mindre hemming av hypofysen, så den skiller ut mer TSH.)"
+   "id": 11,
+   "q": "For lite T3/T4: hva skjer med TSH?",
+   "a": "TSH <b>øker</b>, fordi den hemmende tilbakekoblingen blir svakere."
   },
   {
-   "q": "Hypotyreose vs. hypertyreose: TSH",
-   "a": "Hypotyreose: lav T3/T4, <b>høy TSH</b>. Hypertyreose: høy T3/T4, <b>lav TSH</b>."
-  },
-  {
-   "q": "Positiv feedback i hormonsystemet",
-   "a": "<b>Eggløsningen</b> (østrogen → LH-topp) og <b>fødsel</b> (oksytocin)."
-  },
-  {
-   "q": "Akromegali og gigantisme",
-   "a": "For mye GH. Hos voksne: akromegali (bredde). Før lukking av epifyseskivene: gigantisme."
+   "id": 13,
+   "q": "Positiv tilbakekobling i hormonsystemet",
+   "a": "Under <b>fødsel</b>: trykk mot livmorhalsen gir mer oksytocin, som gir kraftigere rier, som gir mer trykk."
   }
  ],
  "deep": [

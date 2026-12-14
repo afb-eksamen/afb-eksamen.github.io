@@ -2,28 +2,34 @@
  "title": "Kretsløpene",
  "flash": [
   {
+   "id": 0,
    "q": "Det store kretsløpet",
-   "a": "Venstre ventrikkel<br>→ <b>aortaklaffen</b><br>→ aorta (hovedpulsåren)<br>→ arterier<br>→ arterioler<br>→ <b>vevskapillærer</b><br>→ venoler<br>→ vener<br>→ v. cava (hulvenen)<br>→ høyre atrium (forkammer)<br>→ <b>trikuspidal</b><br>→ høyre ventrikkel."
+   "a": "Venstre ventrikkel → aortaklaffen → <b>aorta</b> → arterier → arterioler → <b>vevskapillærer</b> → venoler → vener → <b>øvre og nedre hulvene</b> → høyre atrium."
   },
   {
+   "id": 1,
    "q": "Lungekretsløpet",
-   "a": "Høyre ventrikkel → <b>pulmonalklaffen</b> → lungearterier (a. pulmonalis) → <b>lungekapillærer</b> → lungevener → venstre atrium (forkammer) → <b>mitral</b> → venstre ventrikkel."
+   "a": "Høyre ventrikkel → pulmonalklaffen → <b>lungearterien</b> → <b>lungekapillærene</b> → <b>lungevenene</b> → venstre atrium."
   },
   {
+   "id": 2,
    "q": "Hvor er blodet oksygenrikt?",
-   "a": "Fra lungekapillærene → <b>lungevenene</b> → venstre hjerte → <b>aorta (hovedpulsåren), arterier, arterioler</b> → til vevskapillærene."
+   "a": "Fra lungekapillærene, i <b>lungevenene</b>, venstre side av hjertet, <b>aorta</b>, arteriene og arteriolene ut til vevskapillærene."
   },
   {
+   "id": 3,
    "q": "Hvor er blodet oksygenfattig?",
-   "a": "Fra vevskapillærene → venoler, vener → <b>v. cava</b> (hulvenen) → høyre hjerte → <b>lungearteriene</b> (a. pulmonalis)."
+   "a": "Fra vevskapillærene, i venolene, venene, <b>hulvenene</b>, høyre side av hjertet og <b>lungearterien</b>."
   },
   {
-   "q": "Arterier og vener: definisjon",
-   "a": "Arterier går <b>fra</b> hjertet, vener <b>til</b> hjertet, uansett oksygeninnhold."
+   "id": 4,
+   "q": "Arterier og vener",
+   "a": "<b>Arterier</b> fører blod <b>fra</b> hjertet, <b>vener</b> fører blod <b>til</b> hjertet, uansett hvor mye oksygen blodet har."
   },
   {
-   "q": "Oksygenrikt eller fattig: a. pulmonalis (lungearterien), aorta (hovedpulsåren), a. cerebri media, v. cava (hulvenen)",
-   "a": "Rikt: <b>aorta (hovedpulsåren), a. cerebri media</b>. Fattig: <b>a. pulmonalis (lungearterien), v. cava</b> (hulvenen)."
+   "id": 5,
+   "q": "Hvorfor har lungearterien oksygenfattig blod?",
+   "a": "Den går <b>fra hjertet</b> (derfor arterie), men fører blod som kommer fra kroppen og skal til lungene for å hente oksygen."
   }
  ],
  "deep": [

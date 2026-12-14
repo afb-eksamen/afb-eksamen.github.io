@@ -9,12 +9,22 @@
   {
    "id": 1,
    "q": "Når skilles insulin ut?",
-   "a": "Skilles ut når blodglukosen <b>stiger</b>. Senker blodglukosen:<br>• Muskel- og fettceller <b>tar opp glukose</b><br>• Lagring av glukose som <b>glykogen</b> i lever og muskler<br>• Økt <b>proteinsyntese</b><br>• Økt dannelse og lagring av <b>triglyserider</b>"
+   "a": "Når blodglukosen <b>stiger</b>, f.eks. etter et måltid."
   },
   {
    "id": 2,
    "q": "Når skilles glukagon ut?",
-   "a": "Skilles ut når blodglukosen er <b>lav</b>. Øker blodglukosen:<br>• Bryter ned <b>glykogen til glukose</b> i leveren<br>• Stimulerer <b>glukoneogenesen</b> (glukose fra aminosyrer) i leveren<br>• Stimulerer <b>fettnedbryting</b>"
+   "a": "Når blodglukosen er <b>lav</b>, f.eks. mellom måltider og ved faste."
+  },
+  {
+   "id": "n1",
+   "q": "Hva er virkningene når insulin skilles ut?",
+   "a": "Insulin <b>senker</b> blodglukosen:<br>• Muskel- og fettceller <b>tar opp glukose</b><br>• Lagring av glukose som <b>glykogen</b> i lever og muskler<br>• Økt <b>proteinsyntese</b><br>• Økt dannelse og lagring av <b>triglyserider</b>"
+  },
+  {
+   "id": "n2",
+   "q": "Hva er virkningene når glukagon skilles ut?",
+   "a": "Glukagon <b>øker</b> blodglukosen:<br>• Bryter ned <b>glykogen til glukose</b> i leveren<br>• Stimulerer <b>glukoneogenesen</b> (glukose fra aminosyrer) i leveren<br>• Stimulerer <b>fettnedbryting</b>"
   },
   {
    "id": 3,

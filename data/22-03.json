@@ -3,42 +3,42 @@
  "flash": [
   {
    "id": 0,
-   "q": "Vulva",
+   "q": "Hva er vulva?",
    "a": "Samlebetegnelse for kvinnens <b>ytre kjønnsorganer</b>: de ytre og indre kjønnsleppene, klitoris og åpningene til urinrøret og skjeden."
   },
   {
    "id": 1,
-   "q": "Kvinnens ytre og indre kjønnsorganer",
+   "q": "Hva er kvinnens ytre og indre kjønnsorganer?",
    "a": "<b>Ytre</b>: de ytre og indre kjønnsleppene og klitoris.<br><b>Indre</b>: skjeden (vagina), livmoren (uterus), egglederne og eggstokkene (ovaria)."
   },
   {
    "id": 2,
-   "q": "Skjeden (vagina)",
+   "q": "Hva er skjeden (vagina), og hva er funksjonene?",
    "a": "Muskelrør fra vulva til livmorhalsen. Tar imot sæden og er <b>fødselskanal</b>. Den sure pH-en beskytter mot infeksjoner."
   },
   {
    "id": 3,
-   "q": "Livmorhalsen (cervix uteri) og livmortappen (portio)",
+   "q": "Hva er livmorhalsen (cervix uteri) og livmortappen (portio)?",
    "a": "Livmorhalsen er den nederste delen av livmoren. Livmortappen er den nederste delen av livmorhalsen, som stikker ned i skjeden."
   },
   {
    "id": 4,
-   "q": "Livmorveggens tre lag",
+   "q": "Hvilke tre lag har livmorveggen, og hva er funksjonen til hvert lag?",
    "a": "<b>Endometriet</b>: slimhinnen, der det befruktede egget fester seg.<br><b>Myometriet</b>: glatt muskulatur, som gir rier.<br><b>Perimetriet</b>: ytterste lag (bukhinne)."
   },
   {
    "id": 7,
-   "q": "Livmoren (uterus)",
+   "q": "Hvor ligger livmoren (uterus), og hva er funksjonen?",
    "a": "Hult muskelorgan i bekkenet, bak urinblæren. Her <b>fester det befruktede egget seg</b>, og <b>fosteret vokser</b>."
   },
   {
    "id": 5,
-   "q": "Egglederne (tubae uterinae)",
+   "q": "Hva er funksjonen til egglederne (tubae uterinae)?",
    "a": "Går fra eggstokkene til livmoren og <b>fanger opp egget</b> ved eggløsningen. <b>Befruktningen</b> skjer vanligvis her."
   },
   {
    "id": 6,
-   "q": "Eggstokkene (ovaria)",
+   "q": "Hvor ligger eggstokkene (ovaria), og hva lager de?",
    "a": "Ligger på hver side av livmoren. Lager <b>eggceller</b>, <b>østrogen</b> og <b>progesteron</b>."
   }
  ],

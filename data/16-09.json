@@ -18,22 +18,22 @@
   },
   {
    "id": 4,
-   "q": "Fettløselige vitaminer",
+   "q": "Hvilke vitaminer er fettløselige, og hvordan absorberes de?",
    "a": "<b>A, D, E og K</b>. De absorberes <b>sammen med fett</b>, via miceller og kylomikroner."
   },
   {
    "id": 5,
-   "q": "Vannløselige vitaminer",
+   "q": "Hvilke vitaminer er vannløselige, og hvor absorberes de?",
    "a": "<b>Folsyre</b> og andre B-vitaminer, og <b>vitamin C</b>, absorberes i tynntarmen. Unntaket er <b>B12</b>, som tas opp i siste del av ileum med intrinsisk faktor."
   },
   {
    "id": 6,
-   "q": "Folsyre og B12",
+   "q": "Hvorfor trenger kroppen folsyre og B12, og hva gir mangel?",
    "a": "Trengs for å lage <b>DNA</b> og dermed for celledeling, blant annet i beinmargen når nye <b>erytrocytter</b> lages. Mangel gir anemi med store røde blodceller."
   },
   {
    "id": 8,
-   "q": "Jern: opptak, transport og lagring",
+   "q": "Hvor tas jern opp, og hvordan fraktes og lagres det?",
    "a": "Tas opp i <b>tynntarmen</b> (mest i duodenum). Fraktes i blodet bundet til <b>transferrin</b>. Lagres som <b>ferritin</b>, blant annet i leveren."
   },
   {

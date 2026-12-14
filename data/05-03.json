@@ -8,57 +8,57 @@
   },
   {
    "id": 1,
-   "q": "Kollagen og elastin",
+   "q": "Hva er funksjonen til kollagen og elastin?",
    "a": "<b>Kollagen</b> gir styrke, <b>elastin</b> gir elastisitet.<br><br>(Kollagen finnes i sener og leddbånd, elastin i huden, lungene og store arterier.)"
   },
   {
    "id": 2,
-   "q": "Løst vs. fast bindevev",
+   "q": "Hva er forskjellen på løst og fast bindevev?",
    "a": "<b>Løst:</b> liten styrke, under slimhinner. <b>Fast:</b> mye kollagen, stor styrke, <b>sener og leddbånd</b>."
   },
   {
    "id": 3,
-   "q": "Bruskvev",
+   "q": "Hva kjennetegner bruskvev?",
    "a": "Slitesterkt, elastisk, stor styrke. <b>Ingen blodårer</b>, får næring ved diffusjon og gror dårlig."
   },
   {
    "id": 4,
-   "q": "Beinvev",
+   "q": "Hvorfor er beinvev hardt?",
    "a": "Hardt fordi kollagenet er mineralisert med <b>Ca²⁺ og PO₄³⁻</b>. <b>Har blodårer.</b>"
   },
   {
    "id": 5,
-   "q": "Fettvev",
+   "q": "Hvilke celler består fettvev av, og hva er funksjonene?",
    "a": "<b>Adipocytter</b>. Energilager, støtdemping, isolasjon."
   },
   {
    "id": 6,
-   "q": "Hyalin brusk",
+   "q": "Hvor i kroppen finnes hyalin brusk?",
    "a": "Leddbrusk, ribbebrusk, luftrøret (trachea), <b>epifyseskivene</b>."
   },
   {
    "id": 7,
-   "q": "Elastisk brusk",
+   "q": "Hvor i kroppen finnes elastisk brusk?",
    "a": "Ørebrusk, ytre øregang, epiglottis (strupelokket)."
   },
   {
    "id": 8,
-   "q": "Fiberbrusk",
+   "q": "Hva kjennetegner fiberbrusk, og hvor finnes den?",
    "a": "Tåler store belastninger: <b>mellomvirvelskiver</b>, menisker, symfysen. Ikke perikondrium."
   },
   {
    "id": 9,
-   "q": "Osteoblaster",
+   "q": "Hva gjør osteoblastene?",
    "a": "<b>Bygger</b> beinvev.<br><br>(«b for bygger». De legger ned kollagen og mineraler, f.eks. når et brudd gror.)"
   },
   {
    "id": 10,
-   "q": "Osteoklaster",
+   "q": "Hva gjør osteoklastene?",
    "a": "<b>Bryter ned</b> beinvev («k for knuser»)."
   },
   {
    "id": 11,
-   "q": "Osteocytter",
+   "q": "Hva gjør osteocyttene?",
    "a": "<b>Vedlikeholder</b> beinsubstansen.<br><br>(Osteocytter er osteoblaster som har murt seg inne i beinet.)"
   },
   {

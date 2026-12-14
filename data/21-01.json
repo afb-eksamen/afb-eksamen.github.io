@@ -2,27 +2,27 @@
  "title": "Muskeltyper og funksjoner",
  "flash": [
   {
-   "q": "Skjelettmuskulatur",
+   "q": "Hva kjennetegner skjelettmuskulatur, og hvor finnes den?",
    "a": "<b>Tverrstripet</b>, <b>viljestyrt</b>, somatisk-motorisk. Festet til skjelettet, diafragma (mellomgulvet), tungen."
   },
   {
-   "q": "Glatt muskulatur",
+   "q": "Hva kjennetegner glatt muskulatur, og hvor finnes den?",
    "a": "Ikke tverrstripet, <b>ikke viljestyrt</b>. Autonomt og hormoner. Tarm, bronkier, blodårer, urinblære, indre lukkemuskel."
   },
   {
-   "q": "Hjertemuskulatur",
+   "q": "Hva kjennetegner hjertemuskulatur?",
    "a": "<b>Tverrstripet</b>, ikke viljestyrt. Egen pacemaker, påvirkes av det autonome."
   },
   {
-   "q": "Glatt muskel: spesielt",
+   "q": "Hva er spesielt med glatt muskulatur?",
    "a": "Kan holde spenning lenge uten å bli sliten, bruker lite energi."
   },
   {
-   "q": "Musklenes funksjoner",
+   "q": "Hva er musklenes funksjoner?",
    "a": "<b>Bevegelse</b>, <b>holdning</b>, støtte og beskyttelse, <b>lukkemuskler</b>, <b>peristaltikk</b>, <b>regulering av blodstrøm</b>, <b>varme</b>, <b>ventilasjon</b>."
   },
   {
-   "q": "Glatt muskulaturs funksjoner",
+   "q": "Hva er funksjonene til glatt muskulatur?",
    "a": "Lukkemuskler, peristaltikk, blodårenes diameter og blodtrykk, luftveienes diameter."
   }
  ],

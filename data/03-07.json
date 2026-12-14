@@ -8,7 +8,7 @@
   },
   {
    "id": 1,
-   "q": "Negativ tilbakekobling: tre ledd",
+   "q": "Hvilke tre ledd har en negativ tilbakekobling?",
    "a": "<b>Reseptor</b> (registrerer) → <b>kontrollsenter</b> (sammenlikner med settpunkt) → <b>effektor</b> (retter opp)."
   },
   {
@@ -18,7 +18,7 @@
   },
   {
    "id": 3,
-   "q": "Eksempler på positiv tilbakekobling",
+   "q": "Gi eksempler på positiv tilbakekobling i kroppen.",
    "a": "<b>Rier under fødsel</b> (oksytocin) og <b>blodkoagulasjon</b>."
   },
   {
@@ -38,7 +38,7 @@
   },
   {
    "id": "n1",
-   "q": "Eksempler på homeostatiske mekanismer",
+   "q": "Gi eksempler på homeostatiske mekanismer.",
    "a": "Regulering av <b>kroppstemperatur</b>, <b>blodtrykk</b>, <b>pH</b>, <b>blodglukose</b>, <b>blodgasser</b> (O₂ og CO₂) og blodets <b>osmolaritet</b>."
   }
  ],

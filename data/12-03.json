@@ -8,7 +8,7 @@
   },
   {
    "id": 1,
-   "q": "Erytropoietin (EPO)",
+   "q": "Hva er erytropoietin (EPO), hvor lages det, og hva gjør det?",
    "a": "Hormon som lages i <b>nyrene</b> når O₂-innholdet i blodet er lavt. Stimulerer rød beinmarg til å lage flere erytrocytter."
   },
   {
@@ -18,7 +18,7 @@
   },
   {
    "id": 3,
-   "q": "Levetiden til erytrocytter",
+   "q": "Hvor lenge lever en erytrocytt, og hvorfor?",
    "a": "Ca. <b>120 dager</b>. De har ingen cellekjerne og kan ikke reparere seg selv."
   },
   {
@@ -28,17 +28,17 @@
   },
   {
    "id": 5,
-   "q": "Bilirubin",
+   "q": "Hva er bilirubin, og hvordan skilles det ut?",
    "a": "Gult fargestoff og <b>avfallsstoff fra hemoglobin</b>. Fraktes til leveren, <b>konjugeres</b> der (blir vannløselig) og skilles ut med gallen."
   },
   {
    "id": 6,
-   "q": "Gulsott (ikterus)",
+   "q": "Hva er gulsott (ikterus)?",
    "a": "Bilirubin hoper seg opp i blodet, så huden og øyehvitene blir gule."
   },
   {
    "id": 9,
-   "q": "Hemoglobinets oppbygning",
+   "q": "Hvordan er hemoglobin bygd opp?",
    "a": "Fire proteinkjeder (globin) og fire <b>hemgrupper</b>, hver med ett jernatom som kan binde ett O₂-molekyl."
   },
   {

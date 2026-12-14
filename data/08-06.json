@@ -8,12 +8,12 @@
   },
   {
    "id": 1,
-   "q": "Insulin",
+   "q": "Når skilles insulin ut, og hvordan senker det blodglukosen?",
    "a": "Skilles ut når blodglukosen <b>stiger</b>. Senker blodglukosen:<br>• Muskel- og fettceller <b>tar opp glukose</b><br>• Lagring av glukose som <b>glykogen</b> i lever og muskler<br>• Økt <b>proteinsyntese</b><br>• Økt dannelse og lagring av <b>triglyserider</b>"
   },
   {
    "id": 2,
-   "q": "Glukagon",
+   "q": "Når skilles glukagon ut, og hvordan øker det blodglukosen?",
    "a": "Skilles ut når blodglukosen er <b>lav</b>. Øker blodglukosen:<br>• Bryter ned <b>glykogen til glukose</b> i leveren<br>• Stimulerer <b>glukoneogenesen</b> (glukose fra aminosyrer) i leveren<br>• Stimulerer <b>fettnedbryting</b>"
   },
   {
@@ -23,12 +23,12 @@
   },
   {
    "id": 5,
-   "q": "Glykogen og glukagon",
+   "q": "Hva er forskjellen på glykogen og glukagon?",
    "a": "<b>Glykogen</b> er lagret glukose. <b>Glukagon</b> er hormonet som får leveren til å bryte ned glykogenet."
   },
   {
    "id": 6,
-   "q": "Glykogenolyse og glukoneogenese",
+   "q": "Hva er forskjellen på glykogenolyse og glukoneogenese?",
    "a": "<b>Glykogenolyse</b>: glykogen brytes ned til glukose.<br><b>Glukoneogenese</b>: ny glukose lages, for eksempel fra aminosyrer."
   },
   {

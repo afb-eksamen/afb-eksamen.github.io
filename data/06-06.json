@@ -10,15 +10,15 @@
    "a": "<b>31 par</b>, ett fra hvert segment.<br><br>(8 cervikale, 12 torakale, 5 lumbale, 5 sakrale og 1 coccygeal.)"
   },
   {
-   "q": "Bakre (dorsal) rot",
+   "q": "Hvilke nervefibrer går i bakre (dorsale) rot?",
    "a": "<b>Sensoriske</b> fibrer <b>inn</b> til ryggmargen. Cellekroppene i spinalgangliet."
   },
   {
-   "q": "Fremre (ventral) rot",
+   "q": "Hvilke nervefibrer går i fremre (ventrale) rot?",
    "a": "<b>Motoriske</b> (og autonome) fibrer <b>ut</b>."
   },
   {
-   "q": "Huskeregel for røttene",
+   "q": "Hvordan kan du huske hva som går i bakre og fremre rot?",
    "a": "<b>D</b>orsal = <b>D</b>ata inn. <b>V</b>entral = <b>V</b>irker ut."
   }
  ],

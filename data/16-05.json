@@ -3,7 +3,7 @@
  "flash": [
   {
    "id": 0,
-   "q": "Bukspyttkjertelen (pankreas): eksokrin og endokrin",
+   "q": "Hva er den eksokrine og den endokrine delen av bukspyttkjertelen (pankreas), og hva lager de?",
    "a": "<b>Eksokrin</b> (det meste av kjertelen): lager bukspytt, som går via pankreasgangen til tolvfingertarmen.<br><b>Endokrin</b> (de langerhanske øyene): lager insulin og glukagon til blodet."
   },
   {
@@ -13,7 +13,7 @@
   },
   {
    "id": 3,
-   "q": "Leverens blodforsyning",
+   "q": "Hvilke blodårer forsyner leveren med blod?",
    "a": "• <b>Arteria hepatica</b>: oksygenrikt blod<br>• <b>Portvenen (vena portae)</b>: blod med vannløselige næringsstoffer fra tarmen"
   },
   {
@@ -23,27 +23,27 @@
   },
   {
    "id": "n1",
-   "q": "Leveren og blodsukkeret",
+   "q": "Hvordan bidrar leveren til å holde blodsukkeret stabilt?",
    "a": "• <b>Lagrer glykogen</b> og frigjør glukose ved behov, så blodsukkeret holdes stabilt<br>• Kan lage glukose av aminosyrer (<b>glukoneogenese</b>)<br>• Ved mangel på glukose lager den <b>ketonlegemer</b>, som nervecellene kan bruke til energi"
   },
   {
    "id": "n2",
-   "q": "Leveren som «renseanlegg»",
+   "q": "Hvordan fungerer leveren som «renseanlegg»?",
    "a": "• Enzymer <b>omformer og inaktiverer</b> hormoner, legemidler og giftstoffer<br>• <b>Konjugering</b>: fettløselige stoffer (f.eks. bilirubin) gjøres vannløselige, så de kan skilles ut i urin eller galle"
   },
   {
    "id": "n4",
-   "q": "Leveren: omdanning og lagring",
+   "q": "Hva omdanner og lagrer leveren?",
    "a": "• Omdanner <b>ammoniakk til urinstoff</b> (urea), som skilles ut med urinen<br>• <b>Lagrer</b> glykogen, jern, vitamin B12 og de fettløselige vitaminene (A, D, E og K)"
   },
   {
    "id": "n3",
-   "q": "LDL og HDL",
+   "q": "Hva frakter LDL og HDL, og hvor?",
    "a": "Kolesterol fraktes i blodet med lipoproteiner.<br><b>LDL</b>: fra leveren <b>ut til cellene</b>.<br><b>HDL</b>: fra cellene <b>tilbake til leveren</b>."
   },
   {
    "id": 5,
-   "q": "Galleblæren",
+   "q": "Hvor ligger galleblæren, og hva er funksjonen?",
    "a": "Ligger <b>under leveren</b> og <b>lagrer galle</b>. Ved fettrike måltider trekker den seg sammen og tømmer gallen. Det skjer når hormonet <b>CCK</b> frigjøres fra veggen i tolvfingertarmen."
   },
   {
@@ -53,7 +53,7 @@
   },
   {
    "id": 7,
-   "q": "Gallesaltenes funksjon",
+   "q": "Hva er funksjonen til gallesaltene?",
    "a": "<b>Emulgerer fett</b>: deler det i små dråper, så lipase får større overflate å virke på.<br>Danner også miceller som frakter fettsyrene til tarmepitelet.<br>Gallesaltene bryter ikke ned fett selv."
   }
  ],

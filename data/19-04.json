@@ -2,19 +2,19 @@
  "title": "Sansing og temperaturregulering i huden",
  "flash": [
   {
-   "q": "Hudens sansereseptorer",
+   "q": "Hvilke sansereseptorer finnes i huden?",
    "a": "<b>Mekanoreseptorer</b> (berøring, trykk), <b>nociseptorer</b> (smerte, frie nerveender), <b>termoreseptorer</b> (varme, kulde)."
   },
   {
-   "q": "Huden når vi er for varme",
+   "q": "Hva skjer i huden når vi er for varme?",
    "a": "Arteriolene <b>utvides</b> og vi <b>svetter</b>.<br><br>(Mer varmt blod til huden gir varmetap, og svetten kjøler ved fordampning.)"
   },
   {
-   "q": "Huden når vi er for kalde",
+   "q": "Hva skjer i huden når vi er for kalde?",
    "a": "Arteriolene <b>trekker seg sammen</b>, ingen svette.<br><br>(Mindre blod til huden holder varmen inne. Huden blir blek og kald, og vi kan skjelve.)"
   },
   {
-   "q": "Svette",
+   "q": "Hva er funksjonen til svette, og hva inneholder den?",
    "a": "Viktig for temperaturreguleringen. Styres av <b>sympatikus</b>, er salt og litt surt, ikke rent vann."
   }
  ],

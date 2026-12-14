@@ -2,7 +2,7 @@
  "title": "Basalmetabolisme og energibalanse",
  "flash": [
   {
-   "q": "Basalmetabolisme",
+   "q": "Hva er basalmetabolisme, og hvor stor er den per døgn?",
    "a": "Energien kroppen bruker i <b>fullstendig hvile</b> (våken, fastende, behagelig temperatur) for å holde seg i live. Ca. 6–8 MJ per døgn."
   },
   {
@@ -10,11 +10,11 @@
    "a": "<b>Alder</b> (synker), <b>kjønn</b> (høyere hos menn), <b>kroppsvekt</b>, <b>kroppssammensetning</b> (muskler bruker mer enn fett), <b>tyreoideahormoner</b> (øker)."
   },
   {
-   "q": "Energibalanse",
+   "q": "Hva er energibalanse?",
    "a": "<b>Energi inn = muskelaktivitet + varme + lagret energi.</b>"
   },
   {
-   "q": "Tyroksin og basalmetabolisme",
+   "q": "Hvordan påvirker tyroksin basalmetabolismen?",
    "a": "Tyroksin <b>stimulerer basalmetabolismen</b> i de fleste vev."
   }
  ],

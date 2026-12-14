@@ -3,22 +3,22 @@
  "flash": [
   {
    "id": 0,
-   "q": "Hudens fem barrierefunksjoner",
+   "q": "Hvilke fem barrierefunksjoner har huden?",
    "a": "<b>Hornlaget</b> (slitesterkt, vannavstøtende), epidermis (overhuden) <b>stenger ute</b> stoffer og mikrober, <b>talg</b>, <b>lav pH</b> (ca. 5,5), <b>normalflora</b>."
   },
   {
    "id": 1,
-   "q": "Talg",
+   "q": "Hva er funksjonen til talg?",
    "a": "Gjør huden myk og vannavstøtende, <b>forsterker barrieren</b>."
   },
   {
    "id": 2,
-   "q": "Hudens pH",
+   "q": "Hva er hudens pH, og hvorfor er det viktig?",
    "a": "<b>Lav</b> (ca. 5,5), beskytter mot mikrober."
   },
   {
    "id": 3,
-   "q": "Normalfloraen",
+   "q": "Hvordan beskytter normalfloraen huden?",
    "a": "<b>Utkonkurrerer</b> patogene mikroorganismer.<br><br>(Bakteriene på huden tar plassen og næringen, så sykdomsfremkallende mikrober ikke får fotfeste.)"
   },
   {
@@ -28,12 +28,12 @@
   },
   {
    "id": 5,
-   "q": "Subcutis (underhuden) beskytter",
+   "q": "Hvordan beskytter subcutis (underhuden)?",
    "a": "Fettlaget <b>tar av for støt</b>, beskytter mot <b>trykk</b> og <b>isolerer</b>."
   },
   {
    "id": 6,
-   "q": "Hudens funksjoner",
+   "q": "Hva er hudens funksjoner?",
    "a": "Beskyttelse, hindrer væsketap, temperaturregulering, sansing, vitamin D, utskillelse (svette), immunforsvar."
   }
  ],

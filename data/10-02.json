@@ -3,37 +3,37 @@
  "flash": [
   {
    "id": 0,
-   "q": "Trikuspidalklaffen",
+   "q": "Hvor ligger trikuspidalklaffen?",
    "a": "AV-klaff mellom <b>høyre atrium og høyre ventrikkel</b>."
   },
   {
    "id": 1,
-   "q": "Mitralklaffen (bikuspidalklaffen)",
+   "q": "Hvor ligger mitralklaffen (bikuspidalklaffen)?",
    "a": "AV-klaff mellom <b>venstre atrium og venstre ventrikkel</b>."
   },
   {
    "id": 2,
-   "q": "Pulmonalklaffen",
+   "q": "Hvor ligger pulmonalklaffen?",
    "a": "Lommeklaff mellom <b>høyre ventrikkel og lungearterien</b> (truncus pulmonalis)."
   },
   {
    "id": 3,
-   "q": "Aortaklaffen",
+   "q": "Hvor ligger aortaklaffen?",
    "a": "Lommeklaff mellom <b>venstre ventrikkel og aorta</b>."
   },
   {
    "id": "n1",
-   "q": "Hjerteklaffenes funksjon",
+   "q": "Hva er funksjonen til hjerteklaffene?",
    "a": "Klaffene sørger for at blodet bare strømmer <b>én vei</b>.<br>For eksempel lukkes trikuspidalklaffen når høyre ventrikkel trekker seg sammen, så blodet går ut i lungearterien og ikke tilbake til høyre atrium."
   },
   {
    "id": 4,
-   "q": "Første hjertelyd",
+   "q": "Hva lager den første hjertelyden, og når kommer den?",
    "a": "<b>AV-klaffene lukkes</b> (trikuspidal- og mitralklaffen), i starten av systolen."
   },
   {
    "id": 5,
-   "q": "Andre hjertelyd",
+   "q": "Hva lager den andre hjertelyden, og når kommer den?",
    "a": "<b>Aorta- og pulmonalklaffen lukkes</b>, i starten av diastolen."
   },
   {
@@ -48,7 +48,7 @@
   },
   {
    "id": 8,
-   "q": "Lungevenene (venae pulmonales)",
+   "q": "Hva er lungevenene (venae pulmonales), og hvor fører de blodet?",
    "a": "<b>Fire</b> vener som fører oksygenrikt blod fra lungene til <b>venstre atrium</b>."
   },
   {

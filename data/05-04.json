@@ -8,22 +8,22 @@
   },
   {
    "id": 1,
-   "q": "Glatt muskelvev",
+   "q": "Hva kjennetegner glatt muskelvev, og hvor finnes det?",
    "a": "<b>Ikke tverrstripet, ikke viljestyrt.</b> Indre organer og blodårer. Styres av det <b>autonome</b> nervesystemet."
   },
   {
    "id": 2,
-   "q": "Skjelettmuskelvev",
+   "q": "Hva kjennetegner skjelettmuskelvev?",
    "a": "<b>Tverrstripet, viljestyrt.</b> Bevegelsesapparatet. Styres av det <b>motoriske</b> nervesystemet. Mange cellekjerner per celle."
   },
   {
    "id": 3,
-   "q": "Hjertemuskelvev",
+   "q": "Hva kjennetegner hjertemuskelvev?",
    "a": "<b>Tverrstripet, ikke viljestyrt.</b> Bare i hjertet. Autonomt + egen pacemaker."
   },
   {
    "id": 4,
-   "q": "Nevn fire funksjoner muskelvev har",
+   "q": "Nevn fire funksjoner muskelvev har.",
    "a": "Bevegelse, holdning, <b>varmeproduksjon</b> (skjelving), hjertets pumpe, peristaltikk, regulering av blodårenes diameter."
   },
   {

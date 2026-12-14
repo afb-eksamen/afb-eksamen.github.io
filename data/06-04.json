@@ -3,7 +3,7 @@
  "flash": [
   {
    "id": 0,
-   "q": "Hjernehinnene fra utsiden og inn",
+   "q": "Hvilke hjernehinner har vi, fra utsiden og inn?",
    "a": "<b>Dura mater</b> (den harde hjernehinnen) → <b>araknoidea</b> (spindelvevshinnen) → <b>pia mater</b> («DAP»)."
   },
   {
@@ -13,12 +13,12 @@
   },
   {
    "id": 2,
-   "q": "Epiduralrommet",
+   "q": "Hvor ligger epiduralrommet?",
    "a": "Mellom <b>knokkelen (kraniet/virvlene) og dura mater</b> (den harde hjernehinnen). Her settes epiduralbedøvelse."
   },
   {
    "id": 3,
-   "q": "Subduralrommet",
+   "q": "Hvor ligger subduralrommet?",
    "a": "Mellom <b>dura og araknoidea</b> (spindelvevshinnen)."
   },
   {
@@ -33,12 +33,12 @@
   },
   {
    "id": 6,
-   "q": "Cerebrospinalvæskens funksjoner",
+   "q": "Hva er funksjonene til cerebrospinalvæsken?",
    "a": "<b>Støtdemping</b> (hjernen flyter), <b>ernæring</b> og <b>volumbuffer</b>."
   },
   {
    "id": 7,
-   "q": "Blod-hjerne-barrierens oppbygning",
+   "q": "Hvordan er blod-hjerne-barrieren bygd opp?",
    "a": "<b>Tette forbindelser mellom endotelcellene</b> i hjernens kapillærer, og <b>utløpere fra gliaceller</b> (astrocytter) som omgir kapillærveggen."
   },
   {
@@ -48,7 +48,7 @@
   },
   {
    "id": 9,
-   "q": "Blod-hjerne-barrierens funksjon",
+   "q": "Hva er funksjonen til blod-hjerne-barrieren?",
    "a": "<b>Hindrer uønskede stoffer</b> (og mikrober) i å komme inn i hjernevevet."
   }
  ],

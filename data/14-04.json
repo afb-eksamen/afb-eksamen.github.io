@@ -3,22 +3,22 @@
  "flash": [
   {
    "id": 1,
-   "q": "Filtrasjon",
+   "q": "Hvordan foregår filtrasjonen i glomerulus?",
    "a": "Blodet kommer via tilførende arteriol til glomerulus. <b>Høyere hydrostatisk trykk</b> i kapillærene i glomerulus enn i Bowmans rom presser væske over i Bowmans rom."
   },
   {
    "id": 2,
-   "q": "Råurin (preurin)",
+   "q": "Hva er råurin (preurin), hvor mye lages, og hva inneholder den?",
    "a": "Filtratet i Bowmans rom: ca. <b>170–180 liter per døgn</b>.<br>Inneholder <b>ikke blodceller</b> og <b>svært lite protein</b>, men både nyttestoffer (næringsstoffer, elektrolytter) og avfallsstoffer (urinstoff, kreatinin)."
   },
   {
    "id": 3,
-   "q": "Reabsorpsjon",
+   "q": "Hva er reabsorpsjon i nyrene, og hvor skjer den?",
    "a": "De fleste nyttestoffene og <b>mesteparten av vannet</b> tas tilbake fra tubulus til blodet, i proksimale tubulus, Henles sløyfe, distale tubulus og samlerørene.<br><b>Glukose tas aktivt tilbake.</b> Avfallsstoffene blir igjen i urinen."
   },
   {
    "id": 4,
-   "q": "Sekresjon",
+   "q": "Hva er sekresjon i nyrene, og hvilke stoffer skilles ut slik?",
    "a": "Stoffer skilles ut <b>direkte fra blodet over i tubulus</b>: overskudd av <b>syre (H⁺)</b>, <b>K⁺</b> og en del <b>legemidler</b>."
   },
   {
@@ -28,17 +28,17 @@
   },
   {
    "id": 5,
-   "q": "Aldosteron i nyrene",
+   "q": "Hvordan virker aldosteron i nyrene?",
    "a": "Får distale tubulus og samlerørene til å reabsorbere <b>mer Na⁺</b>. Vann følger passivt med ved osmose. Samtidig skilles mer K⁺ ut."
   },
   {
    "id": 6,
-   "q": "ADH i nyrene",
+   "q": "Hvordan virker ADH i nyrene?",
    "a": "Gjør veggen i distale tubulus og samlerørene <b>mer gjennomtrengelig for vann</b>, så mer vann reabsorberes. Urinen blir mindre og mer konsentrert."
   },
   {
    "id": 7,
-   "q": "Fra råurin til urin per døgn",
+   "q": "Hvor mye råurin filtreres, og hvor mye urin blir det per døgn?",
    "a": "Ca. <b>170–180 L</b> filtreres, nesten alt tas tilbake, og det blir ca. <b>1,5 L</b> urin."
   },
   {

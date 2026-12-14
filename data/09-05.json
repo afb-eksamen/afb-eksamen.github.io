@@ -3,57 +3,57 @@
  "flash": [
   {
    "id": 0,
-   "q": "Tidevolum",
+   "q": "Hva er tidevolumet, og hvor stort er det?",
    "a": "Luftmengden vi puster inn og ut i <b>ett vanlig åndedrag</b>. Ca. <b>500 ml</b> hos voksne i hvile."
   },
   {
    "id": 1,
-   "q": "Dødrom",
+   "q": "Hva er dødrommet, og hvor stort er det?",
    "a": "Luften i luftveiene som <b>ikke når alveolene</b> og ikke deltar i gassutvekslingen. Ca. 150 ml."
   },
   {
    "id": 2,
-   "q": "Normal respirasjonsfrekvens",
+   "q": "Hva er normal respirasjonsfrekvens hos voksne i hvile?",
    "a": "Ca. <b>12–16</b> åndedrag per minutt hos voksne i hvile."
   },
   {
    "id": 3,
-   "q": "Vitalkapasitet",
+   "q": "Hva er vitalkapasiteten, og hvor stor er den?",
    "a": "Den største luftmengden man kan puste <b>ut</b> etter en <b>maksimal innånding</b>. Ca. 4–5 liter hos voksne."
   },
   {
    "id": 4,
-   "q": "Minuttventilasjon",
+   "q": "Hva er minuttventilasjon, og hvordan regnes den ut?",
    "a": "Tidevolum × respirasjonsfrekvens. For eksempel 0,5 L × 14 = <b>7 L/min</b>."
   },
   {
    "id": 5,
-   "q": "Alveolær ventilasjon",
+   "q": "Hva er alveolær ventilasjon, og hvordan regnes den ut?",
    "a": "Luften som faktisk når alveolene per minutt: (tidevolum − dødrom) × frekvens. For eksempel (500 − 150) × 14 = <b>4900 ml/min</b>."
   },
   {
    "id": 8,
-   "q": "Partialtrykk",
+   "q": "Hva er partialtrykk?",
    "a": "Den delen av det totale gasstrykket som <b>én gass</b> står for i en gassblanding eller væske. Gasser diffunderer fra høyt til lavt partialtrykk."
   },
   {
    "id": "n1",
-   "q": "pO₂ og pCO₂",
+   "q": "Hva betyr pO₂ og pCO₂?",
    "a": "<b>pO₂</b>: hvor høyt gasstrykk det er av <b>oksygen</b> i blodet.<br><b>pCO₂</b>: hvor høyt gasstrykk det er av <b>karbondioksid</b> i blodet."
   },
   {
    "id": 9,
-   "q": "pO₂ og pCO₂ i arterieblod",
+   "q": "Hva er normal pO₂ og pCO₂ i arterieblod?",
    "a": "pO₂ ca. <b>13 kPa</b>, pCO₂ ca. <b>5,3 kPa</b>."
   },
   {
    "id": 10,
-   "q": "pO₂ og pCO₂ i venøst blod",
+   "q": "Hva er normal pO₂ og pCO₂ i venøst blod?",
    "a": "pO₂ ca. <b>5 kPa</b>, pCO₂ ca. <b>6 kPa</b>. Blodet har gitt fra seg O₂ og tatt opp CO₂ i vevet."
   },
   {
    "id": 11,
-   "q": "Hyperventilering",
+   "q": "Hva er hyperventilering, og hva skjer med pCO₂ og pH?",
    "a": "Man puster <b>mer enn kroppens behov</b>. Mer CO₂ pustes ut, så pCO₂ i blodet synker (og pH stiger)."
   }
  ],

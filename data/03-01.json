@@ -8,42 +8,42 @@
   },
   {
    "id": 1,
-   "q": "Cellekjernen",
+   "q": "Hva er funksjonen til cellekjernen?",
    "a": "Inneholder <b>DNA</b> og styrer cellen. Transkripsjonen (DNA → mRNA) skjer her."
   },
   {
    "id": 2,
-   "q": "Mitokondrier",
+   "q": "Hva er funksjonen til mitokondriene?",
    "a": "Cellens «kraftverk». Lager det meste av <b>ATP</b> ved <b>aerob</b> forbrenning."
   },
   {
    "id": 3,
-   "q": "Ribosomer",
+   "q": "Hva er funksjonen til ribosomene, og hvor finnes de?",
    "a": "Lager <b>proteiner</b> (translasjon). Fritt i cytosol eller på kornet ER."
   },
   {
    "id": 4,
-   "q": "Kornet ER",
+   "q": "Hva kjennetegner kornet ER, og hva er funksjonen?",
    "a": "Ribosomer på overflaten. Lager proteiner som skal <b>ut av cellen</b> eller inn i membranen."
   },
   {
    "id": 5,
-   "q": "Glatt ER",
+   "q": "Hva er funksjonen til glatt ER?",
    "a": "Lager <b>lipider og steroider</b>, avgifter stoffer og lagrer <b>Ca²⁺</b> (særlig i muskelceller)."
   },
   {
    "id": 6,
-   "q": "Golgiapparatet",
+   "q": "Hva er funksjonen til golgiapparatet?",
    "a": "<b>Bearbeider, sorterer og pakker</b> proteiner i vesikler."
   },
   {
    "id": 7,
-   "q": "Lysosomer",
+   "q": "Hva er lysosomer, og hva er funksjonen deres?",
    "a": "Blærer med <b>fordøyelsesenzymer</b> som bryter ned avfall, slitte celledeler og fagocytert materiale."
   },
   {
    "id": 8,
-   "q": "Celleskjelettet",
+   "q": "Hva er celleskjelettet, og hva er funksjonen?",
    "a": "Proteintråder som gir cellen <b>form</b> og styrke, og brukes til bevegelse og transport."
   },
   {
@@ -58,7 +58,7 @@
   },
   {
    "id": 11,
-   "q": "Proteinets reise ut av cellen",
+   "q": "Hvilken vei går et protein fra genet i kjernen til det skilles ut av cellen?",
    "a": "DNA i kjernen → mRNA → <b>ribosom på kornet ER</b> → <b>golgiapparatet</b> → vesikkel → eksocytose."
   }
  ],

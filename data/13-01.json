@@ -4,37 +4,37 @@
  "flash": [
   {
    "id": 0,
-   "q": "Immunforsvarets oppgaver",
+   "q": "Hva er oppgavene til immunforsvaret?",
    "a": "1. Hindre at <b>sykdomsfremkallende (patogene) mikroorganismer</b> trenger inn, og bekjempe dem.<br>2. Fjerne <b>skadede eller døde celler</b>.<br>3. Fjerne <b>unormale celler</b> (kreftceller)."
   },
   {
    "id": 1,
-   "q": "Immunsystemets tre hovedkomponenter",
+   "q": "Hvilke tre hovedkomponenter har immunsystemet?",
    "a": "1. Det <b>ytre medfødte</b> immunforsvaret (barriereforsvaret)<br>2. Det <b>indre medfødte</b> immunforsvaret<br>3. Det <b>ervervede spesifikke</b> immunforsvaret"
   },
   {
    "id": 2,
-   "q": "Det ytre medfødte forsvaret (barriereforsvaret)",
+   "q": "Hva er det ytre medfødte forsvaret (barriereforsvaret)?",
    "a": "Prosesser og egenskaper som skal <b>hindre at mikroorganismer kommer inn</b> og formerer seg, for eksempel hel hud, slimhinner, cilier, lav pH og normalflora."
   },
   {
    "id": 3,
-   "q": "Det indre medfødte forsvaret",
+   "q": "Hva kjennetegner det indre medfødte forsvaret?",
    "a": "Angriper <b>alt som oppfattes som fremmed</b> på samme måte (generell immunreaksjon). Virker raskt, men er ikke spesifikt og har ingen hukommelse."
   },
   {
    "id": 4,
-   "q": "Det ervervede spesifikke forsvaret",
+   "q": "Hva kjennetegner det ervervede spesifikke forsvaret?",
    "a": "Angriper <b>én bestemt type mikroorganisme</b> med en reaksjon som er spesifikk for den. Tar tid første gang (1–2 uker), men gir <b>hukommelse</b>."
   },
   {
    "id": 5,
-   "q": "Antigen",
+   "q": "Hva er et antigen?",
    "a": "Et stoff eller molekyl (ofte et protein på overflaten av en mikrobe) som kan <b>stimulere og aktivere det ervervede spesifikke immunforsvaret</b>."
   },
   {
    "id": 6,
-   "q": "Eksempler på barriereforsvaret",
+   "q": "Gi eksempler på barriereforsvaret.",
    "a": "• Hel <b>hud og slimhinner</b><br>• Tørr hudoverflate<br>• <b>Normalflora</b><br>• <b>Avskalling</b> av celler i huden og tarmen<br>• <b>Lav pH</b> på huden, i skjeden og i magesekken<br>• <b>Enzymer</b> i slim, svette og tårer<br>• <b>Slim og cilier</b> i luftveiene<br>• <b>Urinstrøm</b> og tømming av urinblæren"
   },
   {
@@ -44,7 +44,7 @@
   },
   {
    "id": 8,
-   "q": "pH på huden, i skjeden og i magesekken",
+   "q": "Hva er pH på huden, i skjeden og i magesekken, og hvorfor er det viktig for forsvaret?",
    "a": "Huden ca. <b>5,5</b>, skjeden ca. <b>3,5</b> og magesekken ca. <b>1–2</b>. Det sure miljøet gir dårlige vekstvilkår, og magesyren ødelegger mikroorganismer."
   },
   {

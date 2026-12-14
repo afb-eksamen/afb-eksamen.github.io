@@ -3,7 +3,7 @@
  "flash": [
   {
    "id": 0,
-   "q": "Fordøyelsessystemets hovedoppgaver",
+   "q": "Hva er hovedoppgavene til fordøyelsessystemet?",
    "a": "1. <b>Bryte ned</b> karbohydrater, lipider, proteiner og nukleinsyrer ved hjelp av enzymer.<br>2. <b>Absorbere</b> monosakkarider, fettsyrer og kolesterol, aminosyrer, vitaminer, sporstoffer (bl.a. Fe²⁺), mineraler og vann.<br>3. <b>Skille ut og ta opp</b> væske og elektrolytter."
   },
   {
@@ -13,12 +13,12 @@
   },
   {
    "id": 2,
-   "q": "Tarmveggens fire lag, innenfra og ut",
+   "q": "Hvilke fire lag har tarmveggen, innenfra og ut?",
    "a": "<b>Mukosa</b> (slimhinnen) → <b>submukosa</b> (løst bindevev med blodårer og nerver) → <b>muscularis</b> (glatt muskulatur, indre ringformet og ytre langsgående lag) → <b>serosa</b> (ytterste lag).<br><br>(Gjelder fra og med spiserøret til og med endetarmen.)"
   },
   {
    "id": 3,
-   "q": "Peristaltikk og segmentering",
+   "q": "Hva er forskjellen på peristaltikk og segmentering?",
    "a": "<b>Peristaltikk</b>: bølger av sammentrekninger som <b>skyver innholdet framover</b>.<br><b>Segmentering</b>: ringformede sammentrekninger flere steder samtidig, som <b>blander</b> innholdet med fordøyelsessaftene uten å flytte det framover."
   },
   {
@@ -28,17 +28,17 @@
   },
   {
    "id": 4,
-   "q": "Gastrin",
+   "q": "Hvor skilles gastrin ut, og hva gjør det?",
    "a": "Skilles ut til blodet fra hormonproduserende celler i magesekken når den <b>fylles med mat</b>. Øker produksjonen av <b>saltsyre</b> og magesekkens bevegelser."
   },
   {
    "id": 5,
-   "q": "Sekretin",
+   "q": "Hvor skilles sekretin ut, og hva gjør det?",
    "a": "Skilles ut fra tolvfingertarmen (duodenum) når <b>surt mageinnhold</b> kommer dit.<br>Får bukspyttkjertelen til å skille ut bukspytt med mye <b>HCO₃⁻</b>, som nøytraliserer syren.<br>Bremser tømmingen av magesekken."
   },
   {
    "id": 6,
-   "q": "Kolecystokinin (CCK)",
+   "q": "Hvor skilles kolecystokinin (CCK) ut, og hva gjør det?",
    "a": "Skilles ut fra tolvfingertarmen (duodenum) når <b>fett og protein</b> kommer dit.<br>Får <b>galleblæren</b> til å trekke seg sammen og bukspyttkjertelen til å skille ut enzymer.<br>Bremser tømmingen av magesekken."
   }
  ],

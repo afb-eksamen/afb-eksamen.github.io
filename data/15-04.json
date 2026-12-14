@@ -3,27 +3,27 @@
  "flash": [
   {
    "id": 0,
-   "q": "Syre",
+   "q": "Hva er en syre? Gi et eksempel.",
    "a": "Et stoff som kan <b>avgi H⁺</b> (hydrogenioner). Eksempel: karbonsyre (H₂CO₃)."
   },
   {
    "id": 1,
-   "q": "Base",
+   "q": "Hva er en base? Gi et eksempel.",
    "a": "Et stoff som kan <b>ta imot H⁺</b>. Eksempel: hydrogenkarbonat (HCO₃⁻)."
   },
   {
    "id": 2,
-   "q": "Buffer",
+   "q": "Hva er en buffer?",
    "a": "Kjemiske forbindelser som <b>motvirker pH-endringer</b>: tar imot H⁺ når konsentrasjonen av H⁺ stiger, og avgir H⁺ når den synker."
   },
   {
    "id": 3,
-   "q": "pH",
+   "q": "Hva er pH, og hvordan henger den sammen med H⁺-konsentrasjonen?",
    "a": "Et uttrykk for <b>konsentrasjonen av H⁺</b>.<br>Høy H⁺-konsentrasjon gir <b>lav pH</b> (surt).<br>Lav H⁺-konsentrasjon gir <b>høy pH</b> (basisk)."
   },
   {
    "id": 4,
-   "q": "Normal pH i blodet",
+   "q": "Hva er normal pH i blodet?",
    "a": "<b>7,35–7,45</b>."
   },
   {
@@ -38,7 +38,7 @@
   },
   {
    "id": 6,
-   "q": "Hydrogenkarbonatbuffersystemet",
+   "q": "Hvordan fungerer hydrogenkarbonatbuffersystemet?",
    "a": "<b>CO₂ + H₂O ⇌ H₂CO₃ ⇌ H⁺ + HCO₃⁻</b><br>Karbonsyre (H₂CO₃) kan avgi H⁺, og HCO₃⁻ er en base som kan binde H⁺."
   },
   {

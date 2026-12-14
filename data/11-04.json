@@ -3,32 +3,32 @@
  "flash": [
   {
    "id": 0,
-   "q": "Blodtrykk (BT)",
+   "q": "Hva er blodtrykk, og hva er normalt blodtrykk hos voksne?",
    "a": "Trykket blodet utøver mot veggen i blodårene. Normalt ca. <b>120/80 mmHg</b> hos voksne."
   },
   {
    "id": 1,
-   "q": "Sammenhengen mellom BT, MV og TPM",
+   "q": "Hva er sammenhengen mellom blodtrykk (BT), minuttvolum (MV) og total perifer motstand (TPM)?",
    "a": "<b>BT = MV × TPM</b><br>(blodtrykk = minuttvolum × total perifer motstand)"
   },
   {
    "id": 2,
-   "q": "Systolisk og diastolisk blodtrykk",
+   "q": "Hva er systolisk og diastolisk blodtrykk?",
    "a": "<b>Systolisk</b>: det høyeste trykket i arteriene, når ventriklene pumper ut blod (ca. 120 mmHg).<br><b>Diastolisk</b>: det laveste trykket, når ventriklene slapper av (ca. 80 mmHg)."
   },
   {
    "id": 3,
-   "q": "Total perifer motstand (TPM)",
+   "q": "Hva er total perifer motstand (TPM), og hva bestemmer den mest?",
    "a": "Motstanden blodet møter i kretsløpet, og den bestemmes mest av <b>arteriolene</b>."
   },
   {
    "id": 4,
-   "q": "Vasokonstriksjon i arteriolene",
+   "q": "Hva skjer med TPM og blodtrykket ved vasokonstriksjon i arteriolene?",
    "a": "Arteriolene blir trangere → <b>TPM øker</b> → <b>blodtrykket stiger</b>. Vevet bak får mindre blod."
   },
   {
    "id": 5,
-   "q": "Vasodilatasjon i arteriolene",
+   "q": "Hva skjer med TPM og blodtrykket ved vasodilatasjon i arteriolene?",
    "a": "Arteriolene blir videre → <b>TPM synker</b> → <b>blodtrykket synker</b>. Vevet bak får mer blod."
   },
   {
@@ -43,12 +43,12 @@
   },
   {
    "id": 7,
-   "q": "Lokal autoregulering av blodstrømmen",
+   "q": "Hva er lokal autoregulering av blodstrømmen?",
    "a": "Når vevet er aktivt (lav pO₂, høy pCO₂, lav pH, varme), <b>utvider arteriolene seg</b>, så vevet får mer blod."
   },
   {
    "id": 8,
-   "q": "Puls",
+   "q": "Hva er puls, og hva er normal pulsfrekvens hos voksne i hvile?",
    "a": "En <b>trykkbølge</b> som brer seg langs arteriene hver gang hjertet trekker seg sammen. Normalt <b>60–100</b> slag/min hos voksne i hvile."
   },
   {

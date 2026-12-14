@@ -3,12 +3,12 @@
  "flash": [
   {
    "id": 0,
-   "q": "Skjoldkjertelen (glandula thyreoidea)",
+   "q": "Hvor ligger skjoldkjertelen (glandula thyreoidea), og hvilke hormoner lager den?",
    "a": "Ligger <b>foran på halsen</b>, under strupehodet. Lager <b>T4 (tyroksin)</b> og <b>T3 (trijodtyronin)</b>, som inneholder jod."
   },
   {
    "id": 1,
-   "q": "Virkninger av T3 og T4",
+   "q": "Hva er virkningene av T3 og T4?",
    "a": "• Øker <b>stoffskiftet</b> i nesten alle vev (ikke hjernen, kjønnskjertlene og milten)<br>• Viktige for normal <b>lengdevekst</b><br>• Viktige for normal utvikling av <b>nervesystemet</b><br>• Øker <b>nerveledningshastigheten</b><br>• Forsterker virkningen av <b>sympatikus</b><br>• Viktige for normal funksjon i kjønnskjertlene<br>• Øker leverens opptak av <b>LDL</b> fra blodet"
   },
   {

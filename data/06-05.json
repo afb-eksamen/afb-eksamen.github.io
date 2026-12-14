@@ -3,37 +3,37 @@
  "flash": [
   {
    "id": 0,
-   "q": "Astrocytter",
+   "q": "Hva er funksjonene til astrocyttene?",
    "a": "CNS: støtte, næring, kontrollerer ioner, fjerner nevrotransmittere, del av <b>blod-hjerne-barrieren</b>."
   },
   {
    "id": 1,
-   "q": "Oligodendrocytter",
+   "q": "Hva er funksjonen til oligodendrocyttene?",
    "a": "Lager <b>myelin i CNS</b>.<br><br>(Én oligodendrocytt kan lage myelin rundt flere aksoner. Ved MS angripes dette myelinet.)"
   },
   {
    "id": 2,
-   "q": "Mikroglia",
+   "q": "Hva er funksjonen til mikroglia?",
    "a": "<b>Immunceller i CNS</b>, fagocytterer som makrofager."
   },
   {
    "id": 4,
-   "q": "Schwanns celler",
+   "q": "Hva er funksjonen til Schwanns celler?",
    "a": "Lager <b>myelin i PNS</b>.<br><br>(Én Schwann-celle myeliniserer én bit av ett akson. Perifere nerver kan derfor vokse ut igjen etter skade.)"
   },
   {
    "id": 6,
-   "q": "Grå substans",
+   "q": "Hva består grå substans av, og hvor ligger den i hjernen og ryggmargen?",
    "a": "<b>Cellekropper, dendritter og synapser.</b> Ytterst i hjernen (barken), innerst i ryggmargen (sommerfugl)."
   },
   {
    "id": 7,
-   "q": "Hvit substans",
+   "q": "Hva består hvit substans av, og hvor ligger den i hjernen og ryggmargen?",
    "a": "<b>Myeliniserte aksoner.</b> Innerst i hjernen, ytterst i ryggmargen."
   },
   {
    "id": 8,
-   "q": "Nevn to funksjoner til gliacellene",
+   "q": "Nevn to funksjoner til gliacellene.",
    "a": "Lage <b>myelin</b>, ernære og støtte nervecellene, del av <b>blod-hjerne-barrieren</b>, fagocytose (mikroglia), lage cerebrospinalvæske."
   }
  ],

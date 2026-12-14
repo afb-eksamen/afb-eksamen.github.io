@@ -8,12 +8,12 @@
   },
   {
    "id": 1,
-   "q": "Perifere kjemoreseptorer",
+   "q": "Hvor ligger de perifere kjemoreseptorene, og hva registrerer de?",
    "a": "I <b>aortabuen og halspulsåren</b> (a. carotis). Registrerer <b>pO₂, pCO₂ og H⁺</b> i arterieblodet."
   },
   {
    "id": 2,
-   "q": "Sentrale kjemoreseptorer",
+   "q": "Hvor ligger de sentrale kjemoreseptorene, og hva registrerer de?",
    "a": "I <b>hjernestammen</b>. Registrerer <b>H⁺</b> i hjernens ekstracellulærvæske, som endres når <b>pCO₂</b> i arterieblodet endres."
   },
   {
@@ -23,7 +23,7 @@
   },
   {
    "id": "n1",
-   "q": "Reguleringen av ventilasjonen steg for steg",
+   "q": "Hvordan reguleres ventilasjonen, steg for steg?",
    "a": "Kjemoreseptorene registrerer pCO₂, pO₂ og H⁺ → <b>respirasjonssenteret</b> mottar og analyserer informasjonen → sender signaler til <b>somatisk-motoriske nerveceller</b> i ryggmargen → respirasjonsmusklene øker eller reduserer ventilasjonen."
   },
   {
@@ -43,12 +43,12 @@
   },
   {
    "id": 7,
-   "q": "Huskeregel for reguleringen",
+   "q": "Hvordan kan du huske rekkefølgen i reguleringen av ventilasjonen?",
    "a": "«<b>Måler → sjef → muskel</b>»: kjemoreseptorer → respirasjonssenteret → respirasjonsmuskler."
   },
   {
    "id": 8,
-   "q": "Automatisk og viljestyrt pusting",
+   "q": "Hva styrer automatisk og viljestyrt pusting?",
    "a": "<b>Automatisk</b>: respirasjonssenteret i hjernestammen.<br><b>Viljestyrt</b>: motorisk hjernebark (holde pusten, snakke). Når pCO₂ blir høy nok, tar den automatiske styringen over igjen."
   }
  ],

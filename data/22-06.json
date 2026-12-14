@@ -8,17 +8,17 @@
   },
   {
    "id": 1,
-   "q": "Fra zygote til implantasjon",
+   "q": "Hva skjer fra zygote til implantasjon?",
    "a": "Zygoten deler seg mens den fraktes gjennom egglederen til livmorhulen → blir til en <b>blastocyst</b> → fester seg i <b>endometriet</b> (implantasjon), ca. en uke etter befruktningen."
   },
   {
    "id": "n1",
-   "q": "Det gule legemet (corpus luteum)",
+   "q": "Hva er det gule legemet (corpus luteum), og hva er funksjonen?",
    "a": "Dannes av follikkelen etter eggløsningen. Lager <b>progesteron</b> (og østrogen), som holder endometriet klart. Ved graviditet holder hCG det i gang til morkaken tar over."
   },
   {
    "id": 2,
-   "q": "hCG",
+   "q": "Hva er hCG, hvor kommer det fra, og hva gjør det?",
    "a": "Hormon fra den begynnende <b>morkaken</b>. Holder <b>det gule legemet</b> i gang, så progesteron og østrogen holdes oppe. Graviditetstester påviser hCG i urinen."
   },
   {
@@ -28,32 +28,32 @@
   },
   {
    "id": 4,
-   "q": "Morkakens (placentas) funksjoner",
+   "q": "Hva er morkakens (placentas) funksjoner?",
    "a": "• <b>Gassutveksling</b> mellom morens og fosterets blod<br>• Opptak av <b>næring</b> og andre stoffer fra morens blod<br>• Utskillelse av <b>avfallsstoffer</b> fra fosterets blod<br>• Produksjon av <b>hCG og østrogener</b>"
   },
   {
    "id": 5,
-   "q": "Svangerskapets tre trimestere",
+   "q": "Hva skjer i hver av svangerskapets tre trimestere?",
    "a": "Til sammen ca. <b>40 uker</b>.<br><b>1. trimester</b>: anleggene til organene utvikles.<br><b>2. trimester</b>: utviklingen av organsystemene avsluttes.<br><b>3. trimester</b>: fosteret vokser, og organene modnes."
   },
   {
    "id": 7,
-   "q": "Brystets oppbygning",
+   "q": "Hvordan er brystet bygd opp?",
    "a": "<b>Melkekjertler</b> med <b>melkeganger</b> (utførselsganger) som munner ut i <b>brystvorten</b>, omgitt av fett- og bindevev."
   },
   {
    "id": 8,
-   "q": "Prolaktin",
+   "q": "Hvor kommer prolaktin fra, og hva gjør det?",
    "a": "Fra hypofysens forlapp. Stimulerer <b>produksjonen</b> av brystmelk. Øker når barnet suger."
   },
   {
    "id": 9,
-   "q": "Oksytocin og amming",
+   "q": "Hvor kommer oksytocin fra, og hva gjør det ved amming?",
    "a": "Fra hypofysens baklapp. Gir <b>utdrivning av melken</b> (melken «løser seg ut») når barnet suger. Får også livmoren til å trekke seg sammen."
   },
   {
    "id": "n2",
-   "q": "Morsmelk",
+   "q": "Hva inneholder morsmelk, og hvordan beskytter den barnet?",
    "a": "Dekker barnets behov for <b>næringsstoffer, vitaminer, mineraler og sporstoffer</b>, og inneholder <b>antistoffer</b> (særlig IgA) som beskytter mot infeksjoner."
   }
  ],

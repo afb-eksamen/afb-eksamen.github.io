@@ -3,32 +3,32 @@
  "flash": [
   {
    "id": 0,
-   "q": "Osteoblaster",
+   "q": "Hva gjør osteoblastene?",
    "a": "<b>Bygger</b> nytt beinvev.<br><br>(Viktige ved vekst og når et brudd gror. Belastning stimulerer dem.)"
   },
   {
    "id": 1,
-   "q": "Osteoklaster",
+   "q": "Hva gjør osteoklastene?",
    "a": "<b>Bryter ned</b> beinvev (frigjør Ca²⁺)."
   },
   {
    "id": 2,
-   "q": "Osteocytter",
+   "q": "Hva gjør osteocyttene, og hvor sitter de?",
    "a": "<b>Vedlikeholder</b> beinvevet, sitter inne i beinet."
   },
   {
    "id": 5,
-   "q": "Remodellering",
+   "q": "Hva er remodellering av beinvev?",
    "a": "Beinet bygges om hele tiden. <b>Belastning</b> gir sterkere bein, <b>inaktivitet</b> svakere."
   },
   {
    "id": 6,
-   "q": "Typer knokler",
+   "q": "Hvilke typer knokler har vi? Gi eksempler.",
    "a": "<b>Rørknokler</b> (femur, humerus), <b>korte</b> (håndrot, fotrot), <b>uregelmessige</b> (virvler), <b>flate</b> (sternum, ribbein, skallebein, hoftebein, scapula)."
   },
   {
    "id": 7,
-   "q": "Rørknokkelens deler",
+   "q": "Hvilke deler har en rørknokkel?",
    "a": "<b>Epifyse</b> (spongiøst), <b>epifyseskive</b>, <b>diafyse</b> (kompakt rundt marghule), <b>periost</b>, <b>leddbrusk</b>."
   },
   {
@@ -38,7 +38,7 @@
   },
   {
    "id": 9,
-   "q": "Periost",
+   "q": "Hva er periost, og hva skjer der?",
    "a": "Beinhinnen: blodårer, nerver, <b>mange smertereseptorer</b>. Her skjer <b>tykkelsesveksten</b>."
   },
   {
@@ -48,7 +48,7 @@
   },
   {
    "id": 13,
-   "q": "Rød og gul beinmarg",
+   "q": "Hva er forskjellen på rød og gul beinmarg?",
    "a": "<b>Rød:</b> lager blodceller, ligger i spongiøst bein (hos voksne i bekken, ribbein, sternum og virvler).<br><b>Gul:</b> mest fett, fyller marghulen i rørknoklene hos voksne."
   }
  ],

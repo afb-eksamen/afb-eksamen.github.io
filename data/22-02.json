@@ -3,57 +3,57 @@
  "flash": [
   {
    "id": 0,
-   "q": "Testiklene (testes)",
+   "q": "Hvor ligger testiklene (testes), og hva lager de?",
    "a": "Ligger i pungen. Lager <b>sædceller</b> (i sædkanalene) og <b>testosteron</b> (i Leydigcellene)."
   },
   {
    "id": 1,
-   "q": "Pungen (skrotum)",
+   "q": "Hva er funksjonen til pungen (skrotum)?",
    "a": "Holder testiklene <b>2–3 °C kaldere</b> enn resten av kroppen, som er nødvendig for sædcelleproduksjonen."
   },
   {
    "id": 2,
-   "q": "Bitestiklene (epididymides)",
+   "q": "Hvor ligger bitestiklene (epididymides), og hva er funksjonen?",
    "a": "Ligger bak på testiklene. Her <b>modnes og lagres</b> sædcellene."
   },
   {
    "id": 3,
-   "q": "Sædlederne (ductus deferentes)",
+   "q": "Hva er funksjonen til sædlederne (ductus deferentes)?",
    "a": "<b>Frakter sædcellene</b> fra bitestiklene, gjennom lyskekanalen, til urinrøret."
   },
   {
    "id": 4,
-   "q": "Sædblærene (vesiculae seminales)",
+   "q": "Hvor ligger sædblærene (vesiculae seminales), og hva lager de?",
    "a": "Ligger bak urinblæren. Lager det meste av sædvæsken, med blant annet <b>fruktose</b> som gir sædcellene energi."
   },
   {
    "id": 5,
-   "q": "Blærehalskjertelen (prostata)",
+   "q": "Hvor ligger blærehalskjertelen (prostata), og hva er funksjonen?",
    "a": "Ligger under urinblæren, rundt urinrøret. Lager sekret som gjør sædcellene <b>bevegelige</b> og bidrar til å nøytralisere det sure miljøet i skjeden."
   },
   {
    "id": 7,
-   "q": "Penis",
+   "q": "Hvordan er penis bygd opp, og hva er funksjonen?",
    "a": "Inneholder <b>ereksjonsvev</b> som fylles med blod. Urinrøret går gjennom penis og fører både urin og sæd. Fører sæden inn i skjeden."
   },
   {
    "id": 8,
-   "q": "FSH og LH hos menn",
+   "q": "Hva gjør FSH og LH hos menn?",
    "a": "<b>FSH</b>: stimulerer <b>spermieutviklingen</b>.<br><b>LH</b>: stimulerer <b>testosteronproduksjonen</b>."
   },
   {
    "id": 9,
-   "q": "Sædcelleproduksjonen",
+   "q": "Hvordan foregår sædcelleproduksjonen?",
    "a": "<b>Spermatogonier</b> (stamceller) deler seg ved mitose<br>→ noen går gjennom <b>meiose</b><br>→ celler med 23 kromosomer<br>→ utvikles til sædceller med hode, midtstykke og hale<br>→ <b>modnes i bitestiklene</b>. Tar ca. 2–3 måneder."
   },
   {
    "id": 10,
-   "q": "Sædcellens deler",
+   "q": "Hvilke deler har en sædcelle, og hva er funksjonen til hver del?",
    "a": "<b>Hode</b> (kjerne med DNA), <b>midtstykke</b> (mitokondrier, gir energi) og <b>hale</b> (bevegelse)."
   },
   {
    "id": 11,
-   "q": "Testosteronets virkninger",
+   "q": "Hva er virkningene av testosteron?",
    "a": "• Utvikling av <b>primære</b> og <b>sekundære</b> mannlige kjønnskarakteristika (f.eks. skjegg, dyp stemme)<br>• <b>Muskeloppbygging</b> (proteinsyntese)<br>• <b>Lengdevekst</b> i puberteten<br>• Stimulerer <b>seksualdrift</b> og <b>spermieproduksjon</b><br>• Påvirker hjernens utvikling og maskulin atferd"
   }
  ],

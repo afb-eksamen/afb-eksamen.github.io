@@ -3,12 +3,12 @@
  "flash": [
   {
    "id": 0,
-   "q": "Trombocytter (blodplater)",
+   "q": "Hva er trombocytter (blodplater), og hva er funksjonen?",
    "a": "Små cellebiter uten kjerne som lages i <b>rød beinmarg</b>. Lever bare ca. <b>8–9 dager</b>. Danner blodplateplugg ved skade på blodåreveggen."
   },
   {
    "id": 1,
-   "q": "Hemostase: tre trinn",
+   "q": "Hvilke tre trinn har hemostasen?",
    "a": "1. <b>Vasokonstriksjon</b> (blodåren trekker seg sammen)<br>2. <b>Blodplateplugg</b><br>3. <b>Koagulasjon</b> (blodkoagel)"
   },
   {
@@ -18,22 +18,22 @@
   },
   {
    "id": 3,
-   "q": "Koagulasjon",
+   "q": "Hva skjer ved koagulasjon?",
    "a": "Koagulasjonsfaktorene aktiverer hverandre i en kjede (kaskade).<br>Til slutt blir plasmaproteinet <b>fibrinogen omdannet til fibrin</b>, som danner et nett rundt blodplatepluggen.<br>Nettet fanger blodceller, og det blir et fast <b>koagel</b>."
   },
   {
    "id": 6,
-   "q": "Primær og sekundær hemostase",
+   "q": "Hva er forskjellen på primær og sekundær hemostase?",
    "a": "<b>Primær</b>: vasokonstriksjon og blodplateplugg.<br><b>Sekundær</b>: koagulasjon."
   },
   {
    "id": 4,
-   "q": "Fibrinolyse",
+   "q": "Hva er fibrinolyse?",
    "a": "Når skaden er reparert, bryter <b>plasmin</b> ned fibrinet, og koagelet løses opp."
   },
   {
    "id": 5,
-   "q": "Koagulasjonsfaktorer og vitamin K",
+   "q": "Hvor lages koagulasjonsfaktorene, og hvorfor trengs vitamin K?",
    "a": "De fleste koagulasjonsfaktorene lages i <b>leveren</b>, og leveren trenger <b>vitamin K</b> for å lage flere av dem."
   }
  ],

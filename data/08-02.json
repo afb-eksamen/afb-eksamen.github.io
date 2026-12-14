@@ -13,47 +13,47 @@
   },
   {
    "id": 2,
-   "q": "Veksthormon (GH)",
+   "q": "Hvor kommer veksthormon (GH) fra, og hva gjør det?",
    "a": "Fra forlappen. Stimulerer <b>lengdevekst</b> og <b>proteinsyntese</b>."
   },
   {
    "id": 3,
-   "q": "ACTH",
+   "q": "Hvor kommer ACTH fra, og hva gjør det?",
    "a": "Fra forlappen. Øker utskillelsen av <b>kortisol</b> fra binyrebarken."
   },
   {
    "id": 4,
-   "q": "TSH",
+   "q": "Hvor kommer TSH fra, og hva gjør det?",
    "a": "Fra forlappen. Øker utskillelsen av <b>T4 og T3</b> fra skjoldkjertelen."
   },
   {
    "id": 5,
-   "q": "FSH",
+   "q": "Hvor kommer FSH fra, og hva gjør det hos kvinner og menn?",
    "a": "Fra forlappen.<br>Kvinner: <b>eggmodning</b> og økt østrogenutskillelse.<br>Menn: produksjon og modning av <b>sædceller</b>."
   },
   {
    "id": 6,
-   "q": "LH",
+   "q": "Hvor kommer LH fra, og hva gjør det hos kvinner og menn?",
    "a": "Fra forlappen.<br>Kvinner: <b>eggløsning</b> og økt østrogen- og progesteronutskillelse.<br>Menn: økt <b>testosteronutskillelse</b>."
   },
   {
    "id": 7,
-   "q": "Prolaktin",
+   "q": "Hvor kommer prolaktin fra, og hva gjør det?",
    "a": "Fra forlappen. Stimulerer <b>produksjonen av brystmelk</b>."
   },
   {
    "id": 8,
-   "q": "Oksytocin",
+   "q": "Hvor kommer oksytocin fra, og hva gjør det?",
    "a": "Fra baklappen. Stimulerer <b>sammentrekning av livmoren</b> under fødsel og <b>utdrivning av brystmelk</b> ved amming."
   },
   {
    "id": 9,
-   "q": "ADH (antidiuretisk hormon)",
+   "q": "Hvor kommer ADH (antidiuretisk hormon) fra, og hva gjør det?",
    "a": "Fra baklappen.<br>Øker <b>reabsorpsjonen av vann</b> i distale tubuli og samlerør.<br>Regulerer dermed diuresen og osmolariteten i ekstracellulærvæsken, og gjør urinen mer konsentrert."
   },
   {
    "id": 10,
-   "q": "Negativ tilbakekobling: TRH, TSH og T3/T4",
+   "q": "Hvordan fungerer den negative tilbakekoblingen mellom TRH, TSH og T3/T4?",
    "a": "Hypotalamus skiller ut TRH → hypofysens forlapp skiller ut TSH → skjoldkjertelen skiller ut T3/T4.<br>Høyt nivå av T3/T4 <b>hemmer</b> hypotalamus og hypofysen, så mindre TRH og TSH skilles ut."
   },
   {
@@ -63,7 +63,7 @@
   },
   {
    "id": 13,
-   "q": "Positiv tilbakekobling i hormonsystemet",
+   "q": "Gi et eksempel på positiv tilbakekobling i hormonsystemet.",
    "a": "Under <b>fødsel</b>: trykk mot livmorhalsen gir mer oksytocin, som gir kraftigere rier, som gir mer trykk."
   }
  ],

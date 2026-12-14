@@ -2,7 +2,7 @@
  "title": "Det autonome nervesystemet",
  "flash": [
   {
-   "q": "Sympatisk vs. parasympatisk kort sagt",
+   "q": "Hva er hovedforskjellen på det sympatiske og det parasympatiske nervesystemet?",
    "a": "<b>Sympatisk:</b> «kamp og flukt». <b>Parasympatisk:</b> «hvile og fordøyelse»."
   },
   {
@@ -10,39 +10,39 @@
    "a": "<b>Sympatisk:</b> ryggmargen T1–L2. <b>Parasympatisk:</b> hjernestammen (n. vagus) og S2–S4."
   },
   {
-   "q": "Nevrotransmitter mot målcellen: sympatisk og parasympatisk",
+   "q": "Hvilke nevrotransmittere bruker sympatikus og parasympatikus mot målcellen?",
    "a": "<b>Sympatisk:</b> noradrenalin (alfa- og beta-adrenerge reseptorer). <b>Parasympatisk:</b> acetylkolin."
   },
   {
-   "q": "Pupiller",
+   "q": "Hvordan påvirker sympatikus og parasympatikus pupillene?",
    "a": "Sympatisk: <b>utvides</b>. Parasympatisk: <b>trekkes sammen</b>."
   },
   {
-   "q": "Hjertet",
+   "q": "Hvordan påvirker sympatikus og parasympatikus hjertet?",
    "a": "Sympatisk: <b>økt frekvens og kontraksjonskraft</b>. Parasympatisk: <b>lavere frekvens</b>."
   },
   {
-   "q": "Luftveier",
+   "q": "Hvordan påvirker sympatikus og parasympatikus luftveiene?",
    "a": "Sympatisk: bronkiene <b>utvides</b>. Parasympatisk: trekkes sammen, mer slim."
   },
   {
-   "q": "Spyttkjertler",
+   "q": "Hvordan påvirker sympatikus og parasympatikus spyttkjertlene?",
    "a": "Sympatisk: lite, seigt. Parasympatisk: <b>mye, tyntflytende</b>."
   },
   {
-   "q": "Fordøyelse",
+   "q": "Hvordan påvirker sympatikus og parasympatikus fordøyelsen?",
    "a": "Sympatisk: <b>hemmer</b>. Parasympatisk: <b>stimulerer</b> peristaltikk og sekresjon."
   },
   {
-   "q": "Urinveier",
+   "q": "Hvordan påvirker sympatikus og parasympatikus urinveiene?",
    "a": "Sympatisk: indre lukkemuskel trekkes sammen. Parasympatisk: <b>blæremuskelen</b> trekkes sammen (vannlating)."
   },
   {
-   "q": "Blodårer og binyremarg",
+   "q": "Hvordan påvirker sympatikus blodårene og binyremargen?",
    "a": "Sympatisk: <b>arterioler snevres</b> (hud, tarm) og <b>binyremargen skiller ut adrenalin</b>."
   },
   {
-   "q": "Svettekjertler",
+   "q": "Hvordan styres svettekjertlene av det autonome nervesystemet?",
    "a": "<b>Bare sympatisk</b>: økt svetting.<br><br>(Eksempel: du svetter når du er nervøs før eksamen (sympatisk aktivering).)"
   },
   {

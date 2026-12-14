@@ -8,27 +8,27 @@
   },
   {
    "id": 1,
-   "q": "Mediastinum",
+   "q": "Hva er mediastinum, og hva ligger der?",
    "a": "Rommet <b>midt i brystkassen mellom de to lungene</b>. Her ligger blant annet hjertet, de store blodårene, luftrøret og spiserøret."
   },
   {
    "id": 2,
-   "q": "Pleura: ytre og indre lag",
+   "q": "Hvilke to lag har pleura, og hvor er de festet?",
    "a": "<b>Ytre lag</b> (brysthinnen): festet til brystveggen og mellomgulvet.<br><b>Indre lag</b> (lungehinnen): festet til lungenes overflate."
   },
   {
    "id": 3,
-   "q": "Pleurahulen",
+   "q": "Hva er pleurahulen, og hva skjer hvis det kommer luft inn?",
    "a": "Rommet <b>mellom det ytre og det indre laget</b> av pleura, med et tynt lag væske. Kommer det luft inn (pneumothorax), faller lungen sammen."
   },
   {
    "id": 4,
-   "q": "Pleuras funksjoner ved pusting",
+   "q": "Hva er pleuras funksjoner ved pusting?",
    "a": "1. <b>Adhesjonskrefter</b> gjør at lungene utvides når brysthulen utvides ved innånding.<br>2. Væsken gir <b>friksjonsfri glidning</b>."
   },
   {
    "id": 6,
-   "q": "Diafragma",
+   "q": "Hva er diafragma, og hva er funksjonen?",
    "a": "<b>Mellomgulvet.</b> Den viktigste innåndingsmuskelen."
   }
  ],

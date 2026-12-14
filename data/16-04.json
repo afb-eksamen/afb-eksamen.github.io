@@ -3,27 +3,27 @@
  "flash": [
   {
    "id": 0,
-   "q": "Magesekkens (ventrikkelens) funksjoner",
+   "q": "Hva er funksjonene til magesekken (ventrikkelen)?",
    "a": "• <b>Midlertidig lager</b>, slik at tarmen får maten litt etter litt<br>• <b>Elter</b> maten og blander den med magesaft<br>• Skiller ut <b>saltsyre</b>, <b>pepsinogen</b>, <b>slim</b> og <b>intrinsisk faktor</b><br>• Skiller ut hormonet <b>gastrin</b>"
   },
   {
    "id": 1,
-   "q": "Hovedcellene",
+   "q": "Hva skiller hovedcellene i magesekken ut?",
    "a": "Skiller ut <b>pepsinogen</b>. Saltsyren omdanner det til <b>pepsin</b>, som spalter proteiner til mindre peptider."
   },
   {
    "id": 2,
-   "q": "Parietalcellene",
+   "q": "Hva skiller parietalcellene i magesekken ut?",
    "a": "Skiller ut <b>saltsyre</b> (gir pH 1–2 i magesaften) og <b>intrinsisk faktor</b>."
   },
   {
    "id": 3,
-   "q": "Saltsyrens funksjoner",
+   "q": "Hva er funksjonene til saltsyren i magesekken?",
    "a": "• Gir lav <b>pH (1–2)</b><br>• <b>Denaturerer</b> proteinene (endrer strukturen)<br>• <b>Ødelegger mikrober</b><br>• Omdanner <b>pepsinogen til pepsin</b>"
   },
   {
    "id": 4,
-   "q": "Intrinsisk faktor",
+   "q": "Hva er intrinsisk faktor, og hva er funksjonen?",
    "a": "Skilles ut av parietalcellene. Binder <b>vitamin B12</b> og er nødvendig for at B12 skal tas opp effektivt i siste del av <b>ileum</b>."
   },
   {

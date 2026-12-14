@@ -2,7 +2,7 @@
  "title": "Skjelettmuskelen: oppbygning og kontraksjon",
  "flash": [
   {
-   "q": "Muskelens oppbygning",
+   "q": "Hvordan er en skjelettmuskel bygd opp?",
    "a": "<b>Muskelfiber</b> (= muskelcelle, mange kjerner, aktin og myosin) → <b>bunter</b> → hele muskelen i bindevev → <b>sener</b> til skjelettet."
   },
   {
@@ -20,7 +20,7 @@
    "a": "<b>ER</b> i muskelcellen. <b>Lagrer Ca²⁺</b>."
   },
   {
-   "q": "Fra nerve til muskel (kort)",
+   "q": "Hvordan går signalet fra nerven til muskelen trekker seg sammen?",
    "a": "AP → Ca²⁺ inn i nerveenden → <b>acetylkolin</b> ut → binder reseptorer → Na⁺ inn, AP i muskelen → <b>Ca²⁺</b> fra SR → myosin drar aktin (ATP) → <b>AKE</b> spalter AK."
   },
   {
@@ -28,19 +28,19 @@
    "a": "<b>Kontraksjon.</b> Myosin binder aktin.<br><br>(Ca²⁺ binder seg til troponin og frigjør bindingsstedene på aktin, så myosinhodene kan feste seg og trekke.)"
   },
   {
-   "q": "Glidefilament",
+   "q": "Hva er glidefilamentmekanismen?",
    "a": "Myosinhodene binder <b>aktin</b> og trekker det inn, trådene glir forbi hverandre. Krever <b>ATP</b>."
   },
   {
-   "q": "Energikilder i muskelen",
+   "q": "Hvilke energikilder bruker muskelen?",
    "a": "<b>Kreatinfosfat</b> (sekunder), <b>glykogen</b>, <b>blodglukose</b>, <b>fettsyrer</b> (langvarig)."
   },
   {
-   "q": "Motorisk enhet",
+   "q": "Hva er en motorisk enhet?",
    "a": "<b>Én motorisk nervecelle og alle muskelfibrene den styrer.</b>"
   },
   {
-   "q": "Styrke- og utholdenhetstrening",
+   "q": "Hvordan endres muskelen ved styrketrening og ved utholdenhetstrening?",
    "a": "<b>Styrke:</b> mer aktin og myosin, tykkere fibrer. <b>Utholdenhet:</b> flere mitokondrier og kapillærer."
   },
   {

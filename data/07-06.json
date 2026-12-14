@@ -3,37 +3,37 @@
  "flash": [
   {
    "id": 0,
-   "q": "Hornhinnen (cornea)",
+   "q": "Hva er funksjonen til hornhinnen (cornea)?",
    "a": "Klar «vindusrute» foran. <b>Bryter lyset mest</b>.<br><br>(Hornhinnen har ingen blodårer og får oksygen fra lufta og tårevæsken.)"
   },
   {
    "id": 1,
-   "q": "Senehinnen (sklera)",
+   "q": "Hva er senehinnen (sklera)?",
    "a": "Det ytre, hvite og sterke laget.<br><br>(Senehinnen er «det hvite i øyet» og holder øyeeplets form.)"
   },
   {
    "id": 2,
-   "q": "Årehinnen (choroidea)",
+   "q": "Hva er årehinnen (choroidea), og hva er funksjonen?",
    "a": "Midterste lag med blodårer og pigment. Næring til netthinnen."
   },
   {
    "id": 3,
-   "q": "Regnbuehinnen (iris)",
+   "q": "Hva er funksjonen til regnbuehinnen (iris)?",
    "a": "Gir øyet farge. <b>Pigment og glatt muskulatur</b> som regulerer pupillen og lysmengden."
   },
   {
    "id": 4,
-   "q": "Ciliarlegemet",
+   "q": "Hva er funksjonene til ciliarlegemet?",
    "a": "Har ciliarmuskelen (endrer linsens form) og lager kammervæske."
   },
   {
    "id": 5,
-   "q": "Linsen",
+   "q": "Hva er funksjonen til linsen?",
    "a": "Fleksibel, <b>finjusterer lysbrytningen</b> (akkommodasjon)."
   },
   {
    "id": "n2",
-   "q": "Fremre øyekammer og glasslegemet",
+   "q": "Hva er fremre øyekammer og glasslegemet?",
    "a": "<b>Fremre øyekammer</b>: rommet mellom hornhinnen og iris, fylt med <b>kammervæske</b>.<br><b>Glasslegemet</b>: geléaktig masse som fyller øyet bak linsen og holder formen på øyeeplet."
   },
   {
@@ -43,32 +43,32 @@
   },
   {
    "id": "n1",
-   "q": "Netthinnen (retina)",
+   "q": "Hva er netthinnen (retina), og hva er funksjonen?",
    "a": "Innerste lag i øyet. Inneholder <b>sansecellene</b> (staver og tapper), som omdanner lys til nerveimpulser. Impulsene går videre i synsnerven (n. opticus)."
   },
   {
    "id": 7,
-   "q": "Den gule flekken",
+   "q": "Hva er den gule flekken?",
    "a": "Bare <b>tapper</b> tett i tett: <b>skarpest syn</b>.<br><br>(Når du ser rett på noe, faller bildet på den gule flekken.)"
   },
   {
    "id": 8,
-   "q": "Den blinde flekken",
+   "q": "Hva er den blinde flekken?",
    "a": "Der synsnerven (n. opticus) går ut. <b>Ingen sanseceller.</b>"
   },
   {
    "id": 9,
-   "q": "Akkommodasjon: se nært vs. langt",
+   "q": "Hva skjer med ciliarmuskelen og linsen når vi ser nært og langt (akkommodasjon)?",
    "a": "<b>Nært:</b> ciliarmuskelen trekker seg sammen, linsen blir rundere. <b>Langt:</b> ciliarmuskelen <b>slapper av</b>, linsen blir flatere."
   },
   {
    "id": 10,
-   "q": "Staver",
+   "q": "Hva er funksjonen til stavene, og hvor finnes de?",
    "a": "<b>Svart-hvitt</b>, svært lysfølsomme (<b>mørkesyn</b>). Mest i periferien."
   },
   {
    "id": 11,
-   "q": "Tapper",
+   "q": "Hva er funksjonen til tappene, og hvor finnes de?",
    "a": "<b>Fargesyn og skarpsyn</b>, trenger mye lys. Tettest i gule flekk."
   },
   {
@@ -78,7 +78,7 @@
   },
   {
    "id": 13,
-   "q": "Lysets vei fra cornea (hornhinnen) til synsbarken",
+   "q": "Hvilken vei går lyset fra cornea (hornhinnen) til synsbarken?",
    "a": "Cornea (hornhinnen) → fremre øyekammer → pupillen → linsen → glasslegemet → retina (netthinnen) → n. opticus → synsnervekrysningen → (talamus) → synsbarken."
   },
   {

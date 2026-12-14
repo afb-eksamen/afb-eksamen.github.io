@@ -6,23 +6,23 @@
    "a": "<b>Kjemiske prosesser</b> (stoffskiftet), mest i leveren og musklene."
   },
   {
-   "q": "Kjernetemperatur",
+   "q": "Hva er kjernetemperaturen, og hvordan varierer den gjennom døgnet?",
    "a": "Temperaturen i hjernen og organene i bryst og buk. Ca. <b>37 °C</b>, varierer 0,5–1,0 °C gjennom døgnet (lavest om morgenen)."
   },
   {
-   "q": "Varmestråling",
+   "q": "Hvordan avgir kroppen varme ved stråling?",
    "a": "Varme sendes ut som <b>infrarøde stråler</b> til kaldere omgivelser. Mest varmetap i hvile."
   },
   {
-   "q": "Varmeledning",
+   "q": "Hvordan avgir kroppen varme ved ledning?",
    "a": "Varme går over ved <b>direkte kontakt</b>, f.eks. kald bakke."
   },
   {
-   "q": "Varmestrømning (konveksjon)",
+   "q": "Hvordan avgir kroppen varme ved strømning (konveksjon)?",
    "a": "<b>Luft eller vann i bevegelse</b> fjerner varme. F.eks. vind."
   },
   {
-   "q": "Fordampning",
+   "q": "Hvordan avgir kroppen varme ved fordampning, og når er det den eneste måten?",
    "a": "Svette fordamper og <b>krever energi</b>. Eneste måten når det er varmere ute enn i kroppen."
   },
   {

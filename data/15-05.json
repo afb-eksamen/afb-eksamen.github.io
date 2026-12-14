@@ -3,27 +3,27 @@
  "flash": [
   {
    "id": 0,
-   "q": "Acidose og alkalose",
+   "q": "Hva er acidose og alkalose?",
    "a": "<b>Acidose</b>: for mye syre i blodet, pH <b>under 7,35</b>.<br><b>Alkalose</b>: for mye base i blodet, pH <b>over 7,45</b>."
   },
   {
    "id": 1,
-   "q": "Respiratorisk acidose",
+   "q": "Hva er respiratorisk acidose, og hva kan gi det?",
    "a": "Acidose fordi man <b>puster for lite</b> (hypoventilering), så CO₂ hoper seg opp. For eksempel ved alvorlig lungesykdom."
   },
   {
    "id": 2,
-   "q": "Respiratorisk alkalose",
+   "q": "Hva er respiratorisk alkalose, og hva kan gi det?",
    "a": "Alkalose fordi man <b>puster for mye</b> (hyperventilering), så for mye CO₂ pustes ut. For eksempel ved panikk."
   },
   {
    "id": 3,
-   "q": "Metabolsk acidose",
+   "q": "Hva er metabolsk acidose, og hva kan gi det?",
    "a": "Acidose som <b>ikke skyldes pusten</b>: syrer hoper seg opp eller kroppen taper HCO₃⁻. For eksempel ketoacidose ved diabetes eller nyresvikt."
   },
   {
    "id": 4,
-   "q": "Metabolsk alkalose",
+   "q": "Hva er metabolsk alkalose, og hva kan gi det?",
    "a": "Alkalose som <b>ikke skyldes pusten</b>: kroppen taper syre eller får for mye base. For eksempel ved mye oppkast."
   },
   {
@@ -33,17 +33,17 @@
   },
   {
    "id": 6,
-   "q": "Lungene ved metabolsk acidose og alkalose",
+   "q": "Hvordan kompenserer lungene ved metabolsk acidose og alkalose?",
    "a": "<b>Acidose</b>: ventilasjonen <b>øker</b>, mer CO₂ fjernes, og pH stiger.<br><b>Alkalose</b>: ventilasjonen <b>reduseres</b>, mindre CO₂ fjernes, og pH synker."
   },
   {
    "id": 7,
-   "q": "Nyrene ved acidose",
+   "q": "Hva gjør nyrene ved acidose?",
    "a": "Sekrerer <b>mer H⁺</b> til urinen og danner <b>HCO₃⁻</b> som tilføres blodet."
   },
   {
    "id": 8,
-   "q": "Nyrene ved alkalose",
+   "q": "Hva gjør nyrene ved alkalose?",
    "a": "Sekrerer <b>mindre H⁺</b>, og <b>mer HCO₃⁻</b> skilles ut med urinen."
   },
   {

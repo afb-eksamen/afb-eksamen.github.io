@@ -3,22 +3,22 @@
  "flash": [
   {
    "id": 0,
-   "q": "Hormon",
+   "q": "Hva er et hormon?",
    "a": "Et <b>signalstoff</b> som fraktes med <b>blodet</b> og påvirker nære eller fjerntliggende vev og organer. Det virker bare på celler som har <b>reseptorer</b> for hormonet (målceller)."
   },
   {
    "id": 1,
-   "q": "Målcelle",
+   "q": "Hva er en målcelle?",
    "a": "En celle som har <b>reseptorer</b> for et bestemt hormon.<br>Eksempel: insulin virker på muskel-, fett- og leverceller fordi de har insulinreseptorer."
   },
   {
    "id": 2,
-   "q": "Lokalt virkende hormoner",
+   "q": "Hva er lokalt virkende hormoner? Gi eksempler.",
    "a": "Signalstoffer som går via <b>vevsvæsken</b> og påvirker celler i nærheten, for eksempel histamin og prostaglandiner."
   },
   {
    "id": 3,
-   "q": "Endokrin og eksokrin kjertel",
+   "q": "Hva er forskjellen på en endokrin og en eksokrin kjertel?",
    "a": "<b>Endokrin</b>: produserer hormoner og skiller dem ut til blodet, uten utførselsgang.<br><b>Eksokrin</b>: skiller ut sekret gjennom en utførselsgang til en overflate (f.eks. svettekjertler, bukspyttet)."
   },
   {
@@ -33,22 +33,22 @@
   },
   {
    "id": "n1",
-   "q": "Andre organer som produserer hormoner",
+   "q": "Hvilke andre organer enn de endokrine kjertlene produserer hormoner?",
    "a": "<b>Leveren</b>, <b>nyrene</b> (f.eks. EPO, renin og kalsitriol), <b>mage-tarmkanalen</b> (f.eks. gastrin, sekretin, CCK) og <b>hjertet</b> (ANP)."
   },
   {
    "id": 7,
-   "q": "Epifysen (corpus pineale)",
+   "q": "Hvilket hormon lager epifysen (corpus pineale), og hva gjør det?",
    "a": "Lager <b>melatonin</b>, som skilles ut når det er mørkt og bidrar til å regulere døgnrytmen."
   },
   {
    "id": 8,
-   "q": "Skjoldkjertelen og biskjoldkjertlene",
+   "q": "Hvor ligger skjoldkjertelen og biskjoldkjertlene, og hvilke hormoner lager de?",
    "a": "<b>Skjoldkjertelen</b> (glandula thyreoidea) foran på halsen lager <b>T3 og T4</b>.<br><b>Biskjoldkjertlene</b> (glandulae parathyreoideae) på baksiden lager <b>PTH</b>."
   },
   {
    "id": 10,
-   "q": "Hormon fra hjertet",
+   "q": "Hvilket hormon skiller hjertet ut, og hva gjør det?",
    "a": "<b>ANP</b> skilles ut når atriene strekkes av mye blod. Gir mer Na⁺ og vann i urinen, så blodvolumet og blodtrykket synker."
   }
  ],

@@ -8,22 +8,22 @@
   },
   {
    "id": "n1",
-   "q": "Hjertets fire kamre",
+   "q": "Hvilke fire kamre har hjertet, og hva gjør hvert av dem?",
    "a": "<b>Høyre atrium</b> mottar oksygenfattig blod fra hulvenene → <b>høyre ventrikkel</b> pumper det til lungene.<br><b>Venstre atrium</b> mottar oksygenrikt blod fra lungevenene → <b>venstre ventrikkel</b> pumper det ut i aorta til kroppen."
   },
   {
    "id": 1,
-   "q": "Perikard (hjerteposen)",
+   "q": "Hvordan er perikard (hjerteposen) bygd opp?",
    "a": "Et ytre lag av <b>fast bindevev</b> og en tynn hinne i to lag: det ytre laget fester seg til bindevevet, og det indre laget (<b>epikard</b>) ligger på hjertets overflate.<br>Mellom de to lagene er <b>perikardhulen</b>."
   },
   {
    "id": 2,
-   "q": "Perikardhulens og perikards funksjoner",
+   "q": "Hva er funksjonene til perikardhulen og perikard?",
    "a": "Perikardhulen inneholder litt væske, så hjertet kan bevege seg <b>nesten uten friksjon</b>. Bindevevslaget <b>beskytter</b> hjertet, <b>forankrer</b> det i brysthulen og <b>hindrer overfylling</b>."
   },
   {
    "id": 3,
-   "q": "Hjerteveggens tre lag, fra innerst til ytterst",
+   "q": "Hvilke tre lag har hjerteveggen, fra innerst til ytterst?",
    "a": "<b>Endokard</b> (tynn hinne som kler hulrommene og klaffene) → <b>myokard</b> (hjertemuskelen) → <b>epikard</b> (indre lag av perikard)."
   },
   {
@@ -33,17 +33,17 @@
   },
   {
    "id": 6,
-   "q": "Septum (hjerteskilleveggen)",
+   "q": "Hva er septum (hjerteskilleveggen), og hva er funksjonen?",
    "a": "Skilleveggen mellom høyre og venstre side av hjertet. Hindrer at oksygenfattig og oksygenrikt blod blandes."
   },
   {
    "id": 7,
-   "q": "Anulus fibrosus",
+   "q": "Hva er anulus fibrosus, og hva er funksjonen?",
    "a": "Ring av fast bindevev mellom atriene og ventriklene. Klaffene er festet i den, og den <b>isolerer elektrisk</b>, så signalet bare kan gå gjennom His-bunten."
   },
   {
    "id": 8,
-   "q": "Papillemuskler og chordae tendineae",
+   "q": "Hva er funksjonen til papillemusklene og chordae tendineae?",
    "a": "Papillemusklene i ventrikkelveggen er festet til AV-klaffene med senetråder (chordae tendineae).<br>Når ventriklene trekker seg sammen, <b>holder de AV-klaffene lukket</b> så de ikke slår opp i atriene."
   }
  ],

@@ -3,17 +3,17 @@
  "flash": [
   {
    "id": 0,
-   "q": "Lordose og kyfose",
+   "q": "Hva er lordose og kyfose, og hvor i ryggsøylen finnes de?",
    "a": "<b>Lordose</b> (bue fram): nakke og korsrygg. <b>Kyfose</b> (bue bak): brystrygg og korsbein (sacrum). Gir fjæring og balanse."
   },
   {
    "id": 2,
-   "q": "Ryggvirvelens deler",
+   "q": "Hvilke deler har en ryggvirvel?",
    "a": "<b>Virvellegeme</b> (bærer vekt), <b>virvelbue</b>, <b>virvelhull</b>, <b>ryggtagg</b> (bak), <b>tverrtagger</b> (sider), <b>leddtagger</b>."
   },
   {
    "id": 3,
-   "q": "Virvelkanalen",
+   "q": "Hva er virvelkanalen, og hva ligger der?",
    "a": "Virvelhullene oppå hverandre. Her ligger <b>ryggmargen</b>."
   },
   {
@@ -23,12 +23,12 @@
   },
   {
    "id": 5,
-   "q": "Mellomvirvelskiven",
+   "q": "Hvordan er mellomvirvelskiven bygd opp?",
    "a": "Ytre <b>bruskring av fiberbrusk</b> (anulus fibrosus) og <b>bløt kjerne</b> (nucleus pulposus)."
   },
   {
    "id": 6,
-   "q": "Mellomvirvelskivens funksjoner",
+   "q": "Hva er funksjonene til mellomvirvelskiven?",
    "a": "<b>Bevegelighet</b>, <b>begrenser</b> bevegelse (beskytter nerver), <b>fjæring og støtdemping</b>."
   }
  ],

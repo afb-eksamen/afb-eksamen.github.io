@@ -3,27 +3,27 @@
  "flash": [
   {
    "id": 0,
-   "q": "Glomerulær filtrasjonsrate (GFR)",
+   "q": "Hva er glomerulær filtrasjonsrate (GFR), og hva er normalverdien?",
    "a": "Den væskemengden som <b>filtreres i nyrene per minutt</b>. Normalt ca. 125 ml/min (ca. 180 L/døgn)."
   },
   {
    "id": 1,
-   "q": "Diurese",
+   "q": "Hva er diurese, og hva er normalt hos voksne?",
    "a": "Urinmengden som produseres <b>per tidsenhet</b>. Normalt ca. <b>1–2 liter per døgn</b> hos voksne."
   },
   {
    "id": 2,
-   "q": "Kreatinin i plasma",
+   "q": "Hva er kreatinin, og hva viser kreatinin i plasma?",
    "a": "Kreatinin er et avfallsstoff fra musklene som filtreres, men nesten ikke tas tilbake.<br>Konsentrasjonen i plasma <b>viser hvor godt nyrene filtrerer</b>: høyt kreatinin betyr lav GFR."
   },
   {
    "id": 3,
-   "q": "eGFR",
+   "q": "Hva er eGFR, og hvordan regnes den ut?",
    "a": "Estimert GFR, regnet ut fra kreatinin i plasma, alder og kjønn. Høyt kreatinin gir lav eGFR."
   },
   {
    "id": 4,
-   "q": "Nyreterskelen for glukose",
+   "q": "Hva er nyreterskelen for glukose?",
    "a": "Den <b>blodsukkerkonsentrasjonen</b> der nyrene ikke klarer å reabsorbere all glukosen, så glukose kommer i urinen (ca. 10 mmol/L)."
   },
   {
@@ -33,12 +33,12 @@
   },
   {
    "id": 6,
-   "q": "Glukosuri",
+   "q": "Hva er glukosuri, og når skjer det?",
    "a": "Glukose i urinen. Skjer når blodsukkeret er over nyreterskelen, for eksempel ved dårlig regulert diabetes."
   },
   {
    "id": 7,
-   "q": "Oliguri, anuri og polyuri",
+   "q": "Hva betyr oliguri, anuri og polyuri?",
    "a": "<b>Oliguri</b>: lite urin (under ca. 400–500 ml/døgn).<br><b>Anuri</b>: nesten ingen urin (under ca. 100 ml/døgn).<br><b>Polyuri</b>: mye urin (over ca. 3 L/døgn)."
   },
   {

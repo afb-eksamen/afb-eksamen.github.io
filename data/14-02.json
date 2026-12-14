@@ -3,22 +3,22 @@
  "flash": [
   {
    "id": 0,
-   "q": "Nefronet",
+   "q": "Hva er et nefron?",
    "a": "Nyrens funksjonelle enhet. Hver nyre har ca. <b>1 million</b> nefroner."
   },
   {
    "id": "n1",
-   "q": "Nefronets deler, i væskens rekkefølge",
+   "q": "Hvilke deler har nefronet, i den rekkefølgen væsken passerer?",
    "a": "<b>Bowmans kapsel</b> (med Bowmans rom) rundt glomerulus → <b>proksimale tubulus</b> → <b>Henles sløyfe</b> → <b>distale tubulus</b> → <b>samlerør</b> → nyrebekkenet."
   },
   {
    "id": 1,
-   "q": "Blodets vei i nefronet",
+   "q": "Hvilken vei går blodet i nefronet?",
    "a": "<b>Tilførende (afferent) arteriol</b> → <b>glomerulus</b> (karnøste) → <b>fraførende (efferent) arteriol</b> → <b>kapillærer rundt tubulus</b>."
   },
   {
    "id": 2,
-   "q": "Glomerulus (karnøste)",
+   "q": "Hva er glomerulus (karnøste), og hva skjer der?",
    "a": "Et nøste av kapillærer i nyrebarken, omgitt av Bowmans kapsel. Her <b>filtreres</b> blodet over i Bowmans rom."
   },
   {
@@ -28,22 +28,22 @@
   },
   {
    "id": 4,
-   "q": "Proksimale tubulus",
+   "q": "Hva reabsorberes i proksimale tubulus?",
    "a": "Her skjer <b>det meste av reabsorpsjonen</b>: mesteparten av vannet og saltene, og <b>all glukose og alle aminosyrer</b> (hvis nyreterskelen ikke er overskredet)."
   },
   {
    "id": 5,
-   "q": "Henles sløyfe",
+   "q": "Hva er funksjonen til Henles sløyfe?",
    "a": "Tar opp vann og salter, og gjør vevet i margen <b>konsentrert</b> (høy osmolaritet). Det gjør at nyrene kan lage konsentrert urin."
   },
   {
    "id": 6,
-   "q": "Distale tubulus",
+   "q": "Hva skjer i distale tubulus?",
    "a": "<b>Finjustering</b>: <b>aldosteron</b> øker reabsorpsjonen av Na⁺ (vann følger etter) og utskillelsen av K⁺. Her skilles også H⁺ ut."
   },
   {
    "id": 7,
-   "q": "Samlerørene",
+   "q": "Hva skjer i samlerørene, og hvilket hormon virker her?",
    "a": "<b>ADH</b> gjør veggen gjennomtrengelig for vann, så mer vann reabsorberes og urinen blir mer konsentrert."
   }
  ],

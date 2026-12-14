@@ -3,37 +3,37 @@
  "flash": [
   {
    "id": 0,
-   "q": "Minuttvolum (MV)",
+   "q": "Hva er minuttvolum (MV), og hvordan regnes det ut?",
    "a": "Blodmengden <b>hver ventrikkel</b> pumper ut per minutt. <b>MV = SV × HF</b>. Ca. 5 liter/min i hvile."
   },
   {
    "id": 1,
-   "q": "Slagvolum (SV)",
+   "q": "Hva er slagvolum (SV), og hvordan regnes det ut?",
    "a": "Blodmengden hver ventrikkel pumper ut per slag. <b>SV = EDV − ESV</b>, ca. 70 ml i hvile (120 − 50)."
   },
   {
    "id": 2,
-   "q": "Endediastolisk volum (EDV)",
+   "q": "Hva er endediastolisk volum (EDV)?",
    "a": "Blodmengden i ventrikkelen <b>på slutten av diastolen</b>, rett før den trekker seg sammen. Ca. 120 ml."
   },
   {
    "id": 3,
-   "q": "Endesystolisk volum (ESV)",
+   "q": "Hva er endesystolisk volum (ESV)?",
    "a": "Blodmengden som er <b>igjen</b> i ventrikkelen etter sammentrekningen. Ca. 50 ml."
   },
   {
    "id": 4,
-   "q": "Ejeksjonsfraksjon (EF)",
+   "q": "Hva er ejeksjonsfraksjon (EF), og hva er normalverdien?",
    "a": "Andelen av EDV som pumpes ut per slag: <b>EF = SV / EDV</b>. Normalt ca. 55–70 %."
   },
   {
    "id": "n1",
-   "q": "Venøs retur",
+   "q": "Hva er venøs retur, og hvordan påvirker den EDV?",
    "a": "Blodmengden som <b>strømmer tilbake til hjertet</b> gjennom venene. Økt venøs retur gir større fylling (EDV)."
   },
   {
    "id": 7,
-   "q": "Sammenhengen mellom EDV og SV",
+   "q": "Hva er sammenhengen mellom EDV og SV?",
    "a": "Jo mer ventrikkelen fylles (<b>større EDV</b>), jo mer strekkes muskelcellene og jo <b>kraftigere</b> trekker de seg sammen.<br>Da blir <b>SV større</b>, og hjertet pumper ut det blodet som kommer inn."
   },
   {
@@ -48,12 +48,12 @@
   },
   {
    "id": 8,
-   "q": "Sympatikus og hjertet",
+   "q": "Hvordan påvirker sympatikus hjertet?",
    "a": "Noradrenalin (og adrenalin) øker <b>hjertefrekvensen</b> og <b>kontraksjonskraften</b>. Da øker SV og MV."
   },
   {
    "id": 9,
-   "q": "Parasympatikus og hjertet",
+   "q": "Hvordan påvirker parasympatikus hjertet?",
    "a": "Acetylkolin fra <b>n. vagus</b> virker på sinusknuten og AV-knuten og <b>senker hjertefrekvensen</b>, så MV synker."
   },
   {

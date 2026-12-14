@@ -3,7 +3,7 @@
  "flash": [
   {
    "id": 0,
-   "q": "Pacemakerceller",
+   "q": "Hva er pacemakerceller?",
    "a": "Hjerteceller som kan <b>depolariseres spontant</b> og dermed lage elektriske impulser selv, uten signal fra nervesystemet."
   },
   {
@@ -18,7 +18,7 @@
   },
   {
    "id": 2,
-   "q": "Signalets vei i hjertet",
+   "q": "Hvilken vei går det elektriske signalet i hjertet?",
    "a": "<b>Sinusknuten</b> → atriemuskulaturen → <b>AV-knuten</b> → <b>His-bunten</b> → <b>høyre og venstre ledningsgren</b> (i septum) → <b>Purkinjefibrene</b> → alle cellene i ventrikkelmuskulaturen."
   },
   {
@@ -28,12 +28,12 @@
   },
   {
    "id": 5,
-   "q": "His-bunten",
+   "q": "Hva er funksjonen til His-bunten?",
    "a": "Leder signalet gjennom anulus fibrosus. Den er den <b>eneste elektriske forbindelsen</b> mellom atriene og ventriklene."
   },
   {
    "id": 6,
-   "q": "Purkinjefibrene",
+   "q": "Hva er funksjonen til Purkinjefibrene?",
    "a": "Sprer signalet raskt ut til alle cellene i ventrikkelmuskulaturen, så ventriklene trekker seg sammen samtidig, fra spissen (apex) og oppover mot klaffene."
   },
   {
@@ -48,17 +48,17 @@
   },
   {
    "id": 7,
-   "q": "P-takken",
+   "q": "Hva viser P-takken på EKG?",
    "a": "<b>Depolarisering av atriene</b>, rett før de trekker seg sammen."
   },
   {
    "id": 8,
-   "q": "QRS-komplekset",
+   "q": "Hva viser QRS-komplekset på EKG?",
    "a": "<b>Depolarisering av ventriklene</b>, rett før de trekker seg sammen. (Atrienes repolarisering skjer samtidig og skjules.)"
   },
   {
    "id": 9,
-   "q": "T-takken",
+   "q": "Hva viser T-takken på EKG?",
    "a": "<b>Repolarisering av ventriklene.</b>"
   },
   {

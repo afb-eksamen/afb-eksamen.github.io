@@ -3,7 +3,7 @@
  "flash": [
   {
    "id": 0,
-   "q": "Albumin: to hovedfunksjoner",
+   "q": "Hva er de to hovedfunksjonene til albumin?",
    "a": "1. <b>Transportprotein</b> for blant annet fettsyrer, bilirubin, visse hormoner og legemidler.<br>2. Gir blodet <b>kolloidosmotisk trykk</b>, som holder væske i blodbanen og påvirker væskefordelingen."
   },
   {
@@ -18,22 +18,22 @@
   },
   {
    "id": 3,
-   "q": "Kylomikroner",
+   "q": "Hva frakter kylomikronene, og hvor?",
    "a": "Frakter fett fra <b>tarmen</b> via lymfen til blodet."
   },
   {
    "id": 4,
-   "q": "VLDL",
+   "q": "Hva frakter VLDL, og hvor?",
    "a": "Frakter <b>triglyserider fra leveren</b> ut til vevet."
   },
   {
    "id": 5,
-   "q": "LDL",
+   "q": "Hva frakter LDL, og hvor?",
    "a": "Frakter <b>kolesterol fra leveren ut til cellene</b>."
   },
   {
    "id": 6,
-   "q": "HDL",
+   "q": "Hva frakter HDL, og hvor?",
    "a": "Frakter <b>kolesterol fra cellene tilbake til leveren</b>."
   }
  ],

@@ -88,17 +88,17 @@
   },
   {
    "id": 17,
-   "q": "Grunnstoffer i karbohydrater og lipider",
+   "q": "Hvilke grunnstoffer består karbohydrater og lipider av?",
    "a": "<b>C, H, O</b> (fosfolipider har i tillegg P)."
   },
   {
    "id": 18,
-   "q": "Grunnstoffer i proteiner",
+   "q": "Hvilke grunnstoffer består proteiner av?",
    "a": "C, H, O og <b>N</b> (noen har S)."
   },
   {
    "id": 19,
-   "q": "Grunnstoffer i nukleinsyrer",
+   "q": "Hvilke grunnstoffer består nukleinsyrer (DNA og RNA) av?",
    "a": "C, H, O, N og <b>P</b>.<br><br>(P (fosfor) finnes i fosfatgruppene som binder nukleotidene sammen i DNA og RNA.)"
   },
   {

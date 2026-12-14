@@ -2,27 +2,27 @@
  "title": "Hjernebarken og språkområdene",
  "flash": [
   {
-   "q": "Frontallappen",
+   "q": "Hvor ligger frontallappen, og hva er funksjonene?",
    "a": "Fremst. <b>Motorisk bark</b> (bakerst, foran sentralfuren), <b>Brocas område</b>, planlegging og personlighet."
   },
   {
-   "q": "Parietallappen",
+   "q": "Hvor ligger parietallappen, og hva er funksjonene?",
    "a": "Øverst, bak sentralfuren. <b>Sensorisk bark</b>: berøring, smerte, temperatur, leddsans."
   },
   {
-   "q": "Temporallappen",
+   "q": "Hvor ligger temporallappen, og hva er funksjonene?",
    "a": "Ved tinningen. <b>Hørselsbark</b>, <b>Wernickes område</b>, lukt, hukommelse (hippocampus)."
   },
   {
-   "q": "Occipitallappen",
+   "q": "Hvor ligger occipitallappen, og hva er funksjonen?",
    "a": "Bakerst. <b>Synsbark</b>: bevisst syn.<br><br>(Skade her kan gi blindhet selv om øynene er friske (kortikal blindhet).)"
   },
   {
-   "q": "Brocas område",
+   "q": "Hvor ligger Brocas område, hva er funksjonen, og hva skjer ved skade?",
    "a": "Frontallappen. <b>Språkproduksjon.</b> Skade: forstår, men snakker lite og anstrengt."
   },
   {
-   "q": "Wernickes område",
+   "q": "Hvor ligger Wernickes område, hva er funksjonen, og hva skjer ved skade?",
    "a": "Temporallappen. <b>Språkforståelse.</b> Skade: snakker flytende uten mening, forstår dårlig."
   },
   {

@@ -3,12 +3,12 @@
  "flash": [
   {
    "id": 0,
-   "q": "Skjelettets funksjoner",
+   "q": "Hva er skjelettets funksjoner?",
    "a": "<b>Reisverk</b>, <b>beskytter</b> organer, <b>bevegelse</b>, <b>lager blodceller</b> (rød beinmarg), <b>minerallager</b> (Ca²⁺, fosfat)."
   },
   {
    "id": 1,
-   "q": "Ryggsøylen",
+   "q": "Hvilke deler består ryggsøylen av, og hvor mange virvler er det i hver del?",
    "a": "<b>7 halsvirvler</b> (C1 atlas, C2 axis), <b>12 brystvirvler</b>, <b>5 lendevirvler</b>, korsbeinet (os sacrum), halebeinet (os coccygis)."
   },
   {
@@ -78,7 +78,7 @@
   },
   {
    "id": 15,
-   "q": "Os coxae (hoftebeinet)",
+   "q": "Hvilke tre bein består os coxae (hoftebeinet) av?",
    "a": "Hoftebeinet: <b>os ilium</b> (tarmbeinet), <b>os ischii</b> (sittebeinet), <b>os pubis</b> (skambeinet). Møtes i symfysen."
   },
   {
@@ -113,7 +113,7 @@
   },
   {
    "id": 22,
-   "q": "Karpalknokler",
+   "q": "Hva er karpalknoklene, og hvor mange er det?",
    "a": "<b>Håndrotsknoklene</b>: 8 små knokler mellom underarmen og mellomhåndsknoklene."
   },
   {
@@ -148,7 +148,7 @@
   },
   {
    "id": 29,
-   "q": "Retning: radius (spolebeinet) vs. humerus (overarmsbeinet), clavicula (kragebeinet) vs. sternum (brystbeinet)",
+   "q": "Hvordan ligger radius i forhold til humerus, og clavicula i forhold til sternum og columna?",
    "a": "Radius (spolebeinet) ligger <b>distalt</b> for humerus (overarmsbeinet). Clavicula (kragebeinet) ligger <b>superiort</b> for sternum (brystbeinet) og <b>ventralt</b> for columna (ryggsøylen)."
   },
   {

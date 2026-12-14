@@ -13,42 +13,42 @@
   },
   {
    "id": 3,
-   "q": "Mekanoreseptorer",
+   "q": "Hva registrerer mekanoreseptorer? Gi eksempler.",
    "a": "Berøring, trykk, <b>strekk</b>, vibrasjon. F.eks. hårceller i øret, muskelspoler, <b>baroreseptorer</b>."
   },
   {
    "id": 4,
-   "q": "Kjemoreseptorer",
+   "q": "Hva registrerer kjemoreseptorer?",
    "a": "Kjemiske stoffer: lukt, smak, O₂, CO₂, H⁺ (pH)."
   },
   {
    "id": 5,
-   "q": "Termoreseptorer",
+   "q": "Hva registrerer termoreseptorer, og hvor finnes de?",
    "a": "<b>Varme og kulde</b>, i huden og hypotalamus.<br><br>(Eksempel: du kjenner at badevannet er varmt. Termoreseptorer i hypotalamus måler blodets temperatur.)"
   },
   {
    "id": 6,
-   "q": "Fotoreseptorer",
+   "q": "Hva registrerer fotoreseptorer, og hvilke celler er det?",
    "a": "<b>Lys</b>: staver og tapper i netthinnen.<br><br>(Staver gir mørkesyn (svart-hvitt), tapper gir fargesyn og skarpsyn.)"
   },
   {
    "id": 7,
-   "q": "Nociseptorer",
+   "q": "Hva registrerer nociseptorer?",
    "a": "<b>Vevsskade</b>: intense mekaniske, svært høye/lave temperaturer og kjemiske stimuli."
   },
   {
    "id": 11,
-   "q": "Baroreseptorer",
+   "q": "Hva registrerer baroreseptorer, hvor ligger de, og hvor sender de signalene?",
    "a": "<b>Strekk i arterieveggen</b> (blodtrykket).<br>I aortabuen og a. carotis (halspulsåren).<br>Mekanoreseptorer.<br>Sender til sirkulasjonssenteret i medulla oblongata (den forlengede marg)."
   },
   {
    "id": 12,
-   "q": "Adaptasjon",
+   "q": "Hva er adaptasjon i sansereseptorer?",
    "a": "Ved konstant stimulus blir reseptorene <b>mindre følsomme</b>. Vi slutter å kjenne klærne."
   },
   {
    "id": 13,
-   "q": "Reseptivt felt",
+   "q": "Hva er et reseptivt felt?",
    "a": "Hudområdet <b>én sensorisk nervefiber</b> forsyner. Små felt på fingertuppene, store på ryggen."
   }
  ],

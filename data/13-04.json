@@ -4,27 +4,27 @@
  "flash": [
   {
    "id": 0,
-   "q": "Primære lymfatiske organer",
+   "q": "Hva er de primære lymfatiske organene, og hva skjer der?",
    "a": "<b>Rød beinmarg</b> og <b>thymus</b> (brisselen). Her dannes og modnes lymfocyttene."
   },
   {
    "id": 1,
-   "q": "Sekundære lymfatiske organer og vev",
+   "q": "Hva er de sekundære lymfatiske organene og vevene, og hva skjer der?",
    "a": "<b>Lymfeknuter</b>, <b>svelgmandler</b> (tonsiller), <b>milten</b> og <b>lymfatisk vev i tarmen</b>. Her møter lymfocyttene antigenene."
   },
   {
    "id": 2,
-   "q": "Lymfeknutene",
+   "q": "Hvor ligger lymfeknutene, og hva er funksjonen deres?",
    "a": "Ligger langs lymfeårene og <b>filtrerer lymfen</b>. Ved infeksjon formerer lymfocyttene seg, og knuten blir hoven og øm."
   },
   {
    "id": 3,
-   "q": "Milten",
+   "q": "Hva er funksjonene til milten?",
    "a": "<b>Filtrerer blodet.</b> Inneholder lymfocytter som reagerer på antigener, og bryter ned gamle erytrocytter."
   },
   {
    "id": 4,
-   "q": "Thymus (brisselen)",
+   "q": "Hvor ligger thymus (brisselen), og hva er funksjonen?",
    "a": "Ligger bak brystbeinet. Her <b>modnes T-lymfocyttene</b>."
   },
   {

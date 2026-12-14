@@ -3,7 +3,7 @@
  "flash": [
   {
    "id": "n1",
-   "q": "RAAS steg for steg",
+   "q": "Hvordan virker renin-angiotensin-aldosteron-systemet (RAAS), steg for steg?",
    "a": "1. Blodtrykksfall registreres av reseptorer i den <b>tilførende arteriolen</b>.<br>2. Nyrene skiller ut enzymet <b>renin</b>.<br>3. Renin spalter <b>angiotensinogen</b> (fra leveren) til <b>angiotensin I</b>.<br>4. Enzymet <b>ACE</b> gjør angiotensin I om til <b>angiotensin II</b>.<br>5. Angiotensin II gir <b>vasokonstriksjon</b> og frigjøring av <b>aldosteron</b> (og ADH).<br>6. Aldosteron øker reabsorpsjonen av <b>Na⁺ og vann</b>.<br>7. Blodvolumet og <b>blodtrykket øker</b>."
   },
   {
@@ -23,12 +23,12 @@
   },
   {
    "id": 3,
-   "q": "Virkninger av angiotensin II",
+   "q": "Hva er virkningene av angiotensin II?",
    "a": "• Arteriolene trekker seg sammen (<b>vasokonstriksjon</b>), og blodtrykket øker<br>• Frigjøring av <b>aldosteron</b> fra binyrebarken<br>• Økt utskillelse av <b>ADH</b><br>• Stimulerer <b>tørst</b>"
   },
   {
    "id": 4,
-   "q": "Aldosteron",
+   "q": "Hvor kommer aldosteron fra, og hvordan øker det blodtrykket?",
    "a": "Fra <b>binyrebarken</b>. Øker <b>reabsorpsjonen av Na⁺</b> i distale tubuli og samlerør. Vann følger med ved osmose, så blodvolumet og blodtrykket øker."
   },
   {

@@ -2,25 +2,25 @@
  "title": "Hjernens blodforsyning",
  "flash": [
   {
-   "q": "A. carotis interna",
+   "q": "Hvor går a. carotis interna fra, og hva forsyner den?",
    "a": "Gren av a. carotis communis (felles halspulsåre). Forsyner <b>fremre</b> del av hjernen."
   },
   {
-   "q": "A. vertebralis (ryggvirvelarterien)",
+   "q": "Hvor går a. vertebralis (ryggvirvelarterien), og hva forsyner den?",
    "a": "Opp gjennom halsvirvlene. Forsyner <b>bakre</b> del: hjernestammen, lillehjernen (cerebellum), occipitallappen."
   },
   {
-   "q": "A. cerebri anterior",
+   "q": "Hvilket område forsyner a. cerebri anterior, og hva gir et slag her?",
    "a": "Innsiden av frontal- og parietallappen. Slag: lammelse mest i <b>beinet</b>.",
    "id": "3"
   },
   {
-   "q": "A. cerebri media",
+   "q": "Hvilket område forsyner a. cerebri media, og hva gir et slag her?",
    "a": "Sideflaten: motorisk/sensorisk bark for ansikt og arm, språkområdene. <b>Vanligst rammet</b> ved slag.",
    "id": "4"
   },
   {
-   "q": "A. cerebri posterior",
+   "q": "Hvilket område forsyner a. cerebri posterior, og hva gir et slag her?",
    "a": "Occipitallappen (synsbarken). Slag: <b>synsfeltutfall</b>.",
    "id": "5"
   }

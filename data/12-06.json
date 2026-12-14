@@ -13,32 +13,32 @@
   },
   {
    "id": 2,
-   "q": "Blodtype A",
+   "q": "Hvilke antigener og antistoffer har en person med blodtype A?",
    "a": "Antigen <b>A</b> på erytrocyttene, <b>anti-B</b> i plasma."
   },
   {
    "id": 3,
-   "q": "Blodtype B",
+   "q": "Hvilke antigener og antistoffer har en person med blodtype B?",
    "a": "Antigen <b>B</b> på erytrocyttene, <b>anti-A</b> i plasma."
   },
   {
    "id": 4,
-   "q": "Blodtype AB",
+   "q": "Hvilke antigener og antistoffer har en person med blodtype AB?",
    "a": "Antigen <b>A og B</b>, <b>ingen</b> AB0-antistoffer i plasma. Kan få erytrocytter fra alle AB0-typer."
   },
   {
    "id": 5,
-   "q": "Blodtype 0",
+   "q": "Hvilke antigener og antistoffer har en person med blodtype 0?",
    "a": "<b>Ingen</b> A- eller B-antigen, men både <b>anti-A og anti-B</b> i plasma. Erytrocytter fra 0 kan gis til alle AB0-typer."
   },
   {
    "id": "n1",
-   "q": "Forlikelighet ved transfusjon av erytrocytter",
+   "q": "Hva må være oppfylt for at en transfusjon av erytrocytter skal være forlikelig?",
    "a": "Giverens erytrocytter må <b>ikke ha antigener</b> som mottakerens antistoffer kan binde seg til. Ellers klumper erytrocyttene seg (agglutinasjon) og sprekker (hemolyse)."
   },
   {
    "id": 10,
-   "q": "Forlikelighet ved transfusjon av plasma",
+   "q": "Hva må være oppfylt for at en transfusjon av plasma skal være forlikelig?",
    "a": "Omvendt av erytrocytter: giverens <b>plasma må ikke ha antistoffer</b> mot mottakerens antigener. <b>AB-plasma</b> (uten antistoffer) kan gis til alle."
   },
   {
@@ -48,12 +48,12 @@
   },
   {
    "id": 7,
-   "q": "Rhesus-systemet",
+   "q": "Hva betyr Rh-positiv og Rh-negativ, og når lager man anti-D?",
    "a": "<b>Rh-positiv</b>: har D-antigen.<br><b>Rh-negativ</b>: mangler det.<br>En Rh-negativ person har ikke anti-D fra før, men <b>lager anti-D</b> etter kontakt med Rh-positivt blod (transfusjon eller fødsel)."
   },
   {
    "id": 8,
-   "q": "Rh-immunisering i svangerskap",
+   "q": "Hvordan kan Rh-immunisering skade et foster?",
    "a": "En Rh-negativ mor kan lage anti-D etter fødsel av et Rh-positivt barn.<br>I neste svangerskap kan anti-D (IgG) gå over <b>morkaken</b> og bryte ned erytrocyttene hos et Rh-positivt foster."
   },
   {
@@ -63,7 +63,7 @@
   },
   {
    "id": 11,
-   "q": "Agglutinasjon og hemolyse",
+   "q": "Hva er agglutinasjon og hemolyse ved uforlikelig blod?",
    "a": "Ved uforlikelig blod binder antistoffene seg til erytrocyttene, som <b>klumper seg sammen</b> (agglutinasjon) og <b>sprekker</b> (hemolyse)."
   },
   {

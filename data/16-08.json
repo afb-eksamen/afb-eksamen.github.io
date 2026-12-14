@@ -13,17 +13,17 @@
   },
   {
    "id": 2,
-   "q": "Nedbryting og opptak av karbohydrater",
+   "q": "Hvordan brytes karbohydrater ned og tas opp?",
    "a": "<b>Amylase</b> i spytt og bukspytt bryter ned polysakkarider (ikke fiber) til korte kjeder<br>→ <b>enzymer i tarmepitelet</b> bryter kjedene ned til monosakkarider<br>→ monosakkaridene tas opp i tarmepitelet<br>→ <b>blodet</b><br>→ portvenen<br>→ leveren."
   },
   {
    "id": 3,
-   "q": "Nedbryting og opptak av proteiner",
+   "q": "Hvordan brytes proteiner ned og tas opp?",
    "a": "<b>Saltsyre</b> denaturerer proteinene og omdanner pepsinogen til <b>pepsin</b>, som spalter dem til mindre peptider (magesekken)<br>→ <b>proteaser</b> fra bukspyttet (bl.a. trypsin) i tynntarmen<br>→ <b>enzymer i tarmepitelet</b><br>→ små peptider og frie aminosyrer tas opp<br>→ <b>blodet</b><br>→ portvenen<br>→ leveren."
   },
   {
    "id": 4,
-   "q": "Nedbryting og opptak av fett",
+   "q": "Hvordan brytes fett ned og tas opp?",
    "a": "<b>Gallesalter</b> emulgerer fettet<br>→ <b>lipase</b> fra bukspyttet spalter triglyserider til monoglyserider og frie fettsyrer<br>→ sammen med gallesalter danner de <b>miceller</b>, som frakter dem til tarmepitelet<br>→ de diffunderer inn og settes sammen til <b>triglyserider</b> igjen<br>→ <b>kylomikroner</b><br>→ <b>lymfekaret</b><br>→ blodet i venene nær hjertet."
   },
   {
@@ -33,7 +33,7 @@
   },
   {
    "id": 8,
-   "q": "Kostfiber",
+   "q": "Hva er kostfiber?",
    "a": "Karbohydrater som <b>amylase og de andre enzymene våre ikke kan bryte ned</b>. Fiberet går ufordøyd til tykktarmen, der bakterier bryter ned noe av det."
   }
  ],

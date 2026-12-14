@@ -3,47 +3,47 @@
  "flash": [
   {
    "id": 0,
-   "q": "Storhjernen (cerebrum)",
+   "q": "Hva er funksjonene til storhjernen (cerebrum)?",
    "a": "Øverst og størst. <b>Bevisste funksjoner</b>: tanker, språk, sanser, viljestyrte bevegelser. Halvdelene bundet av <b>corpus callosum</b> (hjernebjelken)."
   },
   {
    "id": 1,
-   "q": "Mellomhjernen (diencephalon)",
+   "q": "Hvor ligger mellomhjernen (diencephalon), og hva inneholder den?",
    "a": "Midt i hjernen. Inneholder <b>talamus og hypotalamus</b>."
   },
   {
    "id": 2,
-   "q": "Hjernestammens deler (ovenfra)",
+   "q": "Hvilke deler består hjernestammen av, ovenfra og ned?",
    "a": "<b>Mesencephalon</b> (midthjernen), <b>pons</b>, <b>medulla oblongata</b> (den forlengede marg)."
   },
   {
    "id": 3,
-   "q": "Hjernestammens funksjoner",
+   "q": "Hva er funksjonene til hjernestammen?",
    "a": "Forbindelse ryggmarg–hjerne, <b>søvn og våkenhet</b>, <b>blodtrykk</b> (sirkulasjonssenteret), <b>respirasjon</b>, reflekser."
   },
   {
    "id": 5,
-   "q": "Lillehjernen (cerebellum)",
+   "q": "Hva er funksjonen til lillehjernen (cerebellum)?",
    "a": "<b>Koordinerte bevegelser og balanse.</b> Sammenligner planlagt med faktisk bevegelse."
   },
   {
    "id": 6,
-   "q": "Talamus",
+   "q": "Hva er funksjonen til talamus?",
    "a": "<b>Koplingsstasjon</b>: nesten alle sanseimpulser (unntatt lukt) har synapse her før hjernebarken."
   },
   {
    "id": 7,
-   "q": "Hypotalamus",
+   "q": "Hva er funksjonene til hypotalamus?",
    "a": "Samordner nerve- og hormonsystem: <b>autonome</b> nervesystem, hypofysen, <b>temperatur</b>, <b>osmolaritet og tørst</b>, sult, seksualatferd."
   },
   {
    "id": 8,
-   "q": "Basalgangliene",
+   "q": "Hva er basalgangliene, og hva er funksjonen deres?",
    "a": "Grå substans dypt i storhjernen (cerebrum): <b>planlegging av bevegelser</b>. Dopamin, Parkinson."
   },
   {
    "id": 9,
-   "q": "Bindeledd mellom medulla spinalis (ryggmargen) og cerebrum (storhjernen)",
+   "q": "Hvilken del av hjernen er bindeleddet mellom medulla spinalis (ryggmargen) og cerebrum (storhjernen)?",
    "a": "<b>Hjernestammen.</b><br><br>(Hjernestammen består av mesencephalon, pons og medulla oblongata, og alle baner opp og ned går gjennom den.)"
   }
  ],

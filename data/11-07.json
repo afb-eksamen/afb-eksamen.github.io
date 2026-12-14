@@ -8,17 +8,17 @@
   },
   {
    "id": 1,
-   "q": "Hydrostatisk trykk i kapillærene",
+   "q": "Hva er det hydrostatiske trykket i kapillærene, og hva gjør det?",
    "a": "Blodtrykket i kapillærene <b>presser væske ut</b> i vevet, mest i den arterielle enden."
   },
   {
    "id": 2,
-   "q": "Proteinosmotisk (kolloidosmotisk) trykk",
+   "q": "Hva er det proteinosmotiske (kolloidosmotiske) trykket, og hva gjør det?",
    "a": "Plasmaproteinene, særlig <b>albumin</b>, <b>trekker væske inn</b> i kapillærene, mest i den venøse enden."
   },
   {
    "id": "n1",
-   "q": "Væskestrømmen gjennom kapillærveggen",
+   "q": "Hvordan strømmer væske gjennom kapillærveggen i den arterielle og den venøse enden?",
    "a": "I den <b>arterielle enden</b> er det hydrostatiske trykket størst, og væske presses ut.<br>I den <b>venøse enden</b> er det proteinosmotiske trykket størst, og det meste av væsken trekkes inn igjen.<br>Overskuddet tas opp av <b>lymfekarene</b>."
   },
   {
@@ -33,12 +33,12 @@
   },
   {
    "id": 5,
-   "q": "Årsaker til ødem",
+   "q": "Hva kan føre til ødem?",
    "a": "<b>Økt hydrostatisk trykk</b> i kapillærene (f.eks. hjertesvikt), <b>lavt albumin</b> eller svikt i <b>lymfedrenasjen</b>."
   },
   {
    "id": 6,
-   "q": "Lymfekapillærer",
+   "q": "Hva er lymfekapillærer, og hva er funksjonen?",
    "a": "Tynnveggede, <b>blindt avsluttede</b> rør i vevet som tar opp overskuddsvæske og proteiner. Væsken kalles <b>lymfe</b>. Lymfekarene har klaffer, og lymfen passerer lymfeknuter."
   },
   {
@@ -48,7 +48,7 @@
   },
   {
    "id": 8,
-   "q": "Lymfesystemets funksjoner",
+   "q": "Hva er funksjonene til lymfesystemet?",
    "a": "• <b>Drenerer overskuddsvæske</b> fra vevet tilbake til blodet<br>• <b>Immunforsvar</b> (lymfeknutene)<br>• Frakter <b>fett</b> (kylomikroner) fra tarmen"
   }
  ],

@@ -3,102 +3,102 @@
  "flash": [
   {
    "id": 0,
-   "q": "Aortas deler",
+   "q": "Hvilke deler består aorta av?",
    "a": "<b>Aortabuen</b> → <b>aorta descendens</b> (gjennom brysthulen) → <b>aorta abdominalis</b> (i buken)."
   },
   {
    "id": 1,
-   "q": "A. carotis communis",
+   "q": "Hvor går a. carotis communis, og hva deler den seg i?",
    "a": "Halspulsåren, på <b>halsen</b>. Deler seg i <b>a. carotis interna</b> (til hjernen) og <b>a. carotis eksterna</b> (til ansiktet og hodet)."
   },
   {
    "id": "n1",
-   "q": "Arteriene til hjernen",
+   "q": "Hvilke arterier forsyner hjernen?",
    "a": "<b>A. carotis interna</b> og <b>a. vertebralis</b> (går opp gjennom halsvirvlene) forsyner hjernen.<br>Videre fordeles blodet i <b>a. cerebri anterior, media og posterior</b>."
   },
   {
    "id": "n2",
-   "q": "A. temporalis",
+   "q": "Hvor går a. temporalis?",
    "a": "Tinningarterien, foran øret. Her kan pulsen kjennes."
   },
   {
    "id": 2,
-   "q": "A. brachialis",
+   "q": "Hvor går a. brachialis, og hva brukes den til?",
    "a": "Overarmsarterien. Kan kjennes i <b>albuebøyen</b>, der stetoskopet settes når blodtrykket måles."
   },
   {
    "id": 3,
-   "q": "A. radialis",
+   "q": "Hvor går a. radialis?",
    "a": "På <b>tommelsiden av håndleddet</b>. Det vanligste stedet å kjenne pulsen."
   },
   {
    "id": "n3",
-   "q": "A. pulmonalis og a. hepatica",
+   "q": "Hvor fører a. pulmonalis og a. hepatica blodet?",
    "a": "<b>A. pulmonalis</b> (lungearterien): fra høyre ventrikkel til lungene.<br><b>A. hepatica</b>: oksygenrikt blod til leveren."
   },
   {
    "id": 4,
-   "q": "A. renalis",
+   "q": "Hvor går a. renalis?",
    "a": "Nyrearterien, fra aorta abdominalis til hver nyre."
   },
   {
    "id": 5,
-   "q": "A. iliaca communis",
+   "q": "Hvor går a. iliaca communis?",
    "a": "Aorta deler seg i bekkenet i to a. iliaca communis, én til hver side."
   },
   {
    "id": 6,
-   "q": "A. femoralis",
+   "q": "Hva heter a. femoralis på norsk, og hvor kjennes pulsen?",
    "a": "Lårarterien. Pulsen kjennes i <b>lysken</b>."
   },
   {
    "id": 7,
-   "q": "A. poplitea",
+   "q": "Hva heter a. poplitea på norsk, og hvor kjennes pulsen?",
    "a": "Knehasearterien. Pulsen kjennes i <b>knehasen</b>."
   },
   {
    "id": 8,
-   "q": "A. tibialis posterior",
+   "q": "Hva heter a. tibialis posterior på norsk, og hvor kjennes pulsen?",
    "a": "Bakre leggarterie. Pulsen kjennes <b>bak den indre ankelknoken</b>."
   },
   {
    "id": 9,
-   "q": "A. dorsalis pedis",
+   "q": "Hva heter a. dorsalis pedis på norsk, og hvor kjennes pulsen?",
    "a": "Fotryggarterien. Pulsen kjennes på <b>fotryggen</b>."
   },
   {
    "id": "n4",
-   "q": "Hulvenene",
+   "q": "Hvor samler øvre og nedre hulvene blod fra, og hvor munner de?",
    "a": "<b>V. cava superior</b> (øvre hulvene): blod fra hode, hals og armer.<br><b>V. cava inferior</b> (nedre hulvene): blod fra beina, bekkenet og buken.<br>Begge munner i høyre atrium."
   },
   {
    "id": 12,
-   "q": "V. jugularis interna",
+   "q": "Hvor går v. jugularis interna, og hvor fører den blod fra?",
    "a": "<b>Indre halsvene.</b> Går på halsen og fører blod fra hjernen."
   },
   {
    "id": "subclavia",
-   "q": "V. subclavia",
+   "q": "Hvor ligger v. subclavia, og hva munner ut her?",
    "a": "<b>Venen under kragebeinet.</b> Her munner lymfen ut i blodet."
   },
   {
    "id": "n5",
-   "q": "Venae pulmonales",
+   "q": "Hvor fører venae pulmonales blodet?",
    "a": "<b>Lungevenene</b> (fire). Fører oksygenrikt blod fra lungene til venstre atrium."
   },
   {
    "id": 10,
-   "q": "V. portae (portvenen)",
+   "q": "Hvor fører v. portae (portvenen) blodet fra og til?",
    "a": "Fører blod fra tarmen, magesekken og milten <b>til leveren</b>."
   },
   {
    "id": 11,
-   "q": "V. hepatica",
+   "q": "Hvor fører v. hepatica blodet?",
    "a": "Levervenen. Fører blod fra leveren til nedre hulvene."
   },
   {
    "id": "n6",
-   "q": "V. renalis, v. iliaca communis og v. femoralis",
+   "q": "Hvor fører v. renalis, v. iliaca communis og v. femoralis blodet fra?",
    "a": "<b>V. renalis</b>: fra nyrene til nedre hulvene.<br><b>V. iliaca communis</b>: fra bekkenet og beina.<br><b>V. femoralis</b>: lårvenen."
   }
  ],

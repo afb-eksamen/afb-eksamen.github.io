@@ -8,7 +8,7 @@
   },
   {
    "id": 3,
-   "q": "Nervesystemets regulering av blodtrykket",
+   "q": "Hvordan regulerer nervesystemet blodtrykket?",
    "a": "<b>Baroreseptorer</b> i aortabuen og a. carotis registrerer blodtrykket<br>→ sender signaler til <b>sirkulasjonssenteret</b> i den forlengede marg (medulla oblongata)<br>→ sirkulasjonssenteret analyserer og justerer aktiviteten i sympatikus og parasympatikus."
   },
   {
@@ -18,7 +18,7 @@
   },
   {
    "id": 9,
-   "q": "Parasympatikus ved blodtrykksfall og blodtrykksstigning",
+   "q": "Hvordan reagerer parasympatikus ved blodtrykksfall og blodtrykksstigning?",
    "a": "Parasympatikus virker på <b>hjertet</b> og senker hjertefrekvensen.<br>Ved blodtrykksfall <b>reduseres</b> aktiviteten, så hjertefrekvensen øker.<br>Ved høyt blodtrykk <b>øker</b> den."
   },
   {
@@ -28,17 +28,17 @@
   },
   {
    "id": "n1",
-   "q": "Adrenalin og blodtrykket",
+   "q": "Hvordan påvirker adrenalin blodtrykket?",
    "a": "Øker hjertefrekvensen og kontraksjonskraften, og gir hovedsakelig <b>vasokonstriksjon</b>. Blodtrykket stiger."
   },
   {
    "id": "n2",
-   "q": "ADH og blodtrykket",
+   "q": "Hvordan påvirker ADH blodtrykket?",
    "a": "Øker <b>reabsorpsjonen av vann</b> i nyrene. Blodvolumet øker, og blodtrykket stiger. Gir også noe vasokonstriksjon."
   },
   {
    "id": 6,
-   "q": "RAAS steg for steg",
+   "q": "Hvordan virker renin-angiotensin-aldosteron-systemet (RAAS), steg for steg?",
    "a": "Lavt blodtrykk → nyrene skiller ut <b>renin</b><br>→ angiotensinogen blir til angiotensin I<br>→ <b>ACE</b> lager <b>angiotensin II</b><br>→ <b>vasokonstriksjon</b> og utskillelse av <b>aldosteron</b><br>→ aldosteron øker reabsorpsjonen av <b>Na⁺ og vann</b> i nyrene<br>→ blodvolumet og blodtrykket stiger."
   },
   {
@@ -48,7 +48,7 @@
   },
   {
    "id": 8,
-   "q": "Hormoner som gir arteriolkonstriksjon",
+   "q": "Hvilke hormoner gir konstriksjon av arteriolene?",
    "a": "<b>Angiotensin II</b>, <b>adrenalin</b> (og noradrenalin) og <b>ADH</b>."
   },
   {

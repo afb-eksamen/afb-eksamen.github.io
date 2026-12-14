@@ -19,17 +19,17 @@
   },
   {
    "id": 23,
-   "q": "Nøytrofile granulocytter",
+   "q": "Hva er funksjonen til nøytrofile granulocytter?",
    "a": "<b>Fagocyterer bakterier.</b> De er de vanligste leukocyttene og de første som kommer til en bakteriell infeksjon."
   },
   {
    "id": 4,
-   "q": "Eosinofile granulocytter",
+   "q": "Hva er funksjonen til eosinofile granulocytter?",
    "a": "Er med i <b>allergiske reaksjoner</b> og angriper <b>parasitter</b>."
   },
   {
    "id": 24,
-   "q": "Basofile granulocytter",
+   "q": "Hva er funksjonen til basofile granulocytter?",
    "a": "Frigjør <b>histamin</b> ved allergiske reaksjoner."
   },
   {
@@ -39,12 +39,12 @@
   },
   {
    "id": 5,
-   "q": "Monocytter og makrofager",
+   "q": "Hva er sammenhengen mellom monocytter og makrofager, og hva gjør makrofagene?",
    "a": "Monocyttene sirkulerer i blodet, går ut i vevet og <b>modnes til makrofager</b>. Makrofagene <b>fagocyterer</b> mikroorganismer, vevsrester og fremmed materiale."
   },
   {
    "id": 2,
-   "q": "Fagocytter",
+   "q": "Hva er fagocytter, og hvilke er de viktigste?",
    "a": "Celler som <b>«spiser» (fagocyterer)</b> mikrober, døde celler og vevsrester. De viktigste er <b>nøytrofile granulocytter</b> og <b>makrofager</b>."
   },
   {
@@ -54,7 +54,7 @@
   },
   {
    "id": 8,
-   "q": "NK-celler",
+   "q": "Hva gjør NK-cellene, og hvilken del av forsvaret hører de til?",
    "a": "Angriper og ødelegger <b>unormale celler</b>, for eksempel virusinfiserte celler og kreftceller. Hører til det <b>indre medfødte</b> forsvaret."
   },
   {
@@ -69,7 +69,7 @@
   },
   {
    "id": 21,
-   "q": "Typer lymfocytter",
+   "q": "Hvilke typer lymfocytter har vi, og hva gjør de?",
    "a": "• <b>B-lymfocytter</b>: blir til plasmaceller som lager antistoffer<br>• <b>T-lymfocytter</b>: T-hjelpeceller og T-drepeceller<br>• <b>NK-celler</b>: medfødt forsvar"
   },
   {
@@ -79,17 +79,17 @@
   },
   {
    "id": 15,
-   "q": "Antigen og antistoff",
+   "q": "Hva er forskjellen på et antigen og et antistoff?",
    "a": "<b>Antigen</b>: stoffet (ofte et protein på en mikrobe) som immunforsvaret gjenkjenner.<br><b>Antistoff</b>: protein fra plasmacellene som binder seg til antigenet."
   },
   {
    "id": 17,
-   "q": "Cytokiner",
+   "q": "Hva er cytokiner?",
    "a": "<b>Signalstoffer</b> (små proteiner) som immuncellene bruker til å kommunisere. Fra aktiverte leukocytter stimulerer de beinmargen til å <b>lage og slippe ut flere leukocytter</b>."
   },
   {
    "id": "ervervet-respons",
-   "q": "Den ervervede immunresponsen steg for steg",
+   "q": "Hvordan foregår den ervervede immunresponsen, steg for steg?",
    "a": "1. En makrofag viser fram <b>antigenet</b> på overflaten sin.<br>2. En T-hjelpecelle som passer, gjenkjenner antigenet, blir aktivert og <b>gir signal</b> (cytokiner).<br>3. <b>B-lymfocytter</b> som passer, klones og blir plasmaceller som lager <b>antistoffer</b>.<br>4. <b>T-drepeceller</b> som passer, klones og dreper infiserte celler.<br>5. Det blir igjen <b>hukommelsesceller</b>."
   }
  ],

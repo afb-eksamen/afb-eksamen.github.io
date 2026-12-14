@@ -3,12 +3,12 @@
  "flash": [
   {
    "id": 0,
-   "q": "PTH (paratyreoideahormon)",
+   "q": "Hvor lages PTH (paratyreoideahormon), når skilles det ut, og hva gjør det med Ca²⁺ i blodet?",
    "a": "Lages i <b>biskjoldkjertlene</b> og skilles ut når Ca²⁺ i blodet er <b>lavt</b>. Øker Ca²⁺ i blodet."
   },
   {
    "id": 1,
-   "q": "PTH: virkninger",
+   "q": "Hvordan øker PTH kalsiumnivået i blodet?",
    "a": "1. Øker <b>reabsorpsjonen av kalsium</b> i nyretubuli.<br>2. Øker <b>frigjøringen av kalsium fra beinvev</b>."
   },
   {
@@ -23,7 +23,7 @@
   },
   {
    "id": 5,
-   "q": "Kalsitriol (aktivt vitamin D)",
+   "q": "Hva gjør kalsitriol (aktivt vitamin D)?",
    "a": "Øker <b>opptaket av kalsium fra tarmen</b> og dermed plasmakonsentrasjonen av kalsium."
   },
   {

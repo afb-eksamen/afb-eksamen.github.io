@@ -3,7 +3,7 @@
  "flash": [
   {
    "id": 0,
-   "q": "Pyrogener",
+   "q": "Hva er pyrogener, og hvor virker de?",
    "a": "Feberfremkallende stoffer: <b>cytokiner</b> fra leukocytter og <b>bakterietoksiner</b>. Virker på <b>hypotalamus</b>."
   },
   {
@@ -13,12 +13,12 @@
   },
   {
    "id": 2,
-   "q": "Stigende feber: huden",
+   "q": "Hvordan er huden når feberen stiger, og hvorfor?",
    "a": "<b>Blek og kald</b> (nedsatt blodstrøm), frysninger."
   },
   {
    "id": 3,
-   "q": "Når feberen går ned",
+   "q": "Hva skjer i kroppen når feberen går ned?",
    "a": "Pyrogener avtar → termostaten <b>senkes</b> → <b>vasodilatasjon</b> (rød, varm hud) og <b>svetting</b>."
   }
  ],

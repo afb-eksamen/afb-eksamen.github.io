@@ -14,23 +14,23 @@
    "a": "<b>Temperatur og pH</b>. Pepsin virker best ved pH 1–2, trypsin i nøytral/svakt basisk tynntarm."
   },
   {
-   "q": "Amylase",
+   "q": "Hvor kommer amylase fra, og hva spalter den?",
    "a": "Fra spytt og bukspytt. Spalter <b>stivelse</b>.<br><br>(Starter i munnen: tygger du lenge på brød, begynner det å smake søtt fordi stivelse blir til sukker.)"
   },
   {
-   "q": "Pepsin",
+   "q": "Hvor kommer pepsin fra, og hva spalter det?",
    "a": "Fra magesekken. Spalter <b>proteiner</b> til peptider."
   },
   {
-   "q": "Trypsin",
+   "q": "Hvor kommer trypsin fra, og hva spalter det?",
    "a": "Protease fra bukspytt. Spalter <b>proteiner</b>.<br><br>(Skilles ut som inaktivt trypsinogen og aktiveres først i tynntarmen, så bukspyttkjertelen ikke fordøyer seg selv.)"
   },
   {
-   "q": "Lipase",
+   "q": "Hvor kommer lipase fra, og hva spalter den?",
    "a": "Fra bukspytt. Spalter <b>triglyserider</b>.<br><br>(Spalter triglyserider til monoglyserid og fettsyrer. Gallen emulgerer fettet først så lipase virker bedre.)"
   },
   {
-   "q": "Nevn tre enzymer i bukspytt og hva de gjør",
+   "q": "Nevn tre enzymer i bukspytt og hva de spalter.",
    "a": "<b>Amylase</b> (karbohydrater), <b>trypsin/proteaser</b> (proteiner), <b>lipase</b> (triglyserider)."
   }
  ],

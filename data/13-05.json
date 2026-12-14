@@ -19,47 +19,47 @@
   },
   {
    "id": 3,
-   "q": "Antistoffer",
+   "q": "Hva er antistoffer?",
    "a": "<b>Proteiner</b> (immunglobuliner) som virker <b>ekstracellulært</b> ved å binde seg til antigenet."
   },
   {
    "id": 16,
-   "q": "Antistoffenes funksjoner",
+   "q": "Hva er antistoffenes funksjoner?",
    "a": "1. Øker <b>fagocytosen</b> av mikroben<br>2. Hindrer mikroben i å <b>feste seg</b> til kroppens celler<br>3. Aktiverer <b>komplement</b>, som ødelegger mikroben<br>4. <b>Inaktiverer</b> bakterietoksiner"
   },
   {
    "id": 5,
-   "q": "IgG",
+   "q": "Hva kjennetegner IgG?",
    "a": "Det vanligste antistoffet i blodet. Lages i størst mengde ved sekundærrespons, og <b>går over morkaken</b>."
   },
   {
    "id": 6,
-   "q": "IgM",
+   "q": "Hva kjennetegner IgM?",
    "a": "Lages <b>først</b> ved en ny infeksjon."
   },
   {
    "id": 7,
-   "q": "IgA",
+   "q": "Hvor finnes IgA?",
    "a": "Finnes i <b>slimhinner</b>, spytt og <b>morsmelk</b>."
   },
   {
    "id": 8,
-   "q": "IgE",
+   "q": "Hva er funksjonen til IgE?",
    "a": "Er med i <b>allergiske reaksjoner</b> og forsvaret mot parasitter."
   },
   {
    "id": 9,
-   "q": "T-drepeceller (cytotoksiske T-celler)",
+   "q": "Hva gjør T-drepecellene (cytotoksiske T-celler)?",
    "a": "Gjenkjenner celler som viser fremmed antigen på overflaten, og <b>dreper dem direkte</b>. Bekjemper intracellulære infeksjoner (f.eks. virus) og kreftceller."
   },
   {
    "id": 10,
-   "q": "T-hjelpeceller",
+   "q": "Hva gjør T-hjelpecellene?",
    "a": "Gjenkjenner antigen som makrofager viser fram, og <b>gir signal</b> (cytokiner) til B- og T-lymfocytter om å starte den spesifikke immunreaksjonen. Hiv angriper dem."
   },
   {
    "id": 11,
-   "q": "Humoralt og cellemediert forsvar",
+   "q": "Hva er forskjellen på humoralt og cellemediert forsvar?",
    "a": "<b>B-lymfocytter</b>: humoralt, med antistoffer som virker utenfor cellene.<br><b>T-lymfocytter</b>: cellemediert, angriper infiserte celler direkte."
   },
   {

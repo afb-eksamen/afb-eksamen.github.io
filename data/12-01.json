@@ -8,12 +8,12 @@
   },
   {
    "id": 1,
-   "q": "Blodets to hoveddeler",
+   "q": "Hvilke to hoveddeler består blodet av, og hvor stor andel utgjør de?",
    "a": "<b>Blodceller</b> (ca. 45 %) og <b>plasma</b> (ca. 55 %)."
   },
   {
    "id": 2,
-   "q": "Tre hovedgrupper blodceller",
+   "q": "Hvilke tre hovedgrupper blodceller har vi, og hva er funksjonen deres?",
    "a": "<b>Erytrocytter</b> (røde blodceller): frakter O₂ og CO₂.<br><b>Leukocytter</b> (hvite blodceller): immunforsvar.<br><b>Trombocytter</b> (blodplater): stanser blødning."
   },
   {
@@ -28,7 +28,7 @@
   },
   {
    "id": 5,
-   "q": "Serum",
+   "q": "Hva er serum?",
    "a": "Plasma der <b>fibrinogen er fjernet</b> (det som er igjen når blodet har levret seg)."
   },
   {
@@ -38,17 +38,17 @@
   },
   {
    "id": 11,
-   "q": "Eksempler på avfallsstoffer i blodet",
+   "q": "Gi eksempler på avfallsstoffer i blodet.",
    "a": "<b>Bilirubin</b> (fra hemoglobin), <b>urinstoff</b> (fra aminosyrer) og <b>kreatinin</b> (fra muskler)."
   },
   {
    "id": 12,
-   "q": "Eksempler på hormoner som fraktes i blodet",
+   "q": "Gi eksempler på hormoner som fraktes i blodet.",
    "a": "T3, T4, kortisol, adrenalin, insulin og østrogen."
   },
   {
    "id": 6,
-   "q": "Blodets hovedoppgaver",
+   "q": "Hva er blodets hovedoppgaver?",
    "a": "<b>Transport</b>, bidra til <b>homeostase</b> (væskebalanse, pH, temperatur), <b>immunforsvar</b> og <b>stansing av blødning</b> (hemostase)."
   },
   {
@@ -58,12 +58,12 @@
   },
   {
    "id": 9,
-   "q": "Hematokrit (EVF)",
+   "q": "Hva er hematokrit (EVF), og hva er normalverdien?",
    "a": "Hvor mange prosent av blodvolumet erytrocyttene utgjør. Normalt ca. 40–45 %."
   },
   {
    "id": 10,
-   "q": "Albumin",
+   "q": "Hva er albumin, hvor lages det, og hva er funksjonene?",
    "a": "Det vanligste plasmaproteinet, laget i <b>leveren</b>. Er <b>transportprotein</b> og gir det meste av blodets <b>kolloidosmotiske trykk</b>."
   }
  ],

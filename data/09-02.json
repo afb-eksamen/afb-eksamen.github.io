@@ -3,32 +3,32 @@
  "flash": [
   {
    "id": 0,
-   "q": "Veggen i luftrøret og bronkiene",
+   "q": "Hvordan er veggen i luftrøret og bronkiene bygd opp?",
    "a": "<b>Slimhinne</b> med respiratorisk epitel (flimmerhår/cilier og slimproduserende celler), <b>glatt muskulatur</b> og <b>brusk</b>."
   },
   {
    "id": 1,
-   "q": "Veggen i bronkiolene",
+   "q": "Hvordan er veggen i bronkiolene bygd opp, og hva skiller den fra bronkiene?",
    "a": "Slimhinne med respiratorisk epitel og <b>glatt muskulatur</b>, men <b>ikke brusk</b>."
   },
   {
    "id": 2,
-   "q": "Alveolenes oppbygning",
+   "q": "Hvordan er alveolene bygd opp?",
    "a": "Små <b>blæreformede, tynnveggede</b> utposninger av <b>enlaget plateepitel</b>. I epitelet finnes celler som lager <b>surfaktant</b>."
   },
   {
    "id": 5,
-   "q": "Surfaktant",
+   "q": "Hva er surfaktant, og hva er funksjonen?",
    "a": "Et stoff som legger seg som en film på innsiden av alveolene og <b>senker overflatespenningen</b>. Lungene utvider seg lettere, og alveolene klapper ikke sammen ved utånding."
   },
   {
    "id": 3,
-   "q": "Sympatikus og luftveiene",
+   "q": "Hvordan påvirker sympatikus luftveiene?",
    "a": "Glatt muskulatur i luftveiene <b>slapper av</b> (særlig ved adrenalin), og luftveiene <b>utvides</b>."
   },
   {
    "id": 4,
-   "q": "Parasympatikus og luftveiene",
+   "q": "Hvordan påvirker parasympatikus luftveiene?",
    "a": "Glatt muskulatur i luftveiene <b>trekker seg sammen</b>, og luftveiene <b>blir trangere</b>."
   },
   {

@@ -2,19 +2,19 @@
  "title": "Bevegelser",
  "flash": [
   {
-   "q": "Fleksjon",
+   "q": "Hva er fleksjon?",
    "a": "<b>Bøying</b>: vinkelen i leddet blir mindre. F.eks. bøye albuen (biceps brachii)."
   },
   {
-   "q": "Ekstensjon",
+   "q": "Hva er ekstensjon?",
    "a": "<b>Strekking</b>: vinkelen i leddet blir større. F.eks. strekke albuen (triceps brachii) eller kneet (quadriceps femoris)."
   },
   {
-   "q": "Abduksjon",
+   "q": "Hva er abduksjon?",
    "a": "Bevegelse <b>bort fra</b> midtlinjen. F.eks. løfte armen ut til siden (deltoideus). Huskeregel: <b>a</b>vstand."
   },
   {
-   "q": "Adduksjon",
+   "q": "Hva er adduksjon?",
    "a": "Bevegelse <b>mot</b> midtlinjen. Huskeregel: <b>ad</b>dere, legge til kroppen."
   },
   {
@@ -26,15 +26,15 @@
    "a": "<b>Fleksjon</b> (ryggen bøyes fram)."
   },
   {
-   "q": "M. quadriceps femoris (den firehodete lårmuskelen)",
+   "q": "Hvilken bevegelse gir m. quadriceps femoris (den firehodete lårmuskelen)?",
    "a": "<b>Ekstensjon i kneleddet.</b><br><br>(Brukes når du sparker en ball, reiser deg fra en stol eller går i trapper.)"
   },
   {
-   "q": "M. deltoideus (deltamuskelen)",
+   "q": "Hvilken bevegelse gir m. deltoideus (deltamuskelen)?",
    "a": "<b>Abduksjon i skulderleddet.</b><br><br>(Løfter armen ut til siden, f.eks. når du vinker eller tar på deg en jakke.)"
   },
   {
-   "q": "M. triceps surae (leggmuskelen)",
+   "q": "Hvilken bevegelse gir m. triceps surae (leggmuskelen)?",
    "a": "<b>(Plantar)fleksjon i ankelleddet.</b>"
   }
  ],

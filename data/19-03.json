@@ -2,27 +2,27 @@
  "title": "Kjertler, pigment og vitamin D",
  "flash": [
   {
-   "q": "Talgkjertler",
+   "q": "Hvor ligger talgkjertlene, og hva er funksjonen?",
    "a": "Ved hårsekkene. Lager <b>talg</b>, som gjør hud og hår myke og vannavstøtende."
   },
   {
-   "q": "Svettekjertler",
+   "q": "Hva kjennetegner svettekjertlene, og hva er funksjonen?",
    "a": "<b>Eksokrine</b>. Svette fordamper og <b>kjøler</b>. Litt utskillelse av salt. Styres av <b>sympatikus</b>."
   },
   {
-   "q": "Melanocytter",
+   "q": "Hvor ligger melanocyttene, og hva lager de?",
    "a": "I epidermis (overhuden). Lager <b>melanin</b>, som <b>beskytter mot UV</b>."
   },
   {
-   "q": "Keratinocytter",
+   "q": "Hva lager keratinocyttene, og hva er funksjonen?",
    "a": "Lager <b>keratin</b>, som avleires i hornlaget og gjør det sterkt og vannavstøtende."
   },
   {
-   "q": "Vitamin D i huden",
+   "q": "Hvordan lages vitamin D i huden?",
    "a": "Lages fra <b>kolesterol</b> når huden får <b>sollys (UV)</b>. Aktiveres i lever og nyrer."
   },
   {
-   "q": "Eksokrin og endokrin kjertel",
+   "q": "Hva er forskjellen på en eksokrin og en endokrin kjertel?",
    "a": "<b>Eksokrin:</b> sekret via gang til en overflate (svette, talg). <b>Endokrin:</b> hormoner direkte til blodet."
   }
  ],

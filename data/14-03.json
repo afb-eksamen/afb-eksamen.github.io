@@ -3,32 +3,32 @@
  "flash": [
   {
    "id": 0,
-   "q": "Nyrenes hovedfunksjoner",
+   "q": "Hva er nyrenes hovedfunksjoner?",
    "a": "• Skille ut <b>avfallsstoffer</b>, legemidler og giftstoffer<br>• Regulere <b>vanninnholdet</b> (ADH)<br>• Regulere <b>saltinnholdet</b>, Na⁺ og K⁺ (aldosteron)<br>• Regulere <b>syre-base-balansen</b><br>• Regulere <b>blodtrykket</b> (renin)<br>• Lage <b>EPO</b><br>• Aktivere <b>vitamin D</b> til kalsitriol"
   },
   {
    "id": 1,
-   "q": "Vitamin D og nyrene",
+   "q": "Hvilken rolle har nyrene i aktiveringen av vitamin D?",
    "a": "Nyrene aktiverer vitamin D til <b>kalsitriol</b>, et hormon som øker opptaket av Ca²⁺ fra tarmen og dermed blodets kalsiuminnhold."
   },
   {
    "id": 2,
-   "q": "Renin",
+   "q": "Hva er renin, når skilles det ut, og hva gjør det?",
    "a": "Enzym som nyrene skiller ut når <b>blodtrykket er lavt</b>. Starter renin-angiotensin-aldosteron-systemet (RAAS), som øker blodtrykket."
   },
   {
    "id": 3,
-   "q": "Nyrene ved for surt blod (acidose)",
+   "q": "Hva gjør nyrene når blodet er for surt (acidose)?",
    "a": "Skiller ut <b>mer H⁺</b> i urinen og tar opp <b>mer HCO₃⁻</b> til blodet."
   },
   {
    "id": 4,
-   "q": "Nyrene ved for basisk blod (alkalose)",
+   "q": "Hva gjør nyrene når blodet er for basisk (alkalose)?",
    "a": "Skiller ut <b>mer HCO₃⁻</b> og mindre H⁺."
   },
   {
    "id": 6,
-   "q": "Tre systemer som regulerer pH",
+   "q": "Hvilke tre systemer regulerer pH, og hvor raskt virker de?",
    "a": "<b>Buffere</b> i blodet (virker på sekunder), <b>lungene</b> (minutter, via CO₂) og <b>nyrene</b> (timer til døgn, via H⁺ og HCO₃⁻)."
   }
  ],

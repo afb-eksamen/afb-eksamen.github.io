@@ -8,27 +8,27 @@
   },
   {
    "id": 1,
-   "q": "Arterier",
+   "q": "Hvordan er arterieveggen bygd opp, og hva er funksjonen til arteriene?",
    "a": "<b>Tykk vegg</b> med mye <b>elastiske fibre</b> og glatt muskulatur. Leder blod fra hjertet under høyt trykk. De elastiske fibrene gjør at trykket holdes oppe mellom slagene."
   },
   {
    "id": 2,
-   "q": "Arterioler",
+   "q": "Hva kjennetegner arteriolene, og hva er funksjonen deres?",
    "a": "Relativt mye <b>glatt muskulatur</b> i forhold til størrelsen. Kan trekke seg sammen eller utvide seg og <b>regulerer dermed blodtrykket og blodstrømmen</b> til organene."
   },
   {
    "id": 3,
-   "q": "Kapillærer",
+   "q": "Hvordan er kapillærveggen bygd opp, og hva skjer i kapillærene?",
    "a": "Veggen består bare av <b>endotel og basalmembran</b>. Her skjer <b>utvekslingen</b> av stoffer mellom blodet og vevsvæsken."
   },
   {
    "id": "n1",
-   "q": "Venoler",
+   "q": "Hva er venoler?",
    "a": "Små vener som samler blodet fra kapillærene. Tynn vegg med lite eller ingen muskulatur."
   },
   {
    "id": 4,
-   "q": "Vener",
+   "q": "Hvordan er veneveggen bygd opp, og hva er funksjonen til venene?",
    "a": "<b>Tynn vegg</b> med lite muskulatur og elastiske fibre, og stor diameter. Har <b>klaffer</b> (særlig i armer og bein). Leder blod tilbake til hjertet og fungerer som <b>blodreservoar</b>."
   },
   {

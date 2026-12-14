@@ -4,17 +4,17 @@
  "flash": [
   {
    "id": 0,
-   "q": "Inflammasjon (betennelse)",
+   "q": "Hva er inflammasjon (betennelse), og hva er målet med den?",
    "a": "En <b>generell immunreaksjon</b> som settes i gang av det indre medfødte forsvaret.<br>Målet er å <b>bryte ned og fjerne</b> mikroorganismer eller annet som oppfattes som fremmed, for eksempel ødelagte celler."
   },
   {
    "id": 1,
-   "q": "Fem tegn på lokal inflammasjon",
+   "q": "Hvilke fem tegn har en lokal inflammasjon?",
    "a": "<b>Varme</b> (calor), <b>rødme</b> (rubor), <b>hevelse</b> (tumor), <b>smerte</b> (dolor) og <b>nedsatt funksjon</b> (functio laesa)."
   },
   {
    "id": 13,
-   "q": "Mastcellenes rolle ved inflammasjon",
+   "q": "Hva gjør mastcellene ved inflammasjon?",
    "a": "Mastcellene i vevet <b>skiller ut histamin</b>, som utvider arteriolene og gjør kapillærveggen mer gjennomtrengelig."
   },
   {
@@ -44,22 +44,22 @@
   },
   {
    "id": 6,
-   "q": "Kjemotakse og diapedese",
+   "q": "Hva er kjemotakse og diapedese?",
    "a": "<b>Kjemotakse</b>: leukocyttene beveger seg mot området der konsentrasjonen av kjemiske signalstoffer er høyest.<br><b>Diapedese</b>: leukocyttene presser seg mellom endotelcellene og ut av blodåren."
   },
   {
    "id": 7,
-   "q": "Komplementsystemet",
+   "q": "Hva er komplementsystemet, og hva gjør det?",
    "a": "Plasmaproteiner i det medfødte forsvaret. Når de aktiveres:<br>1. <b>Fremmer de fagocytosen</b> ved å merke mikrobene.<br>2. <b>Ødelegger de bakterienes cellemembran</b>."
   },
   {
    "id": 11,
-   "q": "Cytokiner ved inflammasjon",
+   "q": "Hva gjør cytokinene ved inflammasjon?",
    "a": "Tilkaller flere immunceller og får beinmargen til å <b>lage og slippe ut flere leukocytter</b>."
   },
   {
    "id": 9,
-   "q": "Interferon",
+   "q": "Hva er interferon, og hva er det viktig for?",
    "a": "Et cytokin som er viktig i forsvaret mot <b>virusinfeksjoner og kreft</b>, og som har betydning ved autoimmune sykdommer."
   }
  ],

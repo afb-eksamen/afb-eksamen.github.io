@@ -3,12 +3,12 @@
  "flash": [
   {
    "id": 0,
-   "q": "Matens vei gjennom fordøyelseskanalen",
+   "q": "Hvilken vei går maten gjennom fordøyelseskanalen?",
    "a": "Munnhulen → svelget (pharynx) → spiserøret (øsofagus) → magesekken (ventrikkelen) → pylorus<br><br><b>Tynntarmen:</b> duodenum → jejunum → ileum<br><br><b>Tykktarmen:</b> cøkum → colon ascendens → colon transversum → colon descendens → colon sigmoideum<br><br>Endetarmen (rektum) → analkanalen → anus"
   },
   {
    "id": "n1",
-   "q": "Munnhulen (cavum oris) og svelget",
+   "q": "Hva finnes i munnhulen (cavum oris) og bakerst mot svelget?",
    "a": "Munnhulen har <b>32 tenner</b> (dentes) hos voksne. Bakerst mot svelget (pharynx) ligger <b>svelgmandlene (tonsillene)</b>, som er lymfatisk vev."
   },
   {
@@ -18,22 +18,22 @@
   },
   {
    "id": 3,
-   "q": "Pylorus",
+   "q": "Hva er pylorus, og hva er funksjonen?",
    "a": "<b>Ringmuskel</b> (lukkemuskel) mellom magesekken og tolvfingertarmen (duodenum). Regulerer hvor raskt mageinnholdet slippes videre."
   },
   {
    "id": 1,
-   "q": "Tynntarmens tre deler",
+   "q": "Hvilke tre deler har tynntarmen?",
    "a": "<b>Duodenum</b> (tolvfingertarmen) → <b>jejunum</b> (tomtarmen) → <b>ileum</b> (krummtarmen)."
   },
   {
    "id": 4,
-   "q": "Tykktarmens (colon) deler",
+   "q": "Hvilke deler har tykktarmen (colon)?",
    "a": "<b>Blindtarmen (cøkum)</b> med blindtarmsvedhenget (appendix vermiformis)<br>→ <b>oppadgående</b> (colon ascendens)<br>→ <b>tverrgående</b> (colon transversum)<br>→ <b>nedadgående</b> (colon descendens)<br>→ <b>S-formede</b> tykktarm (colon sigmoideum)."
   },
   {
    "id": "n2",
-   "q": "Endetarmen, analkanalen og anus",
+   "q": "Hva kommer etter tykktarmen, og hvilke lukkemuskler har anus?",
    "a": "Tykktarmen fortsetter i <b>endetarmen (rektum)</b> → <b>analkanalen</b> → <b>endetarmsåpningen (anus)</b>.<br>Anus lukkes av en <b>indre</b> (glatt muskulatur, ikke viljestyrt) og en <b>ytre</b> (skjelettmuskulatur, viljestyrt) lukkemuskel (sfinkter)."
   },
   {
@@ -48,7 +48,7 @@
   },
   {
    "id": 9,
-   "q": "Portvenen (vena portae)",
+   "q": "Hvor fører portvenen (vena portae) blodet fra og til?",
    "a": "Fører blod fra tarmen, magesekken, milten og bukspyttkjertelen <b>til leveren</b>. Blodet inneholder vannløselige næringsstoffer som er tatt opp fra tarmen."
   }
  ],

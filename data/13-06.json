@@ -4,17 +4,17 @@
  "flash": [
   {
    "id": 0,
-   "q": "Primærrespons",
+   "q": "Hva er primærresponsen, og hvorfor tar den tid?",
    "a": "Første møte med et antigen. Tar <b>1–2 uker</b>, fordi riktig lymfocytt må finnes og klones. Det blir igjen <b>hukommelsesceller</b>."
   },
   {
    "id": 1,
-   "q": "Sekundærrespons",
+   "q": "Hva er sekundærresponsen?",
    "a": "Nytt møte med samme antigen. Hukommelsescellene reagerer <b>raskt og kraftig</b>, ofte før vi blir syke."
   },
   {
    "id": 2,
-   "q": "Immunisering",
+   "q": "Hva er immunisering?",
    "a": "Ved infeksjon eller vaksinering dannes <b>hukommelsesceller</b> som reagerer raskt ved ny kontakt med samme antigen. Det kan forhindre sykdom."
   },
   {
@@ -29,12 +29,12 @@
   },
   {
    "id": 5,
-   "q": "Aktiv immunitet",
+   "q": "Hva er aktiv immunitet?",
    "a": "Kroppen lager <b>selv</b> antistoffer og hukommelsesceller, etter infeksjon eller vaksine. Tar tid, men varer lenge."
   },
   {
    "id": 6,
-   "q": "Passiv immunitet",
+   "q": "Hva er passiv immunitet? Gi eksempler.",
    "a": "Man får <b>ferdige antistoffer</b> fra andre, for eksempel IgG fra mor gjennom morkaken eller IgA i morsmelken. Virker straks, men er midlertidig."
   },
   {

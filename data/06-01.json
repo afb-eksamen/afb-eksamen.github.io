@@ -13,22 +13,22 @@
   },
   {
    "id": 2,
-   "q": "Afferent og efferent",
+   "q": "Hva betyr afferent og efferent?",
    "a": "<b>Afferent</b> = tilførende, mot CNS. <b>Efferent</b> = fraførende, ut fra CNS."
   },
   {
    "id": 3,
-   "q": "Det sensoriske nervesystemet",
+   "q": "Hva gjør det sensoriske nervesystemet?",
    "a": "Leder impulser <b>fra sansereseptorer til CNS</b> (afferent)."
   },
   {
    "id": 4,
-   "q": "Det somatisk-motoriske nervesystemet",
+   "q": "Hva gjør det somatisk-motoriske nervesystemet?",
    "a": "Fra CNS til <b>skjelettmuskulatur</b>. Viljestyrt.<br><br>(Eksempel: når du bestemmer deg for å gå, går signalet fra motorisk bark via ryggmargen til beinmusklene.)"
   },
   {
    "id": 5,
-   "q": "Det autonome nervesystemet",
+   "q": "Hva gjør det autonome nervesystemet, og hvilke deler har det?",
    "a": "Fra CNS til <b>indre organer, glatt muskulatur, hjertet og kjertler</b>. Ikke viljestyrt. Sympatisk, parasympatisk og enterisk."
   },
   {
@@ -38,7 +38,7 @@
   },
   {
    "id": 7,
-   "q": "Nerve vs. nervecelle",
+   "q": "Hva er forskjellen på en nerve og en nervecelle?",
    "a": "<b>Nervecelle</b> = én celle. <b>Nerve</b> = bunt av mange aksoner, kan ha sensoriske, motoriske og autonome fibrer samtidig."
   }
  ],

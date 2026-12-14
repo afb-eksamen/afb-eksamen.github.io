@@ -2,19 +2,19 @@
  "title": "Hudens oppbygning",
  "flash": [
   {
-   "q": "Hudens tre lag utenfra",
+   "q": "Hvilke tre lag har huden, utenfra og inn?",
    "a": "<b>Epidermis</b> (overhud) → <b>dermis</b> (lærhud) → <b>subcutis</b> (underhud)."
   },
   {
-   "q": "Epidermis (overhuden)",
+   "q": "Hva består epidermis (overhuden) av?",
    "a": "<b>Flerlaget plateepitel</b> av <b>keratinocytter</b>, <b>melanocytter</b>, <b>hornlag</b> med keratin. <b>Ingen blodårer.</b>"
   },
   {
-   "q": "Dermis (lærhuden)",
+   "q": "Hva inneholder dermis (lærhuden)?",
    "a": "<b>Bindevev</b> med kollagene og elastiske fibre, blodårer, lymfe, nerver, <b>sansereseptorer</b>, <b>hårsekker</b>, <b>talg- og svettekjertler</b>."
   },
   {
-   "q": "Subcutis (underhuden)",
+   "q": "Hva består subcutis (underhuden) av?",
    "a": "<b>Fettvev</b> og løst bindevev.<br><br>(Fettet isolerer, lagrer energi og demper støt.)"
   },
   {

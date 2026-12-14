@@ -2,35 +2,35 @@
  "title": "Smerte",
  "flash": [
   {
-   "q": "Smertebanen (6 ledd)",
+   "q": "Hvilke seks ledd har smertebanen?",
    "a": "<b>Nociseptorer</b> → smertefibrer via bakre rot → <b>synapse i bakhornet</b> → <b>krysser</b> → <b>synapse i talamus</b> → <b>sensorisk bark</b>."
   },
   {
-   "q": "Raske og langsomme smertefibrer",
+   "q": "Hva er forskjellen på raske og langsomme smertefibrer?",
    "a": "Raske: <b>skarp, stikkende</b> smerte. Langsomme: <b>murrende, verkende</b>."
   },
   {
-   "q": "Portceller",
+   "q": "Hva er portceller, og hvordan demper de smerte?",
    "a": "Internevroner i ryggmargen som <b>hemmer</b> den første synapsen i smertebanen. Aktiveres av berøring og endorfiner."
   },
   {
-   "q": "Nociseptiv smerte",
+   "q": "Hva er nociseptiv smerte? Gi eksempler.",
    "a": "Nociseptorene stimuleres av <b>vevsskade</b> eller betennelse. F.eks. brudd, kutt."
   },
   {
-   "q": "Nevropatisk/nevrogen smerte",
+   "q": "Hva er nevropatisk (nevrogen) smerte? Gi eksempler.",
    "a": "Skade i <b>selve nervesystemet</b>: impulser utløses et annet sted enn i nociseptorene. F.eks. fantomsmerter, <b>isjias</b> (n. ischiadicus)."
   },
   {
-   "q": "Overført smerte",
+   "q": "Hva er overført smerte, og hvorfor oppstår den?",
    "a": "Smerte fra et <b>indre organ</b> kjennes i et <b>hudområde</b>, fordi fibrene går inn i samme ryggmargssegment."
   },
   {
-   "q": "Eksempler på overført smerte",
+   "q": "Gi eksempler på overført smerte.",
    "a": "Hjerteinfarkt → <b>venstre arm</b>, kjeve. Galleblære → <b>høyre skulder</b>."
   },
   {
-   "q": "Tre hovedtyper stimuli for nociseptorer",
+   "q": "Hvilke tre hovedtyper stimuli aktiverer nociseptorene?",
    "a": "<b>Mekaniske, termiske og kjemiske.</b><br><br>(Eksempler: et slag eller kutt (mekanisk), en varm kokeplate (termisk), syre eller betennelsesstoffer (kjemisk).)"
   }
  ],

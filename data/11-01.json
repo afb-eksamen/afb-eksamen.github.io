@@ -3,12 +3,12 @@
  "flash": [
   {
    "id": 0,
-   "q": "Det store kretsløpet",
+   "q": "Hvilken vei går blodet i det store kretsløpet?",
    "a": "Venstre ventrikkel → aortaklaffen → <b>aorta</b> → arterier → arterioler → <b>vevskapillærer</b> → venoler → vener → <b>øvre og nedre hulvene</b> → høyre atrium."
   },
   {
    "id": 1,
-   "q": "Lungekretsløpet",
+   "q": "Hvilken vei går blodet i lungekretsløpet?",
    "a": "Høyre ventrikkel → pulmonalklaffen → <b>lungearterien</b> → <b>lungekapillærene</b> → <b>lungevenene</b> → venstre atrium."
   },
   {
@@ -23,7 +23,7 @@
   },
   {
    "id": 4,
-   "q": "Arterier og vener",
+   "q": "Hva er forskjellen på arterier og vener?",
    "a": "<b>Arterier</b> fører blod <b>fra</b> hjertet, <b>vener</b> fører blod <b>til</b> hjertet, uansett hvor mye oksygen blodet har."
   },
   {

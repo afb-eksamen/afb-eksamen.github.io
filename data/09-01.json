@@ -3,12 +3,12 @@
  "flash": [
   {
    "id": 0,
-   "q": "Øvre luftveier",
+   "q": "Hva hører til de øvre luftveiene?",
    "a": "<b>Nesehulen</b> (cavum nasi) med bihulene, <b>munnhulen</b> (cavum oris), <b>svelget</b> (pharynx) og <b>strupehodet</b> (larynx) med strupelokket (epiglottis) og stemmebåndene."
   },
   {
    "id": 1,
-   "q": "Nedre luftveier",
+   "q": "Hva hører til de nedre luftveiene, i rekkefølge?",
    "a": "<b>Luftrøret</b> (trachea) → hovedbronkier → bronkier → bronkioler → <b>alveoler</b>, i lungene (pulmones)."
   },
   {
@@ -18,17 +18,17 @@
   },
   {
    "id": 3,
-   "q": "Strupelokkets (epiglottis) funksjon",
+   "q": "Hva er funksjonen til strupelokket (epiglottis)?",
    "a": "Legger seg over inngangen til strupehodet når vi svelger, så <b>mat og drikke ikke kommer ned i luftrøret</b>."
   },
   {
    "id": 4,
-   "q": "Strupehodets (larynx) funksjoner",
+   "q": "Hva er funksjonene til strupehodet (larynx)?",
    "a": "Leder luft mellom svelget og luftrøret, <b>beskytter</b> de nedre luftveiene (hosterefleks, strupelokket) og lager <b>stemme</b> (stemmebåndene)."
   },
   {
    "id": 5,
-   "q": "Bihulene",
+   "q": "Hvor ligger bihulene, og hva står de i forbindelse med?",
    "a": "<b>Kjevebihulene</b> (sinus maxillaris) i kinnbeinet og <b>pannebihulene</b> (sinus frontalis) i pannen. Står i forbindelse med nesehulen."
   },
   {

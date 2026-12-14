@@ -3,7 +3,7 @@
  "flash": [
   {
    "id": 0,
-   "q": "Ventilasjon og respirasjon",
+   "q": "Hva er forskjellen på ventilasjon og respirasjon?",
    "a": "<b>Ventilasjon</b>: luftstrømmen fra omgivelsene til alveolene (inspirasjon) og tilbake (ekspirasjon).<br><b>Respirasjon</b>: alle trinn i gassutvekslingen mellom omgivelsene og cellene."
   },
   {
@@ -13,17 +13,17 @@
   },
   {
    "id": 2,
-   "q": "Inspirasjon steg for steg",
+   "q": "Hva skjer ved inspirasjon, steg for steg?",
    "a": "Inspirasjonsmusklene trekker seg sammen<br>→ <b>volumet i thorax øker</b><br>→ pleura gjør at lungene utvides<br>→ <b>undertrykk</b> i alveolene i forhold til atmosfæren<br>→ luft suges inn til trykkforskjellen er utjevnet."
   },
   {
    "id": 3,
-   "q": "Ekspirasjon i hvile",
+   "q": "Hva skjer ved ekspirasjon i hvile?",
    "a": "<b>Passiv.</b> Inspirasjonsmusklene slapper av, og <b>elastisiteten</b> i lungevevet trekker lungene sammen → <b>overtrykk</b> i alveolene → luft presses ut til trykket er utjevnet."
   },
   {
    "id": 4,
-   "q": "Forsert ekspirasjon",
+   "q": "Hva skjer ved forsert ekspirasjon?",
    "a": "Ved fysisk anstrengelse er også utåndingen <b>aktiv</b>: interkostalmuskulaturen og <b>bukmuskulaturen</b> presser luften ut."
   },
   {
@@ -33,12 +33,12 @@
   },
   {
    "id": 6,
-   "q": "Hypoventilering",
+   "q": "Hva er hypoventilering, og hva skjer med pCO₂?",
    "a": "Man puster <b>mindre enn kroppens behov</b>. CO₂ hoper seg opp, så pCO₂ stiger (og pO₂ synker)."
   },
   {
    "id": 7,
-   "q": "Huskeregel for inspirasjon",
+   "q": "Hvordan kan du huske hva som skjer ved inspirasjon?",
    "a": "«<b>Inn = ned</b>»: mellomgulvet ned, volumet opp, trykket ned, luften inn."
   }
  ],

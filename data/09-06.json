@@ -3,17 +3,17 @@
  "flash": [
   {
    "id": 0,
-   "q": "Diffusjon",
+   "q": "Hva er diffusjon?",
    "a": "<b>Passiv</b> transport fra <b>høy til lav konsentrasjon</b> (partialtrykk) til forskjellen er utjevnet. Krever ikke energi."
   },
   {
    "id": 1,
-   "q": "Gassutveksling i lungene",
+   "q": "Hvordan foregår gassutvekslingen i lungene?",
    "a": "pO₂ er høyere i alveolene enn i blodet, så <b>O₂ diffunderer fra alveolene til lungekapillærene</b>. pCO₂ er høyere i blodet, så <b>CO₂ diffunderer fra kapillærene til alveolene</b>.<br>Det fortsetter til likevekt."
   },
   {
    "id": 2,
-   "q": "Gassutveksling i vevet",
+   "q": "Hvordan foregår gassutvekslingen i vevet?",
    "a": "pO₂ er høyere i vevskapillærene enn i cellene, så <b>O₂ diffunderer fra blodet til cellene</b>. pCO₂ er høyere i cellene, så <b>CO₂ diffunderer fra cellene til blodet</b>.<br>Kort avstand mellom kapillær og celle gjør diffusjonen rask."
   },
   {
@@ -23,12 +23,12 @@
   },
   {
    "id": 4,
-   "q": "Barrieren mellom alveolelufta og blodet",
+   "q": "Hvilke lag består barrieren mellom alveolelufta og blodet av?",
    "a": "Alveoleveggen (<b>enlaget plateepitel</b>), en tynn basalmembran og kapillærveggen (<b>endotel</b>). Til sammen svært tynn."
   },
   {
    "id": 5,
-   "q": "Oksygenmetning",
+   "q": "Hva er oksygenmetning, og hva er normalverdien i arterieblod?",
    "a": "Hvor mange <b>prosent av jernatomene i hemoglobinet</b> som har bundet O₂. Normalt ca. 97–100 % i arterieblodet."
   },
   {
@@ -43,7 +43,7 @@
   },
   {
    "id": 7,
-   "q": "Omtrentlig oksygenmetning ved ulike pO₂",
+   "q": "Hva er omtrentlig oksygenmetning ved pO₂ på 13, 8 og 5 kPa?",
    "a": "13 kPa: ca. <b>97 %</b> · 8 kPa: ca. <b>90 %</b> · 5 kPa: ca. <b>70 %</b>. Under ca. 8 kPa faller metningen raskt."
   },
   {

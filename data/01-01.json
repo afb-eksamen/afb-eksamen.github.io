@@ -8,47 +8,47 @@
   },
   {
    "id": 1,
-   "q": "Sagittalplan",
+   "q": "Hvordan deler sagittalplanet kroppen?",
    "a": "Deler kroppen i <b>høyre og venstre</b> del. Som en pil skutt inn forfra."
   },
   {
    "id": 2,
-   "q": "Frontalplan (koronalplan)",
+   "q": "Hvordan deler frontalplanet (koronalplanet) kroppen?",
    "a": "Deler kroppen i <b>fremre og bakre</b> del. Parallelt med pannen."
   },
   {
    "id": 3,
-   "q": "Transversalplan (horisontalplan)",
+   "q": "Hvordan deler transversalplanet (horisontalplanet) kroppen?",
    "a": "Deler kroppen i <b>øvre og nedre</b> del. Tverrsnitt, som på CT."
   },
   {
    "id": 4,
-   "q": "Medial / lateral",
+   "q": "Hva betyr medial og lateral?",
    "a": "<b>Nærmere / lenger fra midtlinjen.</b> Brystbeinet ligger medialt for kragebeinet."
   },
   {
    "id": 5,
-   "q": "Anterior / posterior",
+   "q": "Hva betyr anterior og posterior?",
    "a": "<b>Foran / bak.</b> Brystbeinet ligger anteriort for hjertet."
   },
   {
    "id": 6,
-   "q": "Ventral / dorsal",
+   "q": "Hva betyr ventral og dorsal?",
    "a": "<b>Buksiden / ryggsiden.</b> Hos mennesker det samme som anterior / posterior."
   },
   {
    "id": 7,
-   "q": "Superior / inferior (kranial / kaudal)",
+   "q": "Hva betyr superior og inferior (kranial og kaudal)?",
    "a": "<b>Over / under</b> (mot hodet / mot halen)."
   },
   {
    "id": 8,
-   "q": "Proksimal / distal",
+   "q": "Hva betyr proksimal og distal?",
    "a": "<b>Nærmere / lenger fra festet</b> til kroppen. Brukes mest om armer og bein."
   },
   {
    "id": 9,
-   "q": "Dexter / sinister",
+   "q": "Hva betyr dexter og sinister?",
    "a": "<b>Høyre / venstre.</b>"
   },
   {
@@ -78,17 +78,17 @@
   },
   {
    "id": 15,
-   "q": "Midtsagittalplanet",
+   "q": "Hva er midtsagittalplanet?",
    "a": "Sagittalplanet som deler kroppen i to <b>like</b> halvdeler."
   },
   {
    "id": 18,
-   "q": "Eksempel: superior",
+   "q": "Gi et eksempel på bruk av retningsbetegnelsen superior.",
    "a": "Hjertet ligger <b>superiort</b> for mellomgulvet (diafragma)."
   },
   {
    "id": 19,
-   "q": "Eksempel: distal",
+   "q": "Gi et eksempel på bruk av retningsbetegnelsen distal.",
    "a": "Albuen er <b>distal</b> for skulderen."
   }
  ],

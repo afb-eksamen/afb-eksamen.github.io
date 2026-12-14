@@ -3,37 +3,37 @@
  "flash": [
   {
    "id": 0,
-   "q": "Tykktarmens slimhinne",
+   "q": "Hva kjennetegner slimhinnen i tykktarmen?",
    "a": "<b>Ingen tarmtotter eller mikrovilli</b> (i motsetning til tynntarmen), men <b>mange slimproduserende celler</b>."
   },
   {
    "id": 1,
-   "q": "Tykktarmens funksjoner",
+   "q": "Hva er funksjonene til tykktarmen?",
    "a": "• Tar opp noe <b>Na⁺ og vann</b>, så avføringen får passe konsistens<br>• <b>Bakterier</b> (normalflora) danner gass og <b>vitamin K</b>, som leveren trenger for å lage noen koagulasjonsfaktorer<br>• <b>Tarmbevegelser</b> frakter avføringen videre<br>• <b>Lagrer</b> avføring"
   },
   {
    "id": 8,
-   "q": "Tynntarm og tykktarm",
+   "q": "Hva er forskjellen på tynntarmen og tykktarmen?",
    "a": "<b>Tynntarmen</b>: tarmtotter og mikrovilli, tar opp næringsstoffer og det meste av vannet.<br><b>Tykktarmen</b>: ingen tarmtotter, mange slimceller, tar opp noe Na⁺ og vann, bakterier og lager avføring."
   },
   {
    "id": 5,
-   "q": "Tømming av endetarmen",
+   "q": "Hvordan foregår tømmingen av endetarmen?",
    "a": "Når <b>endetarmen (rektum)</b> fylles, registrerer reseptorer i veggen strekket.<br>Via refleksbuer slapper den <b>indre</b> lukkemuskelen av (ikke viljestyrt).<br>Den <b>ytre</b> lukkemuskelen er <b>viljestyrt</b>, så vi kan velge når vi tømmer tarmen."
   },
   {
    "id": 6,
-   "q": "Bukhinnen (peritoneum)",
+   "q": "Hva er bukhinnen (peritoneum), og hvilke to lag har den?",
    "a": "Kler <b>innsiden av bukhulen</b> (det <b>parietale</b> laget) og <b>overflaten av de fleste bukorganene</b> (det <b>viscerale</b> laget)."
   },
   {
    "id": "n1",
-   "q": "Peritonealhulen",
+   "q": "Hva er peritonealhulen, og hva er funksjonen?",
    "a": "Mellomrommet mellom det parietale og det viscerale laget av bukhinnen. Det er fylt av et <b>tynt lag væske</b>, så organene kan gli mot hverandre."
   },
   {
    "id": 7,
-   "q": "Krøset (mesenteriet)",
+   "q": "Hva er krøset (mesenteriet), og hva er funksjonen?",
    "a": "Fester <b>tynntarmen til bakre bukvegg</b>. Blodårer, lymfekar og nerver til tarmen går i krøset."
   }
  ],

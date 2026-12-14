@@ -8,7 +8,7 @@
   },
   {
    "id": 1,
-   "q": "Synapsens tre deler",
+   "q": "Hvilke tre deler har en synapse?",
    "a": "<b>Presynaptisk membran</b> → <b>synapsespalte</b> → <b>postsynaptisk membran</b> (med reseptorer)."
   },
   {
@@ -23,12 +23,12 @@
   },
   {
    "id": "n1",
-   "q": "Signaloverføring i en kjemisk synapse steg for steg",
+   "q": "Hvordan overføres signalet i en kjemisk synapse, steg for steg?",
    "a": "1. Aksjonspotensialet når <b>nerveenden</b>, og Ca²⁺ strømmer inn.<br>2. <b>Vesikler</b> med nevrotransmitter tømmes ut i synapsespalten ved <b>eksocytose</b>.<br>3. Nevrotransmitteren <b>diffunderer</b> over synapsespalten.<br>4. Den <b>binder seg til reseptorer</b> på den postsynaptiske membranen.<br>5. <b>Ionekanaler åpnes</b> i den postsynaptiske cellen."
   },
   {
    "id": 4,
-   "q": "Stimulerende vs. hemmende synapse",
+   "q": "Hva er forskjellen på en stimulerende og en hemmende synapse?",
    "a": "<b>Stimulerende:</b> Na⁺ inn → depolarisering. <b>Hemmende:</b> Cl⁻ inn eller K⁺ ut → hyperpolarisering."
   },
   {
@@ -38,32 +38,32 @@
   },
   {
    "id": 6,
-   "q": "Acetylkolin",
+   "q": "Hvor virker nevrotransmitteren acetylkolin?",
    "a": "Motorisk nerve → <b>skjelettmuskel</b>, det <b>parasympatiske</b> systemet, hukommelse."
   },
   {
    "id": 7,
-   "q": "Noradrenalin",
+   "q": "Hvor virker nevrotransmitteren noradrenalin?",
    "a": "Det <b>sympatiske</b> systemet mot målorganene. Våkenhet."
   },
   {
    "id": 8,
-   "q": "Dopamin",
+   "q": "Hvor virker nevrotransmitteren dopamin?",
    "a": "<b>Basalgangliene</b> (mangler ved Parkinson) og belønningssystemet."
   },
   {
    "id": 9,
-   "q": "Serotonin",
+   "q": "Hva påvirker nevrotransmitteren serotonin?",
    "a": "Humør, søvn, smertehemming.<br><br>(Lavt serotonin er knyttet til depresjon. Mange antidepressiva (SSRI) øker serotoninet i synapsene.)"
   },
   {
    "id": 10,
-   "q": "Endorfiner",
+   "q": "Hva er endorfiner, og hva gjør de?",
    "a": "Kroppens egne morfinliknende stoffer: <b>demper smerte</b>."
   },
   {
    "id": 12,
-   "q": "Nevrotransmitter i det sympatiske systemet mot målcellene",
+   "q": "Hvilken nevrotransmitter bruker det sympatiske systemet mot målcellene?",
    "a": "<b>Noradrenalin.</b><br><br>(Parasympatikus bruker acetylkolin. Unntak: til svettekjertlene bruker også sympatikus acetylkolin.)"
   }
  ],

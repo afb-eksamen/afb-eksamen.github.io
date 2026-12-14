@@ -3,17 +3,17 @@
  "flash": [
   {
    "id": 0,
-   "q": "Systole og diastole",
+   "q": "Hva skjer i systolen og i diastolen?",
    "a": "<b>Systole</b>: ventriklene trekker seg sammen og pumper ut blod.<br><b>Diastole</b>: ventriklene slapper av og fylles med blod."
   },
   {
    "id": 1,
-   "q": "Klaffene i diastolen",
+   "q": "Hvilke klaffer er åpne og lukket i diastolen?",
    "a": "<b>AV-klaffene er åpne</b>, så blodet strømmer fra atriene ned i ventriklene. Aorta- og pulmonalklaffen er lukket."
   },
   {
    "id": "n1",
-   "q": "Hjertesyklusen steg for steg",
+   "q": "Hva skjer i hjertesyklusen, steg for steg?",
    "a": "1. <b>Diastole</b>: AV-klaffene er åpne, ventriklene fylles. Til slutt trekker atriene seg sammen og fyller på resten.<br>2. <b>Systole</b>: ventriklene trekker seg sammen, trykket stiger og AV-klaffene lukkes (1. hjertelyd). Når trykket blir høyere enn i aorta og lungearterien, åpnes aorta- og pulmonalklaffen og blodet pumpes ut.<br>3. Ventriklene slapper av, trykket faller og aorta- og pulmonalklaffen lukkes (2. hjertelyd)."
   },
   {
@@ -28,7 +28,7 @@
   },
   {
    "id": 5,
-   "q": "Atrienes sammentrekning",
+   "q": "Når trekker atriene seg sammen, og hva er funksjonen?",
    "a": "Skjer <b>mot slutten av diastolen</b> og fyller den siste delen av blodet ned i ventriklene."
   }
  ],

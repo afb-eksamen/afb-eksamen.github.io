@@ -3,47 +3,47 @@
  "flash": [
   {
    "id": 0,
-   "q": "FSH hos kvinner",
+   "q": "Hva gjør FSH hos kvinner?",
    "a": "Fra hypofysens forlapp. Får <b>folliklene</b> i eggstokken til å vokse og modne, og øker utskillelsen av <b>østrogen</b>."
   },
   {
    "id": 1,
-   "q": "LH hos kvinner",
+   "q": "Hva gjør LH hos kvinner?",
    "a": "Utløser <b>eggløsningen</b>. Får den tomme follikkelen til å bli <b>det gule legemet</b>, og øker utskillelsen av østrogen og progesteron."
   },
   {
    "id": 2,
-   "q": "Østrogen i syklusen",
+   "q": "Hvor lages østrogen i syklusen, og hva gjør det med endometriet?",
    "a": "Lages i folliklene. Bygger opp <b>endometriet</b> igjen etter menstruasjonen (proliferasjonsfasen)."
   },
   {
    "id": 3,
-   "q": "Progesteron",
+   "q": "Hvor lages progesteron, og hva gjør det?",
    "a": "Lages i <b>det gule legemet</b> (senere i morkaken). Gjør endometriet <b>klart til å ta imot et befruktet egg</b> (sekresjonsfasen) og opprettholder svangerskapet."
   },
   {
    "id": 4,
-   "q": "Eggcelleproduksjonen",
+   "q": "Hvordan foregår eggcelleproduksjonen?",
    "a": "Alle umodne eggceller dannes <b>før fødselen</b> og stopper midt i meiosen.<br>Fra puberteten modnes vanligvis <b>én eggcelle per syklus</b> i en follikkel.<br>Meiosen fullføres først ved befruktning."
   },
   {
    "id": 6,
-   "q": "Østrogenets virkninger",
+   "q": "Hva er virkningene av østrogen?",
    "a": "• Utvikling av <b>primære</b> og <b>sekundære</b> kvinnelige kjønnskarakteristika (f.eks. bryster, fettfordeling)<br>• <b>Lengdevekst</b> i puberteten<br>• Deltar i <b>menstruasjonssyklusen</b>"
   },
   {
    "id": 7,
-   "q": "Overgangsalderen (klimakteriet)",
+   "q": "Hva skjer i overgangsalderen (klimakteriet)?",
    "a": "Eggstokkene slutter å modne follikler, og <b>østrogennivået faller</b>. Det gir endringer i kjønnsorganene, for eksempel tynnere slimhinner."
   },
   {
    "id": 10,
-   "q": "Fødselens tre faser",
+   "q": "Hvilke tre faser har fødselen?",
    "a": "1. <b>Åpningstiden</b>: riene åpner livmorhalsen.<br>2. <b>Utdrivningstiden</b>: barnet presses ut og fødes.<br>3. <b>Etterbyrdstiden</b>: morkaken fødes."
   },
   {
    "id": 11,
-   "q": "Råmelk",
+   "q": "Hva er råmelk, og hva inneholder den?",
    "a": "Den første melken etter fødselen. Inneholder mye protein og mye <b>antistoffer</b>."
   }
  ],

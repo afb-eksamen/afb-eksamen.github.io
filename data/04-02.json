@@ -10,7 +10,7 @@
    "a": "<b>46 = 23 par</b>: 22 par autosomer + 1 par kjønnskromosomer."
   },
   {
-   "q": "Kjønnskromosomene",
+   "q": "Hvilke kjønnskromosomer har jenter og gutter?",
    "a": "<b>XX</b> = jente, <b>XY</b> = gutt. Gener på Y styrer utviklingen av testikler."
   },
   {
@@ -18,15 +18,15 @@
    "a": "Et <b>kromosompar</b>: ett fra mor og ett fra far, med samme gener på samme sted (men kanskje ulike alleler)."
   },
   {
-   "q": "Diploid",
+   "q": "Hva betyr diploid, og hvilke celler er diploide?",
    "a": "<b>46</b> kromosomer (2n). Alle vanlige kroppsceller."
   },
   {
-   "q": "Haploid",
+   "q": "Hva betyr haploid, og hvilke celler er haploide?",
    "a": "<b>23</b> kromosomer (n). Sædceller og eggceller."
   },
   {
-   "q": "Zygote",
+   "q": "Hva er en zygote, og hvor mange kromosomer har den?",
    "a": "Befruktet eggcelle: sædcelle (23) + eggcelle (23) = <b>46</b> kromosomer, diploid."
   },
   {

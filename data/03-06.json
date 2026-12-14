@@ -14,19 +14,19 @@
    "a": "Frakter <b>aminosyrer</b> til ribosomet. Antikodonet parer seg med kodonet på mRNA."
   },
   {
-   "q": "Gen",
+   "q": "Hva er et gen?",
    "a": "En <b>bit av DNA</b> med koden (oppskriften) for <b>ett protein</b>."
   },
   {
-   "q": "DNA",
+   "q": "Hva er DNA?",
    "a": "<b>Arvestoffet</b>: et dobbelttrådet molekyl i cellekjernen med koden for alle kroppens proteiner (alle genene)."
   },
   {
-   "q": "mRNA",
+   "q": "Hva er mRNA?",
    "a": "<b>Kopi</b> av koden for ett protein, fra kjernen til ribosomet."
   },
   {
-   "q": "Ribosom",
+   "q": "Hva er funksjonen til ribosomet i proteinsyntesen?",
    "a": "<b>Setter sammen aminosyrer</b> til protein.<br><br>(Ribosomet leser mRNA tre baser om gangen og kobler sammen aminosyrene som tRNA kommer med.)"
   },
   {

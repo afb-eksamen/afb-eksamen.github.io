@@ -6,23 +6,23 @@
    "a": "I <b>hypotalamus</b>.<br><br>(Hypotalamus fungerer som en termostat og sammenligner temperaturen med settpunktet (ca. 37 °C).)"
   },
   {
-   "q": "Temperaturreguleringen steg for steg",
+   "q": "Hvordan reguleres kroppstemperaturen, steg for steg?",
    "a": "<b>Termoreseptorer</b> (hud og indre) → <b>hypotalamus</b> sammenligner med settpunktet → autonomt til <b>hudkar og svettekjertler</b>, somatisk-motorisk til <b>skjelettmuskulatur</b>."
   },
   {
-   "q": "Kulde: blodårer",
+   "q": "Hva skjer med blodårene i huden når vi fryser?",
    "a": "<b>Konstriksjon</b> i huden → mindre varmetap. Huden blir blek og kald."
   },
   {
-   "q": "Kulde: muskler",
+   "q": "Hva gjør musklene når vi fryser?",
    "a": "<b>Skjelving</b> og bevegelse øker varmeproduksjonen."
   },
   {
-   "q": "Varme: blodårer",
+   "q": "Hva skjer med blodårene i huden når vi er for varme?",
    "a": "<b>Dilatasjon</b> i huden → mer varme avgis.<br><br>(Huden blir rød og varm, og varmen stråles ut.)"
   },
   {
-   "q": "Varme: svettekjertler",
+   "q": "Hva gjør svettekjertlene når vi er for varme?",
    "a": "<b>Svetting</b>: fordampning kjøler.<br><br>(Fordampningen krever energi, som tas fra huden, så den kjøles ned.)"
   },
   {
@@ -30,7 +30,7 @@
    "a": "<b>Underhudsfettet</b>.<br><br>(Fett leder varme dårlig. Derfor fryser tynne personer lettere.)"
   },
   {
-   "q": "Ved økende feber",
+   "q": "Hva skjer i kroppen når feberen stiger?",
    "a": "<b>Skjelving</b> og <b>konstriksjon</b> i huden (ikke svetting)."
   },
   {

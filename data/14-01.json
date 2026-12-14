@@ -3,12 +3,12 @@
  "flash": [
   {
    "id": 0,
-   "q": "Urinens vei",
+   "q": "Hvilken vei går urinen fra nyrene og ut?",
    "a": "<b>Nyrene</b> (renes) → <b>nyrebekkenet</b> (pelvis renalis) → <b>urinlederne</b> (ureteres) → <b>urinblæren</b> (vesica urinaria) → <b>urinrøret</b> (urethra)."
   },
   {
    "id": 1,
-   "q": "Øvre og nedre urinveier",
+   "q": "Hva hører til de øvre og de nedre urinveiene?",
    "a": "<b>Øvre</b>: nyrebekkenet og urinlederne.<br><b>Nedre</b>: urinblæren og urinrøret."
   },
   {
@@ -18,22 +18,22 @@
   },
   {
    "id": 3,
-   "q": "Nyrens oppbygning (makroskopisk), utenfra og inn",
+   "q": "Hvordan er nyren bygd opp, utenfra og inn?",
    "a": "<b>Kapsel</b> (bindevev) → <b>bark</b> (cortex, med glomeruli) → <b>marg</b> (medulla, med pyramider) → <b>nyrebekkenet</b> (pelvis renalis), som samler urinen."
   },
   {
    "id": 4,
-   "q": "Nyrens blodforsyning",
+   "q": "Hvilken vei går blodet gjennom nyren, fra aorta til nedre hulvene?",
    "a": "Aorta<br>→ <b>nyrearterien</b> (a. renalis)<br>→ tilførende (afferent) arteriol<br>→ <b>glomerulus</b><br>→ fraførende (efferent) arteriol<br>→ kapillærer rundt tubulus<br>→ <b>nyrevenen</b> (v. renalis)<br>→ nedre hulvene."
   },
   {
    "id": 6,
-   "q": "Urinblæren",
+   "q": "Hvordan er urinblæren bygd opp, og hva er funksjonen?",
    "a": "Hult organ med vegg av <b>glatt muskulatur</b>, kledd innvendig med overgangsepitel som tåler strekk. Lagrer urinen."
   },
   {
    "id": 7,
-   "q": "Lukkemusklene i urinrøret",
+   "q": "Hvilke lukkemuskler har urinrøret, og hvordan styres de?",
    "a": "<b>Indre</b>: glatt muskulatur, <b>ikke viljestyrt</b>.<br><b>Ytre</b>: skjelettmuskulatur i bekkenbunnen, <b>viljestyrt</b>."
   }
  ],

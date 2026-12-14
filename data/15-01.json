@@ -8,17 +8,17 @@
   },
   {
    "id": 1,
-   "q": "Intracellulærvæske",
+   "q": "Hva er intracellulærvæske, hvor stor andel av kroppsvannet utgjør den, og hva er det viktigste positive ionet?",
    "a": "Væsken <b>inne i cellene</b> (cytosol). Ca. 2/3 av kroppsvannet. Viktigste positive ion: <b>K⁺</b>."
   },
   {
    "id": 2,
-   "q": "Ekstracellulærvæske",
+   "q": "Hva er ekstracellulærvæske, hvor stor andel av kroppsvannet utgjør den, og hva er det viktigste positive ionet?",
    "a": "Væsken <b>utenfor cellene</b>: <b>vevsvæske</b>, <b>plasma</b> og <b>lymfe</b>. Ca. 1/3 av kroppsvannet. Viktigste positive ion: <b>Na⁺</b>."
   },
   {
    "id": 3,
-   "q": "Osmose",
+   "q": "Hva er osmose?",
    "a": "Vann beveger seg passivt gjennom en halvgjennomtrengelig membran <b>mot siden med høyest konsentrasjon av løste stoffer</b> (høyest osmolaritet)."
   },
   {

@@ -2,27 +2,27 @@
  "title": "Karbohydrater, lipider og proteiner",
  "flash": [
   {
-   "q": "Monosakkarider",
+   "q": "Hva er monosakkarider, og hvilke finnes?",
    "a": "Én sukkerenhet: <b>glukose, fruktose, galaktose</b>. Bare disse kan tas opp fra tarmen."
   },
   {
-   "q": "Disakkarider",
+   "q": "Hva er disakkarider, og hvilke monosakkarider består de av?",
    "a": "To sukkerenheter: <b>sukrose</b> (glukose + fruktose), <b>laktose</b> (glukose + galaktose), <b>maltose</b> (glukose + glukose)."
   },
   {
-   "q": "Polysakkarider",
+   "q": "Hva er polysakkarider, og gi eksempler?",
    "a": "Mange sukkerenheter: <b>stivelse</b>, <b>glykogen</b> (lager i lever og muskler), <b>cellulose</b> (kostfiber)."
   },
   {
-   "q": "Triglyserider",
+   "q": "Hvordan er triglyserider bygd opp, og hva er funksjonen deres?",
    "a": "<b>Glyserol + 3 fettsyrer.</b> Energilager i fettvev, isolasjon, støtdemping."
   },
   {
-   "q": "Fosfolipider",
+   "q": "Hvordan er fosfolipider bygd opp, og hva danner de?",
    "a": "Glyserol + 2 fettsyrer + fosfat. Hydrofilt hode, hydrofobe haler. Danner <b>cellemembranen</b>."
   },
   {
-   "q": "Steroider",
+   "q": "Hva er steroider, og gi eksempler?",
    "a": "Ringstruktur fra <b>kolesterol</b>: kortisol, aldosteron, østrogen, testosteron, gallesyrer, vitamin D."
   },
   {
@@ -34,7 +34,7 @@
    "a": "Det mister formen (f.eks. pga. høy temperatur, feil pH, saltsyre) og virker dårligere eller ikke."
   },
   {
-   "q": "Eksempel på et lipoprotein",
+   "q": "Gi et eksempel på et lipoprotein.",
    "a": "<b>Kylomikron</b>.<br><br>(Lipoproteiner er «transportbåter» for fett i blodet. Andre eksempler: VLDL, LDL og HDL.)"
   }
  ],

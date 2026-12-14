@@ -3,7 +3,7 @@
  "flash": [
   {
    "id": 0,
-   "q": "Vannlatingsrefleksen",
+   "q": "Hvordan foregår vannlatingsrefleksen?",
    "a": "1. Urinen <b>strekker blæreveggen</b>.<br>2. <b>Sensoriske</b> nervefibrer sender signal til den sakrale delen av ryggmargen.<br>3. <b>Parasympatiske</b> fibrer får blæremuskulaturen til å trekke seg sammen.<br>4. Signalene i <b>sympatiske</b> fibrer til den indre lukkemuskelen hemmes, så den slapper av og urinen kan strømme ut."
   },
   {
@@ -13,22 +13,22 @@
   },
   {
    "id": 1,
-   "q": "Sensoriske nervefibrer ved vannlating",
+   "q": "Hva gjør de sensoriske nervefibrene ved vannlating?",
    "a": "Melder om <b>strekk i blæreveggen</b> til ryggmargen og hjernen."
   },
   {
    "id": 2,
-   "q": "Parasympatikus ved vannlating",
+   "q": "Hva gjør parasympatikus ved vannlating?",
    "a": "Får <b>blæremuskulaturen</b> til å trekke seg sammen, så blæren tømmes."
   },
   {
    "id": 3,
-   "q": "Sympatikus ved vannlating",
+   "q": "Hva gjør sympatikus ved vannlating?",
    "a": "Holder den <b>indre lukkemuskelen</b> lukket mens blæren fylles."
   },
   {
    "id": 4,
-   "q": "Motoriske fibrer fra hjernen ved vannlating",
+   "q": "Hva gjør de motoriske fibrene fra hjernen ved vannlating?",
    "a": "Holder den <b>ytre, viljestyrte lukkemuskelen</b> lukket."
   },
   {

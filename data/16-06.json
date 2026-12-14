@@ -23,17 +23,17 @@
   },
   {
    "id": 7,
-   "q": "Tolvfingertarmen (duodenum)",
+   "q": "Hva skjer i tolvfingertarmen (duodenum)?",
    "a": "Første del av tynntarmen, ca. 25 cm. Her kommer <b>galle og bukspytt</b> inn gjennom papilla Vateri, og veggen skiller ut hormonene <b>sekretin og CCK</b>."
   },
   {
    "id": 5,
-   "q": "Vitamin B12",
+   "q": "Hvor absorberes vitamin B12, og hva krever opptaket?",
    "a": "Absorberes i <b>siste del av ileum</b>. Effektivt opptak krever <b>intrinsisk faktor</b> fra magesekken."
   },
   {
    "id": 9,
-   "q": "Pernisiøs anemi",
+   "q": "Hva er pernisiøs anemi, og hva skyldes den?",
    "a": "Mangel på <b>intrinsisk faktor</b> gjør at B12 tas dårlig opp i ileum. Det gir B12-mangel og anemi."
   }
  ],

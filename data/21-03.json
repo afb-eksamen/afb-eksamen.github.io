@@ -2,59 +2,59 @@
  "title": "Viktige skjelettmuskler",
  "flash": [
   {
-   "q": "M. deltoideus (deltamuskelen)",
+   "q": "Hvor ligger m. deltoideus (deltamuskelen), og hvilken bevegelse gir den?",
    "a": "Skulderen. <b>Abduksjon</b> i skulderen.<br><br>(Eksempel: løfte armen ut til siden. Også et vanlig sted for vaksinesprøyter.)"
   },
   {
-   "q": "M. trapezius (kappemuskelen)",
+   "q": "Hvor ligger m. trapezius (kappemuskelen), og hva gjør den?",
    "a": "Øvre rygg og nakke. Løfter og trekker skulderbladene (scapula) bakover. Ligger <b>dorsalt</b> for pectoralis major."
   },
   {
-   "q": "M. latissimus dorsi (den brede ryggmuskelen)",
+   "q": "Hvor ligger m. latissimus dorsi (den brede ryggmuskelen), og hva gjør den?",
    "a": "Nedre og midtre rygg. Trekker armen <b>ned og bakover</b>."
   },
   {
-   "q": "M. pectoralis major (den store brystmuskelen)",
+   "q": "Hvor ligger m. pectoralis major (den store brystmuskelen), og hva gjør den?",
    "a": "Brystet. Trekker armen <b>fram og inn</b>.<br><br>(Eksempel: klemme noe inn mot brystet, eller armhevinger og benkpress.)"
   },
   {
-   "q": "M. biceps brachii (den tohodete overarmsmuskelen)",
+   "q": "Hvor ligger m. biceps brachii (den tohodete overarmsmuskelen), og hvilken bevegelse gir den?",
    "a": "Forsiden av overarmen. <b>Fleksjon</b> i albuen (og supinasjon)."
   },
   {
-   "q": "M. triceps brachii (den trehodete overarmsmuskelen)",
+   "q": "Hvor ligger m. triceps brachii (den trehodete overarmsmuskelen), og hvilken bevegelse gir den?",
    "a": "Baksiden av overarmen. <b>Ekstensjon</b> i albuen.<br><br>(Antagonist til biceps. Brukes f.eks. i armhevinger.)"
   },
   {
-   "q": "M. rectus abdominis (den rette bukmuskelen)",
+   "q": "Hvor ligger m. rectus abdominis (den rette bukmuskelen), og hvilken bevegelse gir den?",
    "a": "Foran på buken (ventralt). <b>Fleksjon</b> av columna (ryggsøylen)."
   },
   {
-   "q": "M. gluteus maximus (den store setemuskelen)",
+   "q": "Hvor ligger m. gluteus maximus (den store setemuskelen), og hvilken bevegelse gir den?",
    "a": "Setet. <b>Ekstensjon</b> i hoften.<br><br>(Eksempel: reise seg fra stol, gå i trapper. Også et vanlig sted for sprøyter.)"
   },
   {
-   "q": "M. gluteus medius (den mellomste setemuskelen) og minimus",
+   "q": "Hvor ligger m. gluteus medius og minimus, og hva gjør de?",
    "a": "Utsiden av hoften. <b>Abduksjon</b> i hoften, stabiliserer bekkenet."
   },
   {
-   "q": "M. quadriceps femoris (den firehodete lårmuskelen)",
+   "q": "Hvor ligger m. quadriceps femoris (den firehodete lårmuskelen), og hvilken bevegelse gir den?",
    "a": "Forsiden av låret. <b>Ekstensjon</b> i kneet.<br><br>(Eksempel: sparke ball, reise seg fra huk. Den eneste muskelen som strekker kneet.)"
   },
   {
-   "q": "Hamstringsmusklene",
+   "q": "Hvor ligger hamstringsmusklene, og hvilke bevegelser gir de?",
    "a": "Baksiden av låret. <b>Fleksjon</b> i kneet, ekstensjon i hoften."
   },
   {
-   "q": "Adduktorene",
+   "q": "Hvor ligger adduktorene, og hvilken bevegelse gir de?",
    "a": "Innsiden av låret. <b>Adduksjon</b>.<br><br>(Fører beinet inn mot midtlinjen, f.eks. når du knipser beina sammen.)"
   },
   {
-   "q": "M. triceps surae (leggmuskelen)",
+   "q": "Hvor ligger m. triceps surae (leggmuskelen), og hvilken bevegelse gir den?",
    "a": "Leggen, akillessenen. <b>Plantarfleksjon</b> (stå på tå)."
   },
   {
-   "q": "Antagonister",
+   "q": "Hva er antagonister? Gi et eksempel.",
    "a": "Muskler med motsatt virkning, f.eks. <b>biceps og triceps brachii</b>."
   }
  ],

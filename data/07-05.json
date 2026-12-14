@@ -2,19 +2,19 @@
  "title": "Hørsel og likevekt",
  "flash": [
   {
-   "q": "Ytre øre",
+   "q": "Hva består det ytre øret av?",
    "a": "<b>Øremuslingen</b> og <b>ytre øregang</b>, ender ved trommehinnen."
   },
   {
-   "q": "Mellomøret",
+   "q": "Hva inneholder mellomøret?",
    "a": "Luftfylt. <b>Hammer, ambolt, stigbøyle</b>. <b>Øretrompeten</b> utjevner trykket mot svelget (pharynx)."
   },
   {
-   "q": "Det indre øret",
+   "q": "Hva inneholder det indre øret?",
    "a": "Væskefylt. <b>Sneglehuset (cochlea)</b> og <b>likevektsorganet</b>. Det ovale vinduet er åpningen fra mellomøret."
   },
   {
-   "q": "Fra lydbølge til nerveimpuls",
+   "q": "Hvordan blir en lydbølge omdannet til en nerveimpuls?",
    "a": "Trommehinnen vibrerer → øreknoklene → <b>stigbøylen trykker på det ovale vinduet</b> → væsken i cochlea (sneglehuset) → basilarmembranen svinger → <b>hårcellene</b> lager impulser."
   },
   {
@@ -26,15 +26,15 @@
    "a": "<b>Væske.</b><br><br>(Sneglehuset er fylt med væske (perilymfe og endolymfe). Stigbøylen setter væsken i bevegelse via det ovale vinduet.)"
   },
   {
-   "q": "Hårcellene på basilarmembranen",
+   "q": "Hva gjør hårcellene på basilarmembranen?",
    "a": "<b>Registrerer lydbølger</b> og omdanner dem til nerveimpulser. Høye toner nær ovale vindu, dype lenger inne."
   },
   {
-   "q": "Buegangene",
+   "q": "Hva registrerer buegangene?",
    "a": "Registrerer <b>dreiebevegelser</b> av hodet.<br><br>(Tre buede rør fylt med væske. Når du snurrer rundt, beveger væsken seg og bøyer hårcellene.)"
   },
   {
-   "q": "Otolittorganene",
+   "q": "Hva registrerer otolittorganene?",
    "a": "Registrerer <b>hodets stilling</b> i forhold til tyngdekraften og lineær bevegelse."
   },
   {

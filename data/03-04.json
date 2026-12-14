@@ -2,11 +2,11 @@
  "title": "Transport over cellemembranen",
  "flash": [
   {
-   "q": "Passiv transport",
+   "q": "Hva kjennetegner passiv transport? Gi eksempler.",
    "a": "Krever <b>ikke energi</b>, går <b>med</b> konsentrasjonsforskjellen. F.eks. diffusjon av O₂, osmose."
   },
   {
-   "q": "Aktiv transport",
+   "q": "Hva kjennetegner aktiv transport? Gi eksempler.",
    "a": "Krever <b>energi (ATP)</b>, kan gå <b>mot</b> konsentrasjonsforskjellen. F.eks. Na⁺-K⁺-pumpen, endo- og eksocytose."
   },
   {
@@ -22,15 +22,15 @@
    "a": "Pumper <b>3 Na⁺ ut og 2 K⁺ inn</b> per ATP. Opprettholder membranpotensialet og hindrer at cellen sveller."
   },
   {
-   "q": "Eksocytose",
+   "q": "Hva er eksocytose?",
    "a": "Vesikler tømmer innholdet <b>ut</b> av cellen. F.eks. hormoner, enzymer, nevrotransmittere."
   },
   {
-   "q": "Endocytose",
+   "q": "Hva er endocytose?",
    "a": "Membranen snører seg rundt stoffer og tar dem <b>inn</b> i cellen."
   },
   {
-   "q": "Fagocytose",
+   "q": "Hva er fagocytose, og hvilke celler gjør det?",
    "a": "«Celle-eting», en form for <b>endocytose</b>. Nøytrofile og makrofager tar inn mikrober og bryter dem ned med lysosomene."
   },
   {
@@ -42,11 +42,11 @@
    "a": "Konsentrasjonen av osmotisk aktive partikler per liter (mosmol/L). Plasma ca. <b>290 mosmol/L</b>."
   },
   {
-   "q": "Celle i hypoton væske",
+   "q": "Hva skjer med en celle i en hypoton væske?",
    "a": "Vann går inn, cellen <b>sveller</b>.<br><br>(Hypoton = lavere konsentrasjon av løste stoffer enn i cellen. Røde blodceller i rent vann kan sprekke.)"
   },
   {
-   "q": "Celle i hyperton væske",
+   "q": "Hva skjer med en celle i en hyperton væske?",
    "a": "Vann går ut, cellen <b>skrumper</b>.<br><br>(Hyperton = høyere konsentrasjon enn i cellen. Røde blodceller i saltvann skrumper.)"
   },
   {

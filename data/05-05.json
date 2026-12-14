@@ -6,7 +6,7 @@
    "a": "<b>Nerveceller</b> (nevroner) og <b>gliaceller</b>."
   },
   {
-   "q": "Nervecellens deler",
+   "q": "Hvilke deler har en nervecelle, og hva gjør hver del?",
    "a": "<b>Dendritter</b> tar imot, <b>cellekroppen</b> behandler, <b>aksonet</b> sender videre."
   },
   {
@@ -22,11 +22,11 @@
    "a": "<b>Oligodendrocytter</b> i CNS, <b>Schwanns celler</b> i PNS."
   },
   {
-   "q": "Astrocytter",
+   "q": "Hva er funksjonene til astrocyttene?",
    "a": "Næring, stabile ionekonsentrasjoner, del av <b>blod-hjerne-barrieren</b>."
   },
   {
-   "q": "Mikroglia",
+   "q": "Hva er funksjonen til mikroglia?",
    "a": "<b>Forsvar</b>: fjerner mikrober og døde nerveceller."
   }
  ],

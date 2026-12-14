@@ -2,62 +2,87 @@
  "title": "Synet",
  "flash": [
   {
+   "id": 0,
    "q": "Hornhinnen (cornea)",
    "a": "Klar «vindusrute» foran. <b>Bryter lyset mest</b>.<br><br>(Hornhinnen har ingen blodårer og får oksygen fra lufta og tårevæsken.)"
   },
   {
+   "id": 1,
    "q": "Senehinnen (sklera)",
    "a": "Det ytre, hvite og sterke laget.<br><br>(Senehinnen er «det hvite i øyet» og holder øyeeplets form.)"
   },
   {
+   "id": 2,
    "q": "Årehinnen (choroidea)",
    "a": "Midterste lag med blodårer og pigment. Næring til netthinnen."
   },
   {
+   "id": 3,
    "q": "Regnbuehinnen (iris)",
    "a": "Gir øyet farge. <b>Pigment og glatt muskulatur</b> som regulerer pupillen og lysmengden."
   },
   {
+   "id": 4,
    "q": "Ciliarlegemet",
    "a": "Har ciliarmuskelen (endrer linsens form) og lager kammervæske."
   },
   {
+   "id": 5,
    "q": "Linsen",
    "a": "Fleksibel, <b>finjusterer lysbrytningen</b> (akkommodasjon)."
   },
   {
+   "id": "n2",
+   "q": "Fremre øyekammer og glasslegemet",
+   "a": "<b>Fremre øyekammer</b>: rommet mellom hornhinnen og iris, fylt med <b>kammervæske</b>.<br><b>Glasslegemet</b>: geléaktig masse som fyller øyet bak linsen og holder formen på øyeeplet."
+  },
+  {
+   "id": 6,
    "q": "Hvor skjer lysbrytningen i øyet?",
    "a": "I <b>hornhinnen og linsen</b>.<br><br>(Hornhinnen står for mesteparten av brytningen. Linsen finjusterer (akkommodasjon).)"
   },
   {
+   "id": "n1",
+   "q": "Netthinnen (retina)",
+   "a": "Innerste lag i øyet. Inneholder <b>sansecellene</b> (staver og tapper), som omdanner lys til nerveimpulser. Impulsene går videre i synsnerven (n. opticus)."
+  },
+  {
+   "id": 7,
    "q": "Den gule flekken",
    "a": "Bare <b>tapper</b> tett i tett: <b>skarpest syn</b>.<br><br>(Når du ser rett på noe, faller bildet på den gule flekken.)"
   },
   {
+   "id": 8,
    "q": "Den blinde flekken",
    "a": "Der synsnerven (n. opticus) går ut. <b>Ingen sanseceller.</b>"
   },
   {
+   "id": 9,
    "q": "Akkommodasjon: se nært vs. langt",
    "a": "<b>Nært:</b> ciliarmuskelen trekker seg sammen, linsen blir rundere. <b>Langt:</b> ciliarmuskelen <b>slapper av</b>, linsen blir flatere."
   },
   {
+   "id": 10,
    "q": "Staver",
    "a": "<b>Svart-hvitt</b>, svært lysfølsomme (<b>mørkesyn</b>). Mest i periferien."
   },
   {
+   "id": 11,
    "q": "Tapper",
    "a": "<b>Fargesyn og skarpsyn</b>, trenger mye lys. Tettest i gule flekk."
   },
   {
+   "id": 12,
    "q": "Hvorfor ser vi ikke farger i mørket?",
    "a": "<b>Tappene stimuleres ikke nok.</b><br><br>(Tappene trenger mye lys. I mørket ser vi bare med stavene, som ikke skiller farger.)"
   },
   {
+   "id": 13,
    "q": "Lysets vei fra cornea (hornhinnen) til synsbarken",
    "a": "Cornea (hornhinnen) → fremre øyekammer → pupillen → linsen → glasslegemet → retina (netthinnen) → n. opticus → synsnervekrysningen → (talamus) → synsbarken."
   },
   {
+   "id": 14,
    "q": "Hvilken synsbark får inntrykk fra høyre halvdel av synsfeltet?",
    "a": "<b>Venstre.</b><br><br>(Synsnervefibrene fra nesesiden av netthinnen krysser i synsnervekrysningen (chiasma opticum).)"
   }

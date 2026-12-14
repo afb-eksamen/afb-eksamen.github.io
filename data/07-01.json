@@ -2,58 +2,52 @@
  "title": "Sanseceller og reseptortyper",
  "flash": [
   {
+   "id": 0,
    "q": "Hva er en sansecelle?",
    "a": "En celle som omdanner et stimulus til <b>elektriske signaler</b> (transduksjon)."
   },
   {
-   "q": "Persepsjon vs. refleks",
-   "a": "<b>Persepsjon:</b> bevisst tolkning i <b>hjernebarken</b>. <b>Refleks:</b> ubevisst, via ryggmarg eller hjernestamme."
-  },
-  {
+   "id": 2,
    "q": "Hvordan kodes et sterkere stimulus?",
    "a": "<b>Flere aksjonspotensialer per sekund</b> (høyere frekvens)."
   },
   {
+   "id": 3,
    "q": "Mekanoreseptorer",
    "a": "Berøring, trykk, <b>strekk</b>, vibrasjon. F.eks. hårceller i øret, muskelspoler, <b>baroreseptorer</b>."
   },
   {
+   "id": 4,
    "q": "Kjemoreseptorer",
    "a": "Kjemiske stoffer: lukt, smak, O₂, CO₂, H⁺ (pH)."
   },
   {
+   "id": 5,
    "q": "Termoreseptorer",
    "a": "<b>Varme og kulde</b>, i huden og hypotalamus.<br><br>(Eksempel: du kjenner at badevannet er varmt. Termoreseptorer i hypotalamus måler blodets temperatur.)"
   },
   {
+   "id": 6,
    "q": "Fotoreseptorer",
    "a": "<b>Lys</b>: staver og tapper i netthinnen.<br><br>(Staver gir mørkesyn (svart-hvitt), tapper gir fargesyn og skarpsyn.)"
   },
   {
+   "id": 7,
    "q": "Nociseptorer",
    "a": "<b>Vevsskade</b>: intense mekaniske, svært høye/lave temperaturer og kjemiske stimuli."
   },
   {
-   "q": "Perifere kjemoreseptorer",
-   "a": "pO₂ og pCO₂ i <b>arterieblodet</b>.<br><br>(De ligger i aortabuen og a. carotis og reagerer særlig når pO₂ blir lavt.)"
-  },
-  {
-   "q": "Sentrale kjemoreseptorer",
-   "a": "pCO₂ og <b>H⁺</b> i vevsvæsken i hjernen.<br><br>(De ligger i hjernestammen. CO₂ går over blod-hjerne-barrieren og blir til H⁺, og det er det viktigste signalet for pusten.)"
-  },
-  {
-   "q": "Osmoreseptorer",
-   "a": "Konsentrasjonen av løste stoffer (i hypotalamus)."
-  },
-  {
+   "id": 11,
    "q": "Baroreseptorer",
    "a": "<b>Strekk i arterieveggen</b> (blodtrykket).<br>I aortabuen og a. carotis (halspulsåren).<br>Mekanoreseptorer.<br>Sender til sirkulasjonssenteret i medulla oblongata (den forlengede marg)."
   },
   {
+   "id": 12,
    "q": "Adaptasjon",
    "a": "Ved konstant stimulus blir reseptorene <b>mindre følsomme</b>. Vi slutter å kjenne klærne."
   },
   {
+   "id": 13,
    "q": "Reseptivt felt",
    "a": "Hudområdet <b>én sensorisk nervefiber</b> forsyner. Små felt på fingertuppene, store på ryggen."
   }

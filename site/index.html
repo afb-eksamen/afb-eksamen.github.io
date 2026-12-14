@@ -1021,5 +1021,11 @@ f.onsubmit=async e=>{e.preventDefault();const t=ta.value.trim();if(!n){say('Velg
  if(!(window.FB&&FB.ready&&FB.sendFeedback)){say('Klarte ikke å sende akkurat nå. Prøv igjen om litt.');return}
  go.disabled=true;try{await FB.sendFeedback(n,t,nm.value.trim());try{localStorage.setItem('afb.rateT',Date.now())}catch(x){}n=0;paint(0);ta.value='';say('Takk for tilbakemeldingen!')}catch(x){console.warn(x);say('Klarte ikke å sende. Prøv igjen om litt.')}go.disabled=false}})();</script>
 <script src="fb.js?v=20261214a"></script>
+<script>
+/* ---------- Engangsmelding til alle ---------- */
+setTimeout(()=>{try{if(localStorage.getItem('afb.news.20261214b'))return;localStorage.setItem('afb.news.20261214b','1')}catch(e){return}
+ const d=document.createElement('dialog');d.className='newsdlg';d.innerHTML=`<form method="dialog"><h2>Flashcards er oppdatert!</h2><p>Takk for gode tilbakemeldinger! Jeg har gått grundig gjennom flashcardsene på nytt og oppdatert dem til mer presise formuleringer.</p><p>Masse lykke til med lesingen! ❤️</p><div class="edrow"><button class="btn pri" value="ok" autofocus>Takk!</button></div></form>`;
+ document.body.appendChild(d);d.addEventListener('close',()=>d.remove());try{d.showModal()}catch(e){d.setAttribute('open','')}},900);
+</script>
 </body>
 </html>

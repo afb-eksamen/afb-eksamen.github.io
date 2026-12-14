@@ -8,12 +8,12 @@
   },
   {
    "id": 1,
-   "q": "Når skilles insulin ut, og hvordan senker det blodglukosen?",
+   "q": "Når skilles insulin ut?",
    "a": "Skilles ut når blodglukosen <b>stiger</b>. Senker blodglukosen:<br>• Muskel- og fettceller <b>tar opp glukose</b><br>• Lagring av glukose som <b>glykogen</b> i lever og muskler<br>• Økt <b>proteinsyntese</b><br>• Økt dannelse og lagring av <b>triglyserider</b>"
   },
   {
    "id": 2,
-   "q": "Når skilles glukagon ut, og hvordan øker det blodglukosen?",
+   "q": "Når skilles glukagon ut?",
    "a": "Skilles ut når blodglukosen er <b>lav</b>. Øker blodglukosen:<br>• Bryter ned <b>glykogen til glukose</b> i leveren<br>• Stimulerer <b>glukoneogenesen</b> (glukose fra aminosyrer) i leveren<br>• Stimulerer <b>fettnedbryting</b>"
   },
   {

@@ -9,7 +9,7 @@
   {
    "id": 1,
    "q": "Hva regulerer fordøyelseskanalens aktivitet?",
-   "a": "Det <b>autonome</b> nervesystemet (parasympatikus øker, sympatikus hemmer), det <b>enteriske</b> nervesystemet (nervenettet i tarmveggen) og <b>hormoner</b>. De regulerer bevegelser, sekresjon fra kjertlene og blodforsyningen."
+   "a": "Det <b>autonome</b> nervesystemet (parasympatikus øker, sympatikus hemmer), det <b>enteriske</b> nervesystemet (nervenettet i tarmveggen) og <b>hormoner</b>.<br>De regulerer bevegelser, sekresjon fra kjertlene og blodforsyningen."
   },
   {
    "id": 2,
@@ -24,7 +24,7 @@
   {
    "id": 9,
    "q": "Hva gir bevegelsene i tarmen?",
-   "a": "<b>Glatt muskulatur</b> i tarmveggen (muscularis). Den styres av det <b>enteriske</b> nervesystemet, som kan drive peristaltikken på egen hånd, og justeres av det <b>autonome</b> nervesystemet."
+   "a": "<b>Glatt muskulatur</b> i tarmveggen (muscularis).<br>Den styres av det <b>enteriske</b> nervesystemet, som kan drive peristaltikken på egen hånd, og justeres av det <b>autonome</b> nervesystemet."
   },
   {
    "id": 4,
@@ -34,12 +34,12 @@
   {
    "id": 5,
    "q": "Sekretin",
-   "a": "Skilles ut fra tolvfingertarmen (duodenum) når <b>surt mageinnhold</b> kommer dit. Får bukspyttkjertelen til å skille ut bukspytt med mye <b>HCO₃⁻</b>, som nøytraliserer syren. Bremser tømmingen av magesekken."
+   "a": "Skilles ut fra tolvfingertarmen (duodenum) når <b>surt mageinnhold</b> kommer dit.<br>Får bukspyttkjertelen til å skille ut bukspytt med mye <b>HCO₃⁻</b>, som nøytraliserer syren.<br>Bremser tømmingen av magesekken."
   },
   {
    "id": 6,
    "q": "Kolecystokinin (CCK)",
-   "a": "Skilles ut fra tolvfingertarmen (duodenum) når <b>fett og protein</b> kommer dit. Får <b>galleblæren</b> til å trekke seg sammen og bukspyttkjertelen til å skille ut enzymer. Bremser tømmingen av magesekken."
+   "a": "Skilles ut fra tolvfingertarmen (duodenum) når <b>fett og protein</b> kommer dit.<br>Får <b>galleblæren</b> til å trekke seg sammen og bukspyttkjertelen til å skille ut enzymer.<br>Bremser tømmingen av magesekken."
   }
  ],
  "deep": [

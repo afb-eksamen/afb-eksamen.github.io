@@ -14,22 +14,22 @@
   {
    "id": 2,
    "q": "Nedbryting og opptak av karbohydrater",
-   "a": "<b>Amylase</b> i spytt og bukspytt bryter ned polysakkarider (ikke fiber) til korte kjeder → <b>enzymer i tarmepitelet</b> bryter kjedene ned til monosakkarider → monosakkaridene tas opp i tarmepitelet → <b>blodet</b> → portvenen → leveren."
+   "a": "<b>Amylase</b> i spytt og bukspytt bryter ned polysakkarider (ikke fiber) til korte kjeder<br>→ <b>enzymer i tarmepitelet</b> bryter kjedene ned til monosakkarider<br>→ monosakkaridene tas opp i tarmepitelet<br>→ <b>blodet</b><br>→ portvenen<br>→ leveren."
   },
   {
    "id": 3,
    "q": "Nedbryting og opptak av proteiner",
-   "a": "<b>Saltsyre</b> denaturerer proteinene og omdanner pepsinogen til <b>pepsin</b>, som spalter dem til mindre peptider (magesekken) → <b>proteaser</b> fra bukspyttet (bl.a. trypsin) i tynntarmen → <b>enzymer i tarmepitelet</b> → små peptider og frie aminosyrer tas opp → <b>blodet</b> → portvenen → leveren."
+   "a": "<b>Saltsyre</b> denaturerer proteinene og omdanner pepsinogen til <b>pepsin</b>, som spalter dem til mindre peptider (magesekken)<br>→ <b>proteaser</b> fra bukspyttet (bl.a. trypsin) i tynntarmen<br>→ <b>enzymer i tarmepitelet</b><br>→ små peptider og frie aminosyrer tas opp<br>→ <b>blodet</b><br>→ portvenen<br>→ leveren."
   },
   {
    "id": 4,
    "q": "Nedbryting og opptak av fett",
-   "a": "<b>Gallesalter</b> emulgerer fettet → <b>lipase</b> fra bukspyttet spalter triglyserider til monoglyserider og frie fettsyrer → sammen med gallesalter danner de <b>miceller</b>, som frakter dem til tarmepitelet → de diffunderer inn og settes sammen til <b>triglyserider</b> igjen → <b>kylomikroner</b> → <b>lymfekaret</b> → blodet i venene nær hjertet."
+   "a": "<b>Gallesalter</b> emulgerer fettet<br>→ <b>lipase</b> fra bukspyttet spalter triglyserider til monoglyserider og frie fettsyrer<br>→ sammen med gallesalter danner de <b>miceller</b>, som frakter dem til tarmepitelet<br>→ de diffunderer inn og settes sammen til <b>triglyserider</b> igjen<br>→ <b>kylomikroner</b><br>→ <b>lymfekaret</b><br>→ blodet i venene nær hjertet."
   },
   {
    "id": 5,
    "q": "Hvorfor går fett i lymfen og ikke rett i blodet?",
-   "a": "Triglyserider løses ikke i vann. De pakkes derfor sammen med kolesterol og proteiner til <b>kylomikroner</b>, som er for store til å gå inn i blodkapillærene. De går i stedet inn i <b>lymfekaret</b> i tarmtotten."
+   "a": "Triglyserider løses ikke i vann.<br>De pakkes derfor sammen med kolesterol og proteiner til <b>kylomikroner</b>, som er for store til å gå inn i blodkapillærene.<br>De går i stedet inn i <b>lymfekaret</b> i tarmtotten."
   },
   {
    "id": 8,

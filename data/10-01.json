@@ -4,7 +4,7 @@
   {
    "id": 0,
    "q": "Hvor ligger hjertet?",
-   "a": "I <b>mediastinum</b> (midtre del av brysthulen), bak brystbeinet (sternum), mellom lungene og på mellomgulvet (diafragma). Ca. to tredjedeler ligger til venstre for midtlinjen. <b>Apex</b> (hjertespissen) peker ned, fram og mot venstre."
+   "a": "I <b>mediastinum</b> (midtre del av brysthulen), bak brystbeinet (sternum), mellom lungene og på mellomgulvet (diafragma).<br>Ca. to tredjedeler ligger til venstre for midtlinjen.<br><b>Apex</b> (hjertespissen) peker ned, fram og mot venstre."
   },
   {
    "id": "n1",
@@ -14,7 +14,7 @@
   {
    "id": 1,
    "q": "Perikard (hjerteposen)",
-   "a": "Et ytre lag av <b>fast bindevev</b> og en tynn hinne i to lag: det ytre laget fester seg til bindevevet, og det indre laget (<b>epikard</b>) ligger på hjertets overflate. Mellom de to lagene er <b>perikardhulen</b>."
+   "a": "Et ytre lag av <b>fast bindevev</b> og en tynn hinne i to lag: det ytre laget fester seg til bindevevet, og det indre laget (<b>epikard</b>) ligger på hjertets overflate.<br>Mellom de to lagene er <b>perikardhulen</b>."
   },
   {
    "id": 2,
@@ -44,7 +44,7 @@
   {
    "id": 8,
    "q": "Papillemuskler og chordae tendineae",
-   "a": "Papillemusklene i ventrikkelveggen er festet til AV-klaffene med senetråder (chordae tendineae). Når ventriklene trekker seg sammen, <b>holder de AV-klaffene lukket</b> så de ikke slår opp i atriene."
+   "a": "Papillemusklene i ventrikkelveggen er festet til AV-klaffene med senetråder (chordae tendineae).<br>Når ventriklene trekker seg sammen, <b>holder de AV-klaffene lukket</b> så de ikke slår opp i atriene."
   }
  ],
  "deep": [

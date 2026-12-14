@@ -9,12 +9,12 @@
   {
    "id": 1,
    "q": "Gassutveksling i lungene",
-   "a": "pO₂ er høyere i alveolene enn i blodet, så <b>O₂ diffunderer fra alveolene til lungekapillærene</b>. pCO₂ er høyere i blodet, så <b>CO₂ diffunderer fra kapillærene til alveolene</b>. Det fortsetter til likevekt."
+   "a": "pO₂ er høyere i alveolene enn i blodet, så <b>O₂ diffunderer fra alveolene til lungekapillærene</b>. pCO₂ er høyere i blodet, så <b>CO₂ diffunderer fra kapillærene til alveolene</b>.<br>Det fortsetter til likevekt."
   },
   {
    "id": 2,
    "q": "Gassutveksling i vevet",
-   "a": "pO₂ er høyere i vevskapillærene enn i cellene, så <b>O₂ diffunderer fra blodet til cellene</b>. pCO₂ er høyere i cellene, så <b>CO₂ diffunderer fra cellene til blodet</b>. Kort avstand mellom kapillær og celle gjør diffusjonen rask."
+   "a": "pO₂ er høyere i vevskapillærene enn i cellene, så <b>O₂ diffunderer fra blodet til cellene</b>. pCO₂ er høyere i cellene, så <b>CO₂ diffunderer fra cellene til blodet</b>.<br>Kort avstand mellom kapillær og celle gjør diffusjonen rask."
   },
   {
    "id": 3,

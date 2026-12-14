@@ -49,12 +49,12 @@
   {
    "id": 7,
    "q": "Rhesus-systemet",
-   "a": "<b>Rh-positiv</b>: har D-antigen. <b>Rh-negativ</b>: mangler det. En Rh-negativ person har ikke anti-D fra før, men <b>lager anti-D</b> etter kontakt med Rh-positivt blod (transfusjon eller fødsel)."
+   "a": "<b>Rh-positiv</b>: har D-antigen.<br><b>Rh-negativ</b>: mangler det.<br>En Rh-negativ person har ikke anti-D fra før, men <b>lager anti-D</b> etter kontakt med Rh-positivt blod (transfusjon eller fødsel)."
   },
   {
    "id": 8,
    "q": "Rh-immunisering i svangerskap",
-   "a": "En Rh-negativ mor kan lage anti-D etter fødsel av et Rh-positivt barn. I neste svangerskap kan anti-D (IgG) gå over <b>morkaken</b> og bryte ned erytrocyttene hos et Rh-positivt foster."
+   "a": "En Rh-negativ mor kan lage anti-D etter fødsel av et Rh-positivt barn.<br>I neste svangerskap kan anti-D (IgG) gå over <b>morkaken</b> og bryte ned erytrocyttene hos et Rh-positivt foster."
   },
   {
    "id": 9,

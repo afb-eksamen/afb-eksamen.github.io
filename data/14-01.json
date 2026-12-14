@@ -14,7 +14,7 @@
   {
    "id": 2,
    "q": "Hvor ligger nyrene?",
-   "a": "På <b>bakre bukvegg</b>, bak bukhinnen (retroperitonealt), på hver side av ryggsøylen omtrent ved nederste ribbein. Høyre nyre ligger litt lavere enn venstre, fordi leveren ligger over."
+   "a": "På <b>bakre bukvegg</b>, bak bukhinnen (retroperitonealt), på hver side av ryggsøylen omtrent ved nederste ribbein.<br>Høyre nyre ligger litt lavere enn venstre, fordi leveren ligger over."
   },
   {
    "id": 3,
@@ -24,7 +24,7 @@
   {
    "id": 4,
    "q": "Nyrens blodforsyning",
-   "a": "Aorta → <b>nyrearterien</b> (a. renalis) → tilførende (afferent) arteriol → <b>glomerulus</b> → fraførende (efferent) arteriol → kapillærer rundt tubulus → <b>nyrevenen</b> (v. renalis) → nedre hulvene."
+   "a": "Aorta<br>→ <b>nyrearterien</b> (a. renalis)<br>→ tilførende (afferent) arteriol<br>→ <b>glomerulus</b><br>→ fraførende (efferent) arteriol<br>→ kapillærer rundt tubulus<br>→ <b>nyrevenen</b> (v. renalis)<br>→ nedre hulvene."
   },
   {
    "id": 6,

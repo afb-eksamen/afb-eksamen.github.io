@@ -3,7 +3,7 @@
  "flash": [
   {
    "q": "Det store kretsløpet",
-   "a": "Venstre ventrikkel → <b>aortaklaffen</b> → aorta (hovedpulsåren) → arterier → arterioler → <b>vevskapillærer</b> → venoler → vener → v. cava (hulvenen) → høyre atrium (forkammer) → <b>trikuspidal</b> → høyre ventrikkel."
+   "a": "Venstre ventrikkel<br>→ <b>aortaklaffen</b><br>→ aorta (hovedpulsåren)<br>→ arterier<br>→ arterioler<br>→ <b>vevskapillærer</b><br>→ venoler<br>→ vener<br>→ v. cava (hulvenen)<br>→ høyre atrium (forkammer)<br>→ <b>trikuspidal</b><br>→ høyre ventrikkel."
   },
   {
    "q": "Lungekretsløpet",

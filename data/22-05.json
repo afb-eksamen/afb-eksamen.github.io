@@ -3,17 +3,17 @@
  "flash": [
   {
    "id": 0,
-   "q": "Menstruasjonssyklusens lengde",
+   "q": "Hvor lang er en menstruasjonssyklus, og når kommer eggløsningen?",
    "a": "Ca. <b>28 dager</b>. Dag 1 er første blødningsdag. Eggløsningen kommer ca. 14 dager før neste menstruasjon."
   },
   {
    "id": 1,
-   "q": "Eggstokken gjennom syklusen",
+   "q": "Hvilke faser går eggstokken (ovariet) gjennom i menstruasjonssyklusen, og hvilke hormoner lages i hver fase?",
    "a": "<b>Follikkelfase</b> (ca. dag 1–14): en follikkel modnes og lager østrogen.<br><b>Eggløsning</b> (ca. dag 14).<br><b>Lutealfase</b> (ca. dag 15–28): det gule legemet lager progesteron og østrogen."
   },
   {
    "id": 2,
-   "q": "Livmoren gjennom syklusen",
+   "q": "Hvilke faser går livmorslimhinnen (endometriet) gjennom i menstruasjonssyklusen?",
    "a": "<b>Menstruasjonsblødning</b> (ca. dag 1–5): endometriet støtes av.<br><b>Proliferasjonsfase</b>: østrogen bygger opp endometriet.<br><b>Sekresjonsfase</b>: progesteron gjør endometriet klart for et befruktet egg."
   },
   {

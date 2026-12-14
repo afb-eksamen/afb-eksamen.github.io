@@ -2,36 +2,39 @@
  "title": "Vannlating",
  "flash": [
   {
+   "id": 0,
    "q": "Vannlatingsrefleksen",
-   "a": "Strekk (ca. 300–400 ml) → <b>sensoriske</b> fibrer til <b>sakral ryggmarg</b> → <b>parasympatisk</b>: blæremuskelen trekker seg sammen → <b>sympatikus hemmes</b>: indre lukkemuskel slapper av."
+   "a": "1. Urinen <b>strekker blæreveggen</b>.<br>2. <b>Sensoriske</b> nervefibrer sender signal til den sakrale delen av ryggmargen.<br>3. <b>Parasympatiske</b> fibrer får blæremuskulaturen til å trekke seg sammen.<br>4. Signalene i <b>sympatiske</b> fibrer til den indre lukkemuskelen hemmes, så den slapper av og urinen kan strømme ut."
   },
   {
-   "q": "Sensorisk (vannlating)",
-   "a": "Melder fra om <b>strekk</b> i blæren.<br><br>(Strekkreseptorer i blæreveggen sender signal til ryggmargen (S2–S4) og hjernen når blæren fylles.)"
+   "id": 5,
+   "q": "Hvordan kan vi holde oss?",
+   "a": "Kontrollsentre i hjernen får også signaler om strekket. De kan sende signaler i <b>motoriske</b> nervefibrer til den <b>viljestyrte, ytre lukkemuskelen</b>, som trekker seg sammen og hindrer vannlating."
   },
   {
-   "q": "Parasympatisk (vannlating)",
-   "a": "<b>Blæremuskelen</b> (detrusor) trekker seg sammen."
+   "id": 1,
+   "q": "Sensoriske nervefibrer ved vannlating",
+   "a": "Melder om <b>strekk i blæreveggen</b> til ryggmargen og hjernen."
   },
   {
-   "q": "Sympatisk (vannlating)",
-   "a": "Holder <b>indre lukkemuskel</b> lukket (fyllingsfasen)."
+   "id": 2,
+   "q": "Parasympatikus ved vannlating",
+   "a": "Får <b>blæremuskulaturen</b> til å trekke seg sammen, så blæren tømmes."
   },
   {
-   "q": "Somatisk-motorisk (vannlating)",
-   "a": "Holder <b>ytre lukkemuskel</b> (viljestyrt, tverrstripet) lukket."
+   "id": 3,
+   "q": "Sympatikus ved vannlating",
+   "a": "Holder den <b>indre lukkemuskelen</b> lukket mens blæren fylles."
   },
   {
-   "q": "Hvordan utsetter vi vannlatingen?",
-   "a": "Motoriske fibrer fra hjernen får den <b>ytre lukkemuskelen</b> til å kontrahere."
+   "id": 4,
+   "q": "Motoriske fibrer fra hjernen ved vannlating",
+   "a": "Holder den <b>ytre, viljestyrte lukkemuskelen</b> lukket."
   },
   {
-   "q": "Fyllingsfasen og tømmingsfasen",
-   "a": "<b>Fylling:</b> sympatikus (L1–L2). <b>Tømming:</b> parasympatikus (S2–S4)."
-  },
-  {
-   "q": "Felle: Hindrer parasympatikus blæretømming?",
-   "a": "Nei, den <b>gir</b> tømming.<br><br>(Parasympatikus får blæremuskelen (detrusor) til å trekke seg sammen. Sympatikus holder igjen.)"
+   "id": 7,
+   "q": "Hindrer parasympatikus blæretømming?",
+   "a": "Nei, parasympatikus <b>gir</b> tømming. Det er sympatikus som holder igjen."
   }
  ],
  "deep": [

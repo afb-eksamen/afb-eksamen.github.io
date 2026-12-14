@@ -2,40 +2,49 @@
  "title": "GFR, diurese, kreatinin og nyreterskel",
  "flash": [
   {
-   "q": "GFR",
-   "a": "Væskemengden som filtreres i nyrene <b>per minutt</b>, ca. <b>125 ml/min</b> (ca. 180 L/døgn)."
+   "id": 0,
+   "q": "Glomerulær filtrasjonsrate (GFR)",
+   "a": "Den væskemengden som <b>filtreres i nyrene per minutt</b>. Normalt ca. 125 ml/min (ca. 180 L/døgn)."
   },
   {
+   "id": 1,
    "q": "Diurese",
-   "a": "Mengden urin <b>per tidsenhet</b>. Normalt <b>1–2 L/døgn</b>, ca. 1 ml/kg/time."
+   "a": "Urinmengden som produseres <b>per tidsenhet</b>. Normalt ca. <b>1–2 liter per døgn</b> hos voksne."
   },
   {
-   "q": "Kreatinin",
-   "a": "Avfall fra musklene, filtreres men tas nesten ikke tilbake. <b>Høy kreatinin i plasma = dårlig filtrasjon</b>."
+   "id": 2,
+   "q": "Kreatinin i plasma",
+   "a": "Kreatinin er et avfallsstoff fra musklene som filtreres, men nesten ikke tas tilbake. Konsentrasjonen i plasma <b>viser hvor godt nyrene filtrerer</b>: høyt kreatinin betyr lav GFR."
   },
   {
+   "id": 3,
    "q": "eGFR",
-   "a": "Estimert GFR fra kreatinin, alder og kjønn. Normalt over 90 ml/min. ↑ kreatinin → ↓ eGFR."
+   "a": "Estimert GFR, regnet ut fra kreatinin i plasma, alder og kjønn. Høyt kreatinin gir lav eGFR."
   },
   {
+   "id": 4,
    "q": "Nyreterskelen for glukose",
-   "a": "<b>Laveste plasmaglukose der glukose kommer i urinen</b> (ca. 10 mmol/L), fordi transporten er overbelastet."
+   "a": "Den <b>blodsukkerkonsentrasjonen</b> der nyrene ikke klarer å reabsorbere all glukosen, så glukose kommer i urinen (ca. 10 mmol/L)."
   },
   {
-   "q": "Under nyreterskelen",
-   "a": "<b>All filtrert glukose reabsorberes.</b><br><br>(Normal blodsukker er under nyreterskelen, så det er ikke glukose i urinen hos friske.)"
+   "id": 5,
+   "q": "Hvorfor er det ikke glukose i urinen hos friske?",
+   "a": "Blodsukkeret er normalt <b>under nyreterskelen</b>, så all glukose som filtreres, blir reabsorbert."
   },
   {
+   "id": 6,
    "q": "Glukosuri",
-   "a": "Glukose i urinen, f.eks. ved dårlig regulert diabetes."
+   "a": "Glukose i urinen. Skjer når blodsukkeret er over nyreterskelen, for eksempel ved dårlig regulert diabetes."
   },
   {
-   "q": "Oliguri, anuri, polyuri",
-   "a": "<b>Oliguri:</b> under ca. 400–500 ml/døgn. <b>Anuri:</b> under ca. 50–100 ml. <b>Polyuri:</b> over ca. 3 L."
+   "id": 7,
+   "q": "Oliguri, anuri og polyuri",
+   "a": "<b>Oliguri</b>: lite urin (under ca. 400–500 ml/døgn).<br><b>Anuri</b>: nesten ingen urin (under ca. 100 ml/døgn).<br><b>Polyuri</b>: mye urin (over ca. 3 L/døgn)."
   },
   {
+   "id": 8,
    "q": "Hvordan reabsorberes glukose?",
-   "a": "I <b>proksimale tubulus</b> (nyrekanal) ved <b>Na⁺-koblet (aktiv) transport</b>."
+   "a": "Aktivt, i <b>proksimale tubulus</b>, koblet til transport av Na⁺ (sekundæraktiv transport)."
   }
  ],
  "deep": [

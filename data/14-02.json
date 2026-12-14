@@ -2,40 +2,49 @@
  "title": "Nefronet",
  "flash": [
   {
-   "q": "Hvor mange nefroner har hver nyre?",
-   "a": "Ca. <b>1 million</b>. Nefronet er nyrens funksjonelle enhet."
+   "id": 0,
+   "q": "Nefronet",
+   "a": "Nyrens funksjonelle enhet. Hver nyre har ca. <b>1 million</b> nefroner."
   },
   {
+   "id": "n1",
+   "q": "Nefronets deler, i væskens rekkefølge",
+   "a": "<b>Bowmans kapsel</b> (med Bowmans rom) rundt glomerulus → <b>proksimale tubulus</b> → <b>Henles sløyfe</b> → <b>distale tubulus</b> → <b>samlerør</b> → nyrebekkenet."
+  },
+  {
+   "id": 1,
    "q": "Blodets vei i nefronet",
-   "a": "<b>Afferent arteriol</b> → <b>glomerulus</b> (kapillærnøste) → <b>efferent arteriol</b> → kapillærer rundt tubulus (nyrekanal)."
+   "a": "<b>Tilførende (afferent) arteriol</b> → <b>glomerulus</b> (karnøste) → <b>fraførende (efferent) arteriol</b> → <b>kapillærer rundt tubulus</b>."
   },
   {
-   "q": "Hva er glomeruli?",
-   "a": "<b>Kapillærnøster</b> i nyrebarken der blodet <b>filtreres</b> over i Bowmans rom (første trinn i urindannelsen)."
+   "id": 2,
+   "q": "Glomerulus (karnøste)",
+   "a": "Et nøste av kapillærer i nyrebarken, omgitt av Bowmans kapsel. Her <b>filtreres</b> blodet over i Bowmans rom."
   },
   {
-   "q": "Glomerulus (kapillærnøste) → Bowmans rom",
-   "a": "<b>Filtrasjon</b> av nesten proteinfritt plasma (primærurin). Filter: endotel, basalmembran, <b>podocytter</b>."
+   "id": 3,
+   "q": "Hva slipper gjennom filteret i glomerulus?",
+   "a": "Vann og små stoffer (salter, glukose, aminosyrer, urinstoff, kreatinin). <b>Blodceller og nesten alle proteiner holdes tilbake.</b>"
   },
   {
-   "q": "Proksimale tubulus (nyrekanal)",
-   "a": "<b>Mesteparten av reabsorpsjonen</b>: ca. 70 % vann og salter, <b>all glukose og aminosyrer</b>, mest HCO₃⁻."
+   "id": 4,
+   "q": "Proksimale tubulus",
+   "a": "Her skjer <b>det meste av reabsorpsjonen</b>: mesteparten av vannet og saltene, og <b>all glukose og alle aminosyrer</b> (hvis nyreterskelen ikke er overskredet)."
   },
   {
+   "id": 5,
    "q": "Henles sløyfe",
-   "a": "Lager <b>høy osmolaritet i margen</b>. Nedadgående slipper ut vann, oppadgående er vanntett og pumper ut NaCl."
+   "a": "Tar opp vann og salter, og gjør vevet i margen <b>konsentrert</b> (høy osmolaritet). Det gjør at nyrene kan lage konsentrert urin."
   },
   {
-   "q": "Distale tubulus (nyrekanal)",
-   "a": "<b>Finjustering</b>: aldosteron gir Na⁺ inn og K⁺ ut. Sekresjon av H⁺."
+   "id": 6,
+   "q": "Distale tubulus",
+   "a": "<b>Finjustering</b>: <b>aldosteron</b> øker reabsorpsjonen av Na⁺ (vann følger etter) og utskillelsen av K⁺. Her skilles også H⁺ ut."
   },
   {
-   "q": "Samlerør",
-   "a": "<b>ADH</b> setter inn vannkanaler (akvaporiner) → vann reabsorberes → konsentrert urin."
-  },
-  {
-   "q": "Nyrenes autoregulering",
-   "a": "Holder trykket i glomerulus (kapillærnøste) nesten <b>konstant</b> ved å regulere afferente og efferente arterioler."
+   "id": 7,
+   "q": "Samlerørene",
+   "a": "<b>ADH</b> gjør veggen gjennomtrengelig for vann, så mer vann reabsorberes og urinen blir mer konsentrert."
   }
  ],
  "deep": [

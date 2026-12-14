@@ -2,32 +2,34 @@
  "title": "Nyrenes funksjoner",
  "flash": [
   {
+   "id": 0,
    "q": "Nyrenes hovedfunksjoner",
-   "a": "Skiller ut <b>avfall</b>, legemidler og gift; regulerer <b>vann</b> (ADH), <b>salter</b> (aldosteron), <b>syre-base</b>, <b>blodtrykk</b> (renin); lager <b>EPO</b>; aktiverer <b>vitamin D</b>."
+   "a": "• Skille ut <b>avfallsstoffer</b>, legemidler og giftstoffer<br>• Regulere <b>vanninnholdet</b> (ADH)<br>• Regulere <b>saltinnholdet</b>, Na⁺ og K⁺ (aldosteron)<br>• Regulere <b>syre-base-balansen</b><br>• Regulere <b>blodtrykket</b> (renin)<br>• Lage <b>EPO</b><br>• Aktivere <b>vitamin D</b> til kalsitriol"
   },
   {
-   "q": "Vitamin D i nyrene",
-   "a": "Aktiveres til <b>kalsitriol</b> (stimulert av PTH). Øker Ca²⁺-opptak i tarmen og reabsorpsjon i nyrene."
+   "id": 1,
+   "q": "Vitamin D og nyrene",
+   "a": "Nyrene aktiverer vitamin D til <b>kalsitriol</b>, et hormon som øker opptaket av Ca²⁺ fra tarmen og dermed blodets kalsiuminnhold."
   },
   {
+   "id": 2,
    "q": "Renin",
-   "a": "Enzym fra nyrene ved lavt blodtrykk i afferent arteriol. Starter <b>RAAS</b>."
+   "a": "Enzym som nyrene skiller ut når <b>blodtrykket er lavt</b>. Starter renin-angiotensin-aldosteron-systemet (RAAS), som øker blodtrykket."
   },
   {
-   "q": "Nyrene ved acidose",
-   "a": "<b>Sekrerer mer H⁺</b>, reabsorberer HCO₃⁻ og lager ny HCO₃⁻."
+   "id": 3,
+   "q": "Nyrene ved for surt blod (acidose)",
+   "a": "Skiller ut <b>mer H⁺</b> i urinen og tar opp <b>mer HCO₃⁻</b> til blodet."
   },
   {
-   "q": "Nyrene ved alkalose",
-   "a": "Skiller ut <b>mer HCO₃⁻</b> og sekrerer mindre H⁺.<br><br>(Da blir urinen mer basisk, og pH i blodet synker tilbake mot normalt.)"
+   "id": 4,
+   "q": "Nyrene ved for basisk blod (alkalose)",
+   "a": "Skiller ut <b>mer HCO₃⁻</b> og mindre H⁺."
   },
   {
-   "q": "Lagrer nyrene glukose?",
-   "a": "<b>Nei.</b> Men de kan drive glukoneogenese.<br><br>(Ved lang faste kan nyrene lage ny glukose, akkurat som leveren.)"
-  },
-  {
-   "q": "Tre systemer for pH",
-   "a": "<b>Buffere</b> (sekunder), <b>lungene</b> (minutter, CO₂), <b>nyrene</b> (timer–døgn)."
+   "id": 6,
+   "q": "Tre systemer som regulerer pH",
+   "a": "<b>Buffere</b> i blodet (virker på sekunder), <b>lungene</b> (minutter, via CO₂) og <b>nyrene</b> (timer til døgn, via H⁺ og HCO₃⁻)."
   }
  ],
  "deep": [

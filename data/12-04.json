@@ -2,48 +2,39 @@
  "title": "Trombocytter og hemostase",
  "flash": [
   {
-   "q": "Trombocytter",
-   "a": "<b>Små cellebiter uten kjerne</b> (fra megakaryocytter i rød beinmarg) som <b>stanser blødning</b>: de klistrer seg til skadestedet og danner en blodplateplugg. Lever ca. 8–10 dager."
+   "id": 0,
+   "q": "Trombocytter (blodplater)",
+   "a": "Små cellebiter uten kjerne som lages i <b>rød beinmarg</b>. Lever bare ca. <b>8–9 dager</b>. Danner blodplateplugg ved skade på blodåreveggen."
   },
   {
-   "q": "Hemostasens tre trinn",
-   "a": "1 <b>Vasokonstriksjon</b> → 2 <b>blodplateplugg</b> → 3 <b>koagulasjon</b>."
+   "id": 1,
+   "q": "Hemostase: tre trinn",
+   "a": "1. <b>Vasokonstriksjon</b> (blodåren trekker seg sammen)<br>2. <b>Blodplateplugg</b><br>3. <b>Koagulasjon</b> (blodkoagel)"
   },
   {
-   "q": "Blodplatepluggen",
-   "a": "Trombocytter treffer <b>kollagen</b>, aktiveres, blir klebrige og skiller ut stoffer (ADP, tromboksan) som aktiverer flere."
+   "id": 2,
+   "q": "Hvordan dannes blodplatepluggen?",
+   "a": "Trombocyttene kommer i kontakt med <b>kollagen</b> i den skadde åreveggen, fester seg, aktiveres, blir klebrige og skiller ut stoffer som aktiverer flere trombocytter."
   },
   {
-   "q": "Koagulasjonen",
-   "a": "Koagulasjonsfaktorene reagerer med hverandre i en kaskade, og plasmaproteinet <b>fibrinogen</b> blir til <b>fibrin</b>, som lager nett rundt pluggen."
+   "id": 3,
+   "q": "Koagulasjon",
+   "a": "Koagulasjonsfaktorene aktiverer hverandre i en kjede (kaskade). Til slutt blir plasmaproteinet <b>fibrinogen omdannet til fibrin</b>, som danner et nett rundt blodplatepluggen. Nettet fanger blodceller, og det blir et fast <b>koagel</b>."
   },
   {
-   "q": "Fibrinolyse",
-   "a": "<b>Plasmin</b> bryter ned fibrin og løser opp koagelet. D-dimer er nedbrytningsbiter."
-  },
-  {
-   "q": "Hvor lages de fleste koagulasjonsfaktorene, og hvilket vitamin trengs?",
-   "a": "I <b>leveren</b>, og <b>vitamin K</b>.<br><br>(Vitamin K lages også av tarmbakteriene. Blodfortynnende Marevan virker ved å hemme vitamin K.)"
-  },
-  {
+   "id": 6,
    "q": "Primær og sekundær hemostase",
-   "a": "<b>Primær:</b> vasokonstriksjon + blodplateplugg. <b>Sekundær:</b> koagulasjon."
+   "a": "<b>Primær</b>: vasokonstriksjon og blodplateplugg.<br><b>Sekundær</b>: koagulasjon."
   },
   {
-   "q": "Endotelin",
-   "a": "Sterkest karsammentrekkende stoff, frigjøres når veggen skades."
+   "id": 4,
+   "q": "Fibrinolyse",
+   "a": "Når skaden er reparert, bryter <b>plasmin</b> ned fibrinet, og koagelet løses opp."
   },
   {
-   "q": "Virchows triade",
-   "a": "Endret <b>blodsammensetning</b>, <b>endotelskade</b>, endret <b>blodstrøm</b> (stase)."
-  },
-  {
-   "q": "Arteriell og venøs propp",
-   "a": "<b>Arteriell:</b> trombocyttaktivering → infarkt, slag. <b>Venøs:</b> overaktiv koagulasjon → DVT, lungeemboli."
-  },
-  {
-   "q": "Blodkoagel består av",
-   "a": "Blodplateplugg + fibrin + erytrocytter.<br><br>(Fibrinnettet holder blodplatene og de røde blodcellene sammen til en fast propp.)"
+   "id": 5,
+   "q": "Koagulasjonsfaktorer og vitamin K",
+   "a": "De fleste koagulasjonsfaktorene lages i <b>leveren</b>, og leveren trenger <b>vitamin K</b> for å lage flere av dem."
   }
  ],
  "deep": [

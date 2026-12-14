@@ -2,32 +2,34 @@
  "title": "Hjertesyklus",
  "flash": [
   {
+   "id": 0,
    "q": "Systole og diastole",
-   "a": "<b>Systole:</b> ventriklene trekker seg sammen. <b>Diastole:</b> ventriklene slapper av og fylles."
+   "a": "<b>Systole</b>: ventriklene trekker seg sammen og pumper ut blod.<br><b>Diastole</b>: ventriklene slapper av og fylles med blod."
   },
   {
-   "q": "Klaffene i diastolen (fylling)",
-   "a": "<b>AV-klaffene åpne</b>, aorta- og pulmonalklaffen lukket."
+   "id": 1,
+   "q": "Klaffene i diastolen",
+   "a": "<b>AV-klaffene er åpne</b>, så blodet strømmer fra atriene ned i ventriklene. Aorta- og pulmonalklaffen er lukket."
   },
   {
-   "q": "Klaffene i systolen (utpumping)",
-   "a": "AV-klaffene lukket, <b>aorta- og pulmonalklaffen åpne</b>."
+   "id": "n1",
+   "q": "Hjertesyklusen steg for steg",
+   "a": "1. <b>Diastole</b>: AV-klaffene er åpne, ventriklene fylles. Til slutt trekker atriene seg sammen og fyller på resten.<br>2. <b>Systole</b>: ventriklene trekker seg sammen, trykket stiger og AV-klaffene lukkes (1. hjertelyd). Når trykket blir høyere enn i aorta og lungearterien, åpnes aorta- og pulmonalklaffen og blodet pumpes ut.<br>3. Ventriklene slapper av, trykket faller og aorta- og pulmonalklaffen lukkes (2. hjertelyd)."
   },
   {
+   "id": 3,
    "q": "Når åpnes aortaklaffen?",
-   "a": "Når trykket i <b>venstre ventrikkel blir høyere enn i aorta</b> (hovedpulsåren)."
+   "a": "Når trykket i <b>venstre ventrikkel blir høyere enn trykket i aorta</b>."
   },
   {
-   "q": "Hva styrer klaffene?",
-   "a": "<b>Trykkforskjeller</b>. De åpnes passivt i blodets retning."
+   "id": 4,
+   "q": "Hva får klaffene til å åpne og lukke seg?",
+   "a": "<b>Trykkforskjeller.</b> Klaffene åpnes og lukkes passivt etter hvilken side som har høyest trykk."
   },
   {
-   "q": "Atriekontraksjonen",
-   "a": "Mot slutten av diastolen fyller atriene på den siste delen av blodet."
-  },
-  {
-   "q": "Når strømmer blodet ut av ventriklene?",
-   "a": "Når <b>pulmonalklaffen (og aortaklaffen) er åpen</b>."
+   "id": 5,
+   "q": "Atrienes sammentrekning",
+   "a": "Skjer <b>mot slutten av diastolen</b> og fyller den siste delen av blodet ned i ventriklene."
   }
  ],
  "deep": [

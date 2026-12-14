@@ -2,32 +2,39 @@
  "title": "Albumin og lipoproteiner",
  "flash": [
   {
+   "id": 0,
    "q": "Albumin: to hovedfunksjoner",
-   "a": "<b>Transportprotein</b> (fettsyrer, bilirubin, hormoner, legemidler) og <b>proteinosmotisk trykk</b> som holder væske i blodbanen."
+   "a": "1. <b>Transportprotein</b> for blant annet fettsyrer, bilirubin, visse hormoner og legemidler.<br>2. Gir blodet <b>kolloidosmotisk trykk</b>, som holder væske i blodbanen og påvirker væskefordelingen."
   },
   {
-   "q": "Hvor lages albumin?",
-   "a": "I <b>leveren</b>.<br><br>(Ved leversvikt blir albumin lavt, og det kan gi ødem og væske i buken (ascites).)"
+   "id": 1,
+   "q": "Hva skjer når albumin er lavt?",
+   "a": "Det kolloidosmotiske trykket i blodet faller, mer væske lekker ut i vevet, og det kan bli <b>ødem</b>. Albumin lages i leveren, så det kan bli lavt ved leversvikt."
   },
   {
+   "id": 2,
    "q": "Hvorfor trengs lipoproteiner?",
-   "a": "Fett (kolesterol, triglyserider) er ikke vannløselig. Lipoproteiner frakter også vitamin <b>A, D, E og K</b>."
+   "a": "Fettstoffer (kolesterol og triglyserider) er <b>ikke vannløselige</b> og må fraktes i lipoproteiner. Lipoproteinene frakter også vitamin <b>A, D, E og K</b>."
   },
   {
+   "id": 3,
    "q": "Kylomikroner",
-   "a": "Fett fra <b>tarmen</b> (via lymfen) til blodet."
+   "a": "Frakter fett fra <b>tarmen</b> via lymfen til blodet."
   },
   {
+   "id": 4,
    "q": "VLDL",
-   "a": "Triglyserider fra <b>leveren</b> ut til vevet.<br><br>(VLDL = very low density lipoprotein. Fører fett som leveren har laget, ut til muskler og fettvev.)"
+   "a": "Frakter <b>triglyserider fra leveren</b> ut til vevet."
   },
   {
+   "id": 5,
    "q": "LDL",
-   "a": "Kolesterol <b>fra leveren ut til cellene</b> («det dårlige»)."
+   "a": "Frakter <b>kolesterol fra leveren ut til cellene</b>."
   },
   {
+   "id": 6,
    "q": "HDL",
-   "a": "Kolesterol <b>fra cellene tilbake til leveren</b> («det gode»)."
+   "a": "Frakter <b>kolesterol fra cellene tilbake til leveren</b>."
   }
  ],
  "deep": [

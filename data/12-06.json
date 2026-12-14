@@ -2,60 +2,74 @@
  "title": "Blodtyper: AB0 og Rhesus",
  "flash": [
   {
+   "id": 0,
    "q": "Hva bestemmer blodtypen?",
-   "a": "<b>Antigener</b> på erytrocyttenes overflate.<br><br>(De viktigste er A, B (AB0-systemet) og D (Rh-systemet).)"
+   "a": "<b>Antigener</b> på erytrocyttenes overflate: A og B i AB0-systemet og D i Rhesus-systemet."
   },
   {
-   "q": "AB0: antistoffer i plasma",
-   "a": "Vi har antistoffer <b>mot antigenene vi selv ikke har</b>."
+   "id": 1,
+   "q": "AB0: hvilke antistoffer har vi i plasma?",
+   "a": "Antistoffer mot de <b>AB0-antigenene vi ikke har selv</b>. De finnes fra tidlig barnealder, uten at vi har fått fremmed blod."
   },
   {
+   "id": 2,
    "q": "Blodtype A",
-   "a": "Antigen A, <b>anti-B</b> i plasma.<br><br>(Kan få blod fra A og 0.)"
+   "a": "Antigen <b>A</b> på erytrocyttene, <b>anti-B</b> i plasma."
   },
   {
+   "id": 3,
    "q": "Blodtype B",
-   "a": "Antigen B, <b>anti-A</b> i plasma.<br><br>(Kan få blod fra B og 0.)"
+   "a": "Antigen <b>B</b> på erytrocyttene, <b>anti-A</b> i plasma."
   },
   {
+   "id": 4,
    "q": "Blodtype AB",
-   "a": "Antigen A og B, <b>ingen</b> antistoffer. Universalmottaker av erytrocytter."
+   "a": "Antigen <b>A og B</b>, <b>ingen</b> AB0-antistoffer i plasma. Kan få erytrocytter fra alle AB0-typer."
   },
   {
+   "id": 5,
    "q": "Blodtype 0",
-   "a": "Ingen antigener, <b>anti-A og anti-B</b>. Universalgiver av erytrocytter."
+   "a": "<b>Ingen</b> A- eller B-antigen, men både <b>anti-A og anti-B</b> i plasma. Erytrocytter fra 0 kan gis til alle AB0-typer."
   },
   {
-   "q": "Hvorfor er 0 Rh− universalgiver?",
-   "a": "Ingen A-, B- eller D-antigener som mottakerens antistoffer kan binde seg til."
+   "id": "n1",
+   "q": "Forlikelighet ved transfusjon av erytrocytter",
+   "a": "Giverens erytrocytter må <b>ikke ha antigener</b> som mottakerens antistoffer kan binde seg til. Ellers klumper erytrocyttene seg (agglutinasjon) og sprekker (hemolyse)."
   },
   {
-   "q": "Har Rh-negative anti-D fra før?",
-   "a": "<b>Nei.</b> De lager det først etter kontakt med Rh-positivt blod (transfusjon, fødsel, abort)."
+   "id": 10,
+   "q": "Forlikelighet ved transfusjon av plasma",
+   "a": "Omvendt av erytrocytter: giverens <b>plasma må ikke ha antistoffer</b> mot mottakerens antigener. <b>AB-plasma</b> (uten antistoffer) kan gis til alle."
   },
   {
-   "q": "RhD-immunisering i svangerskap",
-   "a": "Rh− mor får anti-D etter fødsel av Rh+ barn. <b>IgG</b> krysser morkaken (placenta) i neste svangerskap og bryter ned fosterets erytrocytter."
+   "id": 6,
+   "q": "Hvorfor kan 0 Rh-negativt blod gis til alle?",
+   "a": "Erytrocyttene har verken A-, B- eller D-antigen, så mottakerens antistoffer har ingenting å binde seg til."
   },
   {
-   "q": "Hvorfor gir ikke AB0 samme problem i svangerskap?",
-   "a": "AB0-antistoffene er <b>IgM</b> (store) og krysser ikke morkaken (placenta)."
+   "id": 7,
+   "q": "Rhesus-systemet",
+   "a": "<b>Rh-positiv</b>: har D-antigen. <b>Rh-negativ</b>: mangler det. En Rh-negativ person har ikke anti-D fra før, men <b>lager anti-D</b> etter kontakt med Rh-positivt blod (transfusjon eller fødsel)."
   },
   {
-   "q": "Plasma: universalgiver",
-   "a": "<b>AB-plasma</b> (ingen antistoffer)."
+   "id": 8,
+   "q": "Rh-immunisering i svangerskap",
+   "a": "En Rh-negativ mor kan lage anti-D etter fødsel av et Rh-positivt barn. I neste svangerskap kan anti-D (IgG) gå over <b>morkaken</b> og bryte ned erytrocyttene hos et Rh-positivt foster."
   },
   {
+   "id": 9,
+   "q": "Hvorfor gir ikke AB0-antistoffene samme problem i svangerskap?",
+   "a": "AB0-antistoffene er stort sett <b>IgM</b>, som er for store til å gå over morkaken."
+  },
+  {
+   "id": 11,
    "q": "Agglutinasjon og hemolyse",
-   "a": "Uforlikelig blod: erytrocyttene <b>klumper seg</b> og <b>sprekker</b>."
+   "a": "Ved uforlikelig blod binder antistoffene seg til erytrocyttene, som <b>klumper seg sammen</b> (agglutinasjon) og <b>sprekker</b> (hemolyse)."
   },
   {
-   "q": "Felle: Finnes det «anti-0»?",
-   "a": "Nei. Det finnes ikke noe 0-antigen.<br><br>(Blodtype 0 betyr at erytrocyttene mangler både A- og B-antigen.)"
-  },
-  {
-   "q": "Transfusjon: når observere ekstra nøye?",
-   "a": "De <b>første 15 minuttene</b>. Kontroller identitet før start."
+   "id": 12,
+   "q": "Finnes det et «0-antigen»?",
+   "a": "Nei. Blodtype 0 betyr at erytrocyttene <b>mangler både A- og B-antigen</b>."
   }
  ],
  "deep": [

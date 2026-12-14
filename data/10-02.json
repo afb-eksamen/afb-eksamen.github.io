@@ -2,52 +2,64 @@
  "title": "Klaffer, blodårer og blodforsyning",
  "flash": [
   {
-   "q": "Tricuspidalklaffen",
-   "a": "Mellom <b>høyre atrium (forkammer) og høyre ventrikkel</b> (AV-klaff)."
+   "id": 0,
+   "q": "Trikuspidalklaffen",
+   "a": "AV-klaff mellom <b>høyre atrium og høyre ventrikkel</b>."
   },
   {
-   "q": "Mitralklaffen (bicuspidal)",
-   "a": "Mellom <b>venstre atrium (forkammer) og venstre ventrikkel</b> (AV-klaff)."
+   "id": 1,
+   "q": "Mitralklaffen (bikuspidalklaffen)",
+   "a": "AV-klaff mellom <b>venstre atrium og venstre ventrikkel</b>."
   },
   {
+   "id": 2,
    "q": "Pulmonalklaffen",
-   "a": "Mellom <b>høyre ventrikkel og truncus pulmonalis</b> (lungearteriestammen)."
+   "a": "Lommeklaff mellom <b>høyre ventrikkel og lungearterien</b> (truncus pulmonalis)."
   },
   {
+   "id": 3,
    "q": "Aortaklaffen",
-   "a": "Mellom <b>venstre ventrikkel og aorta</b> (hovedpulsåren)."
+   "a": "Lommeklaff mellom <b>venstre ventrikkel og aorta</b>."
   },
   {
-   "q": "1. hjertelyd",
-   "a": "<b>AV-klaffene lukkes</b> (start av systole)."
+   "id": "n1",
+   "q": "Hjerteklaffenes funksjon",
+   "a": "Klaffene sørger for at blodet bare strømmer <b>én vei</b>. For eksempel lukkes trikuspidalklaffen når høyre ventrikkel trekker seg sammen, så blodet går ut i lungearterien og ikke tilbake til høyre atrium."
   },
   {
-   "q": "2. hjertelyd",
-   "a": "<b>Aorta- og pulmonalklaffen lukkes</b> (start av diastole)."
+   "id": 4,
+   "q": "Første hjertelyd",
+   "a": "<b>AV-klaffene lukkes</b> (trikuspidal- og mitralklaffen), i starten av systolen."
   },
   {
+   "id": 5,
+   "q": "Andre hjertelyd",
+   "a": "<b>Aorta- og pulmonalklaffen lukkes</b>, i starten av diastolen."
+  },
+  {
+   "id": 6,
    "q": "Hvilke klaffer er åpne når ventriklene pumper ut blod?",
-   "a": "<b>Pulmonalklaffen og aortaklaffen.</b><br><br>(I systolen presses blodet ut i lungearterien og aorta. AV-klaffene er lukket så blodet ikke går tilbake til atriene.)"
+   "a": "<b>Pulmonalklaffen og aortaklaffen.</b> AV-klaffene er lukket, så blodet ikke strømmer tilbake til atriene."
   },
   {
-   "q": "Hvor kommer blodet til høyre atrium fra?",
-   "a": "<b>V. cava superior (øvre hulvene) og inferior.</b>"
+   "id": 7,
+   "q": "Hvilke blodårer fører blod til høyre atrium?",
+   "a": "<b>Øvre og nedre hulvene</b> (vena cava superior og inferior)."
   },
   {
-   "q": "Lungevenene",
-   "a": "Fire stykker, fra lungene til <b>venstre atrium</b> (forkammer), oksygenrikt blod."
+   "id": 8,
+   "q": "Lungevenene (venae pulmonales)",
+   "a": "<b>Fire</b> vener som fører oksygenrikt blod fra lungene til <b>venstre atrium</b>."
   },
   {
+   "id": 9,
    "q": "Hvilke blodårer forsyner hjertemuskelen?",
-   "a": "<b>Høyre og venstre koronararterie</b>, fra aortaroten rett over aortaklaffen."
+   "a": "<b>Høyre og venstre koronararterie</b> (a. coronaria dexter og sinister). De går ut fra aorta like over aortaklaffen."
   },
   {
-   "q": "Når får ventrikkelmyokard blod?",
-   "a": "Hovedsakelig i <b>diastolen</b>. I systolen klemmes årene sammen."
-  },
-  {
-   "q": "Hvilken klaff er åpen i diastolen?",
-   "a": "AV-klaffene, f.eks. <b>bikuspidalklaffen</b>.<br><br>(I diastolen er AV-klaffene (trikuspidal og mitral) åpne så ventriklene fylles, mens aorta- og pulmonalklaffen er lukket.)"
+   "id": 10,
+   "q": "Når får myokard i ventriklene blod?",
+   "a": "Hovedsakelig i <b>diastolen</b>. I systolen klemmer den sammentrukne muskelen sammen blodårene i veggen."
   }
  ],
  "deep": [

@@ -2,52 +2,69 @@
  "title": "Minuttvolum og regulering av hjertet",
  "flash": [
   {
+   "id": 0,
    "q": "Minuttvolum (MV)",
-   "a": "<b>MV = SV × HF</b>. Blodet hver ventrikkel pumper ut per minutt, ca. 5 L/min."
+   "a": "Blodmengden <b>hver ventrikkel</b> pumper ut per minutt. <b>MV = SV × HF</b>. Ca. 5 liter/min i hvile."
   },
   {
+   "id": 1,
    "q": "Slagvolum (SV)",
-   "a": "<b>SV = EDV − ESV</b>. Ca. 70 ml.<br><br>(Eksempel: EDV 120 ml − ESV 50 ml = SV 70 ml.)"
+   "a": "Blodmengden hver ventrikkel pumper ut per slag. <b>SV = EDV − ESV</b>, ca. 70 ml i hvile (120 − 50)."
   },
   {
+   "id": 2,
    "q": "Endediastolisk volum (EDV)",
-   "a": "Blodmengden i ventrikkelen <b>like før kontraksjon</b>. Ca. 120 ml."
+   "a": "Blodmengden i ventrikkelen <b>på slutten av diastolen</b>, rett før den trekker seg sammen. Ca. 120 ml."
   },
   {
+   "id": 3,
    "q": "Endesystolisk volum (ESV)",
-   "a": "Blodet som er igjen <b>etter kontraksjon</b>. Ca. 50 ml."
+   "a": "Blodmengden som er <b>igjen</b> i ventrikkelen etter sammentrekningen. Ca. 50 ml."
   },
   {
+   "id": 4,
    "q": "Ejeksjonsfraksjon (EF)",
-   "a": "<b>EF = SV / EDV</b>. Ca. 55–70 %.<br><br>(Andelen av blodet i ventrikkelen som pumpes ut per slag. Lav EF (f.eks. under 40 %) tyder på hjertesvikt.)"
+   "a": "Andelen av EDV som pumpes ut per slag: <b>EF = SV / EDV</b>. Normalt ca. 55–70 %."
   },
   {
-   "q": "EDV 120 ml, ESV 60 ml: SV?",
-   "a": "<b>60 ml.</b>"
+   "id": "n1",
+   "q": "Venøs retur",
+   "a": "Blodmengden som <b>strømmer tilbake til hjertet</b> gjennom venene. Økt venøs retur gir større fylling (EDV)."
   },
   {
-   "q": "SV 80 ml, HF 75: MV?",
-   "a": "80 × 75 = <b>6000 ml/min</b>."
+   "id": 7,
+   "q": "Sammenhengen mellom EDV og SV",
+   "a": "Jo mer ventrikkelen fylles (<b>større EDV</b>), jo mer strekkes muskelcellene og jo <b>kraftigere</b> trekker de seg sammen. Da blir <b>SV større</b>, og hjertet pumper ut det blodet som kommer inn."
   },
   {
-   "q": "Sammenhengen EDV og SV",
-   "a": "Større EDV strekker muskelen mer → <b>kraftigere kontraksjon</b> → større SV. Hjertet pumper ut det som kommer inn."
+   "id": 5,
+   "q": "EDV 120 ml og ESV 60 ml. Hva er SV og EF?",
+   "a": "SV = 120 − 60 = <b>60 ml</b>. EF = 60 / 120 = <b>50 %</b>."
   },
   {
-   "q": "Sympatisk påvirkning av hjertet",
-   "a": "Øker <b>HF, kontraksjonskraft, SV og MV</b>.<br><br>(Via noradrenalin på β1-reseptorer i hjertet, f.eks. ved trening eller stress.)"
+   "id": 6,
+   "q": "SV 80 ml og HF 75/min. Hva er MV?",
+   "a": "80 ml × 75 = <b>6000 ml/min</b> (6 L/min)."
   },
   {
-   "q": "Parasympatisk påvirkning (n. vagus)",
-   "a": "<b>Senker HF</b> og MV.<br><br>(Via acetylkolin på sinusknuten. Gjør at hvilepulsen er ca. 60–70 i stedet for ca. 100.)"
+   "id": 8,
+   "q": "Sympatikus og hjertet",
+   "a": "Noradrenalin (og adrenalin) øker <b>hjertefrekvensen</b> og <b>kontraksjonskraften</b>. Da øker SV og MV."
   },
   {
-   "q": "Hjertefrekvens uten nerver og hormoner",
-   "a": "Ca. <b>100</b>/min. I hvile dominerer parasympatikus."
+   "id": 9,
+   "q": "Parasympatikus og hjertet",
+   "a": "Acetylkolin fra <b>n. vagus</b> virker på sinusknuten og AV-knuten og <b>senker hjertefrekvensen</b>, så MV synker."
   },
   {
+   "id": 10,
+   "q": "Hvorfor er hvilepulsen lavere enn sinusknutens egen takt?",
+   "a": "Uten påvirkning slår sinusknuten ca. <b>100</b> ganger/min. I hvile dominerer <b>parasympatikus</b> og bremser den til ca. 60–70."
+  },
+  {
+   "id": 11,
    "q": "Hvorfor øker SV ved sympatisk stimulering?",
-   "a": "<b>Økt kontraksjonskraft</b> i hjertemuskulaturen.<br><br>(Hjertet trekker seg kraftigere sammen og tømmer ventrikkelen mer, så ESV blir mindre og SV større.)"
+   "a": "Hjertemuskelen trekker seg <b>kraftigere sammen</b> og tømmer ventrikkelen mer. ESV blir mindre, og SV blir større."
   }
  ],
  "deep": [

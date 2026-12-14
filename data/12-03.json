@@ -2,52 +2,49 @@
  "title": "Erytrocytter: produksjon og nedbrytning",
  "flash": [
   {
-   "q": "Hvordan reguleres erytrocyttproduksjonen?",
-   "a": "Lavt O₂ registreres i <b>nyrene</b> → mer <b>EPO</b> → stimulerer <b>rød beinmarg</b> → flere erytrocytter → O₂ øker, EPO faller (negativ tilbakekobling)."
+   "id": 0,
+   "q": "Hvordan reguleres produksjonen av erytrocytter?",
+   "a": "Lavt O₂-innhold i blodet registreres i <b>nyrene</b> → nyrene lager mer <b>erytropoietin (EPO)</b> → EPO stimulerer <b>rød beinmarg</b> → flere erytrocytter → O₂-innholdet øker, og EPO-produksjonen går ned (negativ tilbakekobling)."
   },
   {
-   "q": "Hvor lages EPO, og hva gjør det?",
-   "a": "I <b>nyrene</b>. Stimulerer rød beinmarg til å lage erytrocytter."
+   "id": 1,
+   "q": "Erytropoietin (EPO)",
+   "a": "Hormon som lages i <b>nyrene</b> når O₂-innholdet i blodet er lavt. Stimulerer rød beinmarg til å lage flere erytrocytter."
   },
   {
-   "q": "Hva trengs i kosten for å lage erytrocytter?",
-   "a": "<b>Jern</b>, <b>folat</b>, <b>vitamin B12</b> og protein.<br><br>(Jern trengs til hemoglobinet. Folat og B12 trengs til celledelingen (DNA). Mangel gir anemi.)"
+   "id": 2,
+   "q": "Hva trenger kroppen fra kosten for å lage erytrocytter?",
+   "a": "<b>Jern</b> (til hemoglobinet), <b>folat (folsyre)</b> og <b>vitamin B12</b> (til celledelingen) og <b>proteiner</b>."
   },
   {
-   "q": "Levetid for erytrocytter",
-   "a": "Ca. <b>120 dager</b>.<br><br>(Erytrocytter har ingen kjerne og kan ikke reparere seg selv. Gamle celler fjernes i milten.)"
+   "id": 3,
+   "q": "Levetiden til erytrocytter",
+   "a": "Ca. <b>120 dager</b>. De har ingen cellekjerne og kan ikke reparere seg selv."
   },
   {
-   "q": "Hvor ødelegges gamle erytrocytter?",
-   "a": "I <b>milten</b>. Brytes ned av <b>makrofager</b> i lever, milt og beinmarg."
+   "id": 4,
+   "q": "Hvor brytes gamle erytrocytter ned?",
+   "a": "De ødelegges i <b>milten</b> og brytes ned av <b>makrofager</b> i lever, milt og beinmarg."
   },
   {
+   "id": 5,
    "q": "Bilirubin",
-   "a": "Avfallsstoff fra nedbrutt <b>hemoglobin</b>. Konjugeres i <b>leveren</b> (blir vannløselig) og skilles ut med gallen."
+   "a": "Gult fargestoff og <b>avfallsstoff fra hemoglobin</b>. Fraktes til leveren, <b>konjugeres</b> der (blir vannløselig) og skilles ut med gallen."
   },
   {
+   "id": 6,
    "q": "Gulsott (ikterus)",
-   "a": "Bilirubin hoper seg opp i blodet, hud og øyehvite blir gule."
+   "a": "Bilirubin hoper seg opp i blodet, så huden og øyehvitene blir gule."
   },
   {
-   "q": "Lymfoid og myelogen stamcelle",
-   "a": "<b>Lymfoid:</b> lymfocytter. <b>Myelogen:</b> erytrocytter, megakaryocytter (trombocytter), fagocytter."
+   "id": 9,
+   "q": "Hemoglobinets oppbygning",
+   "a": "Fire proteinkjeder (globin) og fire <b>hemgrupper</b>, hver med ett jernatom som kan binde ett O₂-molekyl."
   },
   {
-   "q": "Erytroblast og retikulocytt",
-   "a": "<b>Erytroblast:</b> umoden med kjerne i beinmargen. <b>Retikulocytt:</b> forlater beinmargen med kjernerester, modnes på 1–2 dager."
-  },
-  {
-   "q": "Hemoglobin: oppbygning",
-   "a": "<b>Fire globinkjeder</b> og <b>fire hemgrupper</b> med hvert sitt jernatom."
-  },
-  {
-   "q": "Hvorfor får nyresyke ofte anemi?",
-   "a": "Nyrene lager for lite <b>EPO</b>.<br><br>(EPO lages i nyrene. Ved nyresvikt blir det for lite EPO, og beinmargen lager for få erytrocytter.)"
-  },
-  {
-   "q": "Normal Hb",
-   "a": "Menn ca. 13,4–17,0, kvinner ca. 11,7–15,3 g/100 mL."
+   "id": 10,
+   "q": "Hvorfor får personer med nyresvikt ofte anemi?",
+   "a": "Nyrene lager for lite <b>EPO</b>, så beinmargen lager for få erytrocytter."
   }
  ],
  "deep": [

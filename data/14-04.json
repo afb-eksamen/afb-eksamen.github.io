@@ -2,56 +2,59 @@
  "title": "Urinproduksjon: filtrasjon, reabsorpsjon og sekresjon",
  "flash": [
   {
-   "q": "Formelen for urin",
-   "a": "<b>Ekskresjon = filtrasjon − reabsorpsjon + sekresjon</b>."
-  },
-  {
+   "id": 1,
    "q": "Filtrasjon",
-   "a": "Høyere <b>hydrostatisk trykk</b> i glomerulus (kapillærnøste) enn i Bowmans rom presser væske ut."
+   "a": "Blodet kommer via tilførende arteriol til glomerulus. <b>Høyere hydrostatisk trykk</b> i kapillærene i glomerulus enn i Bowmans rom presser væske over i Bowmans rom."
   },
   {
-   "q": "Råurin / preurin",
-   "a": "<b>170–180 L/døgn</b>, uten blodceller, svært lite protein, med både nyttestoffer og avfallsstoffer."
+   "id": 2,
+   "q": "Råurin (preurin)",
+   "a": "Filtratet i Bowmans rom: ca. <b>170–180 liter per døgn</b>. Inneholder <b>ikke blodceller</b> og <b>svært lite protein</b>, men både nyttestoffer (næringsstoffer, elektrolytter) og avfallsstoffer (urinstoff, kreatinin)."
   },
   {
+   "id": 3,
    "q": "Reabsorpsjon",
-   "a": "Fra tubulus (nyrekanal) tilbake til blodet. Ca. <b>99 % av vannet</b>. Glukose og aminosyrer tas <b>aktivt</b> tilbake i proksimale tubulus."
+   "a": "De fleste nyttestoffene og <b>mesteparten av vannet</b> tas tilbake fra tubulus til blodet, i proksimale tubulus, Henles sløyfe, distale tubulus og samlerørene. <b>Glukose tas aktivt tilbake.</b> Avfallsstoffene blir igjen i urinen."
   },
   {
+   "id": 4,
    "q": "Sekresjon",
-   "a": "Fra blodet til tubulus (nyrekanal): <b>H⁺</b>, <b>K⁺</b> og legemidler."
+   "a": "Stoffer skilles ut <b>direkte fra blodet over i tubulus</b>: overskudd av <b>syre (H⁺)</b>, <b>K⁺</b> og en del <b>legemidler</b>."
   },
   {
-   "q": "Aldosteron i nyren",
-   "a": "Mer <b>Na⁺ reabsorberes</b> (og K⁺ skilles ut), vann følger med."
+   "id": 0,
+   "q": "Hva bestemmer hva som kommer ut i urinen?",
+   "a": "<b>Filtrert − reabsorbert + sekrert.</b>"
   },
   {
-   "q": "ADH i nyren",
-   "a": "Samlerørene blir <b>gjennomtrengelige for vann</b>, mer vann reabsorberes → lite, konsentrert urin."
+   "id": 5,
+   "q": "Aldosteron i nyrene",
+   "a": "Får distale tubulus og samlerørene til å reabsorbere <b>mer Na⁺</b>. Vann følger passivt med ved osmose. Samtidig skilles mer K⁺ ut."
   },
   {
-   "q": "Hvor mye filtreres og reabsorberes per døgn?",
-   "a": "Ca. <b>170 L</b> filtreres, ca. <b>168,5 L</b> reabsorberes, ca. 1,5 L urin."
+   "id": 6,
+   "q": "ADH i nyrene",
+   "a": "Gjør veggen i distale tubulus og samlerørene <b>mer gjennomtrengelig for vann</b>, så mer vann reabsorberes. Urinen blir mindre og mer konsentrert."
   },
   {
-   "q": "Netto filtrasjonstrykk",
-   "a": "55 (kapillær) − 15 (Bowmans rom) − 30 (proteinosmotisk) = ca. <b>10 mmHg</b>."
+   "id": 7,
+   "q": "Fra råurin til urin per døgn",
+   "a": "Ca. <b>170–180 L</b> filtreres, nesten alt tas tilbake, og det blir ca. <b>1,5 L</b> urin."
   },
   {
-   "q": "Skal normalt IKKE være i urin",
-   "a": "<b>Glukose, albumin, erytrocytter, leukocytter</b> (også nitritt, ketoner, bilirubin)."
+   "id": 9,
+   "q": "Hva skal normalt ikke være i urinen?",
+   "a": "<b>Glukose</b>, <b>protein (albumin)</b>, <b>erytrocytter</b> og <b>leukocytter</b>."
   },
   {
-   "q": "Finnes normalt i urin",
-   "a": "Vann, Na⁺, K⁺, Cl⁻, <b>H⁺</b>, <b>urea</b>, <b>kreatinin</b>.<br><br>(Urea og kreatinin er avfallsstoffer. H⁺ og K⁺ skilles ut ved sekresjon.)"
+   "id": 10,
+   "q": "Hva finnes normalt i urinen?",
+   "a": "Vann, salter (Na⁺, K⁺, Cl⁻), H⁺ og avfallsstoffer som <b>urinstoff</b> og <b>kreatinin</b>."
   },
   {
-   "q": "Glukose i nefronet",
-   "a": "<b>Filtreres</b> og <b>reabsorberes</b> helt. Sekreres <b>ikke</b>."
-  },
-  {
-   "q": "Alkohol og urin",
-   "a": "Alkohol <b>hemmer ADH</b> → mye, tynn urin.<br><br>(Derfor må man tisse mye når man drikker alkohol, og man kan bli dehydrert.)"
+   "id": 11,
+   "q": "Hva skjer med glukose i nefronet?",
+   "a": "Glukose <b>filtreres</b> og <b>reabsorberes helt</b> i proksimale tubulus, så lenge blodsukkeret er under nyreterskelen. Glukose sekreres ikke."
   }
  ],
  "deep": [

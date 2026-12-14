@@ -2,56 +2,69 @@
  "title": "Blodets sammensetning og transport",
  "flash": [
   {
+   "id": 0,
    "q": "Hvor mye blod har en voksen?",
-   "a": "Ca. <b>5 liter</b> (7–8 % av kroppsvekten)."
+   "a": "Ca. <b>5 liter</b> (ca. 7–8 % av kroppsvekten)."
   },
   {
+   "id": 1,
    "q": "Blodets to hoveddeler",
    "a": "<b>Blodceller</b> (ca. 45 %) og <b>plasma</b> (ca. 55 %)."
   },
   {
+   "id": 2,
    "q": "Tre hovedgrupper blodceller",
-   "a": "<b>Erytrocytter</b> (gasstransport), <b>leukocytter</b> (immunforsvar), <b>trombocytter</b> (stanser blødning)."
+   "a": "<b>Erytrocytter</b> (røde blodceller): frakter O₂ og CO₂.<br><b>Leukocytter</b> (hvite blodceller): immunforsvar.<br><b>Trombocytter</b> (blodplater): stanser blødning."
   },
   {
+   "id": 3,
    "q": "Hvor lages blodcellene?",
-   "a": "Fra <b>stamceller i rød beinmarg</b>.<br><br>(Hos voksne mest i flate knokler som bekken, brystbein, ribbein og virvler.)"
+   "a": "Fra <b>stamceller i rød beinmarg</b>. Hos voksne finnes den mest i flate knokler som bekkenet, brystbeinet, ribbeina og virvlene."
   },
   {
+   "id": 4,
    "q": "Hva er plasma?",
-   "a": "<b>Ekstracellulærvæsken i blodet</b>: ca. 90 % vann, plasmaproteiner, lipoproteiner, elektrolytter, hormoner, næringsstoffer, avfallsstoffer."
+   "a": "Blodet unntatt blodcellene: <b>vann</b>, <b>proteiner</b> (albumin, koagulasjonsfaktorer, antistoffer m.fl.), lipoproteiner, <b>elektrolytter</b> (Na⁺, K⁺, Ca²⁺, Cl⁻ m.fl.), hormoner, næringsstoffer og avfallsstoffer."
   },
   {
+   "id": 5,
    "q": "Serum",
-   "a": "Plasma <b>uten fibrinogen</b> (det som er igjen etter levring)."
+   "a": "Plasma der <b>fibrinogen er fjernet</b> (det som er igjen når blodet har levret seg)."
   },
   {
-   "q": "Blodets fire hovedoppgaver",
-   "a": "<b>Transport</b>, <b>homeostase</b> (væske, pH), <b>immunforsvar</b>, <b>hemostase</b>."
+   "id": "n1",
+   "q": "Hva transporterer blodet?",
+   "a": "Gasser (O₂, CO₂), næringsstoffer, avfallsstoffer, blodceller, hormoner, elektrolytter, plasmaproteiner, lipoproteiner, signalstoffer (cytokiner) og <b>varme</b>."
   },
   {
-   "q": "Felle: Transporterer blodet nervesignaler?",
-   "a": "Nei.<br><br>(Nervesignaler går i nervene. Blodet transporterer hormoner, som er kjemiske signaler.)"
+   "id": 11,
+   "q": "Eksempler på avfallsstoffer i blodet",
+   "a": "<b>Bilirubin</b> (fra hemoglobin), <b>urinstoff</b> (fra aminosyrer) og <b>kreatinin</b> (fra muskler)."
   },
   {
-   "q": "Blodprøve som står: lagene",
-   "a": "Øverst <b>plasma</b> (55 %), i midten tynt hvitt lag (leukocytter, trombocytter), nederst <b>erytrocytter</b> (45 %)."
+   "id": 12,
+   "q": "Eksempler på hormoner som fraktes i blodet",
+   "a": "T3, T4, kortisol, adrenalin, insulin og østrogen."
   },
   {
+   "id": 6,
+   "q": "Blodets hovedoppgaver",
+   "a": "<b>Transport</b>, bidra til <b>homeostase</b> (væskebalanse, pH, temperatur), <b>immunforsvar</b> og <b>stansing av blødning</b> (hemostase)."
+  },
+  {
+   "id": 8,
+   "q": "Hva skjer når en blodprøve står?",
+   "a": "Øverst <b>plasma</b> (ca. 55 %), i midten et tynt hvitt lag med leukocytter og trombocytter, nederst <b>erytrocytter</b> (ca. 45 %)."
+  },
+  {
+   "id": 9,
    "q": "Hematokrit (EVF)",
-   "a": "Hvor mange prosent av blodvolumet erytrocyttene utgjør."
+   "a": "Hvor mange prosent av blodvolumet erytrocyttene utgjør. Normalt ca. 40–45 %."
   },
   {
+   "id": 10,
    "q": "Albumin",
-   "a": "Vanligste plasmaprotein, lages i <b>leveren</b>. Transport og <b>kolloidosmotisk trykk</b>."
-  },
-  {
-   "q": "Næringsstoff eller avfallsstoff: fettsyre, bilirubin, urea, kreatinin",
-   "a": "Næringsstoff: <b>fettsyre</b>. Avfall: bilirubin, urea, kreatinin."
-  },
-  {
-   "q": "Eksempel på lipoprotein og hormon",
-   "a": "Lipoprotein: <b>kylomikron</b>, VLDL, LDL, HDL. Hormon: <b>kortisol</b> (renin er et enzym)."
+   "a": "Det vanligste plasmaproteinet, laget i <b>leveren</b>. Er <b>transportprotein</b> og gir det meste av blodets <b>kolloidosmotiske trykk</b>."
   }
  ],
  "deep": [

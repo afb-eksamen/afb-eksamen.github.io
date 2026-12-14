@@ -2,40 +2,39 @@
  "title": "Nyrer og urinveier: anatomi",
  "flash": [
   {
-   "q": "Urinveiene i rekkefølge",
-   "a": "<b>Nyrene</b> → <b>nyrebekkenet</b> (pelvis renalis) → <b>urinlederne</b> (ureteres) → <b>urinblæren</b> (vesica urinaria) → <b>urinrøret</b> (urethra)."
+   "id": 0,
+   "q": "Urinens vei",
+   "a": "<b>Nyrene</b> (renes) → <b>nyrebekkenet</b> (pelvis renalis) → <b>urinlederne</b> (ureteres) → <b>urinblæren</b> (vesica urinaria) → <b>urinrøret</b> (urethra)."
   },
   {
+   "id": 1,
    "q": "Øvre og nedre urinveier",
-   "a": "<b>Øvre:</b> nyrebekken og urinledere. <b>Nedre:</b> urinblære og urinrør."
+   "a": "<b>Øvre</b>: nyrebekkenet og urinlederne.<br><b>Nedre</b>: urinblæren og urinrøret."
   },
   {
+   "id": 2,
    "q": "Hvor ligger nyrene?",
-   "a": "<b>Retroperitonealt</b> på bakre bukvegg, på hver side av ryggsøylen, ved 12. ribbein. Høyre litt lavere (leveren). Ca. 11 cm."
+   "a": "På <b>bakre bukvegg</b>, bak bukhinnen (retroperitonealt), på hver side av ryggsøylen omtrent ved nederste ribbein. Høyre nyre ligger litt lavere enn venstre, fordi leveren ligger over."
   },
   {
-   "q": "Nyrens lag utenfra og inn",
-   "a": "<b>Kapsel</b> → <b>bark</b> (cortex, glomeruli) → <b>marg</b> (medulla, pyramider) → <b>nyrebekkenet</b>."
+   "id": 3,
+   "q": "Nyrens oppbygning (makroskopisk), utenfra og inn",
+   "a": "<b>Kapsel</b> (bindevev) → <b>bark</b> (cortex, med glomeruli) → <b>marg</b> (medulla, med pyramider) → <b>nyrebekkenet</b> (pelvis renalis), som samler urinen."
   },
   {
+   "id": 4,
    "q": "Nyrens blodforsyning",
-   "a": "Aorta (hovedpulsåren) → <b>a. renalis</b> (nyrearterien) → afferent arteriol → glomerulus (kapillærnøste) → efferent arteriol → peritubulære kapillærer → <b>v. renalis</b> (nyrevenen) → v. cava inferior (nedre hulvene)."
+   "a": "Aorta → <b>nyrearterien</b> (a. renalis) → tilførende (afferent) arteriol → <b>glomerulus</b> → fraførende (efferent) arteriol → kapillærer rundt tubulus → <b>nyrevenen</b> (v. renalis) → nedre hulvene."
   },
   {
-   "q": "Hvor mye av minuttvolumet får nyrene?",
-   "a": "Ca. <b>20–25 %</b>, for å rense blodet.<br><br>(Ca. 1–1,2 L blod per minutt går gjennom nyrene, selv om de veier bare ca. 300 g til sammen.)"
+   "id": 6,
+   "q": "Urinblæren",
+   "a": "Hult organ med vegg av <b>glatt muskulatur</b>, kledd innvendig med overgangsepitel som tåler strekk. Lagrer urinen."
   },
   {
-   "q": "Urinblærens vegg",
-   "a": "<b>Urotel</b> (tåler strekk), <b>glatt muskulatur</b> (detrusor), bindevev. Rommer ca. 200–500 ml før trang."
-  },
-  {
-   "q": "Lukkemusklene",
-   "a": "<b>Indre:</b> glatt, ikke viljestyrt. <b>Ytre:</b> tverrstripet, viljestyrt, i bekkenbunnen."
-  },
-  {
-   "q": "Hvorfor får kvinner oftere urinveisinfeksjon?",
-   "a": "<b>Kortere urinrør</b> nær endetarmsåpningen.<br><br>(Bakterier fra tarmen (oftest E. coli) har kort vei opp til blæren.)"
+   "id": 7,
+   "q": "Lukkemusklene i urinrøret",
+   "a": "<b>Indre</b>: glatt muskulatur, <b>ikke viljestyrt</b>.<br><b>Ytre</b>: skjelettmuskulatur i bekkenbunnen, <b>viljestyrt</b>."
   }
  ],
  "deep": [

@@ -2,32 +2,39 @@
  "title": "Oksygen- og CO₂-transport",
  "flash": [
   {
+   "id": 0,
    "q": "Hvordan transporteres O₂ i blodet?",
-   "a": "<b>98,5 %</b> bundet til <b>hemoglobin</b>, <b>1,5 %</b> fritt løst i plasma."
+   "a": "<b>98,5 %</b> bundet til <b>hemoglobin</b> i erytrocyttene, <b>1,5 %</b> fritt løst i plasma."
   },
   {
-   "q": "Hvor mange O₂ binder ett hemoglobinmolekyl?",
-   "a": "<b>Fire</b>, ett per <b>jernatom</b>.<br><br>(Hvert hemoglobin har fire hemgrupper med ett jernatom hver.)"
+   "id": 1,
+   "q": "Hvor mange O₂-molekyler kan ett hemoglobinmolekyl binde?",
+   "a": "<b>Fire</b>, ett på hvert av de fire <b>jernatomene</b>. Hver erytrocytt inneholder mange millioner hemoglobinmolekyler."
   },
   {
+   "id": 2,
    "q": "Oksygenmetning",
-   "a": "Hvor mange prosent av jernatomene i hemoglobinet som har bundet O₂."
+   "a": "Hvor mange <b>prosent av jernatomene</b> i hemoglobinet som har bundet O₂."
   },
   {
-   "q": "Hva bestemmer hvor mye O₂ som bindes?",
-   "a": "<b>pO₂</b>: høy i lungene (bindes), lav i vevet (slippes)."
+   "id": 3,
+   "q": "Hva bestemmer hvor mye O₂ som bindes til hemoglobin?",
+   "a": "<b>Partialtrykket av oksygen (pO₂)</b>. Høy pO₂ i lungene gir binding, lav pO₂ i vevet gjør at O₂ slippes."
   },
   {
-   "q": "Blodets farge",
-   "a": "Mye O₂: <b>lys rød</b> (arterielt). Lite O₂: <b>mørkere rød</b> (venøst)."
+   "id": 4,
+   "q": "Hva bestemmer blodets farge?",
+   "a": "Hvor mye O₂ som er bundet til hemoglobin (oksygenmetningen). Mye O₂ gir <b>lys rød</b> farge (arterielt blod), lite O₂ gir <b>mørkere rød</b> (venøst blod)."
   },
   {
-   "q": "Hvordan transporteres CO₂?",
-   "a": "<b>70 % som HCO₃⁻</b> i plasma, 23 % bundet til hemoglobin, 7 % fritt løst."
+   "id": 5,
+   "q": "Hvordan transporteres CO₂ i blodet?",
+   "a": "<b>70 %</b> som HCO₃⁻ (hydrogenkarbonat), <b>23 %</b> bundet til hemoglobin og <b>7 %</b> fritt løst i plasma."
   },
   {
-   "q": "Reaksjonen for CO₂ i blodet",
-   "a": "<b>CO₂ + H₂O ⇌ H₂CO₃ ⇌ H⁺ + HCO₃⁻</b>. Går motsatt vei i lungene."
+   "id": 6,
+   "q": "Hvordan blir CO₂ til HCO₃⁻?",
+   "a": "<b>CO₂ + H₂O ⇌ H₂CO₃ ⇌ H⁺ + HCO₃⁻</b>. I vevet går reaksjonen mot høyre. I lungene går den mot venstre, og CO₂ pustes ut."
   }
  ],
  "deep": [

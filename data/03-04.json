@@ -116,44 +116,6 @@
    "src": "NOKUT des. 2016, oppg. 5.1"
   },
   {
-   "q": "Hvilken transportform krever ikke energi?",
-   "options": [
-    "Endocytose",
-    "Eksocytose",
-    "Osmose",
-    "Na⁺-K⁺-pumpen"
-   ],
-   "correct": 2,
-   "expl": "Osmose er passiv transport av vann og bruker ikke ATP. Endocytose, eksocytose og Na⁺/K⁺-pumpen krever energi (ATP).",
-   "src": "NOKUT aug. 2017; des. 2022",
-   "pts": 1.0
-  },
-  {
-   "q": "Hvilket utsagn er riktig?",
-   "options": [
-    "Røde blodceller har evne til fagocytose",
-    "Fagocytose er et eksempel på eksocytose",
-    "Endocytose innebærer at stoffer transporteres fra ECV inn i cellen",
-    "Ved eksocytose transporteres stoffer inn i cellen"
-   ],
-   "correct": 2,
-   "expl": "Fagocytose er endocytose.",
-   "src": "NOKUT apr. 2018; des. 2022",
-   "pts": 1.0
-  },
-  {
-   "q": "Hvilken transportform over cellemembranen krever energi?",
-   "options": [
-    "Passiv transport",
-    "Osmose",
-    "Diffusjon",
-    "Endocytose"
-   ],
-   "correct": 3,
-   "expl": "Endocytose bruker ATP fordi cellemembranen må danne en blære rundt stoffet. Diffusjon og osmose er passiv transport og krever ikke energi.",
-   "src": "NOKUT aug. 2020; aug. 2018"
-  },
-  {
    "q": "Hvordan vandrer vann ved osmose gjennom en semipermeabel membran?",
    "options": [
     "Til stedet med lavest osmolaritet",

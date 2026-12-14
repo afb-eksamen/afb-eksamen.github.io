@@ -290,7 +290,8 @@
   {
    "q": "Nevn de tre hovedgruppene blodceller (norsk og latin).",
    "a": "<i>Sensorveiledning (NOKUT august 2022, oppgave 12, 3 poeng):</i><br>• Erytrocytter (1 poeng)<br>• Leukocytter (1 poeng)<br>• Trombocytter (1 poeng)",
-   "src": "NOKUT des. 2016; aug. 2022, oppg. 12; des. 2022; des. 2023"
+   "src": "NOKUT aug. 2022, oppg. 12",
+   "pts": 3
   },
   {
    "q": "Beskriv funksjonene til de tre hovedgruppene blodceller.",
@@ -300,7 +301,8 @@
   {
    "q": "Nevn åtte eksempler på hva blodet transporterer.",
    "a": "<i>Sensorveiledning (NOKUT desember 2018, oppgave 3a, 4 poeng):</i><br>Eksempler på hva blodet transporterer kan være:<br>• Gasser: oksygen (O2), karbondioksid (CO2)<br>• Næringsstoffer: glukose, aminosyrer, fettstoffer<br>• Avfallsstoffer: blant annet bilirubin, urinstoff og kreatinin<br>• Blodceller: røde blodceller/erytrocytter, hvite blodceller/leukocytter, blodplater/trombocytter<br>• Hormoner: T3, T4, kortisol, adrenalin, insulin, østrogen mfl.<br>• Elektrolytter: Na+, K+, Ca2+, Mg2+, Cl- mfl.<br>• Plasmaproteiner: albumin, antistoffer, koagulasjonsfaktorer mfl.<br>• Lipoproteiner: kylomikroner, VLDL, LDL, HDL<br>Andre korrekte eksempler innenfor hver gruppe må også godkjennes.<br>Det gis følgende poengfordeling:<br>1 – 2 riktige eksempler gir 1 poeng<br>3 – 4 riktige eksempler gir 2 poeng<br>5 – 6 riktige eksempler gir 3 poeng<br>7 – 8 riktige eksempler gir 4 poeng",
-   "src": "NOKUT apr. 2018; des. 2018, oppg. 3a; aug. 2019"
+   "src": "NOKUT des. 2018, oppg. 3a",
+   "pts": 4
   },
   {
    "q": "Nevn de tre (3) hovedtypene av blodceller og beskriv hovedfunksjonen til hver av dem.",

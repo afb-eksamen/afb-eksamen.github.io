@@ -96,7 +96,21 @@
    ],
    "correct": 3,
    "expl": "Ved acidose skiller nyrene ut mer H⁺ og tilfører blodet HCO₃⁻, som binder H⁺. Ved alkalose skjer det motsatte.",
-   "src": "NOKUT aug. 2022, oppg. 27; des. 2022, oppg. 36"
+   "src": "NOKUT aug. 2022, oppg. 27",
+   "pts": 1
+  },
+  {
+   "q": "Hvilket utsagn om syre-base-regulering i nyrene er riktig?",
+   "options": [
+    "Ved acidose: mindre H⁺ ut, mindre HCO₃⁻ ut",
+    "Ved alkalose: mindre H⁺ ut og HCO₃⁻ til blodet",
+    "Ved alkalose: mer H⁺ ut",
+    "Ved acidose: mer H⁺ ut og HCO₃⁻ tilføres blodet"
+   ],
+   "correct": 3,
+   "expl": "Ved acidose skiller nyrene ut mer H⁺ og tilfører blodet HCO₃⁻, som binder H⁺. Ved alkalose skjer det motsatte.",
+   "src": "NOKUT des. 2022, oppg. 36",
+   "pts": 1
   },
   {
    "q": "Hva vil økt CO₂ i blodet medføre?",

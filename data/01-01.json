@@ -199,7 +199,7 @@
  "tf": [
   {
    "q": "Retninger i kroppen",
-   "src": "NOKUT aug. 2021, oppg. 5; des. 2023, oppg. 51",
+   "src": "NOKUT aug. 2021, oppg. 5",
    "items": [
     [
      "Ryggsøylen ligger lateralt for ribbeina",
@@ -217,7 +217,31 @@
      "Kneleddet ligger proksimalt for hofteleddet",
      false
     ]
-   ]
+   ],
+   "pts": 2
+  },
+  {
+   "q": "Retninger i kroppen",
+   "src": "NOKUT des. 2023, oppg. 51",
+   "items": [
+    [
+     "Ryggsøylen ligger lateralt for ribbeina",
+     false
+    ],
+    [
+     "Albuen ligger distalt for skulderen",
+     true
+    ],
+    [
+     "Brystbeinet ligger medialt for kragebeinet",
+     true
+    ],
+    [
+     "Kneleddet ligger proksimalt for hofteleddet",
+     false
+    ]
+   ],
+   "pts": 2
   },
   {
    "q": "Plassering",

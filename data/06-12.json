@@ -86,7 +86,7 @@
  "match": [
   {
    "q": "Hvilken del av nervesystemet regulerer vevet/organet?",
-   "src": "NOKUT des. 2021, oppg. 19; apr. 2021, oppg. 20",
+   "src": "NOKUT des. 2021, oppg. 19",
    "pairs": [
     [
      "Hjertets kontraktilitet",
@@ -112,11 +112,43 @@
      "Svettekjertler",
      "Bare sympatisk"
     ]
-   ]
+   ],
+   "pts": 3
+  },
+  {
+   "q": "Hvilken del av nervesystemet regulerer vevet/organet?",
+   "src": "NOKUT apr. 2021, oppg. 20",
+   "pairs": [
+    [
+     "Hjertets kontraktilitet",
+     "Bare sympatisk"
+    ],
+    [
+     "Sinusknuten",
+     "Både sympatisk og parasympatisk"
+    ],
+    [
+     "Arterioler i huden",
+     "Bare sympatisk"
+    ],
+    [
+     "Tarmveggens muskulatur",
+     "Både sympatisk og parasympatisk"
+    ],
+    [
+     "Interkostalmuskler",
+     "Bare somatisk-motorisk"
+    ],
+    [
+     "Svettekjertler",
+     "Bare sympatisk"
+    ]
+   ],
+   "pts": 3
   },
   {
    "q": "Hvilken del av nervesystemet står for hva ved vannlating?",
-   "src": "NOKUT des. 2025, oppg. 32; apr. 2021, oppg. 30",
+   "src": "NOKUT des. 2025, oppg. 32",
    "pairs": [
     [
      "Sender informasjon om økt strekk i blæra",
@@ -134,7 +166,31 @@
      "Kontraherer viljestyrt ytre lukkemuskel",
      "Somatisk-motorisk"
     ]
-   ]
+   ],
+   "pts": 2
+  },
+  {
+   "q": "Hvilken del av nervesystemet står for hva ved vannlating?",
+   "src": "NOKUT apr. 2021, oppg. 30",
+   "pairs": [
+    [
+     "Sender informasjon om økt strekk i blæra",
+     "Sensorisk"
+    ],
+    [
+     "Sammentrekning av blæremuskulaturen",
+     "Parasympatisk"
+    ],
+    [
+     "Kontraherer indre lukkemuskel",
+     "Sympatisk"
+    ],
+    [
+     "Kontraherer viljestyrt ytre lukkemuskel",
+     "Somatisk-motorisk"
+    ]
+   ],
+   "pts": 3
   },
   {
    "q": "Sympatisk eller parasympatisk effekt?",

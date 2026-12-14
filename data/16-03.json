@@ -58,7 +58,8 @@
   {
    "q": "Nevn tennenes og tungens funksjoner.",
    "a": "<i>Sensorveiledning (NOKUT desember 2017, oppgave 6a, 2 poeng):</i><br>Tennene grovdeler maten. (1 poeng) Tungen brukes til å blande maten med spytt og sende maten videre ned mot svelget. (1 poeng)",
-   "src": "NOKUT des. 2017, oppg. 6a; aug. 2019"
+   "src": "NOKUT des. 2017, oppg. 6a",
+   "pts": 2
   },
   {
    "q": "Beskriv spyttets funksjoner.",
@@ -68,7 +69,8 @@
   {
    "q": "Beskriv oppbygningen av en tann.",
    "a": "Krone, hals og rot. Emalje, dentin og pulpa med blodårer og nerver, som fortsetter i rotkanalen. Tannkjøtt rundt, festet i kjevebeinet.",
-   "src": "Øvingsoppgave"
+   "src": "Øvingsoppgave",
+   "pts": 3
   },
   {
    "q": "Navngi de fire nummererte strukturene på figuren av tannen. (2 p)",

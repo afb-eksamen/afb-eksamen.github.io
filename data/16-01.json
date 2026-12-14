@@ -74,7 +74,7 @@
    ],
    "correct": 1,
    "expl": "",
-   "src": "NOKUT des. 2025; des. 2016",
+   "src": "NOKUT des. 2025",
    "pts": 1.0
   },
   {
@@ -169,9 +169,10 @@
   },
   {
    "q": "Navngi de 18 nummererte strukturene på figuren av fordøyelsessystemet. (6 p)",
-   "src": "NOKUT apr. 2017, oppg. 3a; apr. 2018, oppg. 6a",
+   "src": "NOKUT apr. 2018, oppg. 6a",
    "img": "img/eks_fordoy_apr17.jpg",
-   "a": "<i>Sensorveiledning (NOKUT april 2018, oppgave 6a, 6 poeng):</i><br>1. Munnhulen / cavum oris<br>2. Leveren / hepar<br>3. Galleblæren / vesica fellea<br>4. Tolvfingertarmen / duodenum<br>5. Tversgående tykktarm / colon transversum<br>6. Oppadstigende tykktarm / colon ascendens<br>7. Blindtarmen / cøkum<br>8. Blindtarmsvedhenget / appendix<br>9. Endetarmen / rektum<br>10. Spyttkjertler<br>11. Svelget / farynks<br>12. Spiserøret / øsofagus<br>13. Magesekken / ventrikkelen<br>14. Bukspyttkjertelen / pankreas<br>15. Jejunum<br>16. Nedadstigende tykktarm / colon descendens<br>17. Ileum<br>18. S-formet del av tykktarm / colon sigmoideum<br>0 - 1 gir 0 poeng 11 - 13 gir 4 poeng<br>2 - 4 gir 1 poeng 14 - 16 gir 5 poeng<br>5 - 7 gir 2 poeng 17 - 18 gir 6 poeng<br>8 - 10 gir 3 poeng<br>Merk at det for noen av pilene kan være alternative benevnelser som er rimelige å honorere. Eksempelvis kan anus eller sfinkter ani være fornuftig svaralternativ på punkt 9."
+   "a": "<i>Sensorveiledning (NOKUT april 2018, oppgave 6a, 6 poeng):</i><br>1. Munnhulen / cavum oris<br>2. Leveren / hepar<br>3. Galleblæren / vesica fellea<br>4. Tolvfingertarmen / duodenum<br>5. Tversgående tykktarm / colon transversum<br>6. Oppadstigende tykktarm / colon ascendens<br>7. Blindtarmen / cøkum<br>8. Blindtarmsvedhenget / appendix<br>9. Endetarmen / rektum<br>10. Spyttkjertler<br>11. Svelget / farynks<br>12. Spiserøret / øsofagus<br>13. Magesekken / ventrikkelen<br>14. Bukspyttkjertelen / pankreas<br>15. Jejunum<br>16. Nedadstigende tykktarm / colon descendens<br>17. Ileum<br>18. S-formet del av tykktarm / colon sigmoideum<br>0 - 1 gir 0 poeng 11 - 13 gir 4 poeng<br>2 - 4 gir 1 poeng 14 - 16 gir 5 poeng<br>5 - 7 gir 2 poeng 17 - 18 gir 6 poeng<br>8 - 10 gir 3 poeng<br>Merk at det for noen av pilene kan være alternative benevnelser som er rimelige å honorere. Eksempelvis kan anus eller sfinkter ani være fornuftig svaralternativ på punkt 9.",
+   "pts": 6
   },
   {
    "q": "Navngi de 18 nummererte strukturene på illustrasjonen av fordøyelsessystemet. Du velger selv om du bruker norske eller latinske benevnelser.",

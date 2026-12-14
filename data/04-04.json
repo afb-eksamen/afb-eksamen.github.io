@@ -56,7 +56,8 @@
    ],
    "correct": 1,
    "expl": "Begge er Aa. Sjansen er 25 % for hvert barn.",
-   "src": "Øvingsoppgave"
+   "src": "Øvingsoppgave",
+   "pts": 1
   }
  ]
 }

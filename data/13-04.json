@@ -63,7 +63,8 @@
    ],
    "correct": 1,
    "expl": "Primære: rød beinmarg og thymus. Resten er sekundære.",
-   "src": "Øvingsoppgave"
+   "src": "Øvingsoppgave",
+   "pts": 1
   },
   {
    "q": "Hvilket av disse organene er et lymfatisk organ?",

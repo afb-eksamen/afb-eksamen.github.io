@@ -81,19 +81,6 @@
  ],
  "quiz": [
   {
-   "q": "Hvilke blodceller fagocytterer kroppsfremmed materiale ved en betennelse?",
-   "options": [
-    "Mastceller og plasmaceller",
-    "B- og T-lymfocytter",
-    "Makrofager og nøytrofile granulocytter",
-    "Trombocytter og erytrocytter"
-   ],
-   "correct": 2,
-   "expl": "Fagocytter = makrofager + nøytrofile granulocytter.",
-   "src": "NOKUT apr. 2017; aug. 2019; aug. 2022",
-   "pts": 1.0
-  },
-  {
    "q": "Hva forårsaker rødme og varme ved lokal inflammasjon i huden?",
    "options": [
     "Vasokonstriksjon av arteriolene",
@@ -122,7 +109,7 @@
  "tf": [
   {
    "q": "Utsagn om betennelsesreaksjonen",
-   "src": "NOKUT apr. 2021, oppg. 24; des. 2020, oppg. 15",
+   "src": "NOKUT apr. 2021, oppg. 24",
    "items": [
     [
      "Histamin fører til vasokonstriksjon",
@@ -156,7 +143,47 @@
      "Mastceller skiller ut histamin",
      true
     ]
-   ]
+   ],
+   "pts": 2
+  },
+  {
+   "q": "Utsagn om betennelsesreaksjonen",
+   "src": "NOKUT des. 2020, oppg. 15",
+   "items": [
+    [
+     "Histamin fører til vasokonstriksjon",
+     false
+    ],
+    [
+     "Histamin fører til kapillærlekkasje",
+     true
+    ],
+    [
+     "Prostaglandiner stimulerer smertereseptorer",
+     true
+    ],
+    [
+     "Rød beinmarg skiller ut flere granulocytter og monocytter",
+     true
+    ],
+    [
+     "Feber reduserer fagocytose",
+     false
+    ],
+    [
+     "Nøytrofile granulocytter skiller ut histamin",
+     false
+    ],
+    [
+     "Fagocytose hemmes av proteiner i komplementsystemet",
+     false
+    ],
+    [
+     "Mastceller skiller ut histamin",
+     true
+    ]
+   ],
+   "pts": 3
   },
   {
    "q": "Utsagn om det medfødte immunforsvaret",
@@ -233,7 +260,8 @@
   },
   {
    "q": "Beskriv hva som skjer ved lokal inflammasjon, og forklar de fem kjennetegnene.",
-   "a": "Når vevet skades eller infiseres, skiller <b>mastceller</b> ut histamin og andre signalstoffer.<br>• <b>Vasodilatasjon</b>: mer blod til området gir <b>rødme</b> og <b>varme</b>.<br>• <b>Økt kapillærpermeabilitet</b>: væske og proteiner lekker ut og gir <b>hevelse</b> (ødem).<br>• Signalstoffer og trykk på nerver gir <b>smerte</b>.<br>• Til sammen gir dette <b>nedsatt funksjon</b>.<br><br>Hvite blodceller lokkes til ved <b>kjemotaksis</b>. Først kommer <b>nøytrofile granulocytter</b>, deretter <b>makrofager</b>, som fagocyterer mikrober og døde celler."
+   "a": "Når vevet skades eller infiseres, skiller <b>mastceller</b> ut histamin og andre signalstoffer.<br>• <b>Vasodilatasjon</b>: mer blod til området gir <b>rødme</b> og <b>varme</b>.<br>• <b>Økt kapillærpermeabilitet</b>: væske og proteiner lekker ut og gir <b>hevelse</b> (ødem).<br>• Signalstoffer og trykk på nerver gir <b>smerte</b>.<br>• Til sammen gir dette <b>nedsatt funksjon</b>.<br><br>Hvite blodceller lokkes til ved <b>kjemotaksis</b>. Først kommer <b>nøytrofile granulocytter</b>, deretter <b>makrofager</b>, som fagocyterer mikrober og døde celler.",
+   "pts": 5
   }
  ]
 }

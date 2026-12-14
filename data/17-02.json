@@ -102,7 +102,8 @@
   {
    "q": "Hva skjer med glukoseoverskuddet etter et stort måltid?",
    "a": "Insulin gjør at glukose lagres som <b>glykogen</b> i lever og muskler. Fulle lagre → <b>fett</b> i lever og fettvev (lipogenese).",
-   "src": "Øvingsoppgave"
+   "src": "Øvingsoppgave",
+   "pts": 2
   }
  ],
  "match": [

@@ -43,32 +43,6 @@
  ],
  "quiz": [
   {
-   "q": "Hvor i cellen produseres proteiner?",
-   "options": [
-    "På ribosomene",
-    "I mitokondriene",
-    "I lysosomene",
-    "I golgiapparatet"
-   ],
-   "correct": 0,
-   "expl": "",
-   "src": "NOKUT des. 2021; aug. 2018; aug. 2022; des. 2023",
-   "pts": 1.0
-  },
-  {
-   "q": "Hva er et gen?",
-   "options": [
-    "Et område av DNA som koder for et protein",
-    "Hele DNA-molekylet",
-    "Det samme som et kromosom",
-    "Et arvestoff som koder for et karbohydrat"
-   ],
-   "correct": 0,
-   "expl": "",
-   "src": "NOKUT apr. 2017; aug. 2020; des. 2022",
-   "pts": 1.0
-  },
-  {
    "q": "Hvor i cellen dannes mRNA?",
    "options": [
     "I cellekjernen",

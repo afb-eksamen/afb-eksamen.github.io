@@ -36,14 +36,16 @@
    ],
    "correct": 3,
    "expl": "",
-   "src": "NOKUT apr. 2021, oppg. 78; des. 2020"
+   "src": "NOKUT apr. 2021, oppg. 78",
+   "pts": 1
   }
  ],
  "open": [
   {
    "q": "Hva er basalmetabolisme, og nevn tre faktorer som påvirker den.",
    "a": "Energiforbruket i fullstendig hvile for livsviktige funksjoner. Påvirkes av alder, kjønn, kroppsvekt, kroppssammensetning og tyreoideahormoner.",
-   "src": "Øvingsoppgave"
+   "src": "Øvingsoppgave",
+   "pts": 2
   },
   {
    "q": "Hvor stor andel av kroppsvekten (i liter eller prosent) utgjør normalt vann hos en voksen person på 70 kilo?",

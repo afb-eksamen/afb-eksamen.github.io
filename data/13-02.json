@@ -136,7 +136,8 @@
     "Basofile granulocytter"
    ],
    "correct": 1,
-   "expl": "Nøytrofile er de vanligste hvite blodcellene og den første fagocytten som kommer til et betent område. Lymfocyttene tilhører det ervervede forsvaret, som bruker dager."
+   "expl": "Nøytrofile er de vanligste hvite blodcellene og den første fagocytten som kommer til et betent område. Lymfocyttene tilhører det ervervede forsvaret, som bruker dager.",
+   "pts": 1
   },
   {
    "q": "Såret blir hovent, og det dannes puss. Hva består puss hovedsakelig av?",
@@ -147,7 +148,8 @@
     "Døde røde blodceller"
    ],
    "correct": 0,
-   "expl": "Nøytrofile spiser bakterier og dør kort tid etterpå. Puss er et tegn på at det medfødte forsvaret har jobbet."
+   "expl": "Nøytrofile spiser bakterier og dør kort tid etterpå. Puss er et tegn på at det medfødte forsvaret har jobbet.",
+   "pts": 1
   },
   {
    "q": "Hva er forholdet mellom en monocytt og en makrofag?",
@@ -158,7 +160,8 @@
     "Monocytter tilhører det ervervede forsvaret, makrofager det medfødte"
    ],
    "correct": 2,
-   "expl": "Samme celle på to stadier. I vevet blir den større og mer effektiv til å spise og kalles makrofag («storspiser»)."
+   "expl": "Samme celle på to stadier. I vevet blir den større og mer effektiv til å spise og kalles makrofag («storspiser»).",
+   "pts": 1
   },
   {
    "q": "Både nøytrofile granulocytter og makrofager er fagocytter. Hva kan makrofagen gjøre som den nøytrofile granulocytten ikke gjør i samme grad?",
@@ -169,7 +172,8 @@
     "Komme raskere til infeksjonsstedet"
    ],
    "correct": 1,
-   "expl": "Makrofagen presenterer antigen for T-hjelpecellene og er bindeleddet mellom medfødt og ervervet forsvar."
+   "expl": "Makrofagen presenterer antigen for T-hjelpecellene og er bindeleddet mellom medfødt og ervervet forsvar.",
+   "pts": 1
   },
   {
    "q": "En person med pollenallergi får rennende nese, rødme og kløe. Hvilke celler har skilt ut stoffet som gir disse symptomene?",
@@ -180,7 +184,8 @@
     "T-lymfocytter"
    ],
    "correct": 2,
-   "expl": "Mastceller og basofile frigjør histamin, som utvider blodårene (rødme), gjør dem lekke (hevelse, rennende nese) og irriterer nerveender (kløe)."
+   "expl": "Mastceller og basofile frigjør histamin, som utvider blodårene (rødme), gjør dem lekke (hevelse, rennende nese) og irriterer nerveender (kløe).",
+   "pts": 1
   },
   {
    "q": "Histamin gjør at blodårene utvider seg og blir mer gjennomtrengelige. Hvorfor er dette nyttig ved en infeksjon?",
@@ -191,7 +196,8 @@
     "Det aktiverer B-lymfocytter til å lage antistoffer"
    ],
    "correct": 1,
-   "expl": "Utvidede blodårer gir mer blod (rødme, varme), og økt gjennomtrengelighet slipper væske og hvite blodceller ut i vevet (hevelse)."
+   "expl": "Utvidede blodårer gir mer blod (rødme, varme), og økt gjennomtrengelighet slipper væske og hvite blodceller ut i vevet (hevelse).",
+   "pts": 1
   },
   {
    "q": "Et virus har infisert noen av kroppens egne celler. Hvilken celle i det medfødte forsvaret kan drepe de infiserte cellene direkte?",
@@ -202,7 +208,8 @@
     "Basofile granulocytter"
    ],
    "correct": 0,
-   "expl": "NK-celler dreper virusinfiserte celler og kreftceller. De er lymfocytter, men tilhører det medfødte forsvaret."
+   "expl": "NK-celler dreper virusinfiserte celler og kreftceller. De er lymfocytter, men tilhører det medfødte forsvaret.",
+   "pts": 1
   },
   {
    "q": "Hvorfor kalles det medfødte forsvaret uspesifikt?",
@@ -213,7 +220,8 @@
     "Fordi det bare finnes i blodet"
    ],
    "correct": 2,
-   "expl": "Det reagerer raskt, men på samme måte uansett mikrobe, og har ingen hukommelse."
+   "expl": "Det reagerer raskt, men på samme måte uansett mikrobe, og har ingen hukommelse.",
+   "pts": 1
   },
   {
    "q": "Du får en vaksine mot et virus. Hvorfor blir du beskyttet når du senere møter det ekte viruset?",
@@ -224,7 +232,8 @@
     "Makrofagene har lært å kjenne igjen viruset"
    ],
    "correct": 1,
-   "expl": "Hukommelsesceller reagerer raskt og kraftig ved neste møte. Makrofager har ikke slik hukommelse."
+   "expl": "Hukommelsesceller reagerer raskt og kraftig ved neste møte. Makrofager har ikke slik hukommelse.",
+   "pts": 1
   },
   {
    "q": "Første gang du får en infeksjon, tar det flere dager før det ervervede forsvaret er i full gang. Hvem beskytter deg i mellomtiden?",
@@ -235,7 +244,8 @@
     "Det medfødte forsvaret: granulocytter, makrofager, mastceller og NK-celler"
    ],
    "correct": 3,
-   "expl": "Det medfødte forsvaret reagerer i løpet av minutter til timer, og makrofagene aktiverer samtidig det ervervede."
+   "expl": "Det medfødte forsvaret reagerer i løpet av minutter til timer, og makrofagene aktiverer samtidig det ervervede.",
+   "pts": 1
   },
   {
    "q": "Hvilket utsagn om leukocytter er riktig?",
@@ -283,7 +293,21 @@
    ],
    "correct": 1,
    "expl": "Histamin kommer fra basofile og mastceller, antistoffer fra plasmaceller, og hukommelsesceller er B- og T-lymfocytter.",
-   "src": "NOKUT des. 2016, oppg. 5.19, og aug. 2018, oppg. 7.9"
+   "src": "NOKUT des. 2016, oppg. 5.19",
+   "pts": 1
+  },
+  {
+   "q": "Hvilken funksjon har nøytrofile granulocytter?",
+   "options": [
+    "Skiller ut histamin",
+    "Fagocytterer bakterier",
+    "Produserer antistoffer",
+    "Fungerer som hukommelsesceller"
+   ],
+   "correct": 1,
+   "expl": "Histamin kommer fra basofile og mastceller, antistoffer fra plasmaceller, og hukommelsesceller er B- og T-lymfocytter.",
+   "src": "NOKUT aug. 2018, oppg. 7.9",
+   "pts": 1
   },
   {
    "q": "Hvilken av disse typene hvite blodceller fagocytterer bakterier?",
@@ -353,7 +377,7 @@
  "match": [
   {
    "q": "Finn riktig beskrivelse til leukocyttene.",
-   "src": "NOKUT des. 2021, oppg. 11; des. 2018, oppg. 3c; aug. 2020, oppg. 6f; des. 2023, oppg. 46",
+   "src": "NOKUT des. 2021, oppg. 11",
    "pairs": [
     [
      "Nøytrofile granulocytter",
@@ -375,7 +399,89 @@
      "Basofile granulocytter og mastceller",
      "Frigjør histamin"
     ]
-   ]
+   ],
+   "pts": 5
+  },
+  {
+   "q": "Finn riktig beskrivelse til leukocyttene.",
+   "src": "NOKUT des. 2018, oppg. 3c",
+   "pairs": [
+    [
+     "Nøytrofile granulocytter",
+     "Fagocytterer bakterier"
+    ],
+    [
+     "B-lymfocytter",
+     "Lager antistoffer"
+    ],
+    [
+     "Eosinofile granulocytter",
+     "Angriper parasitter"
+    ],
+    [
+     "Monocytter",
+     "Modnes til makrofager"
+    ],
+    [
+     "Basofile granulocytter og mastceller",
+     "Frigjør histamin"
+    ]
+   ],
+   "pts": 5
+  },
+  {
+   "q": "Finn riktig beskrivelse til leukocyttene.",
+   "src": "NOKUT aug. 2020, oppg. 6f",
+   "pairs": [
+    [
+     "Nøytrofile granulocytter",
+     "Fagocytterer bakterier"
+    ],
+    [
+     "B-lymfocytter",
+     "Lager antistoffer"
+    ],
+    [
+     "Eosinofile granulocytter",
+     "Angriper parasitter"
+    ],
+    [
+     "Monocytter",
+     "Modnes til makrofager"
+    ],
+    [
+     "Basofile granulocytter og mastceller",
+     "Frigjør histamin"
+    ]
+   ],
+   "pts": 5
+  },
+  {
+   "q": "Finn riktig beskrivelse til leukocyttene.",
+   "src": "NOKUT des. 2023, oppg. 46",
+   "pairs": [
+    [
+     "Nøytrofile granulocytter",
+     "Fagocytterer bakterier"
+    ],
+    [
+     "B-lymfocytter",
+     "Lager antistoffer"
+    ],
+    [
+     "Eosinofile granulocytter",
+     "Angriper parasitter"
+    ],
+    [
+     "Monocytter",
+     "Modnes til makrofager"
+    ],
+    [
+     "Basofile granulocytter og mastceller",
+     "Frigjør histamin"
+    ]
+   ],
+   "pts": 4
   },
   {
    "q": "Koble begrepene til riktig beskrivelse.",
@@ -463,11 +569,13 @@
   },
   {
    "q": "Hva er fagocytter? Nevn hvilke celler som er fagocytter.",
-   "a": "Fagocytter er celler som spiser (fagocyterer) mikrober, døde celler og rester. De viktigste er <b>nøytrofile granulocytter</b> og <b>makrofager</b>, som utvikles fra monocytter når de går ut i vevet. Dendrittiske celler kan også fagocytere."
+   "a": "Fagocytter er celler som spiser (fagocyterer) mikrober, døde celler og rester. De viktigste er <b>nøytrofile granulocytter</b> og <b>makrofager</b>, som utvikles fra monocytter når de går ut i vevet. Dendrittiske celler kan også fagocytere.",
+   "pts": 2
   },
   {
    "q": "Hva er lymfocytter? Nevn de ulike typene.",
-   "a": "Lymfocytter er hvite blodceller som står for det spesifikke (ervervede) immunforsvaret og kan danne hukommelse.<br>• <b>B-lymfocytter</b> blir til plasmaceller som lager antistoffer.<br>• <b>T-lymfocytter</b>: T-hjelpeceller styrer immunresponsen, og T-drepeceller dreper virusinfiserte celler og kreftceller.<br>• <b>NK-celler</b> dreper infiserte celler og kreftceller, men hører til det uspesifikke forsvaret."
+   "a": "Lymfocytter er hvite blodceller som står for det spesifikke (ervervede) immunforsvaret og kan danne hukommelse.<br>• <b>B-lymfocytter</b> blir til plasmaceller som lager antistoffer.<br>• <b>T-lymfocytter</b>: T-hjelpeceller styrer immunresponsen, og T-drepeceller dreper virusinfiserte celler og kreftceller.<br>• <b>NK-celler</b> dreper infiserte celler og kreftceller, men hører til det uspesifikke forsvaret.",
+   "pts": 3
   },
   {
    "q": "Nevn funksjonen til følgende hvite blodceller\ni) makrofager\nii) nøytrofile granulocytter\niii) B-lymfocytter",

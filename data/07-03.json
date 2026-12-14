@@ -107,7 +107,8 @@
   {
    "q": "Forklar hvorfor en pasient med hjerteinfarkt kan få smerter i venstre arm.",
    "a": "Det er <b>overført smerte</b>. Fibrer fra hjertet og huden på venstre arm går inn i <b>samme ryggmargssegment</b> og deler nervebane, så hjernen tolker smerten som om den kommer fra armen.",
-   "src": "Øvingsoppgave"
+   "src": "Øvingsoppgave",
+   "pts": 2
   },
   {
    "q": "Hva er betegnelsen på smerte som utløses andre steder i smertebanene enn i smertereseptorer/nociseptorer?",

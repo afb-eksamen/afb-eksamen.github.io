@@ -73,13 +73,20 @@
    ],
    "correct": 1,
    "expl": "Ferdige antistoffer fra en annen gir passiv, midlertidig immunitet uten hukommelsesceller.",
-   "src": "Øvingsoppgave"
+   "src": "Øvingsoppgave",
+   "pts": 1
   }
  ],
  "fill": [
   {
-   "src": "NOKUT aug. 2021, oppg. 34, og apr. 2022, oppg. 10",
-   "text": "En vaksine gjør at immunforsvaret eksponeres for [antigen|antistoff] fra patogene mikrober. Hensikten er at immunsystemet ved senere eksponering raskt vil hindre [sykdom|smitte] hos den vaksinerte. Den forsterkede responsen kommer fordi det ble dannet [hukommelsesceller|histamin]. Disse reagerer raskt på mikrobens [antigen|antistoff] ved ny smitte. Responsen skyldes aktivering av det [spesifikke|uspesifikke] immunforsvaret, ved at det raskt mobiliseres [antistoff|antigen] som virker [ekstracellulært|intracellulært], og [T-lymfocytter|B-lymfocytter] som angriper infiserte celler ved intracellulære infeksjoner."
+   "src": "NOKUT aug. 2021, oppg. 34",
+   "text": "En vaksine gjør at immunforsvaret eksponeres for [antigen|antistoff] fra patogene mikrober. Hensikten er at immunsystemet ved senere eksponering raskt vil hindre [sykdom|smitte] hos den vaksinerte. Den forsterkede responsen kommer fordi det ble dannet [hukommelsesceller|histamin]. Disse reagerer raskt på mikrobens [antigen|antistoff] ved ny smitte. Responsen skyldes aktivering av det [spesifikke|uspesifikke] immunforsvaret, ved at det raskt mobiliseres [antistoff|antigen] som virker [ekstracellulært|intracellulært], og [T-lymfocytter|B-lymfocytter] som angriper infiserte celler ved intracellulære infeksjoner.",
+   "pts": 4
+  },
+  {
+   "src": "NOKUT apr. 2022, oppg. 10",
+   "text": "En vaksine gjør at immunforsvaret eksponeres for [antigen|antistoff] fra patogene mikrober. Hensikten er at immunsystemet ved senere eksponering raskt vil hindre [sykdom|smitte] hos den vaksinerte. Den forsterkede responsen kommer fordi det ble dannet [hukommelsesceller|histamin]. Disse reagerer raskt på mikrobens [antigen|antistoff] ved ny smitte. Responsen skyldes aktivering av det [spesifikke|uspesifikke] immunforsvaret, ved at det raskt mobiliseres [antistoff|antigen] som virker [ekstracellulært|intracellulært], og [T-lymfocytter|B-lymfocytter] som angriper infiserte celler ved intracellulære infeksjoner.",
+   "pts": 4
   }
  ],
  "open": [

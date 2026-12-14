@@ -33,19 +33,6 @@
  "deep": [],
  "quiz": [
   {
-   "q": "Hva skjer dersom du lyser på pupillen i det høyre øyet med en lykt?",
-   "options": [
-    "Begge pupillene blir mindre",
-    "Høyre blir mindre, venstre uendret",
-    "Høyre blir større, venstre uendret",
-    "Begge blir større"
-   ],
-   "correct": 0,
-   "expl": "Direkte og konsensuell lysrefleks.",
-   "src": "NOKUT apr. 2021; apr. 2023; apr. 2024",
-   "pts": 1.0
-  },
-  {
    "q": "Hva skjer dersom du lyser på pupillen i høyre øye med en lykt?",
    "options": [
     "Den høyre pupillen blir mindre, og den venstre pupillen forblir uendret",
@@ -100,7 +87,8 @@
   {
    "q": "Hvilke sanser og hvilken del av hjernen samarbeider for å holde balansen?",
    "a": "Leddsans (og muskelspoler), likevektssansen og synet. <b>Lillehjernen</b> koordinerer.",
-   "src": "Øvingsoppgave"
+   "src": "Øvingsoppgave",
+   "pts": 2
   },
   {
    "q": "Nevn det sympatiske nervesystemets innvirkning på:\ni. pupillene\nii. hjertet\niii. luftveiene",

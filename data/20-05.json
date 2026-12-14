@@ -39,19 +39,6 @@
  ],
  "quiz": [
   {
-   "q": "Hvilket utsagn om kneleddet er riktig?",
-   "options": [
-    "Meniskene ligger mellom femur og tibia",
-    "Kneleddet er mellom humerus og ulna",
-    "Korsbåndene er det samme som sideligamentene",
-    "Patella er på baksiden av kneet"
-   ],
-   "correct": 0,
-   "expl": "",
-   "src": "NOKUT aug. 2021; apr. 2018",
-   "pts": 1.0
-  },
-  {
    "q": "Hvilket utsagn er riktig?",
    "options": [
     "Meniskene ligger mellom femur og tibia",

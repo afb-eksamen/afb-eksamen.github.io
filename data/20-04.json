@@ -102,7 +102,7 @@
  "tf": [
   {
    "q": "Mellomvirvelskivene",
-   "src": "NOKUT aug. 2021, oppg. 6; des. 2023, oppg. 50",
+   "src": "NOKUT aug. 2021, oppg. 6",
    "items": [
     [
      "Står for lengdevekst",
@@ -124,7 +124,35 @@
      "Består av solid bindevev og bløt kjerne",
      true
     ]
-   ]
+   ],
+   "pts": 2
+  },
+  {
+   "q": "Mellomvirvelskivene",
+   "src": "NOKUT des. 2023, oppg. 50",
+   "items": [
+    [
+     "Står for lengdevekst",
+     false
+    ],
+    [
+     "Smører og ernærer leddene",
+     false
+    ],
+    [
+     "Gir fjæring og støtdemping",
+     true
+    ],
+    [
+     "Består mest av osteoklaster",
+     false
+    ],
+    [
+     "Består av solid bindevev og bløt kjerne",
+     true
+    ]
+   ],
+   "pts": 1
   }
  ],
  "match": [

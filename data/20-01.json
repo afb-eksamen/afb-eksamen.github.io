@@ -509,7 +509,7 @@
  ],
  "fill": [
   {
-   "src": "NOKUT apr. 2021; des. 2020",
+   "src": "NOKUT apr. 2021",
    "text": "Radius ligger [distalt|proksimalt|kranialt] for humerus. Lårhalsen ligger [lateralt|medialt|superiort] for lårbeinshodet. Humerus ligger [proksimalt|distalt|lateralt] for radius. Clavicula ligger [ventralt|dorsalt|medialt] for columna og [superiort|inferiort|caudalt] for sternum.",
    "pts": 1.0
   },
@@ -525,7 +525,8 @@
   {
    "q": "Nevn fire av skjelettets funksjoner.",
    "a": "<i>Sensorveiledning (NOKUT desember 2023, oppgave 48, 2 poeng):</i><br>• Reisverk<br>• Beskytte viktige organer<br>• Muliggjør bevegelse<br>• Blodcelleproduksjon<br>• Lager for kalsium og fosfat<br><br>0.5 poeng per riktig funksjon, kun de fire første funksjoner som er listet opp skal vurderes.",
-   "src": "NOKUT des. 2017; des. 2023, oppg. 48"
+   "src": "NOKUT des. 2023, oppg. 48",
+   "pts": 2
   },
   {
    "q": "Navngi de 20 nummererte strukturene på figuren av skjelettet. (6 p)",

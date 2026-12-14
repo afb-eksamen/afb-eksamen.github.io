@@ -19,7 +19,8 @@
   {
    "q": "Beskriv hippocampus' betydning for hukommelsen.",
    "a": "Hippocampus ligger i temporallappen og er viktig for læring, fordi den <b>flytter kunnskap fra korttids- til langtidshukommelsen</b>.",
-   "src": "Øvingsoppgave"
+   "src": "Øvingsoppgave",
+   "pts": 1
   }
  ]
 }

@@ -106,7 +106,7 @@
  "tf": [
   {
    "q": "Utsagn om blodårene",
-   "src": "NOKUT aug. 2021; apr. 2026, oppg. 2",
+   "src": "NOKUT apr. 2026, oppg. 2",
    "items": [
     [
      "Lungevenene frakter oksygenfattig blod",
@@ -132,7 +132,8 @@
      "De store arterienes elastisitet bidrar til å opprettholde blodtrykk og blodstrøm",
      true
     ]
-   ]
+   ],
+   "pts": 2
   },
   {
    "q": "Blodårene",
@@ -162,7 +163,8 @@
   {
    "q": "Beskriv en funksjon for arterier, arterioler, kapillærer og vener.",
    "a": "<i>Sensorveiledning (NOKUT desember 2021, oppgave 5, 4 poeng):</i><br>• <b>Arterier:</b> leder oksygenrikt blod fra hjertet, ELLER bidrar til å holde trykket oppe for å drive blodet jevnt fremover<br>• <b>Arterioler:</b> viktig for reguleringen av blodstrømmen til det enkelte organ/vev, ELLER regulering av blodtrykket<br>• <b>Kapillærer:</b> utveksling av stoffer og gasser mellom blod og vev<br>• <b>Vener:</b> blodreservoar, ELLER leder oksygenfattig blod til hjertet<br>1 poeng for å beskrive en riktig funksjon for hver blodåretype.",
-   "src": "NOKUT des. 2021, oppg. 5; aug. 2017"
+   "src": "NOKUT des. 2021, oppg. 5",
+   "pts": 4
   },
   {
    "q": "Beskriv oppbygningen av arterioler.",

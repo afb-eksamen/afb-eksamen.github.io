@@ -61,7 +61,7 @@
  "match": [
   {
    "q": "Hormon og funksjon.",
-   "src": "NOKUT apr. 2021, oppg. 13; aug. 2022, oppg. 28",
+   "src": "NOKUT apr. 2021, oppg. 13",
    "pairs": [
     [
      "Eggmodning, sædproduksjon",
@@ -87,7 +87,39 @@
      "Utdriving av brystmelk",
      "Oksytocin"
     ]
-   ]
+   ],
+   "pts": 3
+  },
+  {
+   "q": "Hormon og funksjon.",
+   "src": "NOKUT aug. 2022, oppg. 28",
+   "pairs": [
+    [
+     "Eggmodning, sædproduksjon",
+     "FSH"
+    ],
+    [
+     "Eggløsning, øker progesteron og testosteron",
+     "LH"
+    ],
+    [
+     "Sekresjon i endometriet",
+     "Progesteron"
+    ],
+    [
+     "Sekundære mannlige kjønnskarakteristika",
+     "Testosteron"
+    ],
+    [
+     "Produksjon av brystmelk",
+     "Prolaktin"
+    ],
+    [
+     "Utdriving av brystmelk",
+     "Oksytocin"
+    ]
+   ],
+   "pts": 3
   },
   {
    "q": "Koble sammen funksjonene med riktig hormon (FSH = follikkelstimulerende hormon, LH = luteiniserende hormon).",

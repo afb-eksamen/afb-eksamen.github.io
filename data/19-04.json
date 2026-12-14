@@ -35,7 +35,8 @@
    ],
    "correct": 1,
    "expl": "Svettekjertlene styres av sympatikus. Svette er vann med salter, og fordampningen kjøler huden.",
-   "src": "NOKUT aug. 2017; aug. 2018"
+   "src": "NOKUT aug. 2017",
+   "pts": 1
   },
   {
    "q": "Hvilket utsagn om svettekjertler er riktig?",
@@ -68,7 +69,8 @@
   {
    "q": "Forklar hvordan huden bidrar til å kvitte seg med varme ved fysisk aktivitet.",
    "a": "Arteriolene i huden <b>utvides</b>, mer varmt blod når overflaten og varme avgis. <b>Svette</b> fordamper og kjøler.",
-   "src": "Øvingsoppgave"
+   "src": "Øvingsoppgave",
+   "pts": 2
   }
  ]
 }

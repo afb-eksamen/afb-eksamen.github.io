@@ -65,7 +65,8 @@
    ],
    "correct": 3,
    "expl": "Diurese er mengden urin per tidsenhet (ca. 1,5 liter per døgn). Det som filtreres i glomerulus, er preurin (ca. 180 liter per døgn).",
-   "src": "NOKUT aug. 2022; des. 2023; apr. 2021; apr. 2026, oppg. 35"
+   "src": "NOKUT apr. 2026, oppg. 35",
+   "pts": 1
   },
   {
    "q": "Hva skjer når blodglukosen er lavere enn nyreterskelen?",
@@ -170,7 +171,7 @@
  "tf": [
   {
    "q": "Nyrenes behandling av glukose",
-   "src": "NOKUT des. 2020, oppg. 27; aug. 2021, oppg. 17",
+   "src": "NOKUT des. 2020, oppg. 27",
    "items": [
     [
      "Filtrert glukose reabsorberes i distale tubulus og samlerør",
@@ -188,7 +189,31 @@
      "Glukose reabsorberes ved Na⁺-koblet transport",
      true
     ]
-   ]
+   ],
+   "pts": 2
+  },
+  {
+   "q": "Nyrenes behandling av glukose",
+   "src": "NOKUT aug. 2021, oppg. 17",
+   "items": [
+    [
+     "Filtrert glukose reabsorberes i distale tubulus og samlerør",
+     false
+    ],
+    [
+     "Glukose skilles normalt ut i små mengder",
+     false
+    ],
+    [
+     "Nyreterskelen er den laveste plasmakonsentrasjonen der glukose kan påvises i urin",
+     true
+    ],
+    [
+     "Glukose reabsorberes ved Na⁺-koblet transport",
+     true
+    ]
+   ],
+   "pts": 2
   },
   {
    "q": "Finnes normalt i urinen (tre av dem skal IKKE finnes)",
@@ -312,8 +337,9 @@
  "open": [
   {
    "q": "Definer filtrasjon, nyreterskelen for glukose, sekresjon og diurese.",
-   "a": "<i>Sensorveiledning (NOKUT april 2024, oppgave 14, 4 poeng):</i><br>1. <b>Filtrasjon:</b> Den prosessen hvor væske og mindre molekyler i blod transporteres pga. trykkforskjeller fra kapillærnøste/karnøste/glomerulus til Bowmans rom.<br>2. <b>Nyreterskelen for glukose:</b> Den laveste glukosekonsentrasjonen i plasma der glukose kan påvises i urinen.<br>3. <b>Sekresjon:</b> Transport av substanser fra blodbanen (peritubulære kapillærer) og over til tubulussystemet.<br>4. <b>Diurese:</b> Mengde urin som produseres i løpet av et bestemt tidsrom (f.eks. per time eller døgn).<br><br>Manuelt rettet. 1 poeng for hvert riktige svar.",
-   "src": "NOKUT apr. 2024, oppg. 14; apr. 2026, oppg. 38"
+   "a": "<i>Sensorveiledning (NOKUT april 2026, oppgave 38, 2 poeng):</i><br>Studentene må beskrive:<br>Enten: Nyreterskelen for glukose er den laveste glukosekonsentrasjonen i plasma der glukose kan påvises i urinen. (2 poeng)<br>Eller: Dersom glukosekonsentrasjonen i plasma blir for høy, overbelastes transportmekanismen for reabsorpsjon og glukose forblir i tubulusvæsken og fortsetter ut med urinen. (2 poeng)<br>Dersom studenten kun svarer at nyreterskelen for glukose er ca. 10 mmol/l eller ca. det dobbelte av normal p-glukose, gir dette 1 poeng.",
+   "src": "NOKUT apr. 2026, oppg. 38",
+   "pts": 2
   },
   {
    "q": "Gi en definisjon av begrepet diurese.",

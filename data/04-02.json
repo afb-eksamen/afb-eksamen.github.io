@@ -43,18 +43,6 @@
  ],
  "quiz": [
   {
-   "q": "Hva er en zygote?",
-   "options": [
-    "En befruktet diploid celle med 46 kromosomer",
-    "En befruktet haploid celle med 23 kromosomer",
-    "En befruktet diploid celle med 23 kromosomer",
-    "En befruktet haploid celle med 46 kromosomer"
-   ],
-   "correct": 0,
-   "expl": "Eggcelle (23 kromosomer) + sædcelle (23) gir en zygote med 46 kromosomer, altså diploid. Zygoten deler seg videre ved mitose.",
-   "src": "NOKUT aug. 2017; aug. 2022"
-  },
-  {
    "q": "Hvilket utsagn er FEIL?",
    "options": [
     "En sædcelle inneholder 46 kromosomer",

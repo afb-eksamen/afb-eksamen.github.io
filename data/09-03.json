@@ -50,7 +50,8 @@
    ],
    "correct": 0,
    "expl": "Det tynne væskelaget mellom pleurabladene holder lungene fast mot brystveggen, så lungene følger med når brysthulen utvides.",
-   "src": "NOKUT apr. 2026, oppg. 8; aug. 2021"
+   "src": "NOKUT apr. 2026, oppg. 8",
+   "pts": 1
   },
   {
    "q": "Hva er funksjonen til pleurahinnen?",

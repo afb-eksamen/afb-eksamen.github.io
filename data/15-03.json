@@ -142,7 +142,7 @@
  ],
  "fill": [
   {
-   "src": "NOKUT des. 2025; des. 2022",
+   "src": "NOKUT des. 2025",
    "text": "Ved lavt blodtrykk i afferent arteriol skilles det ut renin. Det gir [mer|mindre] angiotensin II, og arteriolene [kontraherer|dilaterer]. Det skilles også ut mer [aldosteron|angiotensinogen], som gjør at nyrene [reabsorberer|skiller ut] mer Na⁺ og vann.",
    "pts": 2.0
   },
@@ -175,11 +175,6 @@
    "q": "Hva er funksjonen til renin i renin-angiotensin-aldosteron-systemet (RAAS)?",
    "a": "<i>Sensorveiledning (NOKUT april 2026, oppgave 33, 1 poeng):</i><br>Omdanner angiotensinogen til angiotensin I.",
    "src": "NOKUT apr. 2026, oppg. 33"
-  },
-  {
-   "q": "Forklar hvordan aldosteron påvirker blodvolumet.",
-   "a": "<i>Sensorveiledning (NOKUT april 2026, oppgave 34, 2 poeng):</i> «Beskriv virkningen aldosteron har på nefronets behandling av Na+ (natrium) og vann.»<br>Aldosteron stimulerer til økt reabsorpsjon av natriumioner til blodet (1 poeng), og vann reabsorberes dermed også ved osmose (1 poeng)",
-   "src": "NOKUT apr. 2017; apr. 2023; apr. 2026, oppg. 34; des. 2024"
   },
   {
    "q": "Beskriv angiotensin IIs virkning på binyrer og arterioler.",

@@ -108,7 +108,7 @@
    ],
    "correct": 2,
    "expl": "Ved blodtrykksfall øker sympatisk aktivitet: høyere hjertefrekvens og kontraksjonskraft gir større minuttvolum, og arteriolene trekker seg sammen så den totale perifere motstanden øker.",
-   "src": "NOKUT des. 2018; aug. 2021",
+   "src": "NOKUT des. 2018",
    "pts": 1.0
   },
   {
@@ -184,8 +184,14 @@
  ],
  "fill": [
   {
-   "src": "NOKUT apr. 2026, oppg. 4; aug. 2021, oppg. 27",
-   "text": "Et stort væsketap gjør at slagvolumet [reduseres|øker] og blodtrykket [faller|øker]. Etter væsketapet [faller|øker] det hydrostatiske trykket i blodet. Vevsvæske går inn i kapillærblodet, så blodvolumet [øker|minker]. Det øker venetrykket, og slagvolumet [øker|reduseres]. Sammen med [økt|redusert] sympatisk aktivitet justeres blodtrykket mot normalt."
+   "src": "NOKUT apr. 2026, oppg. 4",
+   "text": "Et stort væsketap gjør at slagvolumet [reduseres|øker] og blodtrykket [faller|øker]. Etter væsketapet [faller|øker] det hydrostatiske trykket i blodet. Vevsvæske går inn i kapillærblodet, så blodvolumet [øker|minker]. Det øker venetrykket, og slagvolumet [øker|reduseres]. Sammen med [økt|redusert] sympatisk aktivitet justeres blodtrykket mot normalt.",
+   "pts": 3
+  },
+  {
+   "src": "NOKUT aug. 2021, oppg. 27",
+   "text": "Et stort væsketap gjør at slagvolumet [reduseres|øker] og blodtrykket [faller|øker]. Etter væsketapet [faller|øker] det hydrostatiske trykket i blodet. Vevsvæske går inn i kapillærblodet, så blodvolumet [øker|minker]. Det øker venetrykket, og slagvolumet [øker|reduseres]. Sammen med [økt|redusert] sympatisk aktivitet justeres blodtrykket mot normalt.",
+   "pts": 3
   },
   {
    "src": "NOKUT apr. 2021, oppg. 3",
@@ -200,7 +206,8 @@
   {
    "q": "Forklar hvordan nervesystemet bidrar til å øke blodtrykket etter et blodtrykksfall.",
    "a": "<i>Sensorveiledning (NOKUT april 2026, oppgave 3, 4 poeng):</i><br>Baroreseptorer i aortabuen og a. carotis registrerer det reduserte blodtrykket/redusert strekk i åreveggen. (1 poeng)<br>Nerveimpulser fra baroreseptorer sendes til sirkulasjonssenteret (i medulla oblongata/den forlengete marg) i hjernestammen for registrering og analyse (sammenligning med normalverdien for blodtrykk) (1 poeng).<br>Sirkulasjonssenteret aktiverer responser på det reduserte blodtrykket ved å øke aktiviteten i det sympatiske nervesystemet som øker hjertefrekvensen og øker hjertets kontraktilitet (1 poeng) og gir sammentrekning av blodårer (vasokonstriksjon) og dermed økt total perifer motstand. (1 poeng)<br>Besvarelsen behøver ikke å inkludere den samtidige utskillelsen og virkningen til adrenalin, eller påvirkningen av utskillelsen av renin.",
-   "src": "NOKUT apr. 2026, oppg. 3; apr. 2017; aug. 2017; des. 2017; aug. 2019; aug. 2020; apr. 2024"
+   "src": "NOKUT apr. 2026, oppg. 3",
+   "pts": 4
   },
   {
    "q": "Nevn to hormoner som gir arteriolkonstriksjon.",

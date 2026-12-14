@@ -56,7 +56,8 @@
    ],
    "correct": 3,
    "expl": "Mindre blod til huden betyr mindre varme som når overflaten, så varmetapet blir mindre. Mer blod til huden øker varmetapet.",
-   "src": "NOKUT aug. 2017; aug. 2018"
+   "src": "NOKUT aug. 2017",
+   "pts": 1
   },
   {
    "q": "Hvilket utsagn om temperaturregulering hos friske individer er riktig?",
@@ -124,7 +125,7 @@
   },
   {
    "q": "Temperaturregulering hos friske",
-   "src": "NOKUT des. 2018; aug. 2019",
+   "src": "NOKUT des. 2018",
    "items": [
     [
      "Svetting reduserer kroppstemperaturen",
@@ -158,19 +159,16 @@
  ],
  "open": [
   {
-   "q": "Gjør rede for hvordan kroppens temperatur registreres og reguleres av nervesystemet.",
-   "a": "<i>Sensorveiledning (NOKUT desember 2021, oppgave 28, 6 poeng):</i><br>Det er termoreseptorer/termosensorer i huden (1 poeng) og i kroppens indre (hypothalamus, innvollene og i de store venene) som registrerer temperaturen. (1 poeng) Nervesignaler fra termoreseptorene sendes til hjernen. (1 poeng) Temperatursenteret i hypothalamus analyserer informasjonen og aktiverer en respons. (1 poeng)<br>Varmetap og varmeproduksjon kan påvirkes ved at: Det autonome nervesystemet regulerer diameteren til blodårene og aktiviteten til svettekjertlene. (1 poeng) Det (somatisk) motoriske nervesystemet regulerer kontraksjoner av skjelettmuskulatur. (1 poeng)<br>Her må studenten ha med hvilken del av nervesystemet som bidrar til reguleringen ved henholdsvis høy og lav kroppstemperatur.",
-   "src": "NOKUT des. 2021, oppg. 28 (6 p); apr. 2017"
-  },
-  {
    "q": "Forklar hvordan blodårer og skjelettmuskulatur deltar når det blir kaldere.",
    "a": "<i>Sensorveiledning (NOKUT desember 2024, oppgave 23, 2 poeng):</i><br>Når omgivelsene blir kaldere, kan varmetapet reduseres ved konstriksjon/sammentrekning av arteriolene i huden slik at det varme blodet ikke kommer i kontakt med kroppsoverflaten. Kroppen kan også øke produksjonen av varme ved at energiomsetningen i skjelettmuskulaturen øker som følge av ufrivillige muskelsammentrekninger (skjelvinger) og frivillige muskelbevegelser. (1 poeng)",
-   "src": "NOKUT des. 2024, oppg. 23; des. 2017; apr. 2024"
+   "src": "NOKUT des. 2024, oppg. 23",
+   "pts": 2
   },
   {
    "q": "Forklar hvordan blodårer og svettekjertler deltar når det blir varmere.",
    "a": "<i>Sensorveiledning (NOKUT april 2024, oppgave 19, 2 poeng):</i><br>Når omgivelsene blir varmere, kan varmetapet økes ved utvidelse av arteriolene slik at det varme blodet kommer i kontakt med kroppsoverflaten og vil avgi varme. (1 poeng)<br>Videre vil svettekjertlene skille ut mer væske / svette slik at fordampningen fra huden øker (som krever bruk av kroppsvarme). (1 poeng)",
-   "src": "NOKUT des. 2017; apr. 2024, oppg. 19"
+   "src": "NOKUT apr. 2024, oppg. 19",
+   "pts": 2
   },
   {
    "q": "Gjør rede for hvordan hypotalamus bidrar til å regulere kroppstemperaturen.",

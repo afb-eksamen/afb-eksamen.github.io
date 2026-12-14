@@ -98,7 +98,7 @@
  "match": [
   {
    "q": "Koble hormon og effekt.",
-   "src": "NOKUT apr. 2022, oppg. 35; des. 2023, oppg. 32",
+   "src": "NOKUT apr. 2022, oppg. 35",
    "pairs": [
     [
      "Insulin",
@@ -116,7 +116,31 @@
      "Adrenalin",
      "Avslappende på glatt muskulatur i luftveiene"
     ]
-   ]
+   ],
+   "pts": 2
+  },
+  {
+   "q": "Koble hormon og effekt.",
+   "src": "NOKUT des. 2023, oppg. 32",
+   "pairs": [
+    [
+     "Insulin",
+     "Lagring av glukose som glykogen"
+    ],
+    [
+     "PTH",
+     "Øker frigjøring av kalsium fra beinvev"
+    ],
+    [
+     "T3 og T4",
+     "Stimulerer basalmetabolismen"
+    ],
+    [
+     "Adrenalin",
+     "Avslappende på glatt muskulatur i luftveiene"
+    ]
+   ],
+   "pts": 2
   },
   {
    "q": "Koble hormonet med organet der det produseres.",

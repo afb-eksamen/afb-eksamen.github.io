@@ -35,19 +35,6 @@
  ],
  "quiz": [
   {
-   "q": "Hvilket utsagn er riktig?",
-   "options": [
-    "Meiose foregår i alle kroppens celler",
-    "Ved mitose dannes to datterceller med identisk DNA og 46 kromosomer i hver",
-    "Kjønnskromosomene X og Z styrer kjønnsutvikling",
-    "En zygote inneholder 23 kromosomer"
-   ],
-   "correct": 1,
-   "expl": "Kjønnskromosomene er X og Y, og zygoten har 46.",
-   "src": "NOKUT des. 2021; des. 2020; apr. 2018; aug. 2019",
-   "pts": 1.0
-  },
-  {
    "q": "Hvilket utsagn om celledeling er riktig?",
    "options": [
     "Meiose foregår i alle organer unntatt testikler og eggstokker",

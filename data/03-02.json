@@ -35,19 +35,6 @@
  ],
  "quiz": [
   {
-   "q": "Hvilken påstand om cellemembranen er riktig?",
-   "options": [
-    "Den er ugjennomtrengelig for vann",
-    "Den består av nukleinsyrer",
-    "Den inneholder fosfolipider",
-    "Innsiden er positivt ladet i forhold til utsiden"
-   ],
-   "correct": 2,
-   "expl": "Cellemembranen er et dobbeltlag av fosfolipider med proteiner i. Vann kan passere (osmose), og innsiden er negativt ladet i forhold til utsiden.",
-   "src": "NOKUT des. 2021; des. 2023; aug. 2022",
-   "pts": 1.0
-  },
-  {
    "q": "Hva innebærer det at cellemembranen er semipermeabel?",
    "options": [
     "Vann slipper inn, men ikke ut",

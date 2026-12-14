@@ -76,7 +76,7 @@
  "match": [
   {
    "q": "Sett sammen sansereseptor med riktig stimulus.",
-   "src": "NOKUT aug. 2021, oppg. 33; apr. 2023, oppg. 21",
+   "src": "NOKUT aug. 2021, oppg. 33",
    "pairs": [
     [
      "Lys",
@@ -94,7 +94,31 @@
      "pH",
      "Kjemoreseptor"
     ]
-   ]
+   ],
+   "pts": 2
+  },
+  {
+   "q": "Sett sammen sansereseptor med riktig stimulus.",
+   "src": "NOKUT apr. 2023, oppg. 21",
+   "pairs": [
+    [
+     "Lys",
+     "Fotoreseptor"
+    ],
+    [
+     "Kulde",
+     "Termoreseptor"
+    ],
+    [
+     "Strekk",
+     "Mekanoreseptor"
+    ],
+    [
+     "pH",
+     "Kjemoreseptor"
+    ]
+   ],
+   "pts": 2
   },
   {
    "q": "Hva gir de ulike reseptorene informasjon om?",
@@ -137,7 +161,8 @@
   {
    "q": "Nevn tre typer sansereseptorer og ett stimulus hver av dem reagerer på.",
    "a": "<i>Sensorveiledning (NOKUT desember 2025, oppgave 15, 3 poeng):</i><br>Studenten velger tre av følgende:<br>• mekanoreseptorer – trykk, strekk, berøring, lydbølger<br>• baroreseptorer – trykk, strekk<br>• termoreseptorer – varme, kulde, temperaturendringer<br>• kjemoreseptorer – ulike molekyler i luft, væske, H+, CO2, O2<br>• fotoreseptorer – lys<br>• smertereseptorer/nociseptorer – vevsskade, intense termiske, kjemiske eller mekaniske stimuli<br>0,5 poeng per riktig nevnte reseptor og 0,5 for riktig tilhørende stimuli.",
-   "src": "NOKUT des. 2025, oppg. 15; aug. 2022; des. 2023, oppg. 29"
+   "src": "NOKUT des. 2025, oppg. 15",
+   "pts": 3
   },
   {
    "q": "Nevn funksjonene til følgende reseptorer:\ni. termoreseptorer / termofølere\nii. baroreseptorer i aortabuen og arteria carotis",

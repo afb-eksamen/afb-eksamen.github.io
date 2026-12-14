@@ -94,30 +94,6 @@
    "q": "Hva er én av virkningene av glukagon?",
    "options": [
     "Øker blodglukose ved at glykogen brytes ned til glukose",
-    "Reduserer blodglukose",
-    "Øker mengden glykogen",
-    "Reduserer frisetting av glukose fra leveren"
-   ],
-   "correct": 0,
-   "expl": "",
-   "src": "NOKUT apr. 2017; des. 2022"
-  },
-  {
-   "q": "Hva skjer som følge av at insulin skilles ut i blodet?",
-   "options": [
-    "Glykogenlageret i leveren øker",
-    "Blodglukosen øker",
-    "Glukagonutskillelsen øker",
-    "Glykogennedbrytningen øker"
-   ],
-   "correct": 0,
-   "expl": "",
-   "src": "NOKUT aug. 2019; aug. 2018"
-  },
-  {
-   "q": "Hva er én av virkningene av glukagon?",
-   "options": [
-    "Øker blodglukose ved at glykogen brytes ned til glukose",
     "Reduserer blodglukose ved at opptaket av glukose fra blodet til kroppens celler øker",
     "Øker mengden glykogen i muskel og lever",
     "Reduserer frisetting av glukose fra leveren"
@@ -210,7 +186,8 @@
   {
    "q": "Beskriv fire funksjoner som insulin har.",
    "a": "<i>Sensorveiledning (NOKUT desember 2024, oppgave 45, 2 poeng):</i><br>Fire av disse:<br>• Insulin senker blodglukosen ved at insulinfølsomme celler som muskel og fettceller tar opp glukose<br>• Insulin stimulerer til lagring av glukose som glykogen i lever- og muskelceller.<br>• Insulin stimulerer til økt proteinsyntese<br>• Insulin øker lagrene av triglyserider i fettcellene<br>• Insulin stimulerer syntesen av triglyserider fra glukose i leverceller og fettceller",
-   "src": "NOKUT des. 2024, oppg. 45; des. 2021"
+   "src": "NOKUT des. 2024, oppg. 45",
+   "pts": 2
   },
   {
    "q": "Beskriv tre virkninger av insulin.",

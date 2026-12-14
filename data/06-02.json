@@ -96,7 +96,7 @@
  "match": [
   {
    "q": "Koble struktur og funksjon.",
-   "src": "NOKUT des. 2025, oppg. 16; apr. 2026, oppg. 12",
+   "src": "NOKUT des. 2025",
    "pairs": [
     [
      "Akson",
@@ -110,7 +110,8 @@
      "Myelin",
      "Gjør at nerveimpulsen går raskere"
     ]
-   ]
+   ],
+   "pts": 1
   },
   {
    "q": "Koble anatomisk struktur og utsagn til rett sted på figuren (1 eller 2).",
@@ -195,7 +196,8 @@
   {
    "q": "Beskriv myelins innvirkning på nerveledning i myeliniserte nervefibrer.",
    "a": "<i>Sensorveiledning (NOKUT desember 2025, oppgave 17, 1 poeng):</i><br>Myelin øker nerveledningshastigheten. (1 poeng)",
-   "src": "NOKUT des. 2025, oppg. 17; apr. 2021"
+   "src": "NOKUT des. 2025, oppg. 17",
+   "pts": 1
   },
   {
    "q": "(Figur av en nervecelle) Navngi og beskriv funksjonene til de nummererte strukturene. (3 p)",

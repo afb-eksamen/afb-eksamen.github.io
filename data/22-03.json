@@ -51,19 +51,6 @@
  ],
  "quiz": [
   {
-   "q": "Hvilket utsagn er riktig?",
-   "options": [
-    "Egglederne forbinder uterus og vagina",
-    "Uterus og vagina ligger ventralt for urinblæren",
-    "Befruktningen skjer i cervix uteri",
-    "Livmortappen er nederste del av cervix uteri"
-   ],
-   "correct": 3,
-   "expl": "",
-   "src": "NOKUT apr. 2021; aug. 2022",
-   "pts": 1.0
-  },
-  {
    "q": "Hva er uterus?",
    "options": [
     "Eggstokk",
@@ -74,19 +61,6 @@
    "correct": 1,
    "expl": "",
    "src": "NOKUT apr. 2017, oppg. 5.17"
-  },
-  {
-   "q": "Hvor lagres og modnes eggceller?",
-   "options": [
-    "I ovariene",
-    "I uterus",
-    "I vagina",
-    "I egglederne"
-   ],
-   "correct": 0,
-   "expl": "",
-   "src": "NOKUT des. 2023; des. 2022",
-   "pts": 1.0
   },
   {
    "q": "Hva er vulva?",

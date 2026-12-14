@@ -71,7 +71,8 @@
    ],
    "correct": 1,
    "expl": "I ryggmargen ligger den grå substansen innerst (H-formet) og den hvite ytterst. I storhjernen er det omvendt: grå substans ytterst i hjernebarken.",
-   "src": "Øvingsoppgave"
+   "src": "Øvingsoppgave",
+   "pts": 1
   },
   {
    "q": "Hva består grå substans av?",

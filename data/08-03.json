@@ -70,7 +70,8 @@
    ],
    "correct": 3,
    "expl": "Kortisol kommer fra binyrebarken. Det øker blodglukosen (blant annet ved å bryte ned proteiner) og demper immunforsvar og betennelse.",
-   "src": "NOKUT apr. 2021, oppg. 73; des. 2022"
+   "src": "NOKUT apr. 2021, oppg. 73",
+   "pts": 1
   },
   {
    "q": "Hvilket utsagn om binyremargen er riktig?",
@@ -83,18 +84,6 @@
    "correct": 3,
    "expl": "Binyremargen skiller ut adrenalin og noradrenalin, som virker som sympatikus. Kortisol og aldosteron kommer fra binyrebarken.",
    "src": "NOKUT apr. 2021, oppg. 75"
-  },
-  {
-   "q": "Hvilket utsagn om adrenalin er riktig?",
-   "options": [
-    "Kontraherer tverrstripet muskulatur i luftveiene",
-    "Kontraherer glatt muskulatur i luftveiene",
-    "Øker motstanden i arteriolene i skjelettmuskulatur",
-    "Øker hjertets frekvens og slagvolum"
-   ],
-   "correct": 3,
-   "expl": "",
-   "src": "NOKUT apr. 2021; apr. 2018; apr. 2023"
   },
   {
    "q": "Hvilket utsagn er riktig?",
@@ -253,7 +242,7 @@
  "tf": [
   {
    "q": "Utsagn om kortisol og blodglukose",
-   "src": "NOKUT des. 2021, oppg. 13; aug. 2021, oppg. 11",
+   "src": "NOKUT des. 2021, oppg. 13",
    "items": [
     [
      "Kortisol stimulerer nedbryting av proteiner i vev",
@@ -287,7 +276,47 @@
      "Glukagon bidrar til å øke blodglukosen",
      true
     ]
-   ]
+   ],
+   "pts": 2
+  },
+  {
+   "q": "Utsagn om kortisol og blodglukose",
+   "src": "NOKUT aug. 2021, oppg. 11",
+   "items": [
+    [
+     "Kortisol stimulerer nedbryting av proteiner i vev",
+     true
+    ],
+    [
+     "Kortisol øker blodglukosen",
+     true
+    ],
+    [
+     "Kortisol stimulerer betennelsesprosessen",
+     false
+    ],
+    [
+     "Kortisol øker nedbrytning av fett",
+     true
+    ],
+    [
+     "Kortisol bidrar til å redusere blodglukosen",
+     false
+    ],
+    [
+     "Adrenalin og glukagon har samme effekt på blodglukosen",
+     true
+    ],
+    [
+     "Insulin bidrar til å redusere blodglukosen",
+     true
+    ],
+    [
+     "Glukagon bidrar til å øke blodglukosen",
+     true
+    ]
+   ],
+   "pts": 2
   },
   {
    "q": "Utsagn om blodglukose",

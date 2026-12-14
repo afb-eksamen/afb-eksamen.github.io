@@ -39,7 +39,21 @@
    ],
    "correct": 1,
    "expl": "",
-   "src": "NOKUT des. 2024, oppg. 47; apr. 2021, oppg. 78"
+   "src": "NOKUT des. 2024, oppg. 47",
+   "pts": 1
+  },
+  {
+   "q": "Hvilken funksjon har tyreoideahormonene (T3 og T4)?",
+   "options": [
+    "Reduserer nerveledningshastigheten",
+    "Stimulerer basalmetabolismen i de fleste vev",
+    "Stimulerer utskillelsen av TSH",
+    "Reduserer virkningen av sympatikus"
+   ],
+   "correct": 1,
+   "expl": "",
+   "src": "NOKUT apr. 2021, oppg. 78",
+   "pts": 1
   },
   {
    "q": "Hvilket organ virker TSH på?",
@@ -105,15 +119,22 @@
  ],
  "fill": [
   {
-   "src": "NOKUT apr. 2024, oppg. 26; des. 2023, oppg. 33",
-   "text": "Økt mengde tyreoideahormoner i blodet gir [redusert|økt] utskilling av TSH fra hypofysen og TRH fra [hypotalamus|skjoldkjertelen]. Dette gir [redusert|økt] utskilling av T4 og T3. Dette er et eksempel på [negativ|positiv] feedback."
+   "src": "NOKUT apr. 2024, oppg. 26",
+   "text": "Økt mengde tyreoideahormoner i blodet gir [redusert|økt] utskilling av TSH fra hypofysen og TRH fra [hypotalamus|skjoldkjertelen]. Dette gir [redusert|økt] utskilling av T4 og T3. Dette er et eksempel på [negativ|positiv] feedback.",
+   "pts": 3
+  },
+  {
+   "src": "NOKUT des. 2023, oppg. 33",
+   "text": "Økt mengde tyreoideahormoner i blodet gir [redusert|økt] utskilling av TSH fra hypofysen og TRH fra [hypotalamus|skjoldkjertelen]. Dette gir [redusert|økt] utskilling av T4 og T3. Dette er et eksempel på [negativ|positiv] feedback.",
+   "pts": 2
   }
  ],
  "open": [
   {
    "q": "Forklar negativ feedback med utgangspunkt i regulering av tyreoideahormonene.",
    "a": "<i>Sensorveiledning (NOKUT august 2022, oppgave 31, 3 poeng):</i><br>Her skal studenten forklare prinsippet for «negativ feedback» («negativ tilbakekopling») ut fra enten økning eller reduksjon i tyroideahormoner i blodet. Endret mengde tyreoideahormoner i blodet gir en motsatt endring i utskilling av TSH fra hypofysen (1 poeng) og tilhørende “releasing hormone” /TRH fra hypotalamus. (1 poeng)<br>Dette gir en økt/redusert stimulerende effekt på utskillelsen av tyroksin (T4) og T3 fra skjoldkjertelen/glandula tyreoidea. (1 poeng)",
-   "src": "NOKUT aug. 2022, oppg. 31; apr. 2022"
+   "src": "NOKUT aug. 2022, oppg. 31",
+   "pts": 3
   },
   {
    "q": "Nevn to (2) funksjoner som tyreoideahormonene (T4 og T3) har.",

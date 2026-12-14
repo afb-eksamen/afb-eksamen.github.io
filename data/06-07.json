@@ -93,7 +93,8 @@
    ],
    "correct": 1,
    "expl": "",
-   "src": "NOKUT apr. 2017; apr. 2021, oppg. 98"
+   "src": "NOKUT apr. 2021, oppg. 98",
+   "pts": 1
   },
   {
    "q": "Hva er cerebellums (lillehjernens) funksjoner?",
@@ -149,7 +150,7 @@
  "match": [
   {
    "q": "Finn riktig funksjon til strukturene.",
-   "src": "NOKUT des. 2017, oppg. 5b; aug. 2019, oppg. 6a",
+   "src": "NOKUT des. 2017, oppg. 5b",
    "pairs": [
     [
      "Cerebellum",
@@ -175,7 +176,39 @@
      "Brocas område",
      "Talesenter/språkproduksjon"
     ]
-   ]
+   ],
+   "pts": 6
+  },
+  {
+   "q": "Finn riktig funksjon til strukturene.",
+   "src": "NOKUT aug. 2019, oppg. 6a",
+   "pairs": [
+    [
+     "Cerebellum",
+     "Balanse og koordinasjon av bevegelser"
+    ],
+    [
+     "Basalgangliene",
+     "Planlegging av bevegelser med motorisk bark"
+    ],
+    [
+     "Talamus",
+     "Koblingsstasjon for sensoriske baner"
+    ],
+    [
+     "Hypotalamus",
+     "Temperaturregulering og kontroll over hormonsystemet"
+    ],
+    [
+     "Hjernestammen",
+     "Regulerer bevissthetsnivå, blodtrykk og respirasjon"
+    ],
+    [
+     "Brocas område",
+     "Talesenter/språkproduksjon"
+    ]
+   ],
+   "pts": 5
   },
   {
    "q": "Koble funksjon til struktur.",

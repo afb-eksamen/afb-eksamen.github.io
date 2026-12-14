@@ -103,20 +103,8 @@
    ],
    "correct": 0,
    "expl": "Prolaktin får melkekjertlene til å produsere melk. Oksytocin presser melken ut (utdrivning).",
-   "src": "NOKUT apr. 2021; apr. 2022",
+   "src": "NOKUT apr. 2021",
    "pts": 1.0
-  },
-  {
-   "q": "Hvilket hormon gir økt produksjon av brystmelk?",
-   "options": [
-    "Prolaktin",
-    "Oksytocin",
-    "LH",
-    "FSH"
-   ],
-   "correct": 0,
-   "expl": "Prolaktin får melkekjertlene til å produsere melk. Oksytocin presser melken ut (utdrivning).",
-   "src": "NOKUT apr. 2017; apr. 2018"
   },
   {
    "q": "Hvilket utsagn er riktig?",
@@ -244,12 +232,14 @@
   {
    "q": "Beskriv to av morkakens funksjoner.",
    "a": "<i>Sensorveiledning (NOKUT april 2022, oppgave 30, 2 poeng):</i><br>To av disse:<br>• Gassutveksling mellom morens og fosterets blod. Diffusjon av CO2 fra fosterets blod til morens blod. Diffusjon av O2 fra morens blod til fosterets blod.<br>• Det skjer et opptak av næring og andre stoffer fra morens blod til fosterets blod<br>• Det skjer en utskillelse av avfallsstoffer fra fosterets blod til morens blod<br>• Det produseres hormoner (hCG og østrogener)<br>• Placenta kan blokkere for giftige stoffer<br>• Placenta kan blokkere for mikroorganismer",
-   "src": "NOKUT aug. 2018; apr. 2022, oppg. 30; apr. 2024"
+   "src": "NOKUT apr. 2022, oppg. 30",
+   "pts": 2
   },
   {
    "q": "Beskriv det som skjer i fødselens tre faser.",
    "a": "<i>Sensorveiledning (NOKUT desember 2024, oppgave 49, 3 poeng):</i><br>Åpningstiden: Livmorhalsen utvides, slik at åpningen blir stor nok til at barnet kan fødes. (1 poeng) Utdrivningstiden: Barnet fødes ved hjelp av kraftige kontraksjoner av livmoren (rier) og kontraksjon av kvinnens bukmuskler. (1 poeng) Etterbyrdstiden: Tiden etter at barnet er født og til placenta støtes ut. (1 poeng)",
-   "src": "NOKUT des. 2024, oppg. 49; aug. 2020"
+   "src": "NOKUT des. 2024, oppg. 49",
+   "pts": 3
   },
   {
    "q": "Beskriv funksjonene til oksytocin.",

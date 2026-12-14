@@ -105,7 +105,8 @@
    ],
    "correct": 2,
    "expl": "Mitokondriene er kraftverket.",
-   "src": "NOKUT apr. 2017; des. 2022, oppg. 48"
+   "src": "NOKUT des. 2022, oppg. 48",
+   "pts": 1
   },
   {
    "q": "Hvilket utsagn er FEIL?",
@@ -129,7 +130,7 @@
    ],
    "correct": 1,
    "expl": "Ribosomene oversetter mRNA til protein.",
-   "src": "NOKUT apr. 2022; apr. 2024",
+   "src": "NOKUT apr. 2022",
    "pts": 1.0
   },
   {

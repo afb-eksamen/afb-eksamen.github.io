@@ -95,7 +95,8 @@
    ],
    "correct": 0,
    "expl": "Blodtype B har B-antigen på erytrocyttene og antistoff mot A i plasma. Man har aldri antistoff mot sitt eget antigen.",
-   "src": "NOKUT apr. 2026, oppg. 26; des. 2023"
+   "src": "NOKUT apr. 2026, oppg. 26",
+   "pts": 1
   },
   {
    "q": "Hvilken blodtype må mottakeren ha for å få erytrocytter av type AB Rh−?",
@@ -180,7 +181,8 @@
   {
    "q": "Forklar AB0-systemet med begrepene antigener og antistoffer, og hvorfor 0 er universalgiver av erytrocytter.",
    "a": "<i>Sensorveiledning (NOKUT desember 2024, oppgave 12, 5 poeng):</i><br>I AB0-systemet har man antigen på overflaten av erytrocyttene som tilsvarer den blodtypen man har. De som har blodtype A har antigen A på overflaten, blodtype B har antigen B, blodtype AB har begge antigener og blodtype 0 har ingen antigener på overflaten av sine erytrocytter. (2 poeng) I AB0-systemet danner man antistoffer mot de antigenene man selv ikke har. (1 poeng) Siden blodgivere med blodtype 0 ikke har A eller B antigener på sine erytrocytter, vil mottakeren ikke kunne ha antistoffer mot blodet som er gitt. (1 poeng). Mottakeren vil dermed akseptere en blodoverføring gitt av en person med blodtype 0 uavhengig av om den har blodtype A, B, AB eller 0. (1 poeng)",
-   "src": "NOKUT des. 2024, oppg. 12; des. 2021; aug. 2017; aug. 2018"
+   "src": "NOKUT des. 2024, oppg. 12",
+   "pts": 5
   },
   {
    "q": "Forklar hvorfor Rh-negative ikke kan få Rh-positivt blod.",

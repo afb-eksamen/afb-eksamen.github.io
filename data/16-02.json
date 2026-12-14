@@ -76,7 +76,8 @@
    ],
    "correct": 3,
    "expl": "",
-   "src": "NOKUT apr. 2026, oppg. 42; des. 2020; des. 2023"
+   "src": "NOKUT apr. 2026, oppg. 42",
+   "pts": 1
   },
   {
    "q": "Hvilken del av nervesystemet bidrar til tarmperistaltikken?",
@@ -94,7 +95,7 @@
  "match": [
   {
    "q": "Koble funksjon og struktur.",
-   "src": "NOKUT apr. 2022, oppg. 22; des. 2022, oppg. 44",
+   "src": "NOKUT apr. 2022, oppg. 22",
    "pairs": [
     [
      "Fett emulgeres med gallesalter",
@@ -120,14 +121,47 @@
      "Pepsinogen skilles ut",
      "Magesekk"
     ]
-   ]
+   ],
+   "pts": 3
+  },
+  {
+   "q": "Koble funksjon og struktur.",
+   "src": "NOKUT des. 2022, oppg. 44",
+   "pairs": [
+    [
+     "Fett emulgeres med gallesalter",
+     "Tynntarm"
+    ],
+    [
+     "Skiller ut HCO₃⁻ som nøytraliserer saltsyre",
+     "Bukspyttkjertel"
+    ],
+    [
+     "Mesteparten av K-vitaminsyntesen",
+     "Tykktarm"
+    ],
+    [
+     "Skiller ut lipase",
+     "Bukspyttkjertel"
+    ],
+    [
+     "B12 absorberes med intrinsisk faktor",
+     "Tynntarm"
+    ],
+    [
+     "Pepsinogen skilles ut",
+     "Magesekk"
+    ]
+   ],
+   "pts": 2
   }
  ],
  "open": [
   {
    "q": "Beskriv oppbygningen av tynntarmens vegg/slimhinne.",
    "a": "<i>Sensorveiledning (NOKUT desember 2023, oppgave 42, 2 poeng):</i><br>Slimhinnen i tynntarmen danner tarmtotter (utvekster) og består av sylinderepitelceller. (1 poeng) Mikrovilli sitter på overflaten av hver epitelcelle. (1 poeng)",
-   "src": "NOKUT aug. 2018; des. 2023, oppg. 42"
+   "src": "NOKUT des. 2023, oppg. 42",
+   "pts": 2
   }
  ]
 }

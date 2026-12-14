@@ -46,18 +46,6 @@
  ],
  "quiz": [
   {
-   "q": "Hvilket utsagn om albumin er riktig?",
-   "options": [
-    "Har betydning for det osmotiske trykket i blodet",
-    "Viktig i koagulasjonen",
-    "Viktig for reabsorpsjon i distale tubuli",
-    "Er et antistoff"
-   ],
-   "correct": 0,
-   "expl": "Albumin er det vanligste plasmaproteinet. Det passerer i liten grad gjennom kapillærveggen og holder derfor på vann i blodet (det proteinosmotiske trykket).",
-   "src": "NOKUT apr. 2021, oppg. 119; des. 2017"
-  },
-  {
    "q": "Hva er viktigst for det proteinosmotiske trykket i plasma?",
    "options": [
     "Na⁺",

@@ -65,7 +65,8 @@
    ],
    "correct": 3,
    "expl": "",
-   "src": "NOKUT des. 2021; apr. 2021"
+   "src": "NOKUT des. 2021",
+   "pts": 1
   },
   {
    "q": "I hvilket område (1–6) finner vi spinalkanalen?",
@@ -119,7 +120,7 @@
  "match": [
   {
    "q": "Koble området til lappen det ligger i.",
-   "src": "NOKUT des. 2025, oppg. 20; des. 2022; apr. 2024 (omgjort)",
+   "src": "NOKUT des. 2025",
    "pairs": [
     [
      "Motorisk bark",
@@ -141,7 +142,8 @@
      "Brocas område",
      "Frontallappen (nederst, venstre)"
     ]
-   ]
+   ],
+   "pts": 1
   },
   {
    "q": "Koble de åtte nummererte strukturene/områdene på illustrasjonen til riktig beskrivelse. (4 p)",

@@ -71,43 +71,6 @@
  ],
  "quiz": [
   {
-   "q": "Hvilket utsagn er riktig?",
-   "options": [
-    "Pungen er viktig for temperaturreguleringen av testiklene",
-    "Bitestiklene er under testiklene",
-    "Sædblærene er i pungen",
-    "Sæd og urin går i ulike rør i penis"
-   ],
-   "correct": 0,
-   "expl": "Pungen holder testiklene noen grader under kroppstemperatur, som er nødvendig for sædcelleproduksjonen.",
-   "src": "NOKUT apr. 2021; aug. 2022",
-   "pts": 1.0
-  },
-  {
-   "q": "Hvor produseres sædcellene?",
-   "options": [
-    "I testiklenes sædkanaler",
-    "I bitestiklene",
-    "I prostata",
-    "I sædblærene"
-   ],
-   "correct": 0,
-   "expl": "Sædcellene dannes i sædkanalene i testiklene, og modnes og lagres i bitestiklene.",
-   "src": "NOKUT apr. 2017; aug. 2017; des. 2017; aug. 2019"
-  },
-  {
-   "q": "Hvor modnes og lagres sædcellene?",
-   "options": [
-    "I testiklenes sædkanaler",
-    "I bitestiklene",
-    "I prostata",
-    "I sædblærene"
-   ],
-   "correct": 1,
-   "expl": "Sædcellene dannes i sædkanalene i testiklene, og modnes og lagres i bitestiklene.",
-   "src": "NOKUT apr. 2017; aug. 2017; des. 2017; aug. 2019"
-  },
-  {
    "q": "Hvilket utsagn om spermatogonier og sædceller er riktig?",
    "options": [
     "En moden sædcelle har 46 kromosomer",
@@ -295,7 +258,7 @@
   },
   {
    "q": "Struktur og funksjon.",
-   "src": "NOKUT des. 2024; apr. 2022; apr. 2023",
+   "src": "NOKUT des. 2024",
    "pairs": [
     [
      "Produserer spermier og testosteron",
@@ -322,7 +285,7 @@
   },
   {
    "q": "Koble de nummererte strukturene på illustrasjonen med riktig anatomisk navn. (2 p)",
-   "src": "NOKUT des. 2023, oppg. 40; des. 2025, oppg. 39",
+   "src": "NOKUT des. 2023, oppg. 40",
    "img": "img/eks_mann.jpg",
    "pairs": [
     [
@@ -344,7 +307,35 @@
    ],
    "extra": [
     "Bitestikkel"
-   ]
+   ],
+   "pts": 2
+  },
+  {
+   "q": "Koble de nummererte strukturene på illustrasjonen med riktig anatomisk navn. (2 p)",
+   "src": "NOKUT des. 2025, oppg. 39",
+   "img": "img/eks_mann.jpg",
+   "pairs": [
+    [
+     "1",
+     "Testis"
+    ],
+    [
+     "2",
+     "Urethra"
+    ],
+    [
+     "5",
+     "Urinblæren"
+    ],
+    [
+     "7",
+     "Prostata"
+    ]
+   ],
+   "extra": [
+    "Bitestikkel"
+   ],
+   "pts": 2
   },
   {
    "q": "Illustrasjonen viser mannens kjønnsorganer. Koble de utvalgte anatomiske strukturene med riktig tall (1–8).",
@@ -482,7 +473,8 @@
   {
    "q": "Nevn testiklenes funksjoner.",
    "a": "<i>Sensorveiledning (NOKUT desember 2016, oppgave 4f, 2 poeng):</i><br>Produsere sædceller (spermatogenese) og produsere hormonet testosteron. (2 poeng)",
-   "src": "NOKUT des. 2016, oppg. 4f; aug. 2018"
+   "src": "NOKUT des. 2016, oppg. 4f",
+   "pts": 2
   },
   {
    "q": "Nevn fire virkninger av testosteron.",

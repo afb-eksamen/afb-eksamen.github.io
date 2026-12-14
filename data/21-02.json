@@ -71,7 +71,7 @@
    ],
    "correct": 1,
    "expl": "En motorisk enhet er én motorisk nervecelle og alle muskelfibrene den styrer. Hver muskelfiber styres av bare én nervecelle.",
-   "src": "NOKUT aug. 2021; aug. 2018; aug. 2022",
+   "src": "NOKUT aug. 2021",
    "pts": 1.0
   },
   {
@@ -154,7 +154,8 @@
   {
    "q": "Beskriv hvordan en skjelettmuskel forkortes.",
    "a": "<i>Sensorveiledning (NOKUT desember 2022, oppgave 28, 1 poeng):</i><br>Myosin «griper tak» i aktin slik at aktin og myosin forskyves i forhold til hverandre og derved forkortes muskelen. (1 poeng)",
-   "src": "NOKUT aug. 2018; des. 2018; des. 2022, oppg. 28"
+   "src": "NOKUT des. 2022, oppg. 28",
+   "pts": 1
   },
   {
    "q": "Nevn en energikilde skjelettmuskulatur kan bruke til å lage ATP.",

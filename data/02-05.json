@@ -83,7 +83,8 @@
    ],
    "correct": 0,
    "expl": "Uten O₂ blir pyruvat til laktat, og bare glykolysens 2 ATP dannes.",
-   "src": "NOKUT des. 2025; apr. 2026, oppg. 46; des. 2023"
+   "src": "NOKUT apr. 2026, oppg. 46",
+   "pts": 1
   },
   {
    "q": "Hvilket utsagn om energiomsetningen i en celle er riktig?",
@@ -131,7 +132,8 @@
    ],
    "correct": 1,
    "expl": "Begge gir ATP, aerob mest.",
-   "src": "NOKUT aug. 2017; des. 2022, oppg. 50"
+   "src": "NOKUT des. 2022, oppg. 50",
+   "pts": 1
   },
   {
    "q": "Hvilket utsagn om energiomsetning i cellene er riktig?",

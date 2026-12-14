@@ -66,19 +66,6 @@
  ],
  "quiz": [
   {
-   "q": "Hvilket utsagn om rørknokler er riktig?",
-   "options": [
-    "Lengdeveksten skjer i diafysen",
-    "Rørknokler har ikke spongiøst bein",
-    "Rørknokler har epifyser, diafyse og marghule",
-    "Hos voksne er rød beinmarg mest i rørknoklene"
-   ],
-   "correct": 2,
-   "expl": "Lengdeveksten skjer i epifyseskivene, ikke i diafysen. Rørknokler har kompakt bein ytterst og spongiøst bein i epifysene. Hos voksne finnes rød beinmarg mest i flate knokler.",
-   "src": "NOKUT apr. 2018; aug. 2020; aug. 2021",
-   "pts": 1.0
-  },
-  {
    "q": "Hvilket utsagn om knokler er riktig?",
    "options": [
     "Lengdevekst skjer i epifyseskivene til de forbeines",
@@ -88,7 +75,7 @@
    ],
    "correct": 0,
    "expl": "",
-   "src": "NOKUT apr. 2024; des. 2017; des. 2023",
+   "src": "NOKUT apr. 2024",
    "pts": 1.0
   },
   {
@@ -261,8 +248,9 @@
  ],
  "fill": [
   {
-   "src": "NOKUT apr. 2021; des. 2021; apr. 2022",
-   "text": "Osteoblaster [bygger|bevarer|bryter ned] beinvev, og osteoklaster [bryter ned|bygger|bevarer] beinvev. Hinnen på utsiden av knoklene heter [periost|peritoneum|perikard], og smertereseptorene ved et spark mot leggen ligger i [periost|osteocyttene|osteoner]."
+   "src": "NOKUT apr. 2021",
+   "text": "Osteoblaster [bygger|bevarer|bryter ned] beinvev, og osteoklaster [bryter ned|bygger|bevarer] beinvev. Hinnen på utsiden av knoklene heter [periost|peritoneum|perikard], og smertereseptorene ved et spark mot leggen ligger i [periost|osteocyttene|osteoner].",
+   "pts": 1
   },
   {
    "src": "NOKUT des. 2021, oppg. 30",
@@ -280,12 +268,6 @@
   }
  ],
  "open": [
-  {
-   "q": "Beskriv hvordan en rørknokkel er bygd opp, og nevn fire rørknokler.",
-   "a": "<b>Oppbygning (4 poeng)</b><br>• <b>Epifyser</b> (leddhoder) i hver ende<br>• <b>Epifyseskive</b> (vekstsone) mellom epifyse og diafyse<br>• <b>Diafyse</b> (skaftet)<br>• <b>Kompakt bein</b> ytterst<br>• <b>Spongiøst bein</b> innvendig (i epifysene)<br>• <b>Marghule</b> innerst<br>• <b>Beinhinne</b> (periost) utenpå<br>• <b>Leddbrusk</b> på leddflatene<br>7–8 riktige gir 4 poeng, 5–6 gir 3 poeng, 3–4 gir 2 poeng, 1–2 gir 1 poeng.<br><br><b>Fire rørknokler (2 poeng)</b><br>For eksempel humerus, radius, ulna, femur, tibia og fibula. Mellomhåndsknokler, fingerknokler, mellomfotsknokler og tåknokler godtas også.<br>4 riktige gir 2 poeng, 2–3 riktige gir 1 poeng.",
-   "src": "NOKUT aug. 2018; aug. 2019",
-   "pts": 6
-  },
   {
    "q": "Nevn i hvilken type knokler det hovedsakelig finnes rød beinmarg hos voksne.",
    "a": "<i>Sensorveiledning (NOKUT april 2025, oppgave 44, 1 poeng):</i><br>Hos voksne er rød beinmarg hovedsakelig i flate knokler.",

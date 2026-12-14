@@ -61,7 +61,8 @@
    ],
    "correct": 2,
    "expl": "",
-   "src": "NOKUT apr. 2021, oppg. 111; des. 2020"
+   "src": "NOKUT apr. 2021, oppg. 111",
+   "pts": 1
   },
   {
    "q": "Gjennom hvilket medium transporteres lydbølger i det indre øret?",
@@ -184,7 +185,8 @@
   {
    "q": "Forklar hvordan lydbølger ledes fra omgivelsene og omformes til nerveimpulser som ledes inn til hjernen.",
    "a": "<i>Sensorveiledning (NOKUT desember 2022, oppgave 17, 4 poeng):</i><br>• Lydbølger ledes inn gjennom ytre øregang til trommehinnen og skaper vibrasjoner i den (1 poeng)<br>• Vibrasjonene forplanter seg via mellomøreknoklene (hammer, ambolt og stigbøyle) til det ovale vinduet (1 poeng)<br>• Væsken i sneglehuset settes i bevegelse (1 poeng)<br>• Dette stimulerer sanseceller (hårceller) på basilarmembranen, som medfører at det ledes nerveimpulser gjennom hørselsnerven til hørselsbarken i hjernen (1 poeng)",
-   "src": "NOKUT des. 2022, oppg. 17; apr. 2022; aug. 2017; apr. 2018"
+   "src": "NOKUT des. 2022, oppg. 17",
+   "pts": 4
   },
   {
    "q": "(Figur av øret) Navngi de seks nummererte strukturene. (3 p)",

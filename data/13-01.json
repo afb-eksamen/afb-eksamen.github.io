@@ -111,7 +111,7 @@
  "match": [
   {
    "q": "Hvilken del av immunsystemet tilhører eksemplene?",
-   "src": "NOKUT apr. 2021, oppg. 22; aug. 2022, oppg. 17; apr. 2024, oppg. 38",
+   "src": "NOKUT aug. 2022, oppg. 17",
    "pairs": [
     [
      "T-lymfocytter",
@@ -141,7 +141,43 @@
      "Granulocytter",
      "Indre medfødt"
     ]
-   ]
+   ],
+   "pts": 3
+  },
+  {
+   "q": "Hvilken del av immunsystemet tilhører eksemplene?",
+   "src": "NOKUT apr. 2024, oppg. 38",
+   "pairs": [
+    [
+     "T-lymfocytter",
+     "Ervervet spesifikt"
+    ],
+    [
+     "B-lymfocytter",
+     "Ervervet spesifikt"
+    ],
+    [
+     "Cilier",
+     "Ytre medfødt (barriere)"
+    ],
+    [
+     "Lav pH i skjeden",
+     "Ytre medfødt (barriere)"
+    ],
+    [
+     "Normalflora",
+     "Ytre medfødt (barriere)"
+    ],
+    [
+     "Mastceller",
+     "Indre medfødt"
+    ],
+    [
+     "Granulocytter",
+     "Indre medfødt"
+    ]
+   ],
+   "pts": 2
   }
  ],
  "open": [

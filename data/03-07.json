@@ -51,18 +51,6 @@
  ],
  "quiz": [
   {
-   "q": "Hva betyr homeostase?",
-   "options": [
-    "Ustabilt indre miljø i kroppen",
-    "Opprettholdelse av stabilt indre miljø i kroppen",
-    "Opphopning av blod",
-    "Blodstansing i et kapillær"
-   ],
-   "correct": 1,
-   "expl": "",
-   "src": "NOKUT apr. 2017; des. 2017; aug. 2019"
-  },
-  {
    "q": "Hva betyr homeostase/homøostase?",
    "options": [
     "Ustabilt indre miljø i kroppen",
@@ -104,8 +92,9 @@
  ],
  "fill": [
   {
-   "src": "NOKUT apr. 2026, oppg. 22; aug. 2021",
-   "text": "Et eksempel på negativ feedback er at økt mengde [T3 og T4|TRH og ADH|TRH og PTH] i plasma vil [hemme|fremme] utskillelsen av TSH fra [hypofysen|hypotalamus|tyreoidea] og det tilhørende «releasing-hormonet» fra [hypotalamus|tyreoidea|hypofysen]. Dette fører til at konsentrasjonen av [T3 og T4|TRH og PTH|TRH og ADH] i plasma [synker|øker]."
+   "src": "NOKUT apr. 2026, oppg. 22",
+   "text": "Et eksempel på negativ feedback er at økt mengde [T3 og T4|TRH og ADH|TRH og PTH] i plasma vil [hemme|fremme] utskillelsen av TSH fra [hypofysen|hypotalamus|tyreoidea] og det tilhørende «releasing-hormonet» fra [hypotalamus|tyreoidea|hypofysen]. Dette fører til at konsentrasjonen av [T3 og T4|TRH og PTH|TRH og ADH] i plasma [synker|øker].",
+   "pts": 3
   }
  ]
 }

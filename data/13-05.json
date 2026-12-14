@@ -3,72 +3,69 @@
  "notion": "4173e1e711e981eaa166c615a0e2670b",
  "flash": [
   {
+   "id": 0,
    "q": "Hvorfor er det ervervede forsvaret «spesifikt»?",
-   "a": "Hver B- og T-lymfocytt har én bestemt <b>antigenreseptor</b> som bare passer til ett antigen, som to legoklosser."
+   "a": "Hver B- og T-lymfocytt har en reseptor som bare passer til <b>ett antigen</b>."
   },
   {
+   "id": 1,
    "q": "Hva betyr det at lymfocytter «klones»?",
-   "a": "De deler seg til mange <b>like celler med samme antigenreseptor</b>, så det blir mange celler rettet mot akkurat dette antigenet."
+   "a": "En lymfocytt som møter «sitt» antigen, deler seg til <b>mange like celler</b> rettet mot akkurat dette antigenet."
   },
   {
+   "id": 2,
    "q": "Hva blir aktiverte B-lymfocytter til?",
-   "a": "<b>Plasmaceller</b> (lager antistoffer) og <b>B-hukommelsesceller</b>."
+   "a": "<b>Plasmaceller</b>, som lager antistoffer, og <b>hukommelsesceller</b>."
   },
   {
-   "q": "Hva er antistoffer, og hvor virker de?",
+   "id": 3,
+   "q": "Antistoffer",
    "a": "<b>Proteiner</b> (immunglobuliner) som virker <b>ekstracellulært</b> ved å binde seg til antigenet."
   },
   {
-   "q": "Hva kan antistoffer gjøre når de binder seg?",
-   "a": "Øke <b>fagocytosen</b>, hindre at mikroben <b>fester seg</b>, aktivere <b>komplement</b>, <b>inaktivere toksiner</b> og nøytralisere virus. Y-formen med to bindingsseter kan klumpe mikrober sammen."
+   "id": 16,
+   "q": "Antistoffenes funksjoner",
+   "a": "1. Øker <b>fagocytosen</b> av mikroben<br>2. Hindrer mikroben i å <b>feste seg</b> til kroppens celler<br>3. Aktiverer <b>komplement</b>, som ødelegger mikroben<br>4. <b>Inaktiverer</b> bakterietoksiner"
   },
   {
+   "id": 5,
    "q": "IgG",
-   "a": "Vanligst i blodet, lages i størst mengde, og <b>går over morkaken</b> (placenta)."
+   "a": "Det vanligste antistoffet i blodet. Lages i størst mengde ved sekundærrespons, og <b>går over morkaken</b>."
   },
   {
+   "id": 6,
    "q": "IgM",
-   "a": "Lages <b>først</b> ved en ny infeksjon.<br><br>(Høy IgM tyder på en fersk infeksjon. IgG kommer senere og varer lenger.)"
+   "a": "Lages <b>først</b> ved en ny infeksjon."
   },
   {
+   "id": 7,
    "q": "IgA",
-   "a": "I <b>slimhinner, spytt og morsmelk</b>.<br><br>(Beskytter der mikrobene kommer inn. Spedbarn får IgA via morsmelken.)"
+   "a": "Finnes i <b>slimhinner</b>, spytt og <b>morsmelk</b>."
   },
   {
+   "id": 8,
    "q": "IgE",
-   "a": "<b>Allergi</b> og parasitter.<br><br>(IgE binder seg til mastceller, som slipper ut histamin, f.eks. ved pollenallergi.)"
+   "a": "Er med i <b>allergiske reaksjoner</b> og forsvaret mot parasitter."
   },
   {
-   "q": "Hva gjør T-drepeceller (CD8)?",
-   "a": "Gjenkjenner infiserte celler og kreftceller som viser fremmed antigen på <b>MHC I</b>, og <b>dreper dem direkte</b> med giftstoffer."
+   "id": 9,
+   "q": "T-drepeceller (cytotoksiske T-celler)",
+   "a": "Gjenkjenner celler som viser fremmed antigen på overflaten, og <b>dreper dem direkte</b>. Bekjemper intracellulære infeksjoner (f.eks. virus) og kreftceller."
   },
   {
-   "q": "Hva gjør T-hjelpeceller (CD4)?",
-   "a": "«Dirigenten»: gjenkjenner antigen på <b>MHC II</b> og skiller ut <b>cytokiner</b> som aktiverer B-celler, T-drepeceller og fagocytter. Hiv angriper dem."
+   "id": 10,
+   "q": "T-hjelpeceller",
+   "a": "Gjenkjenner antigen som makrofager viser fram, og <b>gir signal</b> (cytokiner) til B- og T-lymfocytter om å starte den spesifikke immunreaksjonen. Hiv angriper dem."
   },
   {
-   "q": "Humoralt vs. cellemediert forsvar",
-   "a": "<b>B-celler</b> = humoralt («flytende», antistoffer, ekstracellulært). <b>T-celler</b> = cellemediert (angriper selv, intracellulære infeksjoner)."
+   "id": 11,
+   "q": "Humoralt og cellemediert forsvar",
+   "a": "<b>B-lymfocytter</b>: humoralt, med antistoffer som virker utenfor cellene.<br><b>T-lymfocytter</b>: cellemediert, angriper infiserte celler direkte."
   },
   {
-   "q": "Hvordan lærer immunforsvaret å skille «selv» fra «fremmed»?",
-   "a": "Lymfocytter som binder seg til kroppens egne celler, blir slått av eller dør (<b>apoptose</b>) tidlig i fosterlivet."
-  },
-  {
-   "q": "Primær vs. sekundær respons",
-   "a": "<b>Primær:</b> noen dager, IgM først. <b>Sekundær:</b> hukommelsesceller gir mye mer antistoff (særlig IgG) mye raskere."
-  },
-  {
-   "q": "Felle: Lager T-lymfocytter antistoffer eller antigener?",
-   "a": "Ingen av delene. <b>Plasmaceller</b> (fra B-lymfocytter) lager antistoffer. Antigener kommer fra mikroben."
-  },
-  {
-   "q": "B-celler vs. T-celler",
-   "a": "<b>B</b>: beinmarg, «flytende forsvar» med antistoffer.<br><b>T</b>: thymus, «cellemediert forsvar» mot infiserte celler."
-  },
-  {
-   "q": "Hvilke fire måter virker antistoffer på?",
-   "a": "Øker <b>fagocytosen</b> · hindrer mikroben i å <b>feste seg</b> · aktiverer <b>komplement</b> · gjør <b>toksiner</b> uskadelige."
+   "id": 14,
+   "q": "Hvilke celler lager antistoffer?",
+   "a": "<b>Plasmaceller</b>, som er aktiverte B-lymfocytter. T-lymfocytter lager ikke antistoffer."
   }
  ],
  "deep": [

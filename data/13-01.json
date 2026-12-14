@@ -3,48 +3,59 @@
  "notion": "4173e1e711e981ea837fd529104c45a5",
  "flash": [
   {
-   "q": "Hva er immunforsvarets tre hovedoppgaver?",
-   "a": "1) Hindre og uskadeliggjøre <b>mikroorganismer</b>. 2) Fjerne <b>kreftceller</b> og andre unormale celler. 3) Sette i gang <b>inflammasjon</b> ved vevsskade, så døde og skadde celler fjernes. I tillegg danner det ervervede forsvaret <b>hukommelse</b>."
+   "id": 0,
+   "q": "Immunforsvarets oppgaver",
+   "a": "1. Hindre at <b>sykdomsfremkallende (patogene) mikroorganismer</b> trenger inn, og bekjempe dem.<br>2. Fjerne <b>skadede eller døde celler</b>.<br>3. Fjerne <b>unormale celler</b> (kreftceller)."
   },
   {
-   "q": "Hvilke tre deler har immunforsvaret?",
-   "a": "<b>Ytre medfødt</b> (barriereforsvaret), <b>indre medfødt</b> og <b>ervervet spesifikt</b>."
+   "id": 1,
+   "q": "Immunsystemets tre hovedkomponenter",
+   "a": "1. Det <b>ytre medfødte</b> immunforsvaret (barriereforsvaret)<br>2. Det <b>indre medfødte</b> immunforsvaret<br>3. Det <b>ervervede spesifikke</b> immunforsvaret"
   },
   {
-   "q": "Hovedfunksjon: ytre medfødt forsvar",
-   "a": "<b>Hindrer inntrenging</b> og vekst av mikrober.<br><br>(Eksempler: hel hud, slimhinner, cilier, magesyre og normalflora.)"
+   "id": 2,
+   "q": "Det ytre medfødte forsvaret (barriereforsvaret)",
+   "a": "Prosesser og egenskaper som skal <b>hindre at mikroorganismer kommer inn</b> og formerer seg, for eksempel hel hud, slimhinner, cilier, lav pH og normalflora."
   },
   {
-   "q": "Hovedfunksjon: indre medfødt forsvar",
-   "a": "<b>Samme reaksjonsmønster</b> mot alt fremmed. Raskt, uspesifikt, ingen hukommelse."
+   "id": 3,
+   "q": "Det indre medfødte forsvaret",
+   "a": "Angriper <b>alt som oppfattes som fremmed</b> på samme måte (generell immunreaksjon). Virker raskt, men er ikke spesifikt og har ingen hukommelse."
   },
   {
-   "q": "Hovedfunksjon: ervervet spesifikt forsvar",
-   "a": "<b>Spesiell reaksjon</b> tilpasset hvert enkelt antigen. Tregt første gang (1–2 uker), men danner hukommelse."
+   "id": 4,
+   "q": "Det ervervede spesifikke forsvaret",
+   "a": "Angriper <b>én bestemt type mikroorganisme</b> med en reaksjon som er spesifikk for den. Tar tid første gang (1–2 uker), men gir <b>hukommelse</b>."
   },
   {
-   "q": "Hva er et antigen?",
-   "a": "Et stoff (ofte et protein på overflaten av en mikrobe) som kan <b>aktivere det ervervede spesifikke immunforsvaret</b>."
+   "id": 5,
+   "q": "Antigen",
+   "a": "Et stoff eller molekyl (ofte et protein på overflaten av en mikrobe) som kan <b>stimulere og aktivere det ervervede spesifikke immunforsvaret</b>."
   },
   {
-   "q": "Nevn eksempler på barriereforsvaret",
-   "a": "Hel hud (<b>flerlaget plateepitel</b>), slimhinner med slim, <b>cilier</b>, hoste og nysing, <b>lav pH</b> (hud, skjede, magesekk), enzymer (lysozym) i tårer og spytt, skylling med urin, avskalling og <b>normalflora</b>."
+   "id": 6,
+   "q": "Eksempler på barriereforsvaret",
+   "a": "• Hel <b>hud og slimhinner</b><br>• Tørr hudoverflate<br>• <b>Normalflora</b><br>• <b>Avskalling</b> av celler i huden og tarmen<br>• <b>Lav pH</b> på huden, i skjeden og i magesekken<br>• <b>Enzymer</b> i slim, svette og tårer<br>• <b>Slim og cilier</b> i luftveiene<br>• <b>Urinstrøm</b> og tømming av urinblæren"
   },
   {
+   "id": 7,
    "q": "Hvordan beskytter normalfloraen oss?",
-   "a": "Den <b>utkonkurrerer</b> sykdomsfremkallende mikroorganismer."
+   "a": "Bakteriene på huden, i tarmen og i skjeden <b>utkonkurrerer</b> sykdomsfremkallende mikroorganismer."
   },
   {
-   "q": "Hva er pH i huden, skjeden og magesekken?",
-   "a": "Huden ca. <b>5,5</b>, skjeden ca. <b>3,5</b>, magesekken ca. <b>1–2</b>."
+   "id": 8,
+   "q": "pH på huden, i skjeden og i magesekken",
+   "a": "Huden ca. <b>5,5</b>, skjeden ca. <b>3,5</b> og magesekken ca. <b>1–2</b>. Det sure miljøet gir dårlige vekstvilkår, og magesyren ødelegger mikroorganismer."
   },
   {
-   "q": "Felle: Hører makrofager og nøytrofile granulocytter til barriereforsvaret?",
-   "a": "Nei. De er celler i det <b>indre medfødte</b> forsvaret. Barriereforsvaret er hindringer som hud, slim, cilier, pH og normalflora."
-  },
-  {
+   "id": 10,
    "q": "Hvordan beskytter urinstrømmen mot infeksjon?",
-   "a": "Den <b>skyller bakterier ut</b> av urinveiene. Lite urin eller dårlig tømming av blæren øker risikoen for urinveisinfeksjon."
+   "a": "Den <b>skyller ut mikrober</b> som har kommet inn i urinveiene. Lite urin eller dårlig tømming av blæren øker risikoen for urinveisinfeksjon."
+  },
+  {
+   "id": 9,
+   "q": "Hører makrofager og nøytrofile granulocytter til barriereforsvaret?",
+   "a": "Nei. De er celler i det <b>indre medfødte</b> forsvaret. Barriereforsvaret er hindringer som hud, slim, cilier, pH og normalflora."
   }
  ],
  "deep": [

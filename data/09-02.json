@@ -2,32 +2,39 @@
  "title": "Luftveisveggen og alveolene",
  "flash": [
   {
-   "q": "Veggen i trachea (luftrøret) og bronkier",
-   "a": "<b>Slimhinne med respiratorisk epitel</b> (cilier, slimceller), <b>glatt muskulatur</b> og <b>brusk</b>."
+   "id": 0,
+   "q": "Veggen i luftrøret og bronkiene",
+   "a": "<b>Slimhinne</b> med respiratorisk epitel (flimmerhår/cilier og slimproduserende celler), <b>glatt muskulatur</b> og <b>brusk</b>."
   },
   {
+   "id": 1,
    "q": "Veggen i bronkiolene",
-   "a": "Respiratorisk epitel og <b>glatt muskulatur</b>, men <b>ikke brusk</b>."
+   "a": "Slimhinne med respiratorisk epitel og <b>glatt muskulatur</b>, men <b>ikke brusk</b>."
   },
   {
-   "q": "Veggen i alveolene",
-   "a": "<b>Enlaget plateepitel</b>, surfaktantproduserende celler. Ingen muskel eller brusk."
+   "id": 2,
+   "q": "Alveolenes oppbygning",
+   "a": "Små <b>blæreformede, tynnveggede</b> utposninger av <b>enlaget plateepitel</b>. I epitelet finnes celler som lager <b>surfaktant</b>."
   },
   {
-   "q": "Sympatikus/adrenalin på luftveiene",
-   "a": "Adrenalin (β₂-reseptorer): glatt muskulatur <b>slapper av</b> → luftveiene <b>utvides</b>."
-  },
-  {
-   "q": "Parasympatikus på luftveiene",
-   "a": "Acetylkolin: muskulaturen <b>trekker seg sammen</b> → luftveiene snevres, mer slim."
-  },
-  {
+   "id": 5,
    "q": "Surfaktant",
-   "a": "<b>Senker overflatespenningen</b> i alveolene: lettere å utvide, og alveolene klapper ikke sammen."
+   "a": "Et stoff som legger seg som en film på innsiden av alveolene og <b>senker overflatespenningen</b>. Lungene utvider seg lettere, og alveolene klapper ikke sammen ved utånding."
   },
   {
-   "q": "Hvor mange alveoler?",
-   "a": "Ca. <b>300 millioner</b>, enorm overflate og kort diffusjonsavstand."
+   "id": 3,
+   "q": "Sympatikus og luftveiene",
+   "a": "Glatt muskulatur i luftveiene <b>slapper av</b> (særlig ved adrenalin), og luftveiene <b>utvides</b>."
+  },
+  {
+   "id": 4,
+   "q": "Parasympatikus og luftveiene",
+   "a": "Glatt muskulatur i luftveiene <b>trekker seg sammen</b>, og luftveiene <b>blir trangere</b>."
+  },
+  {
+   "id": 6,
+   "q": "Hvor mange alveoler har vi?",
+   "a": "Ca. <b>300 millioner</b>. Det gir en svært stor flate for gassutveksling."
   }
  ],
  "deep": [

@@ -2,32 +2,34 @@
  "title": "Thorax og pleura",
  "flash": [
   {
-   "q": "Hva avgrenser thorax?",
-   "a": "<b>Ribbeina, ryggsøylen, brystbeinet (sternum) og diafragma (mellomgulvet).</b>"
+   "id": 0,
+   "q": "Hva avgrenser brystkassen (thorax)?",
+   "a": "<b>Ribbeina</b> (costae), <b>ryggsøylen</b> (columna), <b>brystbeinet</b> (sternum) og <b>mellomgulvet</b> (diafragma)."
   },
   {
-   "q": "Mediastinum (midtre brystrom)",
-   "a": "Rommet <b>midt i brystkassen mellom lungene</b>: hjertet, store blodårer, luftrøret (trachea), spiserøret (oesophagus)."
+   "id": 1,
+   "q": "Mediastinum",
+   "a": "Rommet <b>midt i brystkassen mellom de to lungene</b>. Her ligger blant annet hjertet, de store blodårene, luftrøret og spiserøret."
   },
   {
-   "q": "Pleura (pleura): ytre og indre lag",
-   "a": "<b>Ytre</b> (parietalis): festet til brystveggen og diafragma (mellomgulvet). <b>Indre</b> (visceralis): festet til lungene."
+   "id": 2,
+   "q": "Pleura: ytre og indre lag",
+   "a": "<b>Ytre lag</b> (brysthinnen): festet til brystveggen og mellomgulvet.<br><b>Indre lag</b> (lungehinnen): festet til lungenes overflate."
   },
   {
+   "id": 3,
    "q": "Pleurahulen",
-   "a": "Rommet mellom lagene med et <b>tynt væskesjikt</b>.<br><br>(Væsken gjør at lungene glir lett og «suges» fast til brystveggen. Kommer det luft inn (pneumothorax), faller lungen sammen.)"
+   "a": "Rommet <b>mellom det ytre og det indre laget</b> av pleura, med et tynt lag væske. Kommer det luft inn (pneumothorax), faller lungen sammen."
   },
   {
-   "q": "Pleuras funksjon ved pusting",
-   "a": "<b>Adhesjonskrefter</b> gjør at lungene følger med når brystkassen utvides, og væsken gir <b>friksjonsfri glidning</b>."
+   "id": 4,
+   "q": "Pleuras funksjoner ved pusting",
+   "a": "1. <b>Adhesjonskrefter</b> gjør at lungene utvides når brysthulen utvides ved innånding.<br>2. Væsken gir <b>friksjonsfri glidning</b>."
   },
   {
-   "q": "Pneumothorax",
-   "a": "Luft i pleurahulen → adhesjonen slipper → lungen klapper sammen."
-  },
-  {
-   "q": "Hva heter diafragma på norsk?",
-   "a": "<b>Mellomgulvet.</b>"
+   "id": 6,
+   "q": "Diafragma",
+   "a": "<b>Mellomgulvet.</b> Den viktigste innåndingsmuskelen."
   }
  ],
  "deep": [

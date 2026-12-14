@@ -2,36 +2,44 @@
  "title": "Ventilasjon",
  "flash": [
   {
-   "q": "Ventilasjon vs. respirasjon",
-   "a": "<b>Ventilasjon:</b> luft inn og ut av lungene. <b>Respirasjon:</b> alle trinn i gassutvekslingen fra luft til celler."
+   "id": 0,
+   "q": "Ventilasjon og respirasjon",
+   "a": "<b>Ventilasjon</b>: luftstrømmen fra omgivelsene til alveolene (inspirasjon) og tilbake (ekspirasjon).<br><b>Respirasjon</b>: alle trinn i gassutvekslingen mellom omgivelsene og cellene."
   },
   {
-   "q": "Inspirasjon i hvile: aktiv eller passiv?",
-   "a": "<b>Aktiv</b>: diafragma (mellomgulvet) og ytre interkostalmuskler kontraherer."
+   "id": 1,
+   "q": "Er inspirasjon i hvile aktiv eller passiv?",
+   "a": "<b>Aktiv.</b> Mellomgulvet og interkostalmuskulaturen trekker seg sammen."
   },
   {
+   "id": 2,
    "q": "Inspirasjon steg for steg",
-   "a": "Diafragma (mellomgulvet) senkes og ribbeina løftes → <b>thoraxvolumet øker</b> → lungene følger med (adhesjon) → <b>undertrykk</b> i alveolene → luft strømmer inn."
+   "a": "Inspirasjonsmusklene trekker seg sammen → <b>volumet i thorax øker</b> → pleura gjør at lungene utvides → <b>undertrykk</b> i alveolene i forhold til atmosfæren → luft suges inn til trykkforskjellen er utjevnet."
   },
   {
+   "id": 3,
    "q": "Ekspirasjon i hvile",
-   "a": "<b>Passiv</b>: musklene slapper av, <b>elastiske krefter</b> trekker lungene sammen → overtrykk → luft ut."
+   "a": "<b>Passiv.</b> Inspirasjonsmusklene slapper av, og <b>elastisiteten</b> i lungevevet trekker lungene sammen → <b>overtrykk</b> i alveolene → luft presses ut til trykket er utjevnet."
   },
   {
+   "id": 4,
    "q": "Forsert ekspirasjon",
-   "a": "Ved anstrengelse er ekspirasjonen <b>aktiv</b>: interkostal- og <b>bukmuskler</b> presser."
+   "a": "Ved fysisk anstrengelse er også utåndingen <b>aktiv</b>: interkostalmuskulaturen og <b>bukmuskulaturen</b> presser luften ut."
   },
   {
+   "id": 5,
    "q": "Hvordan øker ventilasjonen ved fysisk aktivitet?",
-   "a": "Både <b>frekvens</b> og <b>tidevolum</b> øker. Kan øke mer enn 20 ganger."
+   "a": "Både <b>respirasjonsfrekvensen</b> og <b>respirasjonsdybden</b> (tidevolumet) øker."
   },
   {
+   "id": 6,
    "q": "Hypoventilering",
-   "a": "For lav alveolær ventilasjon: <b>CO₂ hoper seg opp</b> og pO₂ faller."
+   "a": "Man puster <b>mindre enn kroppens behov</b>. CO₂ hoper seg opp, så pCO₂ stiger (og pO₂ synker)."
   },
   {
+   "id": 7,
    "q": "Huskeregel for inspirasjon",
-   "a": "«<b>Inn = ned</b>»: diafragma (mellomgulvet) ned, volum opp, trykk ned, luft inn."
+   "a": "«<b>Inn = ned</b>»: mellomgulvet ned, volumet opp, trykket ned, luften inn."
   }
  ],
  "deep": [

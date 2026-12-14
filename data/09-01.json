@@ -2,64 +2,69 @@
  "title": "Øvre og nedre luftveier",
  "flash": [
   {
+   "id": 0,
    "q": "Øvre luftveier",
-   "a": "<b>Nesehulen</b> (med bihuler), <b>munnhulen</b>, <b>svelget</b> (pharynx) og <b>strupehodet</b> (larynx) med strupelokket (epiglottis) og stemmebåndene."
+   "a": "<b>Nesehulen</b> (cavum nasi) med bihulene, <b>munnhulen</b> (cavum oris), <b>svelget</b> (pharynx) og <b>strupehodet</b> (larynx) med strupelokket (epiglottis) og stemmebåndene."
   },
   {
+   "id": 1,
    "q": "Nedre luftveier",
-   "a": "<b>Luftrøret</b> (trachea) → hovedbronkier → bronkier → bronkioler → <b>alveoler</b>, i lungene."
+   "a": "<b>Luftrøret</b> (trachea) → hovedbronkier → bronkier → bronkioler → <b>alveoler</b>, i lungene (pulmones)."
   },
   {
+   "id": 2,
    "q": "Hva gjør de øvre luftveiene med innåndingsluften?",
-   "a": "<b>Renser, varmer og fukter</b> den.<br><br>(Nesehårene og slimet fanger partikler, blodårene i slimhinnen varmer, og slimhinnen fukter lufta.)"
+   "a": "<b>Renser, varmer og fukter</b> den. Slimet fanger partikler, blodårene i slimhinnen varmer luften, og slimhinnen fukter den."
   },
   {
-   "q": "Strupelokket (epiglottis)",
-   "a": "Legger seg over inngangen til strupehodet (larynx) ved svelging, så mat ikke går i luftrøret (trachea)."
+   "id": 3,
+   "q": "Strupelokkets (epiglottis) funksjon",
+   "a": "Legger seg over inngangen til strupehodet når vi svelger, så <b>mat og drikke ikke kommer ned i luftrøret</b>."
   },
   {
-   "q": "Strupehodet (larynx)",
-   "a": "Leder luft til luftrøret (trachea), beskytter (hosterefleks) og lager <b>stemme</b>."
+   "id": 4,
+   "q": "Strupehodets (larynx) funksjoner",
+   "a": "Leder luft mellom svelget og luftrøret, <b>beskytter</b> de nedre luftveiene (hosterefleks, strupelokket) og lager <b>stemme</b> (stemmebåndene)."
   },
   {
+   "id": 5,
    "q": "Bihulene",
-   "a": "<b>Kjevebihulene</b> (sinus maxillaris) i kinnet og <b>pannebihulene</b> (sinus frontalis)."
+   "a": "<b>Kjevebihulene</b> (sinus maxillaris) i kinnbeinet og <b>pannebihulene</b> (sinus frontalis) i pannen. Står i forbindelse med nesehulen."
   },
   {
+   "id": 7,
+   "q": "Hva holder luftrøret åpent?",
+   "a": "<b>C-formede bruskringer</b>, som er åpne bakover mot spiserøret."
+  },
+  {
+   "id": 6,
    "q": "Hvor mange lapper har lungene?",
-   "a": "Høyre <b>3</b>, venstre <b>2</b> (plass til hjertet)."
+   "a": "Høyre lunge har <b>3</b>, venstre har <b>2</b> (det gir plass til hjertet)."
   },
   {
-   "q": "Hva holder luftrøret (trachea) åpent?",
-   "a": "<b>C-formede bruskringer.</b><br><br>(Ringene er åpne bak (mot spiserøret), så spiserøret kan utvide seg når vi svelger.)"
-  },
-  {
-   "q": "Hva heter cavum nasi på norsk?",
-   "a": "<b>Nesehulen</b>."
+   "id": 8,
+   "q": "Cavum nasi",
+   "a": "<b>Nesehulen.</b>"
   },
   {
    "id": "pharynx",
-   "q": "Hva heter pharynx på norsk?",
-   "a": "<b>Svelget</b>."
+   "q": "Pharynx",
+   "a": "<b>Svelget.</b>"
   },
   {
    "id": "larynx",
-   "q": "Hva heter larynx på norsk?",
-   "a": "<b>Strupehodet</b>."
+   "q": "Larynx",
+   "a": "<b>Strupehodet.</b>"
   },
   {
    "id": "trachea",
-   "q": "Hva heter trachea på norsk?",
-   "a": "<b>Luftrøret</b>."
+   "q": "Trachea",
+   "a": "<b>Luftrøret.</b>"
   },
   {
    "id": "pulmones",
-   "q": "Hva heter pulmones på norsk?",
-   "a": "<b>Lungene</b>."
-  },
-  {
-   "q": "Adrenalins virkning på luftveiene",
-   "a": "Glatt muskulatur slapper av → luftveiene <b>utvides</b>."
+   "q": "Pulmones",
+   "a": "<b>Lungene.</b>"
   }
  ],
  "deep": [

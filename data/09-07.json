@@ -2,40 +2,54 @@
  "title": "Regulering av ventilasjonen",
  "flash": [
   {
+   "id": 0,
    "q": "Hvor ligger respirasjonssenteret?",
-   "a": "I <b>den forlengede marg (medulla oblongata)</b> i hjernestammen."
+   "a": "I <b>den forlengede marg</b> (medulla oblongata) i hjernestammen. Det styrer den rytmiske ventilasjonen."
   },
   {
+   "id": 1,
    "q": "Perifere kjemoreseptorer",
-   "a": "I <b>aortabuen og a. carotis</b> (halspulsåren): pO₂, pCO₂ og H⁺ i arterieblodet."
+   "a": "I <b>aortabuen og halspulsåren</b> (a. carotis). Registrerer <b>pO₂, pCO₂ og H⁺</b> i arterieblodet."
   },
   {
+   "id": 2,
    "q": "Sentrale kjemoreseptorer",
-   "a": "I <b>hjernestammen</b>: H⁺ i hjernens ekstracellulærvæske, som endres med <b>pCO₂</b>."
+   "a": "I <b>hjernestammen</b>. Registrerer <b>H⁺</b> i hjernens ekstracellulærvæske, som endres når <b>pCO₂</b> i arterieblodet endres."
   },
   {
-   "q": "Viktigste stimulus for pusten normalt",
-   "a": "<b>pCO₂</b> (høy CO₂ i plasma)."
+   "id": 3,
+   "q": "Hva er viktigst for å regulere pusten normalt?",
+   "a": "<b>pCO₂ i arterieblodet.</b>"
   },
   {
-   "q": "Hvilke nerver går til pustemusklene?",
-   "a": "<b>Somatisk-motoriske</b>: n. phrenicus (diafragma) og interkostalnervene."
+   "id": "n1",
+   "q": "Reguleringen av ventilasjonen steg for steg",
+   "a": "Kjemoreseptorene registrerer pCO₂, pO₂ og H⁺ → <b>respirasjonssenteret</b> mottar og analyserer informasjonen → sender signaler til <b>somatisk-motoriske nerveceller</b> i ryggmargen → respirasjonsmusklene øker eller reduserer ventilasjonen."
   },
   {
-   "q": "Hvilke endringer gir økt ventilasjon?",
-   "a": "<b>Økt pCO₂</b>, <b>økt H⁺</b> (lav pH) og <b>kraftig redusert pO₂</b>."
+   "id": 4,
+   "q": "Hvilke nerver går til respirasjonsmusklene?",
+   "a": "<b>Somatisk-motoriske</b> nerver, blant annet n. phrenicus til mellomgulvet."
   },
   {
-   "q": "Ved acidose: hva skjer med pusten?",
-   "a": "Frekvensen <b>øker</b>, så mer CO₂ fjernes.<br><br>(CO₂ er en syre i blodet (CO₂ + H₂O → H⁺ + HCO₃⁻). Ved å puste ut mer CO₂ stiger pH (kompensasjon).)"
+   "id": 5,
+   "q": "Hva øker ventilasjonen?",
+   "a": "<b>Høy pCO₂</b>, <b>høy H⁺</b> (lav pH) og <b>kraftig fall i pO₂</b>."
   },
   {
+   "id": 6,
+   "q": "Hva skjer med pusten ved acidose (for surt blod)?",
+   "a": "Ventilasjonen <b>øker</b>, så mer CO₂ pustes ut og pH stiger mot normalt."
+  },
+  {
+   "id": 7,
    "q": "Huskeregel for reguleringen",
-   "a": "«<b>Måler → sjef → muskel</b>»: kjemoreseptorer, respirasjonssenteret, pustemuskler."
+   "a": "«<b>Måler → sjef → muskel</b>»: kjemoreseptorer → respirasjonssenteret → respirasjonsmuskler."
   },
   {
-   "q": "Automatisk vs. viljestyrt respirasjon",
-   "a": "<b>Automatisk</b>: respirasjonssenteret i <b>hjernestammen</b> (forlengede marg).<br><b>Viljestyrt</b>: <b>motorisk hjernebark</b> (holde pusten, snakke, synge).<br><br>Høy CO₂ gjør at den automatiske styringen tar over igjen."
+   "id": 8,
+   "q": "Automatisk og viljestyrt pusting",
+   "a": "<b>Automatisk</b>: respirasjonssenteret i hjernestammen.<br><b>Viljestyrt</b>: motorisk hjernebark (holde pusten, snakke). Når pCO₂ blir høy nok, tar den automatiske styringen over igjen."
   }
  ],
  "deep": [

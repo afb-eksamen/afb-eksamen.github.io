@@ -3,36 +3,44 @@
  "notion": "4173e1e711e981929f45e3f7ae380552",
  "flash": [
   {
-   "q": "Hva er primærrespons?",
-   "a": "Første møte med et antigen. Tar <b>1–2 uker</b>, fordi riktig lymfocytt først må finnes og klones. Etterpå blir det igjen <b>hukommelsesceller</b>."
+   "id": 0,
+   "q": "Primærrespons",
+   "a": "Første møte med et antigen. Tar <b>1–2 uker</b>, fordi riktig lymfocytt må finnes og klones. Det blir igjen <b>hukommelsesceller</b>."
   },
   {
-   "q": "Hva er sekundærrespons?",
-   "a": "Nytt møte med samme antigen: hukommelsescellene deler seg raskt, og reaksjonen blir <b>raskere og kraftigere</b>, ofte før vi blir syke."
+   "id": 1,
+   "q": "Sekundærrespons",
+   "a": "Nytt møte med samme antigen. Hukommelsescellene reagerer <b>raskt og kraftig</b>, ofte før vi blir syke."
   },
   {
-   "q": "Hva er immunisering?",
-   "a": "At kroppen blir beskyttet ved at det er dannet <b>hukommelsesceller</b> mot et antigen."
+   "id": 2,
+   "q": "Immunisering",
+   "a": "Ved infeksjon eller vaksinering dannes <b>hukommelsesceller</b> som reagerer raskt ved ny kontakt med samme antigen. Det kan forhindre sykdom."
   },
   {
+   "id": 3,
    "q": "Hva inneholder en vaksine?",
-   "a": "<b>Antigen</b> fra en mikrobe: drepte eller svekkede mikrober, eller deler av overflaten. Kan ikke formere seg og gir ikke sykdom."
+   "a": "<b>Antigen</b> fra en mikrobe: drepte eller svekkede mikrober, eller deler av dem. Gir en immunreaksjon uten å gi sykdommen."
   },
   {
+   "id": 4,
    "q": "Hva ønsker man å oppnå med vaksinering?",
-   "a": "En <b>spesifikk immunreaksjon</b> som danner <b>hukommelsesceller</b>, som <b>reagerer raskt</b> ved senere smitte og <b>forhindrer eller begrenser</b> sykdom."
+   "a": "En <b>spesifikk immunreaksjon</b> som danner <b>hukommelsesceller</b>, slik at kroppen reagerer raskt og forhindrer eller begrenser sykdom ved senere smitte."
   },
   {
+   "id": 5,
    "q": "Aktiv immunitet",
-   "a": "Kroppen lager <b>selv</b> antistoffer og hukommelsesceller (infeksjon eller vaksine). Tar tid, men varer lenge."
+   "a": "Kroppen lager <b>selv</b> antistoffer og hukommelsesceller, etter infeksjon eller vaksine. Tar tid, men varer lenge."
   },
   {
+   "id": 6,
    "q": "Passiv immunitet",
-   "a": "<b>Ferdige antistoffer</b> fra noen andre. Virker straks, men er midlertidig. F.eks. IgG fra mor via morkaken (placenta), IgA via morsmelken."
+   "a": "Man får <b>ferdige antistoffer</b> fra andre, for eksempel IgG fra mor gjennom morkaken eller IgA i morsmelken. Virker straks, men er midlertidig."
   },
   {
-   "q": "Hva er effekten av hukommelsesceller?",
-   "a": "<b>Rask bekjempelse av infeksjon</b>. (De hindrer ikke selve smitten.)"
+   "id": 7,
+   "q": "Hindrer hukommelsescellene smitte?",
+   "a": "Nei, men de gir <b>rask bekjempelse</b> av infeksjonen, så man ofte ikke blir syk."
   }
  ],
  "deep": [

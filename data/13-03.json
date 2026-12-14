@@ -3,64 +3,64 @@
  "notion": "4173e1e711e981b788e9c83729c35f3f",
  "flash": [
   {
-   "q": "Hva er inflammasjon?",
-   "a": "En nyttig (men iblant overdreven) <b>immunreaksjon</b> som oppstår ved blant annet <b>infeksjoner, vevsskader og allergiske reaksjoner</b>. Den fjerner fremmede organismer og dødt eller skadet vev.<br><br>Overordnet mål: <b>tilheling og reparasjon</b>."
+   "id": 0,
+   "q": "Inflammasjon (betennelse)",
+   "a": "En <b>generell immunreaksjon</b> som settes i gang av det indre medfødte forsvaret. Målet er å <b>bryte ned og fjerne</b> mikroorganismer eller annet som oppfattes som fremmed, for eksempel ødelagte celler."
   },
   {
-   "q": "Nevn de fem tegnene på lokal inflammasjon",
-   "a": "<b>Rødme</b> (rubor), <b>varme</b> (calor), <b>hevelse</b> (tumor), <b>smerte</b> (dolor) og <b>nedsatt funksjon</b> (functio laesa)."
+   "id": 1,
+   "q": "Fem tegn på lokal inflammasjon",
+   "a": "<b>Varme</b> (calor), <b>rødme</b> (rubor), <b>hevelse</b> (tumor), <b>smerte</b> (dolor) og <b>nedsatt funksjon</b> (functio laesa)."
   },
   {
+   "id": 13,
+   "q": "Mastcellenes rolle ved inflammasjon",
+   "a": "Mastcellene i vevet <b>skiller ut histamin</b>, som utvider arteriolene og gjør kapillærveggen mer gjennomtrengelig."
+  },
+  {
+   "id": 2,
    "q": "Hva gir rødme og varme ved inflammasjon?",
-   "a": "<b>Histamin</b> fra mastceller <b>utvider arteriolene</b> → mer varmt blod til området."
+   "a": "<b>Histamin</b> fra mastceller <b>utvider arteriolene</b>, så mer blod strømmer til området."
   },
   {
+   "id": 3,
    "q": "Hva gir hevelse ved inflammasjon?",
-   "a": "Histamin gjør <b>endotelet mer gjennomtrengelig</b> → væske og plasmaproteiner lekker ut → ødem."
+   "a": "Histamin gir <b>større åpninger mellom endotelcellene</b> i kapillærene. Væske, plasmaproteiner, monocytter og nøytrofile granulocytter lekker ut i vevet."
   },
   {
+   "id": 4,
    "q": "Hva gir smerte ved inflammasjon?",
-   "a": "<b>Prostaglandiner</b> stimulerer smertereseptorene. Trykk fra hevelsen bidrar."
+   "a": "Stoffer som <b>prostaglandiner</b> stimulerer smertereseptorene (nociseptorer). Trykket fra hevelsen bidrar også."
   },
   {
+   "id": 12,
+   "q": "Gir histamin vasokonstriksjon?",
+   "a": "Nei. Histamin gir <b>vasodilatasjon</b> (utvidede arterioler) og lekkere kapillærer."
+  },
+  {
+   "id": 5,
    "q": "Hvilke celler kommer først til et betent område?",
    "a": "<b>Nøytrofile granulocytter</b>. Makrofager kommer litt senere og rydder opp."
   },
   {
-   "q": "Hva er kjemotakse og diapedese?",
-   "a": "<b>Kjemotakse:</b> Leukocyttene tiltrekkes av kjemiske signalstoffer og beveger seg mot området der konsentrasjonen av signalstoffene er høyest.<br><br><b>Diapedese:</b> Leukocyttene presser seg mellom endotelcellene i blodåreveggen og ut i vevet.<details class=\"fmore\"><summary>Hvordan prosessene virker sammen ved betennelse</summary>1. <b>Signalstoffer:</b> Ved infeksjon eller vevsskade frigjøres signalstoffer som tiltrekker leukocytter.<br>2. <b>Rulling og festing:</b> Leukocyttene bremser ned, ruller langs blodåreveggen og fester seg til endotelcellene.<br>3. <b>Diapedese:</b> Leukocyttene presser seg mellom endotelcellene og ut i vevet.<br>4. <b>Kjemotakse:</b> Leukocyttene følger den økende konsentrasjonen av signalstoffer frem til infeksjonsstedet, hvor de kan bekjempe mikroorganismene.<br><br><b>Huskeregel:</b><br>• <b>Diapedese</b> = gjennom blodåreveggen.<br>• <b>Kjemotakse</b> = målrettet vandring mot kjemiske signalstoffer.</details>"
+   "id": 6,
+   "q": "Kjemotakse og diapedese",
+   "a": "<b>Kjemotakse</b>: leukocyttene beveger seg mot området der konsentrasjonen av kjemiske signalstoffer er høyest.<br><b>Diapedese</b>: leukocyttene presser seg mellom endotelcellene og ut av blodåren."
   },
   {
-   "q": "Hva gjør komplementsystemet?",
-   "a": "Ca. 20 <b>plasmaproteiner</b> fra <b>leveren</b> som hører til det medfødte forsvaret. Når de aktiveres ved infeksjon:<br>1. <b>Fremmer fagocytosen</b>: de merker mikrobene, så fagocyttene lettere finner og spiser dem.<br>2. <b>Ødelegger bakteriers cellemembran</b>: de lager hull i membranen, så bakterien sprekker."
+   "id": 7,
+   "q": "Komplementsystemet",
+   "a": "Plasmaproteiner i det medfødte forsvaret. Når de aktiveres:<br>1. <b>Fremmer de fagocytosen</b> ved å merke mikrobene.<br>2. <b>Ødelegger de bakterienes cellemembran</b>."
   },
   {
-   "q": "Felle: Hemmer komplement fagocytosen?",
-   "a": "Nei, komplement <b>fremmer</b> fagocytosen.<br><br>(Komplement «merker» mikrober (opsonisering) så fagocyttene lettere spiser dem.)"
-  },
-  {
-   "q": "Hva er interferon?",
-   "a": "Et cytokin fra <b>virusinfiserte celler</b> som varsler nabocellene. Viktig mot <b>virus og kreft</b>, og ved autoimmune sykdommer."
-  },
-  {
-   "q": "Hva er CRP?",
-   "a": "Et <b>akuttfaseprotein</b> fra leveren ved betennelse. Måles i blodprøver som tegn på betennelse."
-  },
-  {
-   "q": "Hva gjør cytokiner ved inflammasjon?",
+   "id": 11,
+   "q": "Cytokiner ved inflammasjon",
    "a": "Tilkaller flere immunceller og får beinmargen til å <b>lage og slippe ut flere leukocytter</b>."
   },
   {
-   "q": "Felle: Gir histamin vasokonstriksjon?",
-   "a": "Nei. Histamin gir <b>vasodilatasjon</b> og kapillærlekkasje."
-  },
-  {
-   "q": "Hva er funksjonen til mastceller ved lokal inflammasjon?",
-   "a": "Ligger i bindevevet og <b>frigjør histamin</b> (og prostaglandiner, cytokiner) → vasodilatasjon, økt permeabilitet og tiltrekking av leukocytter."
-  },
-  {
-   "q": "Akutt betennelse: fire trinn",
-   "a": "1) <b>Vevsmakrofager</b> oppdager, fagocyterer og skiller ut <b>cytokiner</b> (skadede celler: kjemokiner).<br>2) <b>Mastceller → histamin</b>: utvidede arterioler og lekke kapillærer → rødhet, varme, hevelse.<br>3) <b>Nøytrofile</b> kommer raskt (kjemotakse, diapedese).<br>4) Flere <b>makrofager</b> kommer senere."
+   "id": 9,
+   "q": "Interferon",
+   "a": "Et cytokin som er viktig i forsvaret mot <b>virusinfeksjoner og kreft</b>, og som har betydning ved autoimmune sykdommer."
   }
  ],
  "deep": [

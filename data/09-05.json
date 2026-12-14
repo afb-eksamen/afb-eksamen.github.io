@@ -2,52 +2,59 @@
  "title": "Lungevolumer og partialtrykk",
  "flash": [
   {
+   "id": 0,
    "q": "Tidevolum",
-   "a": "Luft inn og ut i én vanlig innpust: <b>500 ml</b>.<br><br>(I hvile puster vi ca. 0,5 L inn og ut per åndedrag. Ca. 150 ml av dette blir i dødrommet.)"
+   "a": "Luftmengden vi puster inn og ut i <b>ett vanlig åndedrag</b>. Ca. <b>500 ml</b> hos voksne i hvile."
   },
   {
+   "id": 1,
    "q": "Dødrom",
-   "a": "Luft i luftveiene som <b>ikke når alveolene</b>: ca. 150 ml."
+   "a": "Luften i luftveiene som <b>ikke når alveolene</b> og ikke deltar i gassutvekslingen. Ca. 150 ml."
   },
   {
+   "id": 2,
    "q": "Normal respirasjonsfrekvens",
-   "a": "Ca. <b>12–20</b> per minutt hos voksne i hvile.<br><br>(Rask pust kalles takypné, f.eks. ved feber, angst eller lungebetennelse.)"
+   "a": "Ca. <b>12–16</b> åndedrag per minutt hos voksne i hvile."
   },
   {
+   "id": 3,
    "q": "Vitalkapasitet",
-   "a": "<b>Størst mulig utpust etter størst mulig innpust</b>: ca. 4–5 L."
+   "a": "Den største luftmengden man kan puste <b>ut</b> etter en <b>maksimal innånding</b>. Ca. 4–5 liter hos voksne."
   },
   {
+   "id": 4,
    "q": "Minuttventilasjon",
-   "a": "Tidevolum × frekvens. 0,5 L × 16 = <b>8 L/min</b>."
+   "a": "Tidevolum × respirasjonsfrekvens. For eksempel 0,5 L × 14 = <b>7 L/min</b>."
   },
   {
+   "id": 5,
    "q": "Alveolær ventilasjon",
-   "a": "(Tidevolum − dødrom) × frekvens. (500 − 150) × 18 = <b>6300 ml/min</b>."
+   "a": "Luften som faktisk når alveolene per minutt: (tidevolum − dødrom) × frekvens. For eksempel (500 − 150) × 14 = <b>4900 ml/min</b>."
   },
   {
-   "q": "Inspiratorisk reservevolum: VK 6 L, TV 0,5 L, ERV 1,5 L",
-   "a": "6 − 0,5 − 1,5 = <b>4 L</b>."
-  },
-  {
-   "q": "FEV1",
-   "a": "<b>Forsert ekspiratorisk volum i første sekund</b> av en maksimal utånding."
-  },
-  {
+   "id": 8,
    "q": "Partialtrykk",
-   "a": "Den delen av totaltrykket én gass står for. Gasser diffunderer fra <b>høyt til lavt</b> partialtrykk."
+   "a": "Den delen av det totale gasstrykket som <b>én gass</b> står for i en gassblanding eller væske. Gasser diffunderer fra høyt til lavt partialtrykk."
   },
   {
+   "id": "n1",
+   "q": "pO₂ og pCO₂",
+   "a": "<b>pO₂</b>: hvor høyt gasstrykk det er av <b>oksygen</b> i blodet.<br><b>pCO₂</b>: hvor høyt gasstrykk det er av <b>karbondioksid</b> i blodet."
+  },
+  {
+   "id": 9,
    "q": "pO₂ og pCO₂ i arterieblod",
-   "a": "pO₂ ca. <b>13 kPa</b>, pCO₂ ca. <b>5,3 kPa</b>.<br><br>(Arterieblod kommer rett fra lungene og har mye O₂ og lite CO₂.)"
+   "a": "pO₂ ca. <b>13 kPa</b>, pCO₂ ca. <b>5,3 kPa</b>."
   },
   {
+   "id": 10,
    "q": "pO₂ og pCO₂ i venøst blod",
-   "a": "pO₂ ca. <b>5 kPa</b>, pCO₂ ca. <b>6 kPa</b>.<br><br>(Venøst blod har gitt fra seg O₂ og tatt opp CO₂ i vevet.)"
+   "a": "pO₂ ca. <b>5 kPa</b>, pCO₂ ca. <b>6 kPa</b>. Blodet har gitt fra seg O₂ og tatt opp CO₂ i vevet."
   },
   {
+   "id": 11,
    "q": "Hyperventilering",
-   "a": "Puster mer enn behovet: pCO₂ <b>synker</b>, pH <b>stiger</b>."
+   "a": "Man puster <b>mer enn kroppens behov</b>. Mer CO₂ pustes ut, så pCO₂ i blodet synker (og pH stiger)."
   }
  ],
  "deep": [

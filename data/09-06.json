@@ -2,48 +2,59 @@
  "title": "Gassutveksling og oksygenmetning",
  "flash": [
   {
-   "q": "Definer diffusjon",
-   "a": "<b>Passiv</b> transport uten ATP, drevet av molekylenes egenbevegelse, <b>fra høy til lav konsentrasjon</b> til forskjellen er utjevnet."
+   "id": 0,
+   "q": "Diffusjon",
+   "a": "<b>Passiv</b> transport fra <b>høy til lav konsentrasjon</b> (partialtrykk) til forskjellen er utjevnet. Krever ikke energi."
   },
   {
-   "q": "Gassutveksling i lungene: retning",
-   "a": "<b>O₂ fra alveolene til blodet</b>, <b>CO₂ fra blodet til alveolene</b>, til likevekt."
+   "id": 1,
+   "q": "Gassutveksling i lungene",
+   "a": "pO₂ er høyere i alveolene enn i blodet, så <b>O₂ diffunderer fra alveolene til lungekapillærene</b>. pCO₂ er høyere i blodet, så <b>CO₂ diffunderer fra kapillærene til alveolene</b>. Det fortsetter til likevekt."
   },
   {
-   "q": "Gassutveksling i vevet: retning",
-   "a": "<b>O₂ fra blodet til cellene</b>, <b>CO₂ fra cellene til blodet</b>."
+   "id": 2,
+   "q": "Gassutveksling i vevet",
+   "a": "pO₂ er høyere i vevskapillærene enn i cellene, så <b>O₂ diffunderer fra blodet til cellene</b>. pCO₂ er høyere i cellene, så <b>CO₂ diffunderer fra cellene til blodet</b>. Kort avstand mellom kapillær og celle gjør diffusjonen rask."
   },
   {
-   "q": "Forutsetninger for effektiv gassutveksling (T-R-A-F)",
-   "a": "<b>T</b>rykkforskjell, <b>R</b>etning til likevekt, kort <b>A</b>vstand, stor <b>F</b>late."
+   "id": 3,
+   "q": "Hva gjør gassutvekslingen i lungene effektiv?",
+   "a": "• Stor <b>forskjell i partialtrykk</b><br>• <b>Kort avstand</b> mellom luften og blodet<br>• Stor <b>diffusjonsflate</b> (mange alveoler)"
   },
   {
-   "q": "Hva er barrieren mellom luft og blod?",
-   "a": "Alveoleveggen (<b>enlaget plateepitel</b>) + basalmembran + <b>endotel</b>: svært tynn."
+   "id": 4,
+   "q": "Barrieren mellom alveolelufta og blodet",
+   "a": "Alveoleveggen (<b>enlaget plateepitel</b>), en tynn basalmembran og kapillærveggen (<b>endotel</b>). Til sammen svært tynn."
   },
   {
-   "q": "Hva er oksygenmetning?",
-   "a": "Prosentandelen av <b>jernatomene i hemoglobinet som har bundet O₂</b>. Normalt 97–100 %."
+   "id": 5,
+   "q": "Oksygenmetning",
+   "a": "Hvor mange <b>prosent av jernatomene i hemoglobinet</b> som har bundet O₂. Normalt ca. 97–100 % i arterieblodet."
   },
   {
+   "id": 6,
    "q": "Hva avgjør oksygenmetningen?",
-   "a": "<b>pO₂.</b><br><br>(Høyt pO₂ i lungene gir høy metning. Lavt pO₂ i vevet gjør at hemoglobin slipper O₂.)"
+   "a": "<b>pO₂.</b> Høy pO₂ i lungene gir høy metning. Lav pO₂ i vevet gjør at hemoglobin slipper O₂."
   },
   {
-   "q": "Metning ved pO₂ 12, 8, 6 og 5 kPa",
-   "a": "12 kPa: ca. <b>96 %</b>. 8 kPa: der kurven blir bratt. 6 kPa: ca. <b>80 %</b>. 5 kPa: ca. <b>70 %</b>."
+   "id": 8,
+   "q": "Hvorfor er oksygenmetningskurven S-formet?",
+   "a": "<b>Flat øverst</b>: metningen holder seg høy selv om pO₂ i lungene faller litt (sikkerhetsmargin).<br><b>Bratt i midten</b>: i vevet, der pO₂ er lav, slipper hemoglobin mye O₂ ved små fall i pO₂."
   },
   {
-   "q": "Hvorfor er metningskurven S-formet?",
-   "a": "Flat øverst gir <b>sikkerhetsmargin</b>; bratt i vevet slik at mye O₂ <b>slippes</b> ved små fall i pO₂."
+   "id": 7,
+   "q": "Omtrentlig oksygenmetning ved ulike pO₂",
+   "a": "13 kPa: ca. <b>97 %</b> · 8 kPa: ca. <b>90 %</b> · 5 kPa: ca. <b>70 %</b>. Under ca. 8 kPa faller metningen raskt."
   },
   {
-   "q": "Ved 75 % metning: hvor mange av fire jernatomer har O₂?",
-   "a": "<b>3 av 4.</b>"
+   "id": 9,
+   "q": "Ved 75 % metning: hvor mange av de fire jernatomene har bundet O₂?",
+   "a": "I gjennomsnitt <b>3 av 4</b>."
   },
   {
+   "id": 10,
    "q": "Hva får hemoglobin til å slippe O₂ lettere?",
-   "a": "<b>Lav pH og høy temperatur</b> (arbeidende muskler)."
+   "a": "<b>Lav pH, høy pCO₂ og høy temperatur</b>, slik det er i arbeidende muskler."
   }
  ],
  "deep": [

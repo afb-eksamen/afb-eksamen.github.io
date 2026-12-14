@@ -2,55 +2,68 @@
  "title": "Støttevev",
  "flash": [
   {
+   "id": 0,
    "q": "Hvilke vev er støttevev?",
    "a": "<b>Bindevev, bruskvev, beinvev og fettvev.</b><br><br>(Felles for dem er at cellene ligger spredt i mye mellomcellesubstans (fibre og grunnsubstans).)"
   },
   {
+   "id": 1,
    "q": "Kollagen og elastin",
    "a": "<b>Kollagen</b> gir styrke, <b>elastin</b> gir elastisitet.<br><br>(Kollagen finnes i sener og leddbånd, elastin i huden, lungene og store arterier.)"
   },
   {
+   "id": 2,
    "q": "Løst vs. fast bindevev",
    "a": "<b>Løst:</b> liten styrke, under slimhinner. <b>Fast:</b> mye kollagen, stor styrke, <b>sener og leddbånd</b>."
   },
   {
+   "id": 3,
    "q": "Bruskvev",
    "a": "Slitesterkt, elastisk, stor styrke. <b>Ingen blodårer</b>, får næring ved diffusjon og gror dårlig."
   },
   {
+   "id": 4,
    "q": "Beinvev",
    "a": "Hardt fordi kollagenet er mineralisert med <b>Ca²⁺ og PO₄³⁻</b>. <b>Har blodårer.</b>"
   },
   {
+   "id": 5,
    "q": "Fettvev",
    "a": "<b>Adipocytter</b>. Energilager, støtdemping, isolasjon."
   },
   {
+   "id": 6,
    "q": "Hyalin brusk",
    "a": "Leddbrusk, ribbebrusk, luftrøret (trachea), <b>epifyseskivene</b>."
   },
   {
+   "id": 7,
    "q": "Elastisk brusk",
    "a": "Ørebrusk, ytre øregang, epiglottis (strupelokket)."
   },
   {
+   "id": 8,
    "q": "Fiberbrusk",
    "a": "Tåler store belastninger: <b>mellomvirvelskiver</b>, menisker, symfysen. Ikke perikondrium."
   },
   {
+   "id": 9,
    "q": "Osteoblaster",
    "a": "<b>Bygger</b> beinvev.<br><br>(«b for bygger». De legger ned kollagen og mineraler, f.eks. når et brudd gror.)"
   },
   {
+   "id": 10,
    "q": "Osteoklaster",
    "a": "<b>Bryter ned</b> beinvev («k for knuser»)."
   },
   {
+   "id": 11,
    "q": "Osteocytter",
    "a": "<b>Vedlikeholder</b> beinsubstansen.<br><br>(Osteocytter er osteoblaster som har murt seg inne i beinet.)"
   },
   {
-   "q": "Felle: Hvilket vev mangler blodårer, brusk eller bein?",
+   "id": 12,
+   "q": "Hvilket støttevev mangler blodårer: brusk eller bein?",
    "a": "<b>Brusk.</b> Beinvev har blodårer."
   }
  ],

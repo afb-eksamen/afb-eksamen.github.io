@@ -2,82 +2,92 @@
  "title": "Plan og retninger",
  "flash": [
   {
+   "id": 0,
    "q": "Hva er anatomisk grunnstilling?",
    "a": "Oppreist, ansiktet fram, armene langs siden og <b>håndflatene vendt fram</b>. Høyre og venstre er alltid <i>pasientens</i>."
   },
   {
+   "id": 1,
    "q": "Sagittalplan",
    "a": "Deler kroppen i <b>høyre og venstre</b> del. Som en pil skutt inn forfra."
   },
   {
+   "id": 2,
    "q": "Frontalplan (koronalplan)",
    "a": "Deler kroppen i <b>fremre og bakre</b> del. Parallelt med pannen."
   },
   {
+   "id": 3,
    "q": "Transversalplan (horisontalplan)",
    "a": "Deler kroppen i <b>øvre og nedre</b> del. Tverrsnitt, som på CT."
   },
   {
+   "id": 4,
    "q": "Medial / lateral",
    "a": "<b>Nærmere / lenger fra midtlinjen.</b> Brystbeinet ligger medialt for kragebeinet."
   },
   {
+   "id": 5,
    "q": "Anterior / posterior",
    "a": "<b>Foran / bak.</b> Brystbeinet ligger anteriort for hjertet."
   },
   {
+   "id": 6,
    "q": "Ventral / dorsal",
    "a": "<b>Buksiden / ryggsiden.</b> Hos mennesker det samme som anterior / posterior."
   },
   {
+   "id": 7,
    "q": "Superior / inferior (kranial / kaudal)",
    "a": "<b>Over / under</b> (mot hodet / mot halen)."
   },
   {
+   "id": 8,
    "q": "Proksimal / distal",
    "a": "<b>Nærmere / lenger fra festet</b> til kroppen. Brukes mest om armer og bein."
   },
   {
+   "id": 9,
    "q": "Dexter / sinister",
    "a": "<b>Høyre / venstre.</b>"
   },
   {
+   "id": 10,
    "q": "Humerus (overarmsbeinet) ligger … for radius (spolebeinet)",
    "a": "<b>Proksimalt.</b> Overarmsbeinet (humerus) er nærmere skulderen."
   },
   {
+   "id": 11,
    "q": "Clavicula (kragebeinet) ligger … for columna (ryggsøylen)",
    "a": "<b>Ventralt.</b> Kragebeinet (clavicula) ligger foran ryggsøylen."
   },
   {
+   "id": 12,
    "q": "M. trapezius (kappemuskelen) ligger … for m. pectoralis major (den store brystmuskelen)",
    "a": "<b>Dorsalt.</b> Trapezius er en ryggmuskel.<br><br>(Trapezius ligger bak på ryggen og nakken, pectoralis major foran på brystet.)"
   },
   {
+   "id": 13,
    "q": "A. radialis (spolebeinsarterien) ligger … for a. brachialis (overarmsarterien)",
    "a": "<b>Distalt.</b><br><br>(A. radialis er fortsettelsen av a. brachialis nedover i underarmen, altså lenger fra skulderen.)"
   },
   {
+   "id": 14,
    "q": "Hjertet ligger … for sternum (brystbeinet)",
    "a": "<b>Posteriort.</b><br><br>(Hjertet ligger bak brystbeinet, i mediastinum. Derfor gjøres hjertekompresjon på brystbeinet.)"
   },
   {
+   "id": 15,
    "q": "Midtsagittalplanet",
    "a": "Sagittalplanet som deler kroppen i to <b>like</b> halvdeler."
   },
   {
-   "q": "Eksempel: medial",
-   "a": "Brystbeinet (sternum) ligger <b>medialt</b> for kragebeinet (clavicula)."
-  },
-  {
-   "q": "Eksempel: anterior",
-   "a": "Brystbeinet (sternum) ligger <b>anteriort</b> for hjertet."
-  },
-  {
+   "id": 18,
    "q": "Eksempel: superior",
    "a": "Hjertet ligger <b>superiort</b> for mellomgulvet (diafragma)."
   },
   {
+   "id": 19,
    "q": "Eksempel: distal",
    "a": "Albuen er <b>distal</b> for skulderen."
   }

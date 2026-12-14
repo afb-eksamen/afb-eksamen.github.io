@@ -2,31 +2,38 @@
  "title": "Barrierefunksjon og beskyttelse",
  "flash": [
   {
+   "id": 0,
    "q": "Hudens fem barrierefunksjoner",
    "a": "<b>Hornlaget</b> (slitesterkt, vannavstøtende), epidermis (overhuden) <b>stenger ute</b> stoffer og mikrober, <b>talg</b>, <b>lav pH</b> (ca. 5,5), <b>normalflora</b>."
   },
   {
+   "id": 1,
    "q": "Talg",
    "a": "Gjør huden myk og vannavstøtende, <b>forsterker barrieren</b>."
   },
   {
+   "id": 2,
    "q": "Hudens pH",
    "a": "<b>Lav</b> (ca. 5,5), beskytter mot mikrober."
   },
   {
+   "id": 3,
    "q": "Normalfloraen",
    "a": "<b>Utkonkurrerer</b> patogene mikroorganismer.<br><br>(Bakteriene på huden tar plassen og næringen, så sykdomsfremkallende mikrober ikke får fotfeste.)"
   },
   {
+   "id": 4,
    "q": "Hvorfor er store brannskader farlige?",
    "a": "Barrieren forsvinner: stort <b>væsketap</b> og <b>infeksjoner</b>."
   },
   {
+   "id": 5,
    "q": "Subcutis (underhuden) beskytter",
    "a": "Fettlaget <b>tar av for støt</b>, beskytter mot <b>trykk</b> og <b>isolerer</b>."
   },
   {
-   "q": "Hudens funksjoner (seks)",
+   "id": 6,
+   "q": "Hudens funksjoner",
    "a": "Beskyttelse, hindrer væsketap, temperaturregulering, sansing, vitamin D, utskillelse (svette), immunforsvar."
   }
  ],

@@ -2,24 +2,24 @@
  "title": "Feber",
  "flash": [
   {
+   "id": 0,
    "q": "Pyrogener",
    "a": "Feberfremkallende stoffer: <b>cytokiner</b> fra leukocytter og <b>bakterietoksiner</b>. Virker på <b>hypotalamus</b>."
   },
   {
+   "id": 1,
    "q": "Hvordan oppstår feber?",
    "a": "Pyrogener (via prostaglandiner) <b>øker termostatverdien</b> i hypotalamus. Kroppen «fryser»: <b>vasokonstriksjon</b> i huden og <b>skjelving</b> til ny temperatur."
   },
   {
+   "id": 2,
    "q": "Stigende feber: huden",
    "a": "<b>Blek og kald</b> (nedsatt blodstrøm), frysninger."
   },
   {
+   "id": 3,
    "q": "Når feberen går ned",
    "a": "Pyrogener avtar → termostaten <b>senkes</b> → <b>vasodilatasjon</b> (rød, varm hud) og <b>svetting</b>."
-  },
-  {
-   "q": "Pyrogenenes funksjon",
-   "a": "Gir feber ved å påvirke <b>termostaten i hypotalamus</b>."
   }
  ],
  "deep": [

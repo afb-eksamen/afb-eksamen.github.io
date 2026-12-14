@@ -19,12 +19,12 @@
   {
    "id": 3,
    "q": "Hvor kommer ACTH fra, og hva gjør det?",
-   "a": "Fra forlappen. Øker utskillelsen av <b>kortisol</b> fra binyrebarken."
+   "a": "Fra forlappen. Øker utskillelsen av <b>kortisol</b> fra binyrebarken (kortisol øker blodglukosen, bryter ned proteiner og fett og hemmer immunsystemet)."
   },
   {
    "id": 4,
    "q": "Hvor kommer TSH fra, og hva gjør det?",
-   "a": "Fra forlappen. Øker utskillelsen av <b>T4 og T3</b> fra skjoldkjertelen."
+   "a": "Fra forlappen. Øker utskillelsen av <b>T4 og T3</b> fra skjoldkjertelen (T3 og T4 øker stoffskiftet i de fleste vev og er viktige for vekst og utviklingen av nervesystemet)."
   },
   {
    "id": 5,

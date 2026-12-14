@@ -34,7 +34,12 @@
   {
    "id": 6,
    "q": "Hva styrer binyremargen?",
-   "a": "Det <b>sympatiske</b> nervesystemet, ikke hypofysen.<br>Ved stress, fysisk aktivitet eller fare («kamp og flukt») sender sympatiske nervefibrer signaler direkte til binyremargen. Den skiller da ut <b>adrenalin</b> (og noradrenalin) til blodet.<br>Adrenalin <b>forsterker virkningene av sympatikus</b> i hele kroppen: høyere hjertefrekvens og kontraksjonskraft, utvidede luftveier, og nedbryting av glykogen og fett, så musklene får mer energi."
+   "a": "Det <b>sympatiske</b> nervesystemet, ikke hypofysen."
+  },
+  {
+   "id": "n2",
+   "q": "Når skiller binyremargen ut adrenalin?",
+   "a": "Ved <b>stress</b>, fysisk aktivitet eller fare («kamp og flukt»).<br>Da sender sympatiske nervefibrer signaler direkte til binyremargen, som skiller ut <b>adrenalin</b> (og noradrenalin) til blodet."
   },
   {
    "id": "n1",

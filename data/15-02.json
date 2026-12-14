@@ -2,40 +2,44 @@
  "title": "ADH og tørst",
  "flash": [
   {
-   "q": "Hvor lages og skilles ADH ut?",
+   "id": 0,
+   "q": "Hvor lages ADH, og hvor skilles det ut?",
    "a": "Lages i <b>hypotalamus</b>, skilles ut fra <b>hypofysens baklapp</b>."
   },
   {
-   "q": "Hva registrerer osmolariteten?",
-   "a": "<b>Osmoreseptorer i hypotalamus.</b><br><br>(Ved høy osmolaritet (f.eks. etter salt mat) blir du tørst og skiller ut mer ADH.)"
+   "id": 1,
+   "q": "Hva registrerer blodets osmolaritet?",
+   "a": "<b>Osmoreseptorer i hypotalamus.</b>"
   },
   {
-   "q": "Høy osmolaritet i blodet",
-   "a": "<b>Mer ADH</b> → mer vann reabsorberes → lite, konsentrert urin (redusert diurese) → osmolariteten synker."
+   "id": 2,
+   "q": "Hva skjer når osmolariteten i blodet øker?",
+   "a": "<b>Mer ADH</b> skilles ut → mer vann reabsorberes i nyrene → <b>mindre og mer konsentrert urin</b> (redusert diurese) → osmolariteten i blodet synker."
   },
   {
-   "q": "Lav osmolaritet i blodet",
-   "a": "<b>Mindre ADH</b> → mye, tynn urin → osmolariteten stiger."
+   "id": 3,
+   "q": "Hva skjer når osmolariteten i blodet synker?",
+   "a": "<b>Mindre ADH</b> skilles ut → mindre vann reabsorberes → <b>mye og tynn urin</b> → osmolariteten stiger."
   },
   {
-   "q": "Hvordan virker ADH i nyren?",
-   "a": "Gjør <b>distale tubuli og samlerør gjennomtrengelige for vann</b> (flere <b>akvaporiner</b>). Vann reabsorberes ved osmose."
+   "id": 4,
+   "q": "Hvordan virker ADH i nyrene?",
+   "a": "Gjør epitelcellene i <b>distale tubuli og samlerør</b> mer gjennomtrengelige for vann. Mer vann reabsorberes ved osmose."
   },
   {
+   "id": 5,
    "q": "Hva stimulerer tørstsenteret?",
-   "a": "<b>Økt osmolaritet</b> og <b>angiotensin II</b>.<br><br>(Eksempler: salt mat (høy osmolaritet) og blødning eller dehydrering (angiotensin II).)"
+   "a": "<b>Økt osmolaritet</b> i blodet og <b>angiotensin II</b>."
   },
   {
-   "q": "ANP",
-   "a": "Fra hjertets forkamre. <b>Reduserer reabsorpsjonen av Na⁺ og vann</b> (mer ut)."
+   "id": 7,
+   "q": "ADH og aldosteron",
+   "a": "<b>ADH</b>: øker reabsorpsjonen av <b>vann</b>.<br><b>Aldosteron</b>: øker reabsorpsjonen av <b>Na⁺</b> (vann følger etter) og utskillelsen av K⁺."
   },
   {
-   "q": "ADH, aldosteron og ANP",
-   "a": "<b>ADH:</b> vann (ikke Na⁺). <b>Aldosteron:</b> Na⁺ og vann inn, K⁺ ut. <b>ANP:</b> Na⁺ og vann ut."
-  },
-  {
-   "q": "Når ADH øker, hva skjer med urinens osmolaritet?",
-   "a": "Den <b>øker</b>.<br><br>(Mer vann tas tilbake i samlerørene, så urinen blir mer konsentrert (mørkere).)"
+   "id": 8,
+   "q": "Hva skjer med urinen når ADH øker?",
+   "a": "Den blir <b>mindre og mer konsentrert</b> (høyere osmolaritet)."
   }
  ],
  "deep": [

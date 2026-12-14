@@ -2,36 +2,44 @@
  "title": "RAAS",
  "flash": [
   {
-   "q": "Hva utløser renin?",
-   "a": "<b>Lavt blodtrykk</b> i den afferente arteriolen (også sympatisk aktivering, lavt Na⁺)."
+   "id": "n1",
+   "q": "RAAS steg for steg",
+   "a": "1. Blodtrykksfall registreres av reseptorer i den <b>tilførende arteriolen</b>.<br>2. Nyrene skiller ut enzymet <b>renin</b>.<br>3. Renin spalter <b>angiotensinogen</b> (fra leveren) til <b>angiotensin I</b>.<br>4. Enzymet <b>ACE</b> gjør angiotensin I om til <b>angiotensin II</b>.<br>5. Angiotensin II gir <b>vasokonstriksjon</b> og frigjøring av <b>aldosteron</b> (og ADH).<br>6. Aldosteron øker reabsorpsjonen av <b>Na⁺ og vann</b>.<br>7. Blodvolumet og <b>blodtrykket øker</b>."
   },
   {
+   "id": 0,
+   "q": "Hva utløser utskillelse av renin?",
+   "a": "<b>Lavt blodtrykk</b>, registrert i den tilførende (afferente) arteriolen i nyrene."
+  },
+  {
+   "id": 1,
    "q": "Hva gjør renin?",
-   "a": "Spalter <b>angiotensinogen</b> (fra leveren) til <b>angiotensin I</b>."
+   "a": "Spalter <b>angiotensinogen</b> (et protein fra leveren) til <b>angiotensin I</b>."
   },
   {
+   "id": 2,
    "q": "Hva gjør ACE?",
-   "a": "Gjør <b>angiotensin I</b> om til <b>angiotensin II</b> (mest i lungene)."
+   "a": "Omdanner <b>angiotensin I til angiotensin II</b>."
   },
   {
-   "q": "Angiotensin II: virkninger",
-   "a": "<b>Vasokonstriksjon</b> av arteriolene, <b>aldosteron</b> fra binyrebarken, mer <b>ADH</b> og <b>tørst</b>."
+   "id": 3,
+   "q": "Virkninger av angiotensin II",
+   "a": "• Arteriolene trekker seg sammen (<b>vasokonstriksjon</b>), og blodtrykket øker<br>• Frigjøring av <b>aldosteron</b> fra binyrebarken<br>• Økt utskillelse av <b>ADH</b><br>• Stimulerer <b>tørst</b>"
   },
   {
+   "id": 4,
    "q": "Aldosteron",
-   "a": "Fra <b>binyrebarken</b>. Øker <b>Na⁺-reabsorpsjonen</b> (og K⁺-sekresjonen) i distale tubuli og samlerør. Vann følger ved osmose → blodvolum og blodtrykk ↑."
+   "a": "Fra <b>binyrebarken</b>. Øker <b>reabsorpsjonen av Na⁺</b> i distale tubuli og samlerør. Vann følger med ved osmose, så blodvolumet og blodtrykket øker."
   },
   {
-   "q": "Hva stimulerer aldosteron?",
-   "a": "<b>Angiotensin II</b> og <b>høyt K⁺</b>.<br><br>(Høyt K⁺ er farlig for hjertet. Aldosteron får nyrene til å skille ut mer K⁺.)"
+   "id": 5,
+   "q": "Hva stimulerer utskillelsen av aldosteron?",
+   "a": "<b>Angiotensin II</b> og høyt K⁺ i blodet."
   },
   {
-   "q": "ACE-hemmer",
-   "a": "Senker blodtrykket ved å stoppe angiotensin I → II."
-  },
-  {
-   "q": "Felle: Kommer aldosteron fra binyremargen?",
-   "a": "Nei, fra <b>binyrebarken</b>.<br><br>(Binyremargen lager adrenalin og noradrenalin.)"
+   "id": 7,
+   "q": "Kommer aldosteron fra binyremargen?",
+   "a": "Nei, fra <b>binyrebarken</b>. Binyremargen lager adrenalin og noradrenalin."
   }
  ],
  "deep": [

@@ -2,52 +2,49 @@
  "title": "Eggcelleproduksjon og kjønnshormonene",
  "flash": [
   {
+   "id": 0,
    "q": "FSH hos kvinner",
-   "a": "Fra hypofysens forlapp. Får <b>folliklene</b> til å vokse og lage østrogen."
+   "a": "Fra hypofysens forlapp. Får <b>folliklene</b> i eggstokken til å vokse og modne, og øker utskillelsen av <b>østrogen</b>."
   },
   {
+   "id": 1,
    "q": "LH hos kvinner",
-   "a": "Utløser <b>eggløsningen</b>. Follikkelen blir til <b>det gule legemet</b>, som lager progesteron."
+   "a": "Utløser <b>eggløsningen</b>. Får den tomme follikkelen til å bli <b>det gule legemet</b>, og øker utskillelsen av østrogen og progesteron."
   },
   {
-   "q": "Østrogen",
-   "a": "Fra folliklene (senere placenta). Bygger opp <b>endometriet</b> (proliferasjon)."
+   "id": 2,
+   "q": "Østrogen i syklusen",
+   "a": "Lages i folliklene. Bygger opp <b>endometriet</b> igjen etter menstruasjonen (proliferasjonsfasen)."
   },
   {
+   "id": 3,
    "q": "Progesteron",
-   "a": "Fra det gule legemet (senere placenta). Gjør endometriet <b>klart for et befruktet egg</b> (sekresjon), opprettholder svangerskapet, gjør cervixslimet <b>seigere</b>."
+   "a": "Lages i <b>det gule legemet</b> (senere i morkaken). Gjør endometriet <b>klart til å ta imot et befruktet egg</b> (sekresjonsfasen) og opprettholder svangerskapet."
   },
   {
-   "q": "Eggcelleproduksjon",
-   "a": "Alle umodne eggceller lages <b>før fødselen</b> og stopper i meiose I. Fra puberteten modnes én per syklus. Meiose II fullføres bare ved befruktning."
+   "id": 4,
+   "q": "Eggcelleproduksjonen",
+   "a": "Alle umodne eggceller dannes <b>før fødselen</b> og stopper midt i meiosen. Fra puberteten modnes vanligvis <b>én eggcelle per syklus</b> i en follikkel. Meiosen fullføres først ved befruktning."
   },
   {
-   "q": "Primær og sekundær oocytt",
-   "a": "<b>Primær:</b> 46 kromosomer, stoppet i meiose I. <b>Sekundær:</b> 23 kromosomer, dannes rett før eggløsningen."
-  },
-  {
+   "id": 6,
    "q": "Østrogenets virkninger",
-   "a": "Primære og sekundære kjønnskarakteristika (bryster, fettfordeling), lengdevekst, bygger endometriet, styrker beinvev, kjønnsdrift."
+   "a": "• Utvikling av <b>primære</b> og <b>sekundære</b> kvinnelige kjønnskarakteristika (f.eks. bryster, fettfordeling)<br>• <b>Lengdevekst</b> i puberteten<br>• Deltar i <b>menstruasjonssyklusen</b>"
   },
   {
-   "q": "Overgangsalderen",
-   "a": "Tomt for follikler → østrogen og progesteron faller → <b>FSH og LH øker</b>. Tynnere slimhinner, hetetokter, osteoporose."
+   "id": 7,
+   "q": "Overgangsalderen (klimakteriet)",
+   "a": "Eggstokkene slutter å modne follikler, og <b>østrogennivået faller</b>. Det gir endringer i kjønnsorganene, for eksempel tynnere slimhinner."
   },
   {
-   "q": "Prolaktin og oksytocin",
-   "a": "<b>Prolaktin:</b> produksjon av melk. <b>Oksytocin:</b> utdriving av melk og livmorkontraksjoner."
-  },
-  {
-   "q": "Placenta (morkaken) som endokrin kjertel",
-   "a": "Lager <b>hCG</b> (holder det gule legemet i gang), senere <b>østrogen og progesteron</b>."
-  },
-  {
+   "id": 10,
    "q": "Fødselens tre faser",
-   "a": "1) <b>Åpningsfasen</b>: riene åpner livmorhalsen (cervix). 2) <b>Utdrivningsfasen</b>: barnet presses ut og fødes. 3) <b>Etterbyrdsfasen</b>: morkaken (placenta) fødes."
+   "a": "1. <b>Åpningstiden</b>: riene åpner livmorhalsen.<br>2. <b>Utdrivningstiden</b>: barnet presses ut og fødes.<br>3. <b>Etterbyrdstiden</b>: morkaken fødes."
   },
   {
+   "id": 11,
    "q": "Råmelk",
-   "a": "Første melk med mye protein, mye <b>antistoffer</b> fra mor."
+   "a": "Den første melken etter fødselen. Inneholder mye protein og mye <b>antistoffer</b>."
   }
  ],
  "deep": [

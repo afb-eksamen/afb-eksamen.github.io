@@ -1,3 +1,17 @@
-{"title":"Oversikt","flash":[
-{"q":"Forplantningens hovedoppgaver","a":"Lage og lagre <b>kjønnsceller</b>, lage <b>kjønnshormoner</b>, overføre sædceller, <b>befruktning</b>, <b>ernære og beskytte fosteret</b>, føde, lage <b>morsmelk</b>."}],
-"deep":[{"title":"Hva forplantningssystemet gjør","fig":"forplantning","body":"<ul><li>Produsere og lagre kjønnsceller</li><li>Produsere kjønnshormoner</li><li>Overføre sædceller til kvinnen</li><li>Befruktning av eggcellen</li><li>Ernære og beskytte fosteret</li><li>Fødsel</li><li>Morsmelk til det nyfødte barnet</li></ul>"}]}
+{
+ "title": "Oversikt",
+ "flash": [
+  {
+   "id": 0,
+   "q": "Forplantningsorganenes hovedoppgaver",
+   "a": "Lage og modne <b>kjønnsceller</b>, lage <b>kjønnshormoner</b>, sørge for <b>befruktning</b>, <b>ernære og beskytte fosteret</b>, <b>fødsel</b> og <b>melkeproduksjon</b>."
+  }
+ ],
+ "deep": [
+  {
+   "title": "Hva forplantningssystemet gjør",
+   "fig": "forplantning",
+   "body": "<ul><li>Produsere og lagre kjønnsceller</li><li>Produsere kjønnshormoner</li><li>Overføre sædceller til kvinnen</li><li>Befruktning av eggcellen</li><li>Ernære og beskytte fosteret</li><li>Fødsel</li><li>Morsmelk til det nyfødte barnet</li></ul>"
+  }
+ ]
+}

@@ -2,40 +2,44 @@
  "title": "Kvinnens kjønnsorganer",
  "flash": [
   {
+   "id": 0,
    "q": "Vulva",
-   "a": "Samlebetegnelse for de <b>ytre</b> kjønnsorganene.<br><br>(Omfatter store og små kjønnslepper, klitoris og åpningene til urinrøret og skjeden.)"
+   "a": "Samlebetegnelse for kvinnens <b>ytre kjønnsorganer</b>: de ytre og indre kjønnsleppene, klitoris og åpningene til urinrøret og skjeden."
   },
   {
-   "q": "Ytre og indre kjønnsorganer hos kvinnen",
-   "a": "<b>Ytre:</b> store og små kjønnslepper, klitoris. <b>Indre:</b> skjeden, livmoren (uterus), egglederne, eggstokkene (ovarium)."
+   "id": 1,
+   "q": "Kvinnens ytre og indre kjønnsorganer",
+   "a": "<b>Ytre</b>: de ytre og indre kjønnsleppene og klitoris.<br><b>Indre</b>: skjeden (vagina), livmoren (uterus), egglederne og eggstokkene (ovaria)."
   },
   {
+   "id": 2,
    "q": "Skjeden (vagina)",
-   "a": "Ca. 10 cm muskelrør til livmorhalsen (cervix). Tar imot sæd, <b>fødselskanal</b>, sur pH (3,5–4,5) beskytter."
+   "a": "Muskelrør fra vulva til livmorhalsen. Tar imot sæden og er <b>fødselskanal</b>. Den sure pH-en beskytter mot infeksjoner."
   },
   {
-   "q": "Livmorhalsen (cervix) og livmortappen",
-   "a": "Cervix (livmorhalsen) er nederste del av livmoren (uterus). <b>Livmortappen</b> (portio) er nederste del av cervix og stikker ned i skjeden."
+   "id": 3,
+   "q": "Livmorhalsen (cervix uteri) og livmortappen (portio)",
+   "a": "Livmorhalsen er den nederste delen av livmoren. Livmortappen er den nederste delen av livmorhalsen, som stikker ned i skjeden."
   },
   {
+   "id": 4,
    "q": "Livmorveggens tre lag",
-   "a": "<b>Endometriet</b> (slimhinne, egget fester seg), <b>myometriet</b> (glatt muskel, rier), <b>perimetriet</b> (bukhinne)."
+   "a": "<b>Endometriet</b>: slimhinnen, der det befruktede egget fester seg.<br><b>Myometriet</b>: glatt muskulatur, som gir rier.<br><b>Perimetriet</b>: ytterste lag (bukhinne)."
   },
   {
-   "q": "Egglederne",
-   "a": "Fra eggstokkene (ovarium) til livmoren (uterus). Fimbriene fanger egget. <b>Befruktningen</b> skjer vanligvis her."
+   "id": 7,
+   "q": "Livmoren (uterus)",
+   "a": "Hult muskelorgan i bekkenet, bak urinblæren. Her <b>fester det befruktede egget seg</b>, og <b>fosteret vokser</b>."
   },
   {
-   "q": "Eggstokkene (ovarier)",
-   "a": "Lager <b>eggceller</b>, <b>østrogen</b> og <b>progesteron</b>.<br><br>(De ligger på hver side av livmoren. Ved overgangsalderen er folliklene tomme.)"
+   "id": 5,
+   "q": "Egglederne (tubae uterinae)",
+   "a": "Går fra eggstokkene til livmoren og <b>fanger opp egget</b> ved eggløsningen. <b>Befruktningen</b> skjer vanligvis her."
   },
   {
-   "q": "Hva er uterus (livmoren)?",
-   "a": "<b>Livmoren</b>: et hult muskelorgan i bekkenet, bak urinblæren, der det befruktede egget <b>fester seg</b> og <b>fosteret vokser</b>."
-  },
-  {
-   "q": "Hvor fester det befruktede egget seg?",
-   "a": "I <b>endometriet</b> i livmoren (uterus)."
+   "id": 6,
+   "q": "Eggstokkene (ovaria)",
+   "a": "Ligger på hver side av livmoren. Lager <b>eggceller</b>, <b>østrogen</b> og <b>progesteron</b>."
   }
  ],
  "deep": [

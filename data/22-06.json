@@ -2,44 +2,59 @@
  "title": "Befruktning, morkake og svangerskap",
  "flash": [
   {
+   "id": 0,
    "q": "Hvor skjer befruktningen?",
-   "a": "Vanligvis i <b>egglederen</b>. Resultatet er en <b>zygote</b> (46 kromosomer)."
+   "a": "Vanligvis i <b>egglederen</b>. Sædcellen og eggcellen smelter sammen til en <b>zygote</b> med 46 kromosomer."
   },
   {
+   "id": 1,
    "q": "Fra zygote til implantasjon",
-   "a": "Zygoten deler seg på vei til livmoren (uterus) → <b>blastocyst</b> → fester seg i <b>endometriet</b> ca. 6–7 dager etter befruktning."
+   "a": "Zygoten deler seg mens den fraktes gjennom egglederen til livmorhulen → blir til en <b>blastocyst</b> → fester seg i <b>endometriet</b> (implantasjon), ca. en uke etter befruktningen."
   },
   {
+   "id": "n1",
+   "q": "Det gule legemet (corpus luteum)",
+   "a": "Dannes av follikkelen etter eggløsningen. Lager <b>progesteron</b> (og østrogen), som holder endometriet klart. Ved graviditet holder hCG det i gang til morkaken tar over."
+  },
+  {
+   "id": 2,
    "q": "hCG",
-   "a": "Fra den begynnende morkaken (placenta). Holder <b>det gule legemet</b> i live, så progesteron fortsetter. Graviditetstester måler hCG."
+   "a": "Hormon fra den begynnende <b>morkaken</b>. Holder <b>det gule legemet</b> i gang, så progesteron og østrogen holdes oppe. Graviditetstester påviser hCG i urinen."
   },
   {
+   "id": 3,
    "q": "Hvorfor uteblir menstruasjonen ved graviditet?",
-   "a": "<b>hCG</b> holder det gule legemet i gang, progesteron og østrogen holdes oppe, og endometriet beholdes."
+   "a": "<b>hCG</b> holder det gule legemet i gang, så progesteron og østrogen holdes oppe og endometriet ikke støtes av."
   },
   {
-   "q": "Morkakens (placenta) funksjoner",
-   "a": "<b>Gassutveksling</b>, <b>næring</b>, fjerne <b>avfall</b>, <b>hormoner</b> (hCG, østrogen, progesteron), overføre antistoffer (IgG)."
+   "id": 4,
+   "q": "Morkakens (placentas) funksjoner",
+   "a": "• <b>Gassutveksling</b> mellom morens og fosterets blod<br>• Opptak av <b>næring</b> og andre stoffer fra morens blod<br>• Utskillelse av <b>avfallsstoffer</b> fra fosterets blod<br>• Produksjon av <b>hCG og østrogener</b>"
   },
   {
-   "q": "Trimestrene",
-   "a": "<b>1.:</b> organanlegg. <b>2.:</b> organsystemene ferdige. <b>3.:</b> vekst og modning."
+   "id": 5,
+   "q": "Svangerskapets tre trimestere",
+   "a": "Til sammen ca. <b>40 uker</b>.<br><b>1. trimester</b>: anleggene til organene utvikles.<br><b>2. trimester</b>: utviklingen av organsystemene avsluttes.<br><b>3. trimester</b>: fosteret vokser, og organene modnes."
   },
   {
-   "q": "Fosterutviklingens perioder",
-   "a": "<b>Celledelingsperioden</b> → <b>embryonalperioden</b> (ca. uke 3–8) → <b>fosterperioden</b>."
-  },
-  {
+   "id": 7,
    "q": "Brystets oppbygning",
-   "a": "<b>Melkekjertler</b> (kjertellapper) med utførselsganger som munner ut i brystvorten, omgitt av fett- og bindevev."
+   "a": "<b>Melkekjertler</b> med <b>melkeganger</b> (utførselsganger) som munner ut i <b>brystvorten</b>, omgitt av fett- og bindevev."
   },
   {
+   "id": 8,
    "q": "Prolaktin",
-   "a": "Fremmer <b>produksjon</b> av brystmelk.<br><br>(Prolaktin kommer fra hypofysens forlapp og stimuleres når barnet suger.)"
+   "a": "Fra hypofysens forlapp. Stimulerer <b>produksjonen</b> av brystmelk. Øker når barnet suger."
   },
   {
-   "q": "Oksytocin",
-   "a": "<b>Utdriving</b> av melk og <b>sammentrekning av livmoren</b> (uterus). Hemmes av adrenalin (stress)."
+   "id": 9,
+   "q": "Oksytocin og amming",
+   "a": "Fra hypofysens baklapp. Gir <b>utdrivning av melken</b> (melken «løser seg ut») når barnet suger. Får også livmoren til å trekke seg sammen."
+  },
+  {
+   "id": "n2",
+   "q": "Morsmelk",
+   "a": "Dekker barnets behov for <b>næringsstoffer, vitaminer, mineraler og sporstoffer</b>, og inneholder <b>antistoffer</b> (særlig IgA) som beskytter mot infeksjoner."
   }
  ],
  "deep": [

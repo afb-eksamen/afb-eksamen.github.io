@@ -2,36 +2,49 @@
  "title": "Væskerommene og vannbalansen",
  "flash": [
   {
+   "id": 0,
    "q": "Hvor mye av kroppsvekten er vann?",
-   "a": "Ca. <b>60 %</b> (ca. 42 L hos 70 kg). Mindre hos eldre og ved mye fett, mer hos småbarn."
+   "a": "Ca. <b>60 %</b>. Andelen varierer blant annet med kjønn og alder (mindre hos eldre og ved mye fettvev, mer hos små barn)."
   },
   {
+   "id": 1,
    "q": "Intracellulærvæske",
-   "a": "Ca. <b>2/3</b> (ca. 28 L). Viktigste ion: <b>K⁺</b>."
+   "a": "Væsken <b>inne i cellene</b> (cytosol). Ca. 2/3 av kroppsvannet. Viktigste positive ion: <b>K⁺</b>."
   },
   {
+   "id": 2,
    "q": "Ekstracellulærvæske",
-   "a": "Ca. <b>1/3</b> (ca. 14 L): vevsvæske, plasma (ca. 3 L) og lymfe. Viktigste ion: <b>Na⁺</b>."
+   "a": "Væsken <b>utenfor cellene</b>: <b>vevsvæske</b>, <b>plasma</b> og <b>lymfe</b>. Ca. 1/3 av kroppsvannet. Viktigste positive ion: <b>Na⁺</b>."
   },
   {
+   "id": 3,
    "q": "Osmose",
-   "a": "Passiv transport av <b>vann</b> gjennom en <b>semipermeabel membran</b> mot stedet med <b>høyest konsentrasjon av løste stoffer</b> (høyest osmolaritet)."
+   "a": "Vann beveger seg passivt gjennom en halvgjennomtrengelig membran <b>mot siden med høyest konsentrasjon av løste stoffer</b> (høyest osmolaritet)."
   },
   {
-   "q": "Vann inn per døgn",
-   "a": "Drikke (ca. 1,5 L), mat (ca. 0,7 L), metabolsk vann (ca. 0,3 L). Totalt ca. 2,5 L."
+   "id": "n1",
+   "q": "Hvordan flytter vann seg mellom væskerommene?",
+   "a": "Vannet følger forskjeller i <b>osmotisk trykk</b> (mot høyest osmolaritet) og <b>hydrostatisk trykk</b> (fra høyt mot lavt trykk)."
   },
   {
-   "q": "Vann ut per døgn",
-   "a": "<b>Urin</b> (ca. 1,5 L), svette og fordampning fra huden, utåndingsluft, avføring."
+   "id": 4,
+   "q": "Hvordan får kroppen tilført vann?",
+   "a": "Gjennom <b>drikke</b> og <b>mat</b>, og ved at det <b>dannes vann i cellenes metabolisme</b>. Til sammen ca. 2,5 liter per døgn."
   },
   {
+   "id": 5,
+   "q": "Hvordan taper kroppen vann?",
+   "a": "Gjennom <b>urinen</b> (nyrene), <b>fordampning og svette fra huden</b>, <b>fordampning fra luftveiene</b> og i <b>avføringen</b>."
+  },
+  {
+   "id": 6,
    "q": "Hvor kan kroppen regulere vanntapet nøyaktig?",
-   "a": "I <b>nyrene</b> (ADH og aldosteron)."
+   "a": "I <b>nyrene</b>, ved hjelp av ADH og aldosteron."
   },
   {
-   "q": "Drikker rent vann: osmolariteten?",
-   "a": "<b>Synker</b> i plasma og vevsvæske.<br><br>(Vannet fortynner plasma, ADH synker, og du tisser ut overskuddet som tynn urin.)"
+   "id": 7,
+   "q": "Hva skjer med osmolariteten i blodet når du drikker mye vann?",
+   "a": "Den <b>synker</b>. Da skilles det ut mindre ADH, og overskuddet tisses ut som tynn urin."
   }
  ],
  "deep": [

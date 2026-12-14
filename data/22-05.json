@@ -2,36 +2,44 @@
  "title": "Menstruasjonssyklusen",
  "flash": [
   {
-   "q": "Syklusens lengde og dag 1",
-   "a": "Ca. <b>28 dager</b>. Dag 1 = første blødningsdag.<br><br>(Lengden varierer ofte fra 21 til 35 dager. Eggløsningen kommer ca. 14 dager før neste menstruasjon.)"
+   "id": 0,
+   "q": "Menstruasjonssyklusens lengde",
+   "a": "Ca. <b>28 dager</b>. Dag 1 er første blødningsdag. Eggløsningen kommer ca. 14 dager før neste menstruasjon."
   },
   {
-   "q": "Eggstokken (ovarium) gjennom syklusen",
-   "a": "<b>Follikkelfase</b> (dag 1–14) → <b>eggløsning</b> (ca. dag 14) → <b>lutealfase</b> (dag 15–28, gule legeme)."
+   "id": 1,
+   "q": "Eggstokken gjennom syklusen",
+   "a": "<b>Follikkelfase</b> (ca. dag 1–14): en follikkel modnes og lager østrogen.<br><b>Eggløsning</b> (ca. dag 14).<br><b>Lutealfase</b> (ca. dag 15–28): det gule legemet lager progesteron og østrogen."
   },
   {
-   "q": "Livmoren (uterus) gjennom syklusen",
-   "a": "<b>Menstruasjon</b> (1–5) → <b>proliferasjonsfase</b> (østrogen bygger opp) → <b>sekresjonsfase</b> (progesteron klargjør)."
+   "id": 2,
+   "q": "Livmoren gjennom syklusen",
+   "a": "<b>Menstruasjonsblødning</b> (ca. dag 1–5): endometriet støtes av.<br><b>Proliferasjonsfase</b>: østrogen bygger opp endometriet.<br><b>Sekresjonsfase</b>: progesteron gjør endometriet klart for et befruktet egg."
   },
   {
+   "id": 3,
    "q": "Hva utløser eggløsningen?",
-   "a": "Mye østrogen gir en kraftig <b>LH-topp</b>.<br><br>(Dette er positiv tilbakekobling: høyt østrogen øker LH i stedet for å hemme det.)"
+   "a": "Høyt østrogennivå gir en kraftig <b>LH-topp</b> (positiv tilbakekobling)."
   },
   {
+   "id": 4,
    "q": "Når er progesteron høyest?",
-   "a": "I <b>lutealfasen</b> (fra det gule legemet)."
+   "a": "I <b>lutealfasen</b>, når det gule legemet lager progesteron."
   },
   {
+   "id": 5,
    "q": "Når øker østrogen?",
-   "a": "<b>Fram mot eggløsningen.</b><br><br>(Den voksende follikkelen lager mer og mer østrogen, som bygger opp endometriet.)"
+   "a": "Fram mot <b>eggløsningen</b>, fordi den voksende follikkelen lager mer og mer østrogen."
   },
   {
+   "id": 6,
    "q": "Hvorfor kommer menstruasjonen?",
-   "a": "Uten befruktning dør det gule legemet, <b>progesteron og østrogen faller</b>, og endometriet støtes av."
+   "a": "Uten befruktning går det gule legemet til grunne, <b>progesteron og østrogen faller</b>, og endometriet støtes av."
   },
   {
-   "q": "Felle: Avstøtes myometriet ved menstruasjon?",
-   "a": "Nei, <b>endometriet</b>.<br><br>(Det er slimhinnen (endometriet) som støtes av. Myometriet er muskellaget som trekker seg sammen og gir menstruasjonssmerter.)"
+   "id": 7,
+   "q": "Hvilket lag støtes av ved menstruasjon?",
+   "a": "<b>Endometriet</b> (slimhinnen). Myometriet er muskellaget."
   }
  ],
  "deep": [

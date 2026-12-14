@@ -2,48 +2,54 @@
  "title": "Acidose, alkalose og regulering av pH",
  "flash": [
   {
+   "id": 0,
    "q": "Acidose og alkalose",
-   "a": "<b>Acidose:</b> pH under 7,35. <b>Alkalose:</b> pH over 7,45."
+   "a": "<b>Acidose</b>: for mye syre i blodet, pH <b>under 7,35</b>.<br><b>Alkalose</b>: for mye base i blodet, pH <b>over 7,45</b>."
   },
   {
+   "id": 1,
    "q": "Respiratorisk acidose",
-   "a": "For lite ventilasjon → CO₂ hoper seg opp. F.eks. KOLS, opioidoverdose."
+   "a": "Acidose fordi man <b>puster for lite</b> (hypoventilering), så CO₂ hoper seg opp. For eksempel ved alvorlig lungesykdom."
   },
   {
+   "id": 2,
    "q": "Respiratorisk alkalose",
-   "a": "Hyperventilering → for mye CO₂ ut. F.eks. panikkanfall."
+   "a": "Alkalose fordi man <b>puster for mye</b> (hyperventilering), så for mye CO₂ pustes ut. For eksempel ved panikk."
   },
   {
+   "id": 3,
    "q": "Metabolsk acidose",
-   "a": "Syrer hoper seg opp eller tap av HCO₃⁻. F.eks. ketoacidose, melkesyre, nyresvikt, diaré."
+   "a": "Acidose som <b>ikke skyldes pusten</b>: syrer hoper seg opp eller kroppen taper HCO₃⁻. For eksempel ketoacidose ved diabetes eller nyresvikt."
   },
   {
+   "id": 4,
    "q": "Metabolsk alkalose",
-   "a": "Tap av syre eller tilført base. F.eks. mye oppkast."
+   "a": "Alkalose som <b>ikke skyldes pusten</b>: kroppen taper syre eller får for mye base. For eksempel ved mye oppkast."
   },
   {
-   "q": "Tre forsvarslinjer for pH",
-   "a": "<b>Buffere</b> (sekunder), <b>lungene</b> (minutter), <b>nyrene</b> (timer–døgn)."
+   "id": 5,
+   "q": "Hva holder pH i blodet stabil?",
+   "a": "<b>Buffersystemer</b> i blodet (sekunder), <b>lungene</b> (minutter) og <b>nyrene</b> (timer til døgn)."
   },
   {
-   "q": "Lungene ved metabolsk acidose",
-   "a": "<b>Økt ventilasjon</b> → mer CO₂ ut → pH stiger.<br><br>(Dette kalles respiratorisk kompensasjon, f.eks. den dype Kussmaul-pusten ved ketoacidose.)"
+   "id": 6,
+   "q": "Lungene ved metabolsk acidose og alkalose",
+   "a": "<b>Acidose</b>: ventilasjonen <b>øker</b>, mer CO₂ fjernes, og pH stiger.<br><b>Alkalose</b>: ventilasjonen <b>reduseres</b>, mindre CO₂ fjernes, og pH synker."
   },
   {
+   "id": 7,
    "q": "Nyrene ved acidose",
-   "a": "<b>Mer H⁺</b> sekreres (sur urin) og <b>HCO₃⁻ tilføres blodet</b>."
+   "a": "Sekrerer <b>mer H⁺</b> til urinen og danner <b>HCO₃⁻</b> som tilføres blodet."
   },
   {
+   "id": 8,
    "q": "Nyrene ved alkalose",
-   "a": "<b>Mindre H⁺</b> sekreres, <b>mer HCO₃⁻</b> skilles ut i urinen."
+   "a": "Sekrerer <b>mindre H⁺</b>, og <b>mer HCO₃⁻</b> skilles ut med urinen."
   },
   {
-   "q": "Økt CO₂ i blodet gir…",
-   "a": "<b>Redusert pH.</b><br><br>(CO₂ + H₂O → H₂CO₃ → H⁺ + HCO₃⁻. Mer H⁺ gir lavere pH.)"
-  },
-  {
+   "id": 10,
    "q": "Hvorfor puster en pasient med ketoacidose dypt og raskt?",
-   "a": "Metabolsk acidose stimulerer kjemoreseptorene → økt ventilasjon → mer CO₂ ut → pH stiger."
+   "a": "Metabolsk acidose stimulerer kjemoreseptorene → ventilasjonen øker → mer CO₂ pustes ut → pH stiger mot normalt."
   }
  ],
  "deep": [

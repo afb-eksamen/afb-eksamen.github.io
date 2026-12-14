@@ -14,12 +14,12 @@
   {
    "id": "n1",
    "q": "Hva er det gule legemet (corpus luteum), og hva er funksjonen?",
-   "a": "Dannes av follikkelen etter eggløsningen. Lager <b>progesteron</b> (og østrogen), som holder endometriet klart. Ved graviditet holder hCG det i gang til morkaken tar over."
+   "a": "Dannes av follikkelen etter eggløsningen. Lager <b>progesteron</b> (og østrogen), som holder endometriet klart (tykt, med mye blodårer og kjertler, så et befruktet egg kan feste seg og få næring). Ved graviditet holder hCG det gule legemet i gang (hindrer at det går til grunne, så det fortsetter å lage progesteron og østrogen) til morkaken tar over."
   },
   {
    "id": 2,
    "q": "Hva er hCG, hvor kommer det fra, og hva gjør det?",
-   "a": "Hormon fra den begynnende <b>morkaken</b>. Holder <b>det gule legemet</b> i gang, så progesteron og østrogen holdes oppe. Graviditetstester påviser hCG i urinen."
+   "a": "Hormon fra den begynnende <b>morkaken</b>. Holder <b>det gule legemet</b> i gang (hindrer at det går til grunne etter ca. to uker, slik det ellers gjør), så progesteron og østrogen holdes oppe og endometriet ikke støtes av. Graviditetstester påviser hCG i urinen."
   },
   {
    "id": 3,
@@ -61,7 +61,7 @@
   {
    "title": "Fra befruktning til morkake",
    "fig": "befruktning",
-   "body": "<p>Eggløsning → befruktning i egglederen → zygote → blastocyst → implantasjon i endometriet. Morkaken lager <b>hCG</b>, som holder det gule legemet i gang til morkaken overtar.</p><p class='trap'>Implantasjonen skjer i <b>endometriet</b>, ikke i myometriet. Zygoten har <b>46</b> kromosomer.</p>"
+   "body": "<p>Eggløsning → befruktning i egglederen → zygote → blastocyst → implantasjon i endometriet. Morkaken lager <b>hCG</b>, som holder det gule legemet i gang (hindrer at det går til grunne) til morkaken overtar.</p><p class='trap'>Implantasjonen skjer i <b>endometriet</b>, ikke i myometriet. Zygoten har <b>46</b> kromosomer.</p>"
   },
   {
    "title": "Fødsel og amming",

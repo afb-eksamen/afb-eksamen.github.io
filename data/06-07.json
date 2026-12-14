@@ -2,48 +2,49 @@
  "title": "Hjernens deler",
  "flash": [
   {
+   "id": 0,
    "q": "Storhjernen (cerebrum)",
    "a": "Øverst og størst. <b>Bevisste funksjoner</b>: tanker, språk, sanser, viljestyrte bevegelser. Halvdelene bundet av <b>corpus callosum</b> (hjernebjelken)."
   },
   {
+   "id": 1,
    "q": "Mellomhjernen (diencephalon)",
    "a": "Midt i hjernen. Inneholder <b>talamus og hypotalamus</b>."
   },
   {
+   "id": 2,
    "q": "Hjernestammens deler (ovenfra)",
    "a": "<b>Mesencephalon</b> (midthjernen), <b>pons</b>, <b>medulla oblongata</b> (den forlengede marg)."
   },
   {
+   "id": 3,
    "q": "Hjernestammens funksjoner",
    "a": "Forbindelse ryggmarg–hjerne, <b>søvn og våkenhet</b>, <b>blodtrykk</b> (sirkulasjonssenteret), <b>respirasjon</b>, reflekser."
   },
   {
-   "q": "Hvor ligger hjernestammen i forhold til lillehjernen (cerebellum)?",
-   "a": "<b>Ventralt</b> (foran)."
-  },
-  {
+   "id": 5,
    "q": "Lillehjernen (cerebellum)",
    "a": "<b>Koordinerte bevegelser og balanse.</b> Sammenligner planlagt med faktisk bevegelse."
   },
   {
+   "id": 6,
    "q": "Talamus",
    "a": "<b>Koplingsstasjon</b>: nesten alle sanseimpulser (unntatt lukt) har synapse her før hjernebarken."
   },
   {
+   "id": 7,
    "q": "Hypotalamus",
    "a": "Samordner nerve- og hormonsystem: <b>autonome</b> nervesystem, hypofysen, <b>temperatur</b>, <b>osmolaritet og tørst</b>, sult, seksualatferd."
   },
   {
+   "id": 8,
    "q": "Basalgangliene",
    "a": "Grå substans dypt i storhjernen (cerebrum): <b>planlegging av bevegelser</b>. Dopamin, Parkinson."
   },
   {
+   "id": 9,
    "q": "Bindeledd mellom medulla spinalis (ryggmargen) og cerebrum (storhjernen)",
    "a": "<b>Hjernestammen.</b><br><br>(Hjernestammen består av mesencephalon, pons og medulla oblongata, og alle baner opp og ned går gjennom den.)"
-  },
-  {
-   "q": "Hjerneslag: to typer",
-   "a": "<b>Hjerneinfarkt</b> (propp, vanligst) og <b>hjerneblødning</b>. FAST: Fjes, Arm, Språk, Tid."
   }
  ],
  "deep": [

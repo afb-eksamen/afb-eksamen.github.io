@@ -2,52 +2,69 @@
  "title": "Nervecellen og nerveimpulsen",
  "flash": [
   {
+   "id": "n1",
+   "q": "Nervecellens (nevronets) oppbygning",
+   "a": "<b>Dendritter</b>: korte utløpere som mottar signaler.<br><b>Cellekropp</b>: med cellekjernen.<br><b>Akson</b> (nervefiber): lang utløper som leder impulsen bort fra cellekroppen.<br><b>Nerveender</b>: danner synapser med neste celle."
+  },
+  {
+   "id": "n2",
+   "q": "Aksjonspotensial",
+   "a": "Et kortvarig elektrisk signal som oppstår i nerve- og muskelceller når ladede ioner strømmer gjennom cellemembranen.<br>Na⁺ strømmer inn (depolarisering), og deretter K⁺ ut (repolarisering).<br>Signalet ledes langs aksonet som en nerveimpuls."
+  },
+  {
+   "id": 0,
    "q": "Dendritter",
    "a": "Korte utløpere som <b>mottar</b> stimulerende eller hemmende signaler."
   },
   {
+   "id": 1,
    "q": "Akson",
    "a": "Lang utløper som <b>leder aksjonspotensialet bort fra cellekroppen</b>."
   },
   {
-   "q": "Hilus (aksonhaugen)",
-   "a": "Der signalene <b>summeres</b> og det avgjøres om et aksjonspotensial sendes."
+   "id": 2,
+   "q": "Aksonhaugen",
+   "a": "Overgangen mellom cellekroppen og aksonet. Her <b>summeres</b> signalene, og det avgjøres om et aksjonspotensial sendes videre."
   },
   {
+   "id": 3,
    "q": "Hvilemembranpotensial og terskel",
    "a": "Hvile ca. <b>−70 mV</b>. Terskel ca. <b>−55 mV</b>.<br><br>(Når depolariseringen når terskelen, utløses et aksjonspotensial (alt eller intet).)"
   },
   {
+   "id": 4,
    "q": "Depolarisering",
    "a": "Spenningsstyrte <b>Na⁺-kanaler</b> åpnes, Na⁺ strømmer inn, innsiden blir positiv (ca. +30 mV)."
   },
   {
+   "id": 5,
    "q": "Repolarisering",
    "a": "Trege <b>K⁺-kanaler</b> åpnes, K⁺ strømmer ut, innsiden blir negativ igjen."
   },
   {
+   "id": 6,
    "q": "Refraktærperioden",
    "a": "Kort periode under og rett etter et aksjonspotensial der et nytt ikke kan utløses (Na⁺-kanalene er inaktivert). Hindrer at impulsen går baklengs."
   },
   {
+   "id": 7,
    "q": "«Alt eller intet»",
    "a": "Aksjonspotensialet er alltid like stort. Sterkere stimulus gir <b>høyere frekvens</b>, ikke større impuls."
   },
   {
+   "id": 8,
    "q": "Myelinets funksjon",
    "a": "<b>Isolerer aksonet</b>, impulsen hopper mellom <b>Ranviers innsnøringer</b> (saltatorisk ledning): raskere (opptil 100 m/s) og sparer energi."
   },
   {
+   "id": 9,
    "q": "Hvem lager myelin i PNS og CNS?",
    "a": "<b>Schwanns celler</b> (PNS) og <b>oligodendrocytter</b> (CNS)."
   },
   {
+   "id": 10,
    "q": "Hvorfor kjenner man berøring før smerte når man slår tåen?",
    "a": "Mange smertefibrer er <b>umyeliniserte</b> og leder saktere."
-  },
-  {
-   "q": "Multippel sklerose (MS)",
-   "a": "Myelinet i CNS angripes → dårligere nerveledning."
   }
  ],
  "deep": [

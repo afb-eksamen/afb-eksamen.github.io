@@ -2,60 +2,69 @@
  "title": "Synapser og nevrotransmittere",
  "flash": [
   {
+   "id": 0,
    "q": "Hva er en synapse?",
    "a": "Kontaktpunkt der en nervecelle overfører signalet <b>kjemisk</b> til en nervecelle, muskelcelle eller kjertelcelle."
   },
   {
+   "id": 1,
    "q": "Synapsens tre deler",
    "a": "<b>Presynaptisk membran</b> → <b>synapsespalte</b> → <b>postsynaptisk membran</b> (med reseptorer)."
   },
   {
+   "id": 2,
    "q": "Hva strømmer inn i nerveenden når aksjonspotensialet kommer?",
    "a": "<b>Ca²⁺</b> (kalsiumioner)."
   },
   {
+   "id": 3,
    "q": "Hvordan frigjøres nevrotransmitteren?",
    "a": "Vesikler tømmes ved <b>eksocytose</b>.<br><br>(Ca²⁺ strømmer inn i nerveenden og får vesiklene til å smelte sammen med membranen og tømme ut signalstoffet.)"
   },
   {
+   "id": "n1",
+   "q": "Signaloverføring i en kjemisk synapse steg for steg",
+   "a": "1. Aksjonspotensialet når <b>nerveenden</b>, og Ca²⁺ strømmer inn.<br>2. <b>Vesikler</b> med nevrotransmitter tømmes ut i synapsespalten ved <b>eksocytose</b>.<br>3. Nevrotransmitteren <b>diffunderer</b> over synapsespalten.<br>4. Den <b>binder seg til reseptorer</b> på den postsynaptiske membranen.<br>5. <b>Ionekanaler åpnes</b> i den postsynaptiske cellen."
+  },
+  {
+   "id": 4,
    "q": "Stimulerende vs. hemmende synapse",
    "a": "<b>Stimulerende:</b> Na⁺ inn → depolarisering. <b>Hemmende:</b> Cl⁻ inn eller K⁺ ut → hyperpolarisering."
   },
   {
+   "id": 5,
    "q": "Hvordan fjernes nevrotransmitteren?",
    "a": "<b>Enzymatisk nedbrytning</b> (f.eks. acetylkolinesterase), <b>gjenopptak</b> eller diffunderer bort."
   },
   {
+   "id": 6,
    "q": "Acetylkolin",
    "a": "Motorisk nerve → <b>skjelettmuskel</b>, det <b>parasympatiske</b> systemet, hukommelse."
   },
   {
+   "id": 7,
    "q": "Noradrenalin",
    "a": "Det <b>sympatiske</b> systemet mot målorganene. Våkenhet."
   },
   {
+   "id": 8,
    "q": "Dopamin",
    "a": "<b>Basalgangliene</b> (mangler ved Parkinson) og belønningssystemet."
   },
   {
+   "id": 9,
    "q": "Serotonin",
    "a": "Humør, søvn, smertehemming.<br><br>(Lavt serotonin er knyttet til depresjon. Mange antidepressiva (SSRI) øker serotoninet i synapsene.)"
   },
   {
+   "id": 10,
    "q": "Endorfiner",
    "a": "Kroppens egne morfinliknende stoffer: <b>demper smerte</b>."
   },
   {
-   "q": "Glutamat og GABA",
-   "a": "<b>Glutamat:</b> viktigste stimulerende i CNS. <b>GABA:</b> viktigste hemmende."
-  },
-  {
+   "id": 12,
    "q": "Nevrotransmitter i det sympatiske systemet mot målcellene",
    "a": "<b>Noradrenalin.</b><br><br>(Parasympatikus bruker acetylkolin. Unntak: til svettekjertlene bruker også sympatikus acetylkolin.)"
-  },
-  {
-   "q": "Myasthenia gravis",
-   "a": "Antistoffer ødelegger <b>acetylkolinreseptorene</b> i nevromuskulære synapser → muskelsvakhet."
   }
  ],
  "deep": [

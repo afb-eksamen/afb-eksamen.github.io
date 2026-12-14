@@ -2,38 +2,37 @@
  "title": "Gliaceller, grå og hvit substans",
  "flash": [
   {
+   "id": 0,
    "q": "Astrocytter",
    "a": "CNS: støtte, næring, kontrollerer ioner, fjerner nevrotransmittere, del av <b>blod-hjerne-barrieren</b>."
   },
   {
+   "id": 1,
    "q": "Oligodendrocytter",
    "a": "Lager <b>myelin i CNS</b>.<br><br>(Én oligodendrocytt kan lage myelin rundt flere aksoner. Ved MS angripes dette myelinet.)"
   },
   {
+   "id": 2,
    "q": "Mikroglia",
    "a": "<b>Immunceller i CNS</b>, fagocytterer som makrofager."
   },
   {
-   "q": "Ependymceller",
-   "a": "Kler ventriklene, lager <b>cerebrospinalvæske</b>.<br><br>(De kler ventriklene og sentralkanalen, og er en del av plexus choroideus.)"
-  },
-  {
+   "id": 4,
    "q": "Schwanns celler",
    "a": "Lager <b>myelin i PNS</b>.<br><br>(Én Schwann-celle myeliniserer én bit av ett akson. Perifere nerver kan derfor vokse ut igjen etter skade.)"
   },
   {
-   "q": "Satellittceller",
-   "a": "Støtte rundt cellekropper i ganglier (PNS)."
-  },
-  {
+   "id": 6,
    "q": "Grå substans",
    "a": "<b>Cellekropper, dendritter og synapser.</b> Ytterst i hjernen (barken), innerst i ryggmargen (sommerfugl)."
   },
   {
+   "id": 7,
    "q": "Hvit substans",
    "a": "<b>Myeliniserte aksoner.</b> Innerst i hjernen, ytterst i ryggmargen."
   },
   {
+   "id": 8,
    "q": "Nevn to funksjoner til gliacellene",
    "a": "Lage <b>myelin</b>, ernære og støtte nervecellene, del av <b>blod-hjerne-barrieren</b>, fagocytose (mikroglia), lage cerebrospinalvæske."
   }

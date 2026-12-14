@@ -2,44 +2,54 @@
  "title": "Hinner, cerebrospinalvæske og blod-hjerne-barrieren",
  "flash": [
   {
+   "id": 0,
    "q": "Hjernehinnene fra utsiden og inn",
    "a": "<b>Dura mater</b> (den harde hjernehinnen) → <b>araknoidea</b> (spindelvevshinnen) → <b>pia mater</b> («DAP»)."
   },
   {
+   "id": 1,
    "q": "Hva er den innerste hinnen?",
    "a": "<b>Pia mater</b> (den bløte hjernehinnen)."
   },
   {
+   "id": 2,
    "q": "Epiduralrommet",
    "a": "Mellom <b>knokkelen (kraniet/virvlene) og dura mater</b> (den harde hjernehinnen). Her settes epiduralbedøvelse."
   },
   {
+   "id": 3,
    "q": "Subduralrommet",
    "a": "Mellom <b>dura og araknoidea</b> (spindelvevshinnen)."
   },
   {
+   "id": 4,
    "q": "Hvor er cerebrospinalvæsken?",
    "a": "I ventriklene, sentralkanalen og <b>subaraknoidalrommet</b> (mellom araknoidea og pia mater)."
   },
   {
+   "id": 5,
    "q": "Hvor dannes cerebrospinalvæsken?",
    "a": "I <b>plexus choroideus</b> (årefletningen) i ventriklene, ca. 0,5 L i døgnet. Gjenopptas til venene i dura."
   },
   {
+   "id": 6,
    "q": "Cerebrospinalvæskens funksjoner",
    "a": "<b>Støtdemping</b> (hjernen flyter), <b>ernæring</b> og <b>volumbuffer</b>."
   },
   {
+   "id": 7,
    "q": "Blod-hjerne-barrierens oppbygning",
-   "a": "<b>Tight junctions</b> mellom endotelcellene i hjernekapillærene + <b>astrocyttenes endeføtter</b>."
+   "a": "<b>Tette forbindelser mellom endotelcellene</b> i hjernens kapillærer, og <b>utløpere fra gliaceller</b> (astrocytter) som omgir kapillærveggen."
   },
   {
+   "id": 8,
    "q": "Hva slipper gjennom blod-hjerne-barrieren?",
-   "a": "<b>O₂, CO₂ og fettløselige stoffer</b> (alkohol, narkosemidler) diffunderer. <b>Vannløselige</b> (glukose) trenger transportproteiner."
+   "a": "<b>Fettløselige</b> stoffer, som O₂ og CO₂ (og f.eks. alkohol), diffunderer over.<br><b>Vannløselige</b> stoffer kan ikke diffundere over. Glukose slipper inn med transportproteiner."
   },
   {
+   "id": 9,
    "q": "Blod-hjerne-barrierens funksjon",
-   "a": "<b>Beskytter hjernen</b>: hindrer uønskede stoffer, mikrober og store molekyler i å komme inn."
+   "a": "<b>Hindrer uønskede stoffer</b> (og mikrober) i å komme inn i hjernevevet."
   }
  ],
  "deep": [

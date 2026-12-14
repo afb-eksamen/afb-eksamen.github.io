@@ -2,38 +2,47 @@
  "title": "DNA og ATP",
  "flash": [
   {
+   "id": 0,
    "q": "Hva består et nukleotid av?",
    "a": "<b>Fosfatgruppe + sukker (deoksyribose) + nitrogenbase.</b>"
   },
   {
+   "id": 1,
    "q": "Hvilke fire baser finnes i DNA?",
    "a": "<b>Adenin (A), tymin (T), guanin (G), cytosin (C).</b>"
   },
   {
+   "id": 2,
    "q": "Hvordan parer basene seg?",
    "a": "<b>A–T og G–C</b> (komplementære baser)."
   },
   {
+   "id": 3,
    "q": "Hvordan ser DNA ut?",
    "a": "To tråder i en <b>dobbel helix</b>, som en vridd stige: sukker og fosfat er sidene, baseparene trinnene."
   },
   {
+   "id": 4,
    "q": "Hva er et gen?",
    "a": "Et område av DNA som er <b>oppskriften på ett bestemt protein</b>."
   },
   {
-   "q": "Hva bestemmer rekkefølgen av basene?",
-   "a": "Rekkefølgen av <b>aminosyrer</b> i proteinet.<br><br>(Tre baser (ett kodon) koder for én aminosyre. Endres en base (mutasjon), kan proteinet bli feil.)"
+   "id": 5,
+   "q": "Hva bestemmer rekkefølgen av aminosyrer i et protein?",
+   "a": "<b>Rekkefølgen av basene</b> i genet. Tre baser (ett kodon) koder for én aminosyre. Endres en base (mutasjon), kan proteinet bli feil."
   },
   {
+   "id": 6,
    "q": "Hva er ATP?",
    "a": "Cellens <b>energibærer</b> («valuta»). ATP → ADP + fosfat frigjør energi."
   },
   {
+   "id": 7,
    "q": "Hva brukes energien fra ATP til?",
    "a": "Muskelkontraksjon, aktiv transport (Na⁺-K⁺-pumpen), oppbygging av stoffer, nerveimpulser."
   },
   {
+   "id": 8,
    "q": "Felle: Produserer ATP energi?",
    "a": "Nei, ATP er en <b>energitransportør</b>. Energien kommer fra nedbrytning av næringsstoffer."
   }

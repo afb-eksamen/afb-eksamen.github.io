@@ -2,40 +2,34 @@
  "title": "Ryggsøylen",
  "flash": [
   {
+   "id": 0,
    "q": "Lordose og kyfose",
    "a": "<b>Lordose</b> (bue fram): nakke og korsrygg. <b>Kyfose</b> (bue bak): brystrygg og korsbein (sacrum). Gir fjæring og balanse."
   },
   {
-   "q": "Skoliose",
-   "a": "Sideveis krumning av ryggsøylen.<br><br>(Sees ofte som skjeve skuldre eller hofter. Oppdages gjerne i ungdomstiden.)"
-  },
-  {
+   "id": 2,
    "q": "Ryggvirvelens deler",
    "a": "<b>Virvellegeme</b> (bærer vekt), <b>virvelbue</b>, <b>virvelhull</b>, <b>ryggtagg</b> (bak), <b>tverrtagger</b> (sider), <b>leddtagger</b>."
   },
   {
+   "id": 3,
    "q": "Virvelkanalen",
    "a": "Virvelhullene oppå hverandre. Her ligger <b>ryggmargen</b>."
   },
   {
+   "id": 4,
    "q": "Hvor kommer spinalnervene ut?",
    "a": "Gjennom <b>mellomvirvelhullene</b>.<br><br>(Ved prolaps kan skiven trykke på nerveroten her, f.eks. isjias.)"
   },
   {
+   "id": 5,
    "q": "Mellomvirvelskiven",
    "a": "Ytre <b>bruskring av fiberbrusk</b> (anulus fibrosus) og <b>bløt kjerne</b> (nucleus pulposus)."
   },
   {
+   "id": 6,
    "q": "Mellomvirvelskivens funksjoner",
    "a": "<b>Bevegelighet</b>, <b>begrenser</b> bevegelse (beskytter nerver), <b>fjæring og støtdemping</b>."
-  },
-  {
-   "q": "Prolaps",
-   "a": "Bruskringen sprekker, kjernen presses ut og kan trykke på en nerverot (isjias)."
-  },
-  {
-   "q": "Hva er foramina intervertebralia?",
-   "a": "Åpningene mellom to virvler på hver side, der <b>spinalnervene</b> går ut. En prolaps kan klemme nerveroten her."
   }
  ],
  "deep": [

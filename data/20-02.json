@@ -2,58 +2,52 @@
  "title": "Beinvev: oppbygning, vekst og vedlikehold",
  "flash": [
   {
+   "id": 0,
    "q": "Osteoblaster",
    "a": "<b>Bygger</b> nytt beinvev.<br><br>(Viktige ved vekst og når et brudd gror. Belastning stimulerer dem.)"
   },
   {
+   "id": 1,
    "q": "Osteoklaster",
    "a": "<b>Bryter ned</b> beinvev (frigjør Ca²⁺)."
   },
   {
+   "id": 2,
    "q": "Osteocytter",
    "a": "<b>Vedlikeholder</b> beinvevet, sitter inne i beinet."
   },
   {
-   "q": "Beinvevets grunnsubstans",
-   "a": "Ca. <b>50 % mineraler</b> (kalsium og fosfat), 25 % organisk (kollagen), 25 % vann."
-  },
-  {
-   "q": "Kondral og desmal ossifikasjon",
-   "a": "<b>Kondral:</b> brusk erstattes av bein (rørknokler). <b>Desmal:</b> direkte fra bindevev (flate skallebein, kragebein)."
-  },
-  {
+   "id": 5,
    "q": "Remodellering",
    "a": "Beinet bygges om hele tiden. <b>Belastning</b> gir sterkere bein, <b>inaktivitet</b> svakere."
   },
   {
+   "id": 6,
    "q": "Typer knokler",
    "a": "<b>Rørknokler</b> (femur, humerus), <b>korte</b> (håndrot, fotrot), <b>uregelmessige</b> (virvler), <b>flate</b> (sternum, ribbein, skallebein, hoftebein, scapula)."
   },
   {
+   "id": 7,
    "q": "Rørknokkelens deler",
    "a": "<b>Epifyse</b> (spongiøst), <b>epifyseskive</b>, <b>diafyse</b> (kompakt rundt marghule), <b>periost</b>, <b>leddbrusk</b>."
   },
   {
+   "id": 8,
    "q": "Hvor skjer lengdeveksten?",
    "a": "I <b>epifyseskivene</b>, til de lukkes etter puberteten."
   },
   {
+   "id": 9,
    "q": "Periost",
    "a": "Beinhinnen: blodårer, nerver, <b>mange smertereseptorer</b>. Her skjer <b>tykkelsesveksten</b>."
   },
   {
+   "id": 10,
    "q": "Hvor er rød beinmarg hos voksne?",
    "a": "I <b>spongiøst bein</b>, mest i <b>flate knokler</b>.<br><br>(F.eks. bekken, brystbein, ribbein og virvler. Hos barn finnes rød beinmarg også i rørknoklene.)"
   },
   {
-   "q": "Bruskvev",
-   "a": "Slitesterkt <b>støttevev</b> av bruskceller i en fast, elastisk grunnsubstans. Har <b>ingen blodårer</b>, får næring ved diffusjon og <b>gror derfor dårlig</b>."
-  },
-  {
-   "q": "Osteoporose",
-   "a": "Lav, porøs beinmasse. <b>Ingen symptomer før brudd</b> (håndledd, hofte, kompresjonsbrudd i virvler)."
-  },
-  {
+   "id": 13,
    "q": "Rød og gul beinmarg",
    "a": "<b>Rød:</b> lager blodceller, ligger i spongiøst bein (hos voksne i bekken, ribbein, sternum og virvler).<br><b>Gul:</b> mest fett, fyller marghulen i rørknoklene hos voksne."
   }

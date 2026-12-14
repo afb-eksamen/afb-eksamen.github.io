@@ -2,14 +2,17 @@
  "title": "Skjelettets funksjoner og deler",
  "flash": [
   {
+   "id": 0,
    "q": "Skjelettets funksjoner",
    "a": "<b>Reisverk</b>, <b>beskytter</b> organer, <b>bevegelse</b>, <b>lager blodceller</b> (rød beinmarg), <b>minerallager</b> (Ca²⁺, fosfat)."
   },
   {
+   "id": 1,
    "q": "Ryggsøylen",
    "a": "<b>7 halsvirvler</b> (C1 atlas, C2 axis), <b>12 brystvirvler</b>, <b>5 lendevirvler</b>, korsbeinet (os sacrum), halebeinet (os coccygis)."
   },
   {
+   "id": 2,
    "q": "Hva heter femur på norsk?",
    "a": "<b>Lårbeinet</b>."
   },
@@ -29,6 +32,7 @@
    "a": "<b>Skulderbladet</b>."
   },
   {
+   "id": 6,
    "q": "Hva heter radius på norsk, og hvor ligger den?",
    "a": "<b>Spolebeinet</b>. Ligger på tommelsiden av underarmen."
   },
@@ -38,6 +42,7 @@
    "a": "<b>Albuebeinet</b>. Ligger på lillefingersiden av underarmen."
   },
   {
+   "id": 8,
    "q": "Hva heter tibia på norsk, og hvor ligger den?",
    "a": "<b>Skinnebeinet</b>. Ligger medialt (innerst) i leggen og bærer mesteparten av vekten."
   },
@@ -47,6 +52,7 @@
    "a": "<b>Leggbeinet</b>. Ligger lateralt (ytterst) i leggen."
   },
   {
+   "id": 10,
    "q": "Hva heter sternum på norsk?",
    "a": "<b>Brystbeinet</b>."
   },
@@ -71,6 +77,7 @@
    "a": "<b>Overkjeven</b>."
   },
   {
+   "id": 15,
    "q": "Os coxae (hoftebeinet)",
    "a": "Hoftebeinet: <b>os ilium</b> (tarmbeinet), <b>os ischii</b> (sittebeinet), <b>os pubis</b> (skambeinet). Møtes i symfysen."
   },
@@ -90,6 +97,7 @@
    "a": "<b>Skambeinet</b>."
   },
   {
+   "id": 19,
    "q": "Hva heter patella på norsk?",
    "a": "<b>Kneskjellet</b>."
   },
@@ -104,10 +112,12 @@
    "a": "<b>Hælbeinet</b>."
   },
   {
+   "id": 22,
    "q": "Karpalknokler",
-   "a": "8 håndrotsknokler. Karpaltunnelen med n. medianus (midtnerven) på håndflatesiden."
+   "a": "<b>Håndrotsknoklene</b>: 8 små knokler mellom underarmen og mellomhåndsknoklene."
   },
   {
+   "id": 23,
    "q": "Hva heter collum femoris på norsk?",
    "a": "<b>Lårhalsen</b>. Ligger lateralt for lårbeinshodet."
   },
@@ -117,6 +127,7 @@
    "a": "<b>Lårbeinshodet</b>."
   },
   {
+   "id": 25,
    "q": "Hvilken knokkel ligger mellom hofte og kne?",
    "a": "<b>Femur</b> (lårbeinet)."
   },
@@ -136,18 +147,22 @@
    "a": "<b>Humerus</b> (overarmsbeinet)."
   },
   {
+   "id": 29,
    "q": "Retning: radius (spolebeinet) vs. humerus (overarmsbeinet), clavicula (kragebeinet) vs. sternum (brystbeinet)",
    "a": "Radius (spolebeinet) ligger <b>distalt</b> for humerus (overarmsbeinet). Clavicula (kragebeinet) ligger <b>superiort</b> for sternum (brystbeinet) og <b>ventralt</b> for columna (ryggsøylen)."
   },
   {
+   "id": 30,
    "q": "Hvilke knokler er det i hånden?",
    "a": "<b>Karpaler</b> (håndrotsknokler), <b>metakarpaler</b> (mellomhåndsknokler) og <b>falanger</b> (fingerknokler)."
   },
   {
+   "id": 31,
    "q": "Hvilke knokler er det i foten?",
    "a": "<b>Tarsaler</b> (fotrotsknokler, blant annet talus og calcaneus), <b>metatarsaler</b> (mellomfotsknokler) og <b>tåfalanger</b>."
   },
   {
+   "id": 32,
    "q": "Hva er os zygomaticum?",
    "a": "<b>Kinnbeinet</b>, under øyehulen. Det danner kinnet."
   }

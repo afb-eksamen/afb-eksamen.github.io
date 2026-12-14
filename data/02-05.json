@@ -2,46 +2,57 @@
  "title": "Cellens energiomsetning",
  "flash": [
   {
+   "id": 0,
    "q": "Hvilke næringsstoffer kan cellen bruke til å lage ATP?",
    "a": "<b>Glukose, fettsyrer, aminosyrer</b> (og ketonlegemer ved sult)."
   },
   {
+   "id": 1,
    "q": "Glykolysen: hvor, krever O₂, resultat?",
    "a": "I <b>cytosol</b>, krever <b>ikke</b> O₂. Glukose → 2 pyruvat + <b>2 ATP</b>."
   },
   {
+   "id": 2,
    "q": "Anaerob metabolisme gir …",
    "a": "<b>Lite ATP og mye laktat</b> (melkesyre)."
   },
   {
+   "id": 3,
    "q": "Aerob metabolisme: hvor og hva blir sluttproduktene?",
    "a": "I <b>mitokondriene</b>. Pyruvat brytes ned til <b>CO₂ og H₂O</b> via sitronsyresyklus og oksidativ fosforylering."
   },
   {
+   "id": 4,
    "q": "Hvor mye ATP gir aerob nedbrytning av ett glukosemolekyl?",
-   "a": "Opptil ca. <b>30–38 ATP</b> (notatene: 36)."
+   "a": "Ca. <b>30–38 ATP</b>, mot bare 2 ATP ved anaerob nedbryting."
   },
   {
+   "id": 5,
    "q": "Hvilket avfallsstoff dannes ved energiproduksjon i mitokondriene?",
    "a": "<b>CO₂</b> (og vann)."
   },
   {
+   "id": 6,
    "q": "Hva skjer med nitrogenet når aminosyrer brytes ned?",
    "a": "Det blir til <b>urea</b>, som skilles ut i urinen.<br><br>(Nitrogen blir først til giftig ammoniakk, som leveren gjør om til urea. Nyrene skiller ut urea i urinen.)"
   },
   {
+   "id": 7,
    "q": "Hvor kommer kroppsvarmen fra?",
    "a": "Fra <b>stoffskiftet</b>: når næringsstoffer brytes ned, blir mye av energien (ca. 60 %) til <b>varme</b> i stedet for ATP. Mest varme lages i leveren og musklene."
   },
   {
+   "id": 8,
    "q": "Hva er ketonlegemer?",
    "a": "<b>Små sure energimolekyler</b> som leveren lager av <b>fettsyrer</b> når det er lite glukose (sult, insulinmangel). Hjernen og musklene kan bruke dem som drivstoff."
   },
   {
+   "id": 9,
    "q": "Hva er ketoacidose?",
    "a": "For mye ketonlegemer (syrer) → <b>pH i blodet faller</b>. Livstruende."
   },
   {
+   "id": 10,
    "q": "Felle: Produserer bare aerob metabolisme ATP?",
    "a": "Nei, <b>både aerob og anaerob</b> metabolisme gir ATP. Aerob gir betydelig mer."
   }

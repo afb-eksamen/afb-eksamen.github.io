@@ -2,32 +2,44 @@
  "title": "Homeostase",
  "flash": [
   {
+   "id": 0,
    "q": "Hva er homeostase?",
    "a": "Kroppens evne til å holde det <b>indre miljøet stabilt</b> innenfor smale grenser."
   },
   {
+   "id": 1,
    "q": "Negativ tilbakekobling: tre ledd",
    "a": "<b>Reseptor</b> (registrerer) → <b>kontrollsenter</b> (sammenlikner med settpunkt) → <b>effektor</b> (retter opp)."
   },
   {
+   "id": 2,
    "q": "Hva er negativ tilbakekobling?",
    "a": "En endring utløser en respons som <b>motvirker</b> endringen. Kroppens viktigste reguleringsprinsipp."
   },
   {
+   "id": 3,
    "q": "Eksempler på positiv tilbakekobling",
    "a": "<b>Rier under fødsel</b> (oksytocin) og <b>blodkoagulasjon</b>."
   },
   {
+   "id": 4,
    "q": "Hvordan øker nervesystemet blodtrykket etter et fall?",
    "a": "<b>Baroreseptorer</b> → sirkulasjonssenteret → økt <b>sympatisk</b> aktivitet: høyere puls og kraft, og innsnevrede arterioler."
   },
   {
+   "id": 5,
    "q": "Hvordan reguleres blodglukose?",
    "a": "Betaceller (høy glukose) → <b>insulin</b>. Alfaceller (lav) → <b>glukagon</b>."
   },
   {
+   "id": 6,
    "q": "Hvordan reguleres osmolaritet?",
    "a": "Osmoreseptorer i hypotalamus → <b>ADH og tørst</b> ved høy osmolaritet."
+  },
+  {
+   "id": "n1",
+   "q": "Eksempler på homeostatiske mekanismer",
+   "a": "Regulering av <b>kroppstemperatur</b>, <b>blodtrykk</b>, <b>pH</b>, <b>blodglukose</b>, <b>blodgasser</b> (O₂ og CO₂) og blodets <b>osmolaritet</b>."
   }
  ],
  "deep": [

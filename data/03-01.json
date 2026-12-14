@@ -2,50 +2,62 @@
  "title": "Cellens oppbygning og organeller",
  "flash": [
   {
+   "id": 0,
    "q": "Hva består cellen av?",
    "a": "<b>Cellemembran</b>, <b>cytosol</b> og <b>organeller</b>. Organellene er bygd av <b>molekyler</b>."
   },
   {
+   "id": 1,
    "q": "Cellekjernen",
    "a": "Inneholder <b>DNA</b> og styrer cellen. Transkripsjonen (DNA → mRNA) skjer her."
   },
   {
+   "id": 2,
    "q": "Mitokondrier",
    "a": "Cellens «kraftverk». Lager det meste av <b>ATP</b> ved <b>aerob</b> forbrenning."
   },
   {
+   "id": 3,
    "q": "Ribosomer",
    "a": "Lager <b>proteiner</b> (translasjon). Fritt i cytosol eller på kornet ER."
   },
   {
+   "id": 4,
    "q": "Kornet ER",
    "a": "Ribosomer på overflaten. Lager proteiner som skal <b>ut av cellen</b> eller inn i membranen."
   },
   {
+   "id": 5,
    "q": "Glatt ER",
    "a": "Lager <b>lipider og steroider</b>, avgifter stoffer og lagrer <b>Ca²⁺</b> (særlig i muskelceller)."
   },
   {
+   "id": 6,
    "q": "Golgiapparatet",
    "a": "<b>Bearbeider, sorterer og pakker</b> proteiner i vesikler."
   },
   {
+   "id": 7,
    "q": "Lysosomer",
    "a": "Blærer med <b>fordøyelsesenzymer</b> som bryter ned avfall, slitte celledeler og fagocytert materiale."
   },
   {
+   "id": 8,
    "q": "Celleskjelettet",
    "a": "Proteintråder som gir cellen <b>form</b> og styrke, og brukes til bevegelse og transport."
   },
   {
+   "id": 9,
    "q": "Hvor foregår anaerob metabolisme av glukose?",
    "a": "I <b>cytosol</b>.<br><br>(Glykolysen skjer i cytosol og trenger ikke oksygen. Resten av forbrenningen (aerob) skjer i mitokondriene.)"
   },
   {
-   "q": "Felle: Hva gir cellen en bestemt form?",
-   "a": "<b>Celleskjelettet</b>, ikke ribosomene.<br><br>(Celleskjelettet er et nett av proteintråder (mikrotubuli, mikrofilamenter) som fungerer som et indre stillas.)"
+   "id": 10,
+   "q": "Hva gir cellen form?",
+   "a": "<b>Celleskjelettet</b>: et nett av proteintråder som fungerer som et indre stillas."
   },
   {
+   "id": 11,
    "q": "Proteinets reise ut av cellen",
    "a": "DNA i kjernen → mRNA → <b>ribosom på kornet ER</b> → <b>golgiapparatet</b> → vesikkel → eksocytose."
   }

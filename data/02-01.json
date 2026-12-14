@@ -2,6 +2,7 @@
  "title": "Grunnstoffer og ioner",
  "flash": [
   {
+   "id": 0,
    "q": "Hvilket grunnstoff er C?",
    "a": "<b>Karbon</b>."
   },
@@ -31,6 +32,7 @@
    "a": "<b>Jern</b>."
   },
   {
+   "id": 6,
    "q": "Hvilket grunnstoff er Na?",
    "a": "<b>Natrium</b>."
   },
@@ -55,10 +57,12 @@
    "a": "<b>Magnesium</b>."
   },
   {
+   "id": 11,
    "q": "Hva er et ion, og hvordan skrives ladningen?",
    "a": "Et atom eller molekyl med <b>elektrisk ladning</b>. Ladningen skrives oppe til høyre, f.eks. Na⁺, Ca²⁺, Cl⁻."
   },
   {
+   "id": 12,
    "q": "Hvordan skrives et natriumion?",
    "a": "<b>Na⁺</b>."
   },
@@ -78,22 +82,27 @@
    "a": "<b>Cl⁻</b>."
   },
   {
+   "id": 16,
    "q": "Hvilket ion dominerer i ekstracellulærvæsken?",
-   "a": "<b>Na⁺</b>.<br><br>(K⁺ dominerer inne i cellene. Huskeregel: «salt hav utenfor».)"
+   "a": "<b>Na⁺</b>. Inne i cellene dominerer K⁺."
   },
   {
+   "id": 17,
    "q": "Grunnstoffer i karbohydrater og lipider",
    "a": "<b>C, H, O</b> (fosfolipider har i tillegg P)."
   },
   {
+   "id": 18,
    "q": "Grunnstoffer i proteiner",
    "a": "C, H, O og <b>N</b> (noen har S)."
   },
   {
+   "id": 19,
    "q": "Grunnstoffer i nukleinsyrer",
    "a": "C, H, O, N og <b>P</b>.<br><br>(P (fosfor) finnes i fosfatgruppene som binder nukleotidene sammen i DNA og RNA.)"
   },
   {
+   "id": 20,
    "q": "Hvorfor dannes urea når aminosyrer brytes ned?",
    "a": "Aminosyrer inneholder <b>nitrogen</b>, som må skilles ut. Det skjer som urea."
   }

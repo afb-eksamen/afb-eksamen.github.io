@@ -2,20 +2,19 @@
  "title": "Ioner i og utenfor cellen",
  "flash": [
   {
+   "id": 0,
    "q": "Hvilket ion dominerer ekstracellulært?",
    "a": "<b>Na⁺</b> (også i plasma). Ellers Cl⁻, HCO₃⁻, Ca²⁺."
   },
   {
+   "id": 1,
    "q": "Hvilket ion dominerer intracellulært?",
    "a": "<b>K⁺</b>. Ellers Mg²⁺, fosfat og negativt ladde proteiner."
   },
   {
+   "id": 2,
    "q": "Hva opprettholder forskjellen mellom Na⁺ og K⁺?",
    "a": "<b>Na⁺-K⁺-pumpen</b> i cellemembranen, som bruker ATP."
-  },
-  {
-   "q": "Huskeregel for Na⁺ og K⁺",
-   "a": "«Salt hav utenfor, kalium-hav inni.» <b>Na⁺ = ute, K⁺ = inne.</b>"
   }
  ],
  "deep": [

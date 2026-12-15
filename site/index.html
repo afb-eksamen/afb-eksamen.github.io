@@ -972,7 +972,7 @@ function jigCard(){if(window.FB&&FB.ready&&!FB.authed&&!jigAvail())return '';jig
  const got=new Set(JIGD[p].ord.slice(0,have)),left=allDone?0:Math.max(0,JIGT(tot+1)-pts.sum),f1=v=>String(Math.round(v*10)/10).replace('.',',');
  const defs=[...Array(N).keys()].map(i=>`<clipPath id="jg${i}"><path d="${jigPath(p,i)}"/></clipPath>`).join('');
  const pic=i=>img?`<image href="${img}" width="${JIG.w}" height="${JIG.h}" clip-path="url(#jg${i})"/>`:`<path d="${jigPath(p,i)}" class="jgph"/>`;
- const pcs=done&&img?`<image href="${img}" width="${JIG.w}" height="${JIG.h}" class="jgfull"/>`:[...Array(N).keys()].map(i=>got.has(i)?'':`<path d="${jigPath(p,i)}" class="jgl"/>`).join('')+`<g>${[...Array(N).keys()].filter(i=>got.has(i)).map(i=>`<path d="${jigPath(p,i)}" class="jgsd${fresh.has(i)?' jgnew':''}" transform="translate(0,3)"/>`).join('')}${[...Array(N).keys()].filter(i=>got.has(i)).map(i=>{const d=jigPath(p,i);return`<g class="jgp${fresh.has(i)?' jgnew':''}"${jigOwner()?` data-g="${p*N+JIGD[p].ord.indexOf(i)}"`:''}>${pic(i)}<g clip-path="url(#jg${i})"><path d="${d}" class="jghl" transform="translate(2.5,2.5)"/><path d="${d}" class="jgdk" transform="translate(-2.5,-2.5)"/></g><path d="${d}" class="jgo"/></g>`}).join('')}</g>`;
+ const pcs=done&&img?`<image href="${img}" width="${JIG.w}" height="${JIG.h}" class="jgfull"/>`:[...Array(N).keys()].map(i=>got.has(i)?'':`<path d="${jigPath(p,i)}" class="jgl"/>`).join('')+`<g>${[...Array(N).keys()].filter(i=>got.has(i)).map(i=>`<path d="${jigPath(p,i)}" class="jgsd${fresh.has(i)?' jgnew':''}" transform="translate(0,3)"/>`).join('')}${[...Array(N).keys()].filter(i=>got.has(i)).map(i=>{const d=jigPath(p,i);return`<g class="jgp${fresh.has(i)?' jgnew':''}" data-g="${p*N+JIGD[p].ord.indexOf(i)}">${pic(i)}<g clip-path="url(#jg${i})"><path d="${d}" class="jghl" transform="translate(2.5,2.5)"/><path d="${d}" class="jgdk" transform="translate(-2.5,-2.5)"/></g><path d="${d}" class="jgo"/></g>`}).join('')}</g>`;
  const prog=Math.max(0,Math.min(100,Math.round(100*(allDone?1:(pts.sum-JIGT(tot))/(JIGT(tot+1)-JIGT(tot))))));
  const open=jigOn()&&(()=>{try{return localStorage.getItem('afb.jigopen')!=='0'}catch(e){return true}})();
  const tabs=[...Array(JIGP).keys()].map(k=>`<button type="button" class="jgtab${k==p?' on':''}" ${k>cur?'disabled':''} onclick="event.preventDefault();event.stopPropagation();jigView(${k})" aria-label="Puslespill ${k+1}${k>cur?', låst':''}">${k<cur||(k==cur&&allDone)?'✓':k+1}</button>`).join('');
@@ -989,7 +989,7 @@ function jigDone(p,all){const d=document.createElement('dialog');d.className='ji
  d.innerHTML=`<form method="dialog">${img?`<img src="${img}" alt="Ferdig puslespill ${p+1}">`:''}<h2>${all?'Alle puslespillene er ferdige!':`Puslespill ${p+1} er ferdig!`}</h2><p>${all?`Du har lagt alle ${JIGP} puslespillene, ${JIGTOT} brikker. Hver lille ting du lærte ble til disse bildene. Gratulerer!`:`Alle ${JIG.N} brikkene er på plass. Godt jobbet! Puslespill ${p+2} starter nå.`}</p><div class="jigdlgb"><button class="ghost" value="close">Lukk</button><button class="go" value="stat">Se puslespillet</button></div></form>`;
  document.body.appendChild(d);d.addEventListener('close',()=>{if(d.returnValue==='stat'){JIGVIEW=p;location.hash='#statistikk';if(typeof vStat==='function')vStat()}d.remove()});try{d.showModal()}catch(e){toast(all?'Alle puslespillene er ferdige!':`Puslespill ${p+1} er ferdig!`)}}
 function jigCheck(b){if(!jigOn())return;jigAutoStart();const h=jigHave();if(h<=b)return;jigRemember(b,h);const fb=Math.floor(b/JIG.N),fh=Math.floor(h/JIG.N);
- if(fh>fb){jigSound(h>=JIGTOT?'all':'done');jigDone(fh-1,h>=JIGTOT)}else{jigSound('piece');if(jigOwner())jigFly(h-1);else toast(`Ny puslespillbrikke (${h%JIG.N}/${JIG.N})`)}}
+ if(fh>fb){jigSound(h>=JIGTOT?'all':'done');jigDone(fh-1,h>=JIGTOT)}else{jigSound('piece');jigFly(h-1)}}
 /* Brikkene husker hva du lærte: det du får riktig samles opp, og når en ny brikke kommer, lagres det på brikken */
 const jigTxt=h=>{const d=document.createElement('div');d.innerHTML=String(h||'');return(d.textContent||'').replace(/\s+/g,' ').trim()};
 function jigCap(t){t=String(t||'').replace(/\s+/g,' ').trim();if(!t)return'';if(t.length>160)t=t.slice(0,160).replace(/\s+\S*$/,'')+' …';else if(!/[.!?…]$/.test(t))t+='.';return t[0].toUpperCase()+t.slice(1)}
@@ -1013,8 +1013,8 @@ function jigSumQa(qa,el){try{const stem=jigTxt(qa.querySelector('.qq')&&qa.query
  if(k=='mc'){const b=qa.querySelector(`.opts button[data-i="${qa.dataset.c}"]`);return b?jigCap(stem.replace(/\s*$/,'')+' '+b.textContent.trim()):''}}catch(e){}return''}
 function jigLog(){try{const v=JSON.parse(localStorage.getItem(jigK('jiglog'))||'null');if(v&&v.p&&v.m)return v}catch(e){}return{p:[],m:{}}}
 function jigLogSet(v){try{localStorage.setItem(jigK('jiglog'),JSON.stringify(v))}catch(e){}}
-function jigNote(k,c,l,sm){if(!jigOn()||JIGDEMO!=null||!jigOwner())return;const v=jigLog();v.p.push({k,c:+c||0,l:String(l||'').replace(/<[^>]+>/g,'').slice(0,90),s:String(sm||'').slice(0,170),t:Date.now()});if(v.p.length>40)v.p=v.p.slice(-40);jigLogSet(v)}
-function jigRemember(b,h){if(!jigOwner())return;const v=jigLog();if(!v.p.length)return;const last=[...v.p].reverse().find(o=>o.s)||v.p[v.p.length-1];for(let g=b;g<h;g++)v.m[g]={t:Date.now(),it:[last]};v.p=[];jigLogSet(v)}
+function jigNote(k,c,l,sm){if(!jigOn()||JIGDEMO!=null)return;const v=jigLog();v.p.push({k,c:+c||0,l:String(l||'').replace(/<[^>]+>/g,'').slice(0,90),s:String(sm||'').slice(0,170),t:Date.now()});if(v.p.length>40)v.p=v.p.slice(-40);jigLogSet(v)}
+function jigRemember(b,h){const v=jigLog();if(!v.p.length)return;const last=[...v.p].reverse().find(o=>o.s)||v.p[v.p.length-1];for(let g=b;g<h;g++)v.m[g]={t:Date.now(),it:[last]};v.p=[];jigLogSet(v)}
 const jigChT=n=>{const c=D&&D.chapters.find(c=>c.n==n);return c?c.title:''};
 function jigWhy(g){const x=jigLog().m[g];if(!x)return`<b class="jgfh">Fra før</b><span class="jgws">Denne brikken fikk du før brikkene begynte å huske hva du lærte.</span>`;
  const o=[...x.it].reverse().find(o=>o.s)||x.it[x.it.length-1];return`<b class="jgfh">${esc(jigChT(+o.c)||'Læring')}</b><span class="jgws">${esc(o.s||o.l||'')}</span>`}
@@ -1068,7 +1068,7 @@ function vStat(){const M=mastery(),rows=Object.values(M);const all=allCards();
  app.querySelectorAll('[data-gorep]').forEach(b=>b.onclick=()=>{S.mode='rep';S.ch=0;S.sec=-1;S.i=0;S.order=null;save();location.hash='flashcards'});
  app.querySelectorAll('[data-cards]').forEach(b=>b.onclick=()=>{S.ch=+b.dataset.cards;S.sec=-1;S.mode=dueCount(allCards().filter(c=>c.ch==S.ch))?'rep':'ikke';S.i=0;S.order=null;save();location.hash='flashcards'});
  app.querySelectorAll('[data-zch]').forEach(b=>b.onclick=()=>{const n=+b.dataset.zch;let pool=QZ.filter(q=>QZCH(q)==n&&!zHid(q));if(!pool.length){toast('Ingen «Skriv svaret»-spørsmål for dette kapittelet ennå.');return}Z.adapt=true;pool=zAdapt(pool).slice(0,Math.min(20,pool.length));location.hash='skriv';setTimeout(()=>zBegin(pool),0)});
- if(JIGPOP==null&&jigOwner()){const nw=[...app.querySelectorAll('.jgp.jgnew[data-g]')].map(e=>+e.dataset.g);if(nw.length)JIGPOP=Math.max(...nw)}
+ if(JIGPOP==null){const nw=[...app.querySelectorAll('.jgp.jgnew[data-g]')].map(e=>+e.dataset.g);if(nw.length)JIGPOP=Math.max(...nw)}
  if(JIGPOP!=null){const g=JIGPOP;JIGPOP=null;const svg=app.querySelector('.jigsvg');if(svg){svg.scrollIntoView({block:'center'});setTimeout(()=>jigPop(svg,g),300)}}
 }
 /* ---------- Ruting ---------- */

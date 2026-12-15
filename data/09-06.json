@@ -97,7 +97,7 @@
    "pts": 1.0
   },
   {
-   "q": "pO₂ i plasma er 12 kPa. Hvor stor er metningen?",
+   "q": "Figuren illustrerer sammenhengen mellom oksygenmetning og oksygentrykk i hvile. Hvor stor andel av jernatomene på hemoglobinmolekylene har oksygen bundet til seg, dersom partialtrykket av oksygen i plasma er 12 kPa?",
    "options": [
     "ca. 12 kPa",
     "ca. 8 kPa",
@@ -106,10 +106,12 @@
    ],
    "correct": 3,
    "expl": "Les av oksygendissosiasjonskurven: ved 12 kPa (normalt arterielt blod) er kurven flat, og hemoglobinet er nesten fullt mettet: <b>ca. 96–97 %</b>.<br>Svaralternativene med kPa er feil enhet: metning oppgis i prosent.",
-   "src": "NOKUT des. 2020"
+   "src": "NOKUT des. 2020",
+   "img": "img/eks_o2kurve_des20.jpg",
+   "pts": 1.0
   },
   {
-   "q": "Fra hvilket pO₂ avtar metningen raskt?",
+   "q": "Figuren illustrerer sammenhengen mellom oksygenmetning og oksygentrykk i hvile. Fra hvilket partialtrykk av oksygen i plasma avtar arteriell oksygenmetning raskt?",
    "options": [
     "ca. 12 kPa",
     "ca. 8 kPa",
@@ -118,10 +120,12 @@
    ],
    "correct": 1,
    "expl": "Kurven er flat over ca. 8 kPa (hemoglobinet holder seg nesten fullt mettet), men blir bratt under <b>ca. 8 kPa</b>. Der faller metningen raskt, og O₂ frigis lett til vevet.",
-   "src": "NOKUT des. 2020"
+   "src": "NOKUT des. 2020",
+   "img": "img/eks_o2kurve_des20.jpg",
+   "pts": 1.0
   },
   {
-   "q": "Hva skjer med bindingen av O₂ til hemoglobin når pO₂ synker?",
+   "q": "Hva viser figuren om binding av oksygen til hemoglobin når partialtrykket av oksygen synker?",
    "options": [
     "O₂ frigis i større grad",
     "Metningen stiger",
@@ -131,7 +135,8 @@
    "correct": 0,
    "expl": "",
    "src": "NOKUT des. 2020",
-   "pts": 1.0
+   "pts": 1.0,
+   "img": "img/eks_o2kurve_des20.jpg"
   },
   {
    "q": "pO₂ i plasma er 5 kPa. Hvor stor er metningen?",

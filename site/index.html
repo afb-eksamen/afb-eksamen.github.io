@@ -193,6 +193,24 @@ dialog.ed textarea,dialog.ed select{width:100%;border:1px solid var(--line);bord
 dialog.ed textarea:focus,dialog.ed select:focus{outline:2px solid var(--red);border-color:transparent}
 .edrow{display:flex;gap:8px;flex-wrap:wrap;align-items:center}
 .btn.danger{color:var(--bad);border-color:var(--bad)}
+.jgp[data-g]{cursor:pointer}.jgp.sel .jgo{stroke:var(--lime,#c5db00);stroke-width:7}
+.jgbody{position:relative}
+.jgpop{position:absolute;z-index:5;width:min(320px,calc(100% - 12px));animation:jgpin .18s ease-out}
+@keyframes jgpin{from{opacity:0;transform:translateY(4px)}}
+.jgpop{background:var(--bg,#fbfcf7);color:var(--ink,#3a0300);border:1px solid var(--line,#eadfd6);border-top:7px solid var(--red,#bd0100);border-radius:16px;padding:16px 20px 18px;box-shadow:0 14px 34px -14px rgba(58,3,0,.35);text-align:left}
+.jgfh{display:block;font-size:12px;letter-spacing:.06em;text-transform:uppercase;color:var(--mute,#8a5a52);font-weight:700;margin:0 22px 6px 0}.jgpop .jgws{display:block;font-size:17px;line-height:1.42;font-weight:500}
+.jgpx{position:absolute;top:8px;right:10px;border:0;background:none;font-size:22px;line-height:1;color:var(--mute,#8a5a52);cursor:pointer;padding:2px 4px}
+.jgpop ul{list-style:none;margin:0;padding:0}.jgpop li{padding:5px 0;border-top:1px solid rgba(58,3,0,.08)}.jgpop li:first-child{border-top:0}
+.jgw1 b,.jgw1 span,.jgw1 small{display:block}.jgw1 .jgws{margin:3px 0 4px}.jgw1 small{color:#8a5a52;font-size:12.5px}.jgpop li b{display:block}.jgpop li span{display:block}.jgpop .jgws{margin:2px 0 1px}.jgpop li small{display:block;color:#8a5a52;font-size:12.5px;margin-top:2px}
+.jgpop p{margin:4px 0 0}.jgpop .jgwd{color:#8a5a52;font-size:12.5px}
+.jgtabhit{animation:jgtabhit .7s cubic-bezier(.3,1.5,.5,1)}@keyframes jgtabhit{0%{transform:scale(1)}35%{transform:scale(1.12);box-shadow:0 0 0 4px #c5db00}100%{transform:scale(1);box-shadow:0 0 0 0 rgba(197,219,0,0)}}
+.jgfly{position:fixed;left:50%;top:42%;width:150px;height:150px;margin:-75px 0 0 -75px;z-index:100;pointer-events:none;filter:drop-shadow(0 10px 16px rgba(58,3,0,.25))}
+.jgflys{width:100%;height:100%;overflow:visible}
+.jgbadge{position:fixed;right:16px;bottom:16px;z-index:99;display:flex;align-items:center;gap:8px;border:0;border-radius:999px;padding:8px 16px 8px 8px;background:var(--ink,#3a0300);color:#fff;font:inherit;font-size:14px;cursor:pointer;box-shadow:0 8px 24px rgba(58,3,0,.28);opacity:0;transform:translateY(16px);transition:opacity .25s,transform .25s}
+.jgbadge.on{opacity:1;transform:none}.jgbadge b{color:var(--lime,#c5db00)}
+.jgbi{display:grid;place-items:center;width:34px;height:34px;border-radius:50%;background:var(--lime,#c5db00);color:var(--ink,#3a0300)}.jgbi svg{width:22px;height:22px}
+.jgbadge.bump .jgbi{animation:jgbump .45s cubic-bezier(.3,1.6,.5,1)}@keyframes jgbump{0%{transform:scale(1)}40%{transform:scale(1.35)}100%{transform:scale(1)}}
+@media (prefers-reduced-motion:reduce){.jgbadge{transition:none}.jgbadge.bump .jgbi{animation:none}}
 #toast{position:fixed;left:50%;bottom:24px;transform:translate(-50%,20px);background:var(--ink);color:var(--bg);padding:10px 18px;border-radius:999px;font-size:14px;opacity:0;pointer-events:none;transition:.25s;z-index:99}
 #toast.on{opacity:1;transform:translate(-50%,0)}
 
@@ -551,7 +569,7 @@ function saveStat(){store.set('stat',STAT);if(window.FB&&FB.user)FB.queue()}
 const isDue=id=>SRS[id]&&SRS[id].d<=Date.now();
 function dueCount(list){return list.filter(c=>isDue(c.id)).length}
 function nextIv(x,r){const i=(x&&x.i)||0,e=(x&&x.e)||2.5;return r==0?0:r==1?Math.max(1,i*1.2):r==2?(i?Math.max(i+1,i*e):1):(i?Math.max(i+2,i*(e+.15)*1.3):4)}
-function rate(id,r){pzCard();const x=SRS[id]||{i:0,e:2.5,n:0};let e=x.e||2.5;const i=nextIv(x,r);
+function rate(id,r){pzCard();if(r>=2){try{const [n,si,fid]=String(id).split('-'),c=D.chapters.find(c=>c.n==n),f=c&&c.sections[+si]&&(c.sections[+si].flash||[]).find((f,k)=>String(f.id!=null?f.id:k)==fid);jigNote('f',n,f?'Flashcard: '+jigTxt(f.q):'',f?(()=>{const q=jigTxt(f.q),x=jigSent(jigLines(f.a)[0]);return /\?$/.test(q)&&q.length+x.length<190?q+' '+x:x})():'')}catch(e){}}const x=SRS[id]||{i:0,e:2.5,n:0};let e=x.e||2.5;const i=nextIv(x,r);
  e=r==0?Math.max(1.3,e-.2):r==1?Math.max(1.3,e-.15):r==3?e+.15:e;
  const d=r==0?Date.now()+10*60e3:Date.now()+i*DAY;
  const jb=jigHave();SRS[id]={d:Math.round(d),i:Math.round(i*10)/10,e:Math.round(e*100)/100,n:(x.n||0)+1,r,t:Date.now()};
@@ -561,7 +579,7 @@ const QZCH=q=>{const s=q.s||'',t=q.t;const m={"Grunnbegreper og genetikk":/Arv|D
  "Hjerte og sirkulasjon":/Blodtrykk|Kapill|Lymfe|Blodår|Kretsløp|Lungekrets/.test(s)?11:10,"Blod og immunologi":/mmun|Antistoff|T-cell|Betennelse|Komplement|Lymfoide|Fagocyt|Vaksin/.test(s)?13:12,
  "Respirasjon":9,"Nyrer":14,"Væske og syre-base":15,"Fordøyelse":16,"Hud og temperatur":/Temperatur|Feber/.test(s)?18:19,"Muskel og skjelett":/Beinvev|Skjelett|Ledd|Kne|Rygg/.test(s)?20:21,"Forplantning":22};return m[t]||1};
 const qzKey=q=>q.t+'|'+q.q.slice(0,80);
-function statZ(q,ok,fr){pzAnswer(ok);const jb=jigHave();const v=fr==null?(ok?1:0):Math.round(Math.max(0,Math.min(1,fr))*100)/100;const k=qzKey(q),x=STAT.z[k]||[0,0,0,0];STAT.z[k]=[x[0]+1,x[1]+v,v,Date.now()];saveStat();jigCheck(jb)}
+function statZ(q,ok,fr){pzAnswer(ok);if(ok||(fr||0)>=.999)jigNote('z',QZCH(q),'Skriv svaret: '+(q.s||q.t||''),jigSent(jigTxt(q.e||'')||(q.d?jigTxt(q.q).replace(/[*_]/g,'')+' '+q.d:'')));const jb=jigHave();const v=fr==null?(ok?1:0):Math.round(Math.max(0,Math.min(1,fr))*100)/100;const k=qzKey(q),x=STAT.z[k]||[0,0,0,0];STAT.z[k]=[x[0]+1,x[1]+v,v,Date.now()];saveStat();jigCheck(jb)}
 function statE(key,ch,ok){pzAnswer(ok);const jb=jigHave();const x=STAT.e[key]||[ch,0,0,0,0];STAT.e[key]=[ch,x[1]+1,x[2]+(ok?1:0),ok?1:0,Date.now()];saveStat();jigCheck(jb)}
 /* Mestring per kapittel (0–100) fra flashcard-vurderinger, Skriv svaret og eksamensoppgaver */
 function mastery(){const out={};D.chapters.forEach(c=>out[c.n]={n:c.n,title:c.title,cards:0,rated:0,fsum:0,zN:0,zOk:0,eN:0,eOk:0});
@@ -731,8 +749,8 @@ function vQuiz(){
   const qTop=()=>{const el=qs[S.qi];if(!el)return;const sc=document.querySelector('.score'),off=(sc?sc.offsetHeight:0)+16,t=el.getBoundingClientRect().top+scrollY-off;if(Math.abs(scrollY-t)>4&&(el.getBoundingClientRect().top<off||el.getBoundingClientRect().top>innerHeight*.5))scrollTo({top:Math.max(0,t),behavior:'smooth'})};$('#qprev').onclick=()=>{if(S.qi>0){S.qi--;show();qTop()}};$('#qnext').onclick=()=>{if(S.qi<qs.length-1){S.qi++;show();qTop()}else qSum(qs,total,show,qTop)};show()}
  if($('#qdone'))$('#qdone').onclick=()=>qSum([...app.querySelectorAll('#qlist .qa')],total,null,null);if($('#qmode'))$('#qmode').onclick=()=>{S.qall=!S.qall;persist();vQuiz()};if($('#qmix'))$('#qmix').onclick=()=>{S.qmix=!S.qmix;if(S.qmix)S.qseed=(Math.random()*1e9|0)+1;S.qi=0;delete S.qpos[qaCtx()];persist(true);vQuiz()};if(!one&&!EXM)qRestore();if($('#exOpen'))$('#exOpen').onclick=()=>{EXM={stage:'setup',exam:S.exam,dur:store.get('exdur',180)};exSave();vQuiz();scrollTo(0,0)};
  bindSel(vQuiz);if($('#exSel'))$('#exSel').onchange=e=>{S.exam=e.target.value;store.set('exam',S.exam);S.qshuf=false;S.qi=0;vQuiz()};
- if($('#qre')){$('#qre').onclick=()=>{if(S.qmix&&!S.exam)S.qseed=(Math.random()*1e9|0)+1;S.qi=0;delete S.qpos[qaCtx()];QAST[qaCtx()]={_t:Date.now()};store.set('qa',QAST);store.set('stateT',Date.now());persist(true);if(window.FB&&FB.user)FB.queue();vQuiz()}}
- const fmtP=v=>String(Math.round(v*10)/10).replace('.',',');const upd=(ok,el,amt)=>{if(amt==null){const qa=el&&el.closest('.qa'),w=+(qa&&qa.dataset.w||0);if(w)amt=!ok?0:el.classList.contains('tf')?w/qa.querySelectorAll('.tf').length:w}QS.done++;QS.right+=amt!=null?amt:(ok?1:0);{const qq=el&&el.closest&&el.closest('.qa');if(qq){qq._got=(qq._got||0)+(amt!=null?amt:(ok?1:0));if(!ok)qq._miss=1}}$('#sc').textContent=`${fmtP(QS.right)} av ${fmtP(total)}`;try{const qa=el&&el.closest('.qa');if(qa&&qa.dataset.sk){const tf=el.classList.contains('tf')?'#'+[...qa.querySelectorAll('.tf')].indexOf(el):'';if(!REPLAY)statE(qa.dataset.sk+tf,+qa.dataset.ch,ok)}}catch(e){}};
+ if($('#qre')){$('#qre').onclick=()=>{S.qi=0;delete S.qpos[qaCtx()];QAST[qaCtx()]={_t:Date.now()};store.set('qa',QAST);store.set('stateT',Date.now());persist(true);if(window.FB&&FB.user)FB.queue();vQuiz()}}
+ const fmtP=v=>String(Math.round(v*10)/10).replace('.',',');const upd=(ok,el,amt)=>{if(amt==null){const qa=el&&el.closest('.qa'),w=+(qa&&qa.dataset.w||0);if(w)amt=!ok?0:el.classList.contains('tf')?w/qa.querySelectorAll('.tf').length:w}QS.done++;QS.right+=amt!=null?amt:(ok?1:0);{const qq=el&&el.closest&&el.closest('.qa');if(qq){qq._got=(qq._got||0)+(amt!=null?amt:(ok?1:0));if(!ok)qq._miss=1}}$('#sc').textContent=`${fmtP(QS.right)} av ${fmtP(total)}`;try{const qa=el&&el.closest('.qa');if(qa&&qa.dataset.sk){const tf=el.classList.contains('tf')?'#'+[...qa.querySelectorAll('.tf')].indexOf(el):'';if(!REPLAY){if(ok){const sb=qa.querySelector('.src b'),xs=qa.querySelector('.exsrc');jigNote('e',qa.dataset.ch,S.exam?exName(S.exam)+(sb?', '+sb.textContent.toLowerCase():''):xs?xs.textContent:'',jigSumQa(qa,el))}statE(qa.dataset.sk+tf,+qa.dataset.ch,ok)}}}catch(e){}};
  app.querySelectorAll('.qa[data-k=mc]').forEach(el=>{const c=+el.dataset.c;el.querySelectorAll('.opts button').forEach(b=>b.onclick=()=>{qaSet(el,r=>r.i=+b.dataset.i);const ok=+b.dataset.i==c;el.querySelectorAll('.opts button').forEach(x=>{x.disabled=true;if(+x.dataset.i==c)x.classList.add('right')});if(!ok)b.classList.add('wrong');const ex=el.querySelector('.expl');{const rb=el.querySelector('.opts button[data-i="'+c+'"]'),rt=rb?rb.textContent:'';ex.innerHTML=`<b class="${ok?'ok':'no'}">${ok?'Riktig.':'Ikke riktig.'}</b> `+ex.innerHTML;ex.hidden=!ex.innerHTML.trim()}upd(ok,el)})});
  app.querySelectorAll('.tf').forEach(el=>el.querySelectorAll('button').forEach(b=>b.onclick=()=>{if(el.dataset.done)return;el.dataset.done=1;qaSet(el,r=>{(r.t=r.t||{})[[...el.closest('.qa').querySelectorAll('.tf')].indexOf(el)]=b.dataset.a});const ok=b.dataset.a==el.dataset.v;b.setAttribute('aria-pressed','true');el.classList.add(ok?'right':'wrong');el.querySelector('span').insertAdjacentHTML('beforeend',` <b>${ok?'✓':'✗'} ${el.dataset.v=='true'?'Riktig':'Galt'}</b>`);upd(ok,el)}));
  app.querySelectorAll('[data-show]').forEach(b=>b.onclick=()=>{qaSet(b,r=>r.show=1);b.closest('.qa').querySelector('.expl').hidden=false;b.remove()});
@@ -954,7 +972,7 @@ function jigCard(){if(window.FB&&FB.ready&&!FB.authed&&!jigAvail())return '';jig
  const got=new Set(JIGD[p].ord.slice(0,have)),left=allDone?0:Math.max(0,JIGT(tot+1)-pts.sum),f1=v=>String(Math.round(v*10)/10).replace('.',',');
  const defs=[...Array(N).keys()].map(i=>`<clipPath id="jg${i}"><path d="${jigPath(p,i)}"/></clipPath>`).join('');
  const pic=i=>img?`<image href="${img}" width="${JIG.w}" height="${JIG.h}" clip-path="url(#jg${i})"/>`:`<path d="${jigPath(p,i)}" class="jgph"/>`;
- const pcs=done&&img?`<image href="${img}" width="${JIG.w}" height="${JIG.h}" class="jgfull"/>`:[...Array(N).keys()].map(i=>got.has(i)?'':`<path d="${jigPath(p,i)}" class="jgl"/>`).join('')+`<g>${[...Array(N).keys()].filter(i=>got.has(i)).map(i=>`<path d="${jigPath(p,i)}" class="jgsd${fresh.has(i)?' jgnew':''}" transform="translate(0,3)"/>`).join('')}${[...Array(N).keys()].filter(i=>got.has(i)).map(i=>{const d=jigPath(p,i);return`<g class="jgp${fresh.has(i)?' jgnew':''}">${pic(i)}<g clip-path="url(#jg${i})"><path d="${d}" class="jghl" transform="translate(2.5,2.5)"/><path d="${d}" class="jgdk" transform="translate(-2.5,-2.5)"/></g><path d="${d}" class="jgo"/></g>`}).join('')}</g>`;
+ const pcs=done&&img?`<image href="${img}" width="${JIG.w}" height="${JIG.h}" class="jgfull"/>`:[...Array(N).keys()].map(i=>got.has(i)?'':`<path d="${jigPath(p,i)}" class="jgl"/>`).join('')+`<g>${[...Array(N).keys()].filter(i=>got.has(i)).map(i=>`<path d="${jigPath(p,i)}" class="jgsd${fresh.has(i)?' jgnew':''}" transform="translate(0,3)"/>`).join('')}${[...Array(N).keys()].filter(i=>got.has(i)).map(i=>{const d=jigPath(p,i);return`<g class="jgp${fresh.has(i)?' jgnew':''}"${jigOwner()?` data-g="${p*N+JIGD[p].ord.indexOf(i)}"`:''}>${pic(i)}<g clip-path="url(#jg${i})"><path d="${d}" class="jghl" transform="translate(2.5,2.5)"/><path d="${d}" class="jgdk" transform="translate(-2.5,-2.5)"/></g><path d="${d}" class="jgo"/></g>`}).join('')}</g>`;
  const prog=Math.max(0,Math.min(100,Math.round(100*(allDone?1:(pts.sum-JIGT(tot))/(JIGT(tot+1)-JIGT(tot))))));
  const open=jigOn()&&(()=>{try{return localStorage.getItem('afb.jigopen')!=='0'}catch(e){return true}})();
  const tabs=[...Array(JIGP).keys()].map(k=>`<button type="button" class="jgtab${k==p?' on':''}" ${k>cur?'disabled':''} onclick="event.preventDefault();event.stopPropagation();jigView(${k})" aria-label="Puslespill ${k+1}${k>cur?', låst':''}">${k<cur||(k==cur&&allDone)?'✓':k+1}</button>`).join('');
@@ -970,8 +988,56 @@ window.jigSound=jigSound;
 function jigDone(p,all){const d=document.createElement('dialog');d.className='jigdlg';const img=JIG.imgs[p];
  d.innerHTML=`<form method="dialog">${img?`<img src="${img}" alt="Ferdig puslespill ${p+1}">`:''}<h2>${all?'Alle puslespillene er ferdige!':`Puslespill ${p+1} er ferdig!`}</h2><p>${all?`Du har lagt alle ${JIGP} puslespillene, ${JIGTOT} brikker. Hver lille ting du lærte ble til disse bildene. Gratulerer!`:`Alle ${JIG.N} brikkene er på plass. Godt jobbet! Puslespill ${p+2} starter nå.`}</p><div class="jigdlgb"><button class="ghost" value="close">Lukk</button><button class="go" value="stat">Se puslespillet</button></div></form>`;
  document.body.appendChild(d);d.addEventListener('close',()=>{if(d.returnValue==='stat'){JIGVIEW=p;location.hash='#statistikk';if(typeof vStat==='function')vStat()}d.remove()});try{d.showModal()}catch(e){toast(all?'Alle puslespillene er ferdige!':`Puslespill ${p+1} er ferdig!`)}}
-function jigCheck(b){if(!jigOn())return;jigAutoStart();const h=jigHave();if(h<=b)return;const fb=Math.floor(b/JIG.N),fh=Math.floor(h/JIG.N);
- if(fh>fb){jigSound(h>=JIGTOT?'all':'done');jigDone(fh-1,h>=JIGTOT)}else{jigSound('piece');toast(`Ny puslespillbrikke (${h%JIG.N}/${JIG.N})`)}}
+function jigCheck(b){if(!jigOn())return;jigAutoStart();const h=jigHave();if(h<=b)return;jigRemember(b,h);const fb=Math.floor(b/JIG.N),fh=Math.floor(h/JIG.N);
+ if(fh>fb){jigSound(h>=JIGTOT?'all':'done');jigDone(fh-1,h>=JIGTOT)}else{jigSound('piece');if(jigOwner())jigFly(h-1);else toast(`Ny puslespillbrikke (${h%JIG.N}/${JIG.N})`)}}
+/* Brikkene husker hva du lærte: det du får riktig samles opp, og når en ny brikke kommer, lagres det på brikken */
+const jigTxt=h=>{const d=document.createElement('div');d.innerHTML=String(h||'');return(d.textContent||'').replace(/\s+/g,' ').trim()};
+function jigCap(t){t=String(t||'').replace(/\s+/g,' ').trim();if(!t)return'';if(t.length>160)t=t.slice(0,160).replace(/\s+\S*$/,'')+' …';else if(!/[.!?…]$/.test(t))t+='.';return t[0].toUpperCase()+t.slice(1)}
+const JIGAB=/\b(ca|f\.eks|bl\.a|dvs|osv|mm|ev|evt|nr|jf|pga|a|v|aa|vv|mill|ml|kap)\.$/i;
+function jigSent(t){t=String(t||'').replace(/^[•\-–·*\s]+/,'').replace(/\s*\((ca\.\s*)?\d+([,.]\d+)?\s*(poeng|p)\)/gi,'').replace(/\s+/g,' ').trim();if(!t)return'';
+ const re=/[.!?](?=\s+[A-ZÆØÅ«])/g;let m,end=t.length;while((m=re.exec(t))){if(!JIGAB.test(t.slice(0,m.index+1))){end=m.index+1;break}}return jigCap(t.slice(0,end))}
+const JIGMETA=/^(studenten\b.*|her skal\b.*|kandidaten\b.*|.*poeng (pr\.?|per) .*|svar|fasit|eksempler?( på)?.*:|.*følgende.*|.*skal (nevnes|beskrives|forklares).*|.*skal (beskrive|nevne|forklare).*|\d+[.)]?|[a-z][.)])$/i;
+const jigLines=h=>String(h||'').split(/<br\s*\/?>|<\/li>|<\/p>/i).map(jigTxt).map(x=>x.replace(/^[•\-–·*\s]+/,'').replace(/\s*\((ca\.\s*)?\d+([,.]\d+)?\s*(poeng|p)\)/gi,'').replace(/^(enten|eller)\s*:\s*/i,'').replace(/^(en|ett|to|tre|fire|fem)\s+av\s+(disse|følgende)[^:]*:\s*/i,'').replace(/^\d+\s*poeng\s+(pr\.?|per)\s+[a-zæøå ]+[;:.]?\s*/i,'').trim()).filter(x=>x&&!/^sensorveiledning|^\(?\d+(,\d)?\s*poeng\)?$/i.test(x));
+function jigSumQa(qa,el){try{const stem=jigTxt(qa.querySelector('.qq')&&qa.querySelector('.qq').innerHTML).replace(/:\s*riktig eller galt\?$/i,'');
+ if(el&&el.classList.contains('tf')){const t=jigTxt(el.querySelector('span').innerHTML),ok=el.dataset.v=='true',lc=x=>x.replace(/^./,c=>c.toLowerCase());
+  if(/^utsagn om\s+/i.test(stem)){const c=stem.replace(/^utsagn om\s+/i,'').replace(/[:?]$/,'');return ok?jigCap(c[0].toUpperCase()+c.slice(1)+': '+t):jigCap('Stemmer ikke om '+c+': '+lc(t))}
+  if(/\?$/.test(stem)&&stem.length<90)return jigCap(stem+' '+t.replace(/[.]$/,'')+' – '+(ok?'ja':'nei'));
+  return ok?jigCap((stem.length<50?stem.replace(/:$/,'')+': ':'')+t):jigCap((stem.length<50?stem.replace(/:$/,'')+': ':'')+t.replace(/[.]$/,'')+' – stemmer ikke')}
+ const k=qa.dataset.k,ex=qa.querySelector('.expl');
+ if(k=='fill'){const f=qa.querySelector('.fill').cloneNode(true);f.querySelectorAll('select').forEach(x=>x.replaceWith(x.dataset.r));return jigSent(jigTxt(f.innerHTML))}
+ if(k=='open'&&ex){const L=jigLines((ex.firstElementChild||ex).innerHTML),head=L.find(x=>/:$/.test(x)&&!/^(svar|fasit):$/i.test(x)),body=L.filter(x=>!JIGMETA.test(x)&&!/:$/.test(x));if(!body.length)return stem?jigCap(stem):'';
+  if(head&&/^(eksempler?|nevn|.*følgende)/i.test(head)===false&&body[0].length<60)return jigCap(head+' '+body.slice(0,3).join(', '));
+  return body[0].length<55&&body[1]?jigCap(body.slice(0,3).map(x=>x.replace(/[.;]$/,'')).join('; ')):jigSent(body[0])}
+ if(k=='match'){const R=[...qa.querySelectorAll('.row')],r=R.slice(0,3).map(x=>jigTxt(x.querySelector('span').innerHTML)+' = '+x.dataset.r);return r.length?jigCap(r.join(', ')+(R.length>3?' …':'')):''}
+ if(ex){const t=jigLines(ex.innerHTML).map(x=>x.replace(/^(Riktig|Feil|Galt|Delvis riktig)[.!:]?\s*/i,'')).filter(x=>x&&!JIGMETA.test(x))[0];if(t)return jigSent(t)}
+ if(k=='mc'){const b=qa.querySelector(`.opts button[data-i="${qa.dataset.c}"]`);return b?jigCap(stem.replace(/\s*$/,'')+' '+b.textContent.trim()):''}}catch(e){}return''}
+function jigLog(){try{const v=JSON.parse(localStorage.getItem(jigK('jiglog'))||'null');if(v&&v.p&&v.m)return v}catch(e){}return{p:[],m:{}}}
+function jigLogSet(v){try{localStorage.setItem(jigK('jiglog'),JSON.stringify(v))}catch(e){}}
+function jigNote(k,c,l,sm){if(!jigOn()||JIGDEMO!=null||!jigOwner())return;const v=jigLog();v.p.push({k,c:+c||0,l:String(l||'').replace(/<[^>]+>/g,'').slice(0,90),s:String(sm||'').slice(0,170),t:Date.now()});if(v.p.length>40)v.p=v.p.slice(-40);jigLogSet(v)}
+function jigRemember(b,h){if(!jigOwner())return;const v=jigLog();if(!v.p.length)return;const last=[...v.p].reverse().find(o=>o.s)||v.p[v.p.length-1];for(let g=b;g<h;g++)v.m[g]={t:Date.now(),it:[last]};v.p=[];jigLogSet(v)}
+const jigChT=n=>{const c=D&&D.chapters.find(c=>c.n==n);return c?c.title:''};
+function jigWhy(g){const x=jigLog().m[g];if(!x)return`<b class="jgfh">Fra før</b><span class="jgws">Denne brikken fikk du før brikkene begynte å huske hva du lærte.</span>`;
+ const o=[...x.it].reverse().find(o=>o.s)||x.it[x.it.length-1];return`<b class="jgfh">${esc(jigChT(+o.c)||'Læring')}</b><span class="jgws">${esc(o.s||o.l||'')}</span>`}
+/* Liten brikke som spretter opp og flyr ned i et merke når du får en ny brikke */
+function jigPieceSvg(g,cls){const N=JIG.N,p=Math.floor(g/N),i=JIGD[p].ord[g%N],w=JIG.w/JIG.c,h=JIG.h/JIG.r,c=i%JIG.c,r=Math.floor(i/JIG.c),pad=46,img=JIG.imgs[p],d=jigPath(p,i);
+ return`<svg class="${cls}" viewBox="${c*w-pad} ${r*h-pad} ${w+2*pad} ${h+2*pad}" aria-hidden="true"><defs><clipPath id="jgf${g}"><path d="${d}"/></clipPath></defs><path d="${d}" class="jgsd" transform="translate(0,5)"/>${img?`<image href="${img}" width="${JIG.w}" height="${JIG.h}" clip-path="url(#jgf${g})"/>`:`<path d="${d}" class="jgph"/>`}<g clip-path="url(#jgf${g})"><path d="${d}" class="jghl" transform="translate(3,3)"/><path d="${d}" class="jgdk" transform="translate(-3,-3)"/></g><path d="${d}" class="jgo"/></svg>`}
+function jigFly(g){try{document.querySelectorAll('.jgfly,.jgbadge').forEach(e=>e.remove());const N=JIG.N,have=g%N+1,p=Math.floor(g/N);
+ const bd=document.createElement('button');bd.type='button';bd.className='jgbadge';bd.innerHTML=`<span class="jgbi">${JIGICO}</span><span><b>Ny brikke!</b> <span class="jgbn">${have-1}</span>/${N}</span>`;
+ bd.onclick=()=>{bd.remove();JIGVIEW=p;if(location.hash=='#statistikk')vStat();else location.hash='#statistikk'};document.body.appendChild(bd);
+ const fl=document.createElement('div');fl.className='jgfly';fl.innerHTML=jigPieceSvg(g,'jgflys');document.body.appendChild(fl);
+ const tab=document.querySelector('#nav a[href="#statistikk"]'),tr=tab&&tab.getBoundingClientRect(),onTab=tr&&tr.top>=0&&tr.bottom<=innerHeight&&tr.width>0;
+ const red=matchMedia('(prefers-reduced-motion: reduce)').matches,bump=()=>{const n=bd.querySelector('.jgbn');if(n)n.textContent=have;bd.classList.add('bump');if(onTab){tab.classList.remove('jgtabhit');void tab.offsetWidth;tab.classList.add('jgtabhit')}};
+ requestAnimationFrame(()=>{bd.classList.add('on');if(red||!fl.animate){fl.remove();bump()}else{const t=onTab?tr:bd.querySelector('.jgbi').getBoundingClientRect(),fr=fl.getBoundingClientRect(),dx=t.left+t.width/2-(fr.left+fr.width/2),dy=t.top+t.height/2-(fr.top+fr.height/2);
+  const a=fl.animate([{transform:'translate(0,30px) scale(.3) rotate(-25deg)',opacity:0},{transform:'translate(0,-6px) scale(1.08) rotate(4deg)',opacity:1,offset:.25},{transform:'translate(0,0) scale(1) rotate(0)',opacity:1,offset:.36},{transform:'translate(0,0) scale(1) rotate(0)',opacity:1,offset:.5},{transform:`translate(${dx}px,${dy}px) scale(.16) rotate(-10deg)`,opacity:.85}],{duration:1300,easing:'cubic-bezier(.5,0,.3,1)'});
+  a.onfinish=()=>{fl.remove();bump()}}});
+ clearTimeout(window._jgbt);window._jgbt=setTimeout(()=>{bd.classList.remove('on');setTimeout(()=>bd.remove(),400)},4500)}catch(e){toast(`Ny puslespillbrikke (${g%JIG.N+1}/${JIG.N})`)}}
+let JIGPOP=null;
+function jigPop(svg,g){document.querySelectorAll('.jgpop').forEach(e=>e.remove());svg.querySelectorAll('.jgp.sel').forEach(e=>e.classList.remove('sel'));if(g==null)return;
+ const el=svg.querySelector(`.jgp[data-g="${g}"]`);if(!el)return;el.classList.add('sel');const body=svg.closest('.jgbody'),br=body.getBoundingClientRect(),r=(el.querySelector('.jgo')||el).getBoundingClientRect();
+ const pop=document.createElement('div');pop.className='jgpop';pop.setAttribute('role','dialog');pop.innerHTML=`<button type="button" class="jgpx" aria-label="Lukk">×</button>${jigWhy(g)}`;body.appendChild(pop);
+ const pw=pop.offsetWidth,ph=pop.offsetHeight,cx=r.left+r.width/2-br.left;let x=Math.max(6,Math.min(br.width-pw-6,cx-pw/2)),y=r.bottom-br.top+6;if(y+ph>br.height&&r.top-br.top-ph-6>0)y=r.top-br.top-ph-6;
+ pop.style.left=x+'px';pop.style.top=y+'px';pop.querySelector('.jgpx').onclick=()=>jigPop(svg,null)}
+document.addEventListener('click',e=>{const t=e.target;if(t.closest&&t.closest('.jgpop'))return;const pc=t.closest&&t.closest('.jgp[data-g]');const svg=document.querySelector('.jigsvg');if(!svg)return;if(pc&&svg.contains(pc)){const g=+pc.dataset.g;const on=pc.classList.contains('sel');jigPop(svg,on?null:g)}else jigPop(svg,null)});
 /* ---------- Statistikk ---------- */
 const fmtN=v=>String(Math.round(v*10)/10).replace('.',',');
 /* Fasit: luft mellom avsnitt (etter en punktliste og mellom lengre avsnitt) */
@@ -1002,6 +1068,8 @@ function vStat(){const M=mastery(),rows=Object.values(M);const all=allCards();
  app.querySelectorAll('[data-gorep]').forEach(b=>b.onclick=()=>{S.mode='rep';S.ch=0;S.sec=-1;S.i=0;S.order=null;save();location.hash='flashcards'});
  app.querySelectorAll('[data-cards]').forEach(b=>b.onclick=()=>{S.ch=+b.dataset.cards;S.sec=-1;S.mode=dueCount(allCards().filter(c=>c.ch==S.ch))?'rep':'ikke';S.i=0;S.order=null;save();location.hash='flashcards'});
  app.querySelectorAll('[data-zch]').forEach(b=>b.onclick=()=>{const n=+b.dataset.zch;let pool=QZ.filter(q=>QZCH(q)==n&&!zHid(q));if(!pool.length){toast('Ingen «Skriv svaret»-spørsmål for dette kapittelet ennå.');return}Z.adapt=true;pool=zAdapt(pool).slice(0,Math.min(20,pool.length));location.hash='skriv';setTimeout(()=>zBegin(pool),0)});
+ if(JIGPOP==null&&jigOwner()){const nw=[...app.querySelectorAll('.jgp.jgnew[data-g]')].map(e=>+e.dataset.g);if(nw.length)JIGPOP=Math.max(...nw)}
+ if(JIGPOP!=null){const g=JIGPOP;JIGPOP=null;const svg=app.querySelector('.jigsvg');if(svg){svg.scrollIntoView({block:'center'});setTimeout(()=>jigPop(svg,g),300)}}
 }
 /* ---------- Ruting ---------- */
 const views={eksamen:vQuiz,flashcards:vFlash,skriv:vSkriv,statistikk:vStat};

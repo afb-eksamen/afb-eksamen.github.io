@@ -198,7 +198,7 @@ dialog.ed textarea:focus,dialog.ed select:focus{outline:2px solid var(--red);bor
 .jgpop{position:absolute;z-index:5;width:min(250px,calc(100% - 12px));animation:jgpin .18s ease-out}
 @keyframes jgpin{from{opacity:0;transform:translateY(4px)}}
 .jgpop{background:var(--bg,#fbfcf7);color:var(--ink,#3a0300);border:1px solid var(--line,#eadfd6);border-top:5px solid var(--red,#bd0100);border-radius:12px;padding:10px 13px 11px;box-shadow:0 14px 34px -14px rgba(58,3,0,.35);text-align:left}
-.jgfh{display:block;font-size:10.5px;letter-spacing:.06em;text-transform:uppercase;color:var(--mute,#8a5a52);font-weight:700;margin:0 20px 3px 0}.jgpop .jgws{display:block;font-size:13.5px;line-height:1.38;font-weight:500}
+.jgfh{display:block;font-size:10.5px;letter-spacing:.06em;text-transform:uppercase;color:var(--mute,#8a5a52);font-weight:700;margin:0 20px 3px 0}.jgpop .jgws{display:block;font-size:13.5px;line-height:1.38;font-weight:400}.jgpop .jgfq{display:block;font-size:13.5px;line-height:1.35;font-weight:700;margin:0 18px 3px 0}.jgpop .jgws ol,.jgpop .jgws ul{margin:.2em 0;padding-left:1.2em}
 .jgpx{position:absolute;top:4px;right:6px;border:0;background:none;font-size:18px;line-height:1;color:var(--mute,#8a5a52);cursor:pointer;padding:2px 4px}
 .jgpop ul{list-style:none;margin:0;padding:0}.jgpop li{padding:5px 0;border-top:1px solid rgba(58,3,0,.08)}.jgpop li:first-child{border-top:0}
 .jgw1 b,.jgw1 span,.jgw1 small{display:block}.jgw1 .jgws{margin:3px 0 4px}.jgw1 small{color:#8a5a52;font-size:12.5px}.jgpop li b{display:block}.jgpop li span{display:block}.jgpop .jgws{margin:2px 0 1px}.jgpop li small{display:block;color:#8a5a52;font-size:12.5px;margin-top:2px}
@@ -1028,8 +1028,17 @@ function jigLogSet(v){try{localStorage.setItem(jigK('jiglog'),JSON.stringify(v))
 function jigNote(k,c,l,sm){if(!jigOn()||JIGDEMO!=null)return;const v=jigLog();v.p.push({k,c:+c||0,l:String(l||'').replace(/<[^>]+>/g,'').slice(0,90),s:String(sm||'').slice(0,170),t:Date.now()});if(v.p.length>40)v.p=v.p.slice(-40);jigLogSet(v)}
 function jigRemember(b,h){const v=jigLog();if(!v.p.length)return;const last=[...v.p].reverse().find(o=>o.s)||v.p[v.p.length-1];for(let g=b;g<h;g++)v.m[g]={t:Date.now(),it:[last]};v.p=[];jigLogSet(v)}
 const jigChT=n=>{const c=D&&D.chapters.find(c=>c.n==n);return c?c.title:''};
+const JIGSTOP=new Set('stemmer ikke riktig galt hvilken hvilket hvilke hvordan hvorfor eller ikke som også dette disse denne eksamensoppgave oppgave utsagn følgende alternativene skriv svaret flashcard mellom under etter blant annet mange noen andre vil kan har blir være finnes mest større mindre øker økt reduserer redusert gjør ligger består mesteparten utgjør vekten skilles utskillelsen utskillelse dannes viktig viktige normalt kroppen kroppens slik fordi gjennom trekker sammen perifere sentrale perifer sentral'.split(' '));
+const jigToks=t=>[...new Set(String(t||'').toLowerCase().replace(/<[^>]+>/g,' ').split(/[^a-zæøåüé0-9₂]+/).filter(w=>w.length>=4&&!JIGSTOP.has(w)).map(w=>w.slice(0,7)))];
+const JIGFC={};
+function jigCards(n){if(JIGFC[n])return JIGFC[n];const ch=D&&D.chapters.find(c=>c.n==n);const L=[];if(ch)ch.sections.forEach(s=>(s.flash||[]).forEach(f=>{if(!f.q||!f.a||/^hva betyr\b/i.test(jigTxt(f.q)))return;L.push({q:f.q,a:f.a,tq:new Set(jigToks(f.q)),ta:new Set(jigToks(f.a))})}));
+ const df={};L.forEach(c=>new Set([...c.tq,...c.ta]).forEach(w=>df[w]=(df[w]||0)+1));L.forEach(c=>c.idf=w=>Math.log((L.length+1)/((df[w]||0)+.5)));return JIGFC[n]={L}}
+function jigBest(o){const C=jigCards(+o.c).L;if(!C.length)return null;const q=jigToks((o.s||'')+' '+(o.l||'').replace(/NOKUT.*$/,''));let best=null,bs=0;
+ C.forEach(c=>{let sc=0,m=0,mq=0,ma=0,top=0;q.forEach(w=>{const v=c.idf(w);if(c.tq.has(w)){sc+=1.6*v;m++;mq++;top=Math.max(top,v)}else if(c.ta.has(w)&&v>=1.2){sc+=v;m++;ma++}});const ok=(mq>=1&&m>=2&&sc>=3.6)||(ma>=3&&sc>=5)||(top>=2.8&&sc>=4.4);if(ok&&sc>bs){bs=sc;best=c}});return best}
+function jigLearnHTML(o){if(o.k!='f'){const b=jigBest(o);if(b){const a=jigTxt(b.a).length<=260?b.a:esc(jigSent(jigTxt(b.a)));return`<b class="jgfq">${b.q}</b><span class="jgws">${a}</span>`}}
+ return`<span class="jgws">${esc(o.s||o.l||'')}</span>`}
 function jigWhy(g){const x=jigLog().m[g];if(!x)return`<b class="jgfh">Fra før</b><span class="jgws">Denne brikken fikk du før brikkene begynte å huske hva du lærte.</span>`;
- const o=[...x.it].reverse().find(o=>o.s)||x.it[x.it.length-1];return`<b class="jgfh">${esc(jigChT(+o.c)||'Læring')}</b><span class="jgws">${esc(o.s||o.l||'')}</span>`}
+ const o=[...x.it].reverse().find(o=>o.s)||x.it[x.it.length-1];return`<b class="jgfh">${esc(jigChT(+o.c)||'Læring')}</b>${jigLearnHTML(o)}`}
 /* Liten brikke som spretter opp og flyr ned i et merke når du får en ny brikke */
 function jigPieceSvg(g,cls){const N=JIG.N,p=Math.floor(g/N),i=JIGD[p].ord[g%N],w=JIG.w/JIG.c,h=JIG.h/JIG.r,c=i%JIG.c,r=Math.floor(i/JIG.c),pad=46,img=JIG.imgs[p],d=jigPath(p,i);
  return`<svg class="${cls}" viewBox="${c*w-pad} ${r*h-pad} ${w+2*pad} ${h+2*pad}" aria-hidden="true"><defs><clipPath id="jgf${g}"><path d="${d}"/></clipPath></defs><path d="${d}" class="jgsd" transform="translate(0,5)"/>${img?`<image href="${img}" width="${JIG.w}" height="${JIG.h}" clip-path="url(#jgf${g})"/>`:`<path d="${d}" class="jgph"/>`}<g clip-path="url(#jgf${g})"><path d="${d}" class="jghl" transform="translate(3,3)"/><path d="${d}" class="jgdk" transform="translate(-3,-3)"/></g><path d="${d}" class="jgo"/></svg>`}

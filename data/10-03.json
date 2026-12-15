@@ -102,7 +102,7 @@
    ],
    "correct": 0,
    "expl": "P = depolarisering av atriene, PQ = overføring gjennom AV-knuten, QRS = depolarisering av ventriklene, T = repolarisering av ventriklene.",
-   "src": "NOKUT des. 2020",
+   "src": "NOKUT des. 2020, oppg. 52",
    "pts": 1.0,
    "img": "img/eks_ekg_des20.jpg"
   },
@@ -207,7 +207,7 @@
   },
   {
    "q": "Sett spredningen av impulsen i riktig rekkefølge.",
-   "src": "NOKUT des. 2020",
+   "src": "NOKUT des. 2020, oppg. 7",
    "pairs": [
     [
      "Steg 1",

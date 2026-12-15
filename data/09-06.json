@@ -80,7 +80,7 @@
    ],
    "correct": 0,
    "expl": "Metning er hvor stor andel (%) av bindingsstedene på jernatomene i hemoglobinet som har bundet O₂. Den bestemmes først og fremst av pO₂.",
-   "src": "NOKUT des. 2020",
+   "src": "NOKUT des. 2020, oppg. 60",
    "pts": 1.0
   },
   {
@@ -93,7 +93,7 @@
    ],
    "correct": 2,
    "expl": "Metningen bestemmes av pO₂ i plasma: jo høyere pO₂, jo mer O₂ binder seg til hemoglobinet (se dissosiasjonskurven).",
-   "src": "NOKUT des. 2020",
+   "src": "NOKUT des. 2020, oppg. 61",
    "pts": 1.0
   },
   {
@@ -106,7 +106,7 @@
    ],
    "correct": 3,
    "expl": "Les av oksygendissosiasjonskurven: ved 12 kPa (normalt arterielt blod) er kurven flat, og hemoglobinet er nesten fullt mettet: <b>ca. 96–97 %</b>.<br>Svaralternativene med kPa er feil enhet: metning oppgis i prosent.",
-   "src": "NOKUT des. 2020",
+   "src": "NOKUT des. 2020, oppg. 39",
    "img": "img/eks_o2kurve_des20.jpg",
    "pts": 1.0
   },
@@ -120,7 +120,7 @@
    ],
    "correct": 1,
    "expl": "Kurven er flat over ca. 8 kPa (hemoglobinet holder seg nesten fullt mettet), men blir bratt under <b>ca. 8 kPa</b>. Der faller metningen raskt, og O₂ frigis lett til vevet.",
-   "src": "NOKUT des. 2020",
+   "src": "NOKUT des. 2020, oppg. 40",
    "img": "img/eks_o2kurve_des20.jpg",
    "pts": 1.0
   },
@@ -134,7 +134,7 @@
    ],
    "correct": 0,
    "expl": "",
-   "src": "NOKUT des. 2020",
+   "src": "NOKUT des. 2020, oppg. 41",
    "pts": 1.0,
    "img": "img/eks_o2kurve_des20.jpg"
   },

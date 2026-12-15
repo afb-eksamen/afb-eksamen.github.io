@@ -88,7 +88,7 @@
    ],
    "correct": 1,
    "expl": "Minuttventilasjon = tidevolum × respirasjonsfrekvens.<br>0,5 L × 16 per minutt = <b>8 L per minutt</b>.",
-   "src": "NOKUT des. 2020",
+   "src": "NOKUT des. 2020, oppg. 44",
    "pts": 1.0
   },
   {
@@ -101,7 +101,7 @@
    ],
    "correct": 1,
    "expl": "Alveolær ventilasjon = (tidevolum − dødrom) × frekvens.<br>(500 ml − 150 ml) × 18 = 350 ml × 18 = <b>6300 ml per minutt</b>.<br>Dødromsluften (luftveiene) deltar ikke i gassutvekslingen, så den trekkes fra.",
-   "src": "NOKUT des. 2020"
+   "src": "NOKUT des. 2020, oppg. 45"
   },
   {
    "q": "Hvilket utsagn om respirasjon er riktig?",

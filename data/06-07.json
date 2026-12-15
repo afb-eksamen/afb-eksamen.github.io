@@ -259,6 +259,31 @@
     "Hjernestammen"
    ],
    "src": "NOKUT apr. 2025, oppg. 16"
+  },
+  {
+   "q": "Knytt sammen anatomisk struktur med funksjon.",
+   "src": "NOKUT des. 2020, oppg. 21",
+   "pairs": [
+    [
+     "Thalamus",
+     "Omkoblingsstasjon for sensoriske signaler"
+    ],
+    [
+     "Basalgangliene",
+     "Planlegger bevegelse i samarbeid med motoriske barkområder"
+    ],
+    [
+     "Lillehjernen",
+     "Koordinerer bevegelser og er viktig for balanse"
+    ],
+    [
+     "Motorisk hjernebark",
+     "Igangsetter viljestyrt muskelsammentrekning"
+    ]
+   ],
+   "extra": [
+    "Hukommelse og læring"
+   ]
   }
  ]
 }

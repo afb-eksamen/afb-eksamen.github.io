@@ -108,6 +108,18 @@
    "expl": "",
    "src": "NOKUT aug. 2021, oppg. 61",
    "exonly": true
+  },
+  {
+   "q": "Hvor i fordøyelseskanalen skjer mesteparten av absorpsjonen av næringsstoffer?",
+   "options": [
+    "I magesekken",
+    "I tynntarmen",
+    "I tykktarmen",
+    "I endetarmen"
+   ],
+   "correct": 1,
+   "expl": "Tynntarmen har stor overflate (folder, tarmtotter og mikrovilli) og tar opp mesteparten av næringsstoffene.",
+   "src": "NOKUT des. 2020, oppg. 115"
   }
  ],
  "match": [

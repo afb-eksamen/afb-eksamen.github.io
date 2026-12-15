@@ -191,6 +191,30 @@
    "img": "img/eksx_2024-04_5.jpg",
    "src": "NOKUT apr. 2024, oppg. 5",
    "exonly": true
+  },
+  {
+   "q": "Hva kalles det volumet som maksimalt kan pustes ut etter en maksimal innånding?",
+   "options": [
+    "Vitalkapasitet",
+    "Forsert ekspiratorisk volum, 1. sekund",
+    "Total lungekapasitet",
+    "Tidevolumet"
+   ],
+   "correct": 0,
+   "expl": "Vitalkapasiteten er luften du kan puste ut etter en maksimal innånding. Total lungekapasitet inkluderer i tillegg residualvolumet.",
+   "src": "NOKUT des. 2020, oppg. 42"
+  },
+  {
+   "q": "Hvor stort er det inspiratoriske reservevolumet når vitalkapasiteten er 6 liter, tidevolumet er 0,5 liter og ekspiratorisk reservevolum er 1,5 liter?",
+   "options": [
+    "3,5 liter",
+    "4 liter",
+    "5,5 liter",
+    "8 liter"
+   ],
+   "correct": 1,
+   "expl": "Vitalkapasitet = tidevolum + inspiratorisk reservevolum + ekspiratorisk reservevolum. IRV = 6 − 0,5 − 1,5 = <b>4 liter</b>.",
+   "src": "NOKUT des. 2020, oppg. 43"
   }
  ],
  "open": [

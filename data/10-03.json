@@ -160,6 +160,19 @@
    "src": "NOKUT apr. 2021, oppg. 43",
    "exonly": true,
    "img": "img/eksx_2021-04_37.jpg"
+  },
+  {
+   "q": "Hvilken del av EKG svarer til depolarisering av myokardcellene i ventriklene?",
+   "options": [
+    "P til Q",
+    "Q til S",
+    "S til T",
+    "T til P"
+   ],
+   "correct": 1,
+   "expl": "QRS-komplekset (Q til S) er depolariseringen av ventriklene.",
+   "src": "NOKUT des. 2020, oppg. 53",
+   "img": "img/eks_ekg_des20.jpg"
   }
  ],
  "tf": [

@@ -77,6 +77,18 @@
    "expl": "PTH øker reabsorpsjonen i nyrene.",
    "src": "NOKUT des. 2020, oppg. 73",
    "pts": 1.0
+  },
+  {
+   "q": "Hvilket utsagn er riktig?",
+   "options": [
+    "Kalsitriol aktiveres til vitamin D i binyrene",
+    "Aktivt vitamin D nedsetter absorpsjon av kalium fra tarm",
+    "Aktivt vitamin D øker plasmakonsentrasjonen av kalsium",
+    "Kalsitonin øker kalsiumkonsentrasjonen i plasma"
+   ],
+   "correct": 2,
+   "expl": "Aktivt vitamin D (kalsitriol, aktivert i nyrene) øker opptaket av kalsium fra tarmen og dermed kalsium i plasma. Kalsitonin senker kalsium.",
+   "src": "NOKUT des. 2020, oppg. 72"
   }
  ],
  "match": [

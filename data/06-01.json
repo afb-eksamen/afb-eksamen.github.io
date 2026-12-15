@@ -102,6 +102,28 @@
    "src": "NOKUT des. 2024, oppg. 19",
    "exonly": true,
    "expl": "<i>Sensorveiledning (NOKUT desember 2024, oppgave 19, 3,0 poeng):</i><br><b>Riktig svar:</b><br>Myokard i ventriklene – nervesystemet<br>Sinusknuten – det parasympatiske nervesystemet<br>Arterioler i huden – nervesystemet<br>Tarmveggens muskulatur – det parasympatiske nervesystemet<br>Interkostalmuskler – motoriske nervesystemet<br>Svettekjertler – nervesystemet<br><br>Automatisk rettet. 0.5 poeng per riktig svar."
+  },
+  {
+   "q": "Sett sammen de ulike delene av nervesystemet med riktig beskrivelse.",
+   "src": "NOKUT des. 2020, oppg. 19",
+   "pairs": [
+    [
+     "Det somatisk-motoriske nervesystemet",
+     "Kontrollerer bevegelsesapparatet"
+    ],
+    [
+     "Det autonome nervesystemet",
+     "Stimulerer eller hemmer aktivitet i indre organer"
+    ],
+    [
+     "Det parasympatiske nervesystemet",
+     "Dominerer i hvile"
+    ],
+    [
+     "Det sympatiske nervesystemet",
+     "Dominerer under stress"
+    ]
+   ]
   }
  ],
  "quiz": [

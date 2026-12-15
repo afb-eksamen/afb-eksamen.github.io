@@ -70,6 +70,18 @@
    "expl": "",
    "src": "NOKUT aug. 2021, oppg. 60",
    "exonly": true
+  },
+  {
+   "q": "Hvor finner man hovedsakelig tverrstripet muskulatur?",
+   "options": [
+    "I luftveiene",
+    "I fordøyelseskanalen",
+    "I blodårer",
+    "I bevegelsesapparatet"
+   ],
+   "correct": 3,
+   "expl": "Tverrstripet skjelettmuskulatur finnes i bevegelsesapparatet. Luftveier, tarm og blodårer har glatt muskulatur.",
+   "src": "NOKUT des. 2020, oppg. 92"
   }
  ],
  "match": [

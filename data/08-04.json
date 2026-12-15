@@ -91,6 +91,30 @@
    "src": "NOKUT apr. 2023, oppg. 39",
    "exonly": true,
    "expl": ""
+  },
+  {
+   "q": "Hvilket utsagn er riktig?",
+   "options": [
+    "TSH hemmer utskillelsen av tyroksin (T4) og T3 fra skjoldkjertelen",
+    "Tyroksin påvirker ikke nerveledningshastigheten",
+    "Tyroksin øker virkningen til det parasympatiske nervesystemet",
+    "Tyroksin stimulerer basalmetabolismen i mesteparten av kroppens vev"
+   ],
+   "correct": 3,
+   "expl": "Tyroksin øker basalmetabolismen i nesten alle vev. TSH stimulerer (ikke hemmer) utskillelsen av T3 og T4.",
+   "src": "NOKUT des. 2020, oppg. 70"
+  },
+  {
+   "q": "Hvilket utsagn er riktig?",
+   "options": [
+    "Når kroppen produserer for lite tyroksin, synker TSH-utskillelsen",
+    "Når TSH-utskillelsen øker, øker produksjonen av parathyreoideahormon",
+    "Når kroppen produserer for lite tyroksin, øker TSH-utskillelsen",
+    "Når TSH-utskillelsen øker, synker produksjonen av tyroksin"
+   ],
+   "correct": 2,
+   "expl": "Negativ tilbakekobling: lite tyroksin gir mindre hemming av hypothalamus og hypofysen, så TSH øker.",
+   "src": "NOKUT des. 2020, oppg. 71"
   }
  ],
  "tf": [

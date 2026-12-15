@@ -142,6 +142,96 @@
    "src": "NOKUT apr. 2021, oppg. 44",
    "exonly": true,
    "img": "img/eksx_2021-04_36.jpg"
+  },
+  {
+   "q": "Hvilket av alternativene (1–6) hindrer tilbakestrøm i systolen?",
+   "options": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6"
+   ],
+   "correct": 4,
+   "expl": "5 er bikuspidalklaffen (mitralklaffen) mellom venstre atrium og venstre ventrikkel. AV-klaffene lukkes i systolen.",
+   "src": "NOKUT des. 2020, oppg. 46",
+   "img": "img/eks_hjerte_des20.jpg"
+  },
+  {
+   "q": "Hvilket av alternativene (1–6) leder blod til lungene?",
+   "options": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6"
+   ],
+   "correct": 3,
+   "expl": "4 er truncus pulmonalis (lungearterien), som fører blod fra høyre ventrikkel til lungene.",
+   "src": "NOKUT des. 2020, oppg. 47",
+   "img": "img/eks_hjerte_des20.jpg"
+  },
+  {
+   "q": "Hvilket av alternativene (1–6) hindrer tilbakestrøm i diastolen?",
+   "options": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6"
+   ],
+   "correct": 5,
+   "expl": "6 er aortaklaffen. Seilklaffene (aorta- og pulmonalklaffen) lukkes i diastolen.",
+   "src": "NOKUT des. 2020, oppg. 48",
+   "img": "img/eks_hjerte_des20.jpg"
+  },
+  {
+   "q": "Hvilket av alternativene (1–6) leder blod fra høyre lunge til venstre atrium?",
+   "options": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6"
+   ],
+   "correct": 1,
+   "expl": "2 er lungevenene fra høyre lunge. De fører oksygenrikt blod til venstre atrium.",
+   "src": "NOKUT des. 2020, oppg. 49",
+   "img": "img/eks_hjerte_des20.jpg"
+  },
+  {
+   "q": "Til hvilket av alternativene (1–6) strømmer blod inn fra vena cava?",
+   "options": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6"
+   ],
+   "correct": 0,
+   "expl": "1 er høyre atrium, som mottar blod fra vena cava superior og inferior.",
+   "src": "NOKUT des. 2020, oppg. 50",
+   "img": "img/eks_hjerte_des20.jpg"
+  },
+  {
+   "q": "Hvilket av alternativene (1–6) mottar blod fra venstre ventrikkel?",
+   "options": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6"
+   ],
+   "correct": 2,
+   "expl": "3 er aorta, som mottar blod fra venstre ventrikkel.",
+   "src": "NOKUT des. 2020, oppg. 51",
+   "img": "img/eks_hjerte_des20.jpg"
   }
  ],
  "open": [

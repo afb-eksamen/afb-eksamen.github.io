@@ -291,6 +291,36 @@
    "src": "NOKUT des. 2021, oppg. 26",
    "exonly": true,
    "expl": "<i>Sensorveiledning (NOKUT desember 2021, oppgave 26, 3,0 poeng):</i><br><b>Riktig svar:</b><br>Består av flerlaget plateepitel bestående av blant annet keratinocytter – Overhud (epidermis)<br>Består av bindevev som inneholder kollagene og elastiske fibre – Lærhud (dermis)<br>Inneholder blant annet melanocytter – Overhud (epidermis)<br>Inneholder blant annet sansereseptorer, talgkjertler og svettekjertler – Lærhud (dermis)<br>Består av fettvev og løst fibret bindevev – Underhud (subcutis)<br>Inneholder ikke blodårer – Overhud (epidermis)<br><br>Automatisk rettet. 0,5 poeng pr riktig."
+  },
+  {
+   "q": "Trekk riktig struktur til riktig hudlag.",
+   "src": "NOKUT des. 2020, oppg. 33",
+   "pairs": [
+    [
+     "Keratinocytter",
+     "Epidermis"
+    ],
+    [
+     "Blodårer og frie nerveender",
+     "Dermis"
+    ],
+    [
+     "Svettekjertler",
+     "Dermis"
+    ],
+    [
+     "Kollagen og elastiske fibrer",
+     "Dermis"
+    ],
+    [
+     "Hårfollikler",
+     "Dermis"
+    ],
+    [
+     "Fettceller",
+     "Subcutis"
+    ]
+   ]
   }
  ],
  "open": [

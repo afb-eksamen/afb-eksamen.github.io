@@ -108,6 +108,18 @@
    "expl": "Mitose gir to like datterceller med 46 kromosomer (diploide). Meiose skjer bare når kjønnsceller dannes, og gir celler med 23 kromosomer (haploide).",
    "src": "NOKUT aug. 2019, oppg. 7.1",
    "exonly": true
+  },
+  {
+   "q": "Hvilket utsagn er riktig?",
+   "options": [
+    "Meiose foregår i alle kroppens celler",
+    "Ved mitose dannes to datterceller med 46 kromosomer i hver",
+    "Kjønnskromosomene X og Z inneholder gener som styrer kjønnsutvikling",
+    "En zygote inneholder 23 kromosomer"
+   ],
+   "correct": 1,
+   "expl": "Mitose gir to identiske datterceller med 46 kromosomer. Meiose skjer bare ved dannelse av kjønnsceller, og zygoten har 46 kromosomer.",
+   "src": "NOKUT des. 2020, oppg. 126"
   }
  ],
  "tf": [

@@ -71,6 +71,18 @@
    "correct": 2,
    "expl": "Hårcellene sitter i det indre øret.",
    "src": "NOKUT aug. 2021, oppg. 92"
+  },
+  {
+   "q": "Hvilket utsagn er riktig?",
+   "options": [
+    "Fotoreseptorer er plassert i synsbarken i temporallappen",
+    "Kjemoreseptorer registrerer grad av sammentrekning i blæremuskulaturen",
+    "I aorta og arteria carotis finnes baroreseptorer og kjemoreseptorer",
+    "Hårceller i mellomøret stimuleres av lydbølger og stillingsendringer av hodet"
+   ],
+   "correct": 2,
+   "expl": "Aortabuen og a. carotis har baroreseptorer (blodtrykk) og kjemoreseptorer (O₂, CO₂, pH). Fotoreseptorene sitter i netthinnen, hårcellene i det indre øret.",
+   "src": "NOKUT des. 2020, oppg. 77"
   }
  ],
  "match": [

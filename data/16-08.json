@@ -124,6 +124,29 @@
     ]
    ],
    "src": "NOKUT apr. 2025, oppg. 29"
+  },
+  {
+   "q": "Hvor starter nedbrytingen av de ulike næringsstoffene?",
+   "src": "NOKUT des. 2020, oppg. 31",
+   "pairs": [
+    [
+     "Nedbrytning av karbohydrater",
+     "Munnhulen"
+    ],
+    [
+     "Nedbrytning av proteiner",
+     "Ventrikkelen"
+    ],
+    [
+     "Nedbrytning av fett",
+     "Duodenum"
+    ]
+   ],
+   "extra": [
+    "Jejunum",
+    "Ileum"
+   ],
+   "expl": "Karbohydrater: spyttamylase i munnen. Proteiner: pepsin i magesekken. Fett: lipase fra bukspyttkjertelen i duodenum."
   }
  ],
  "fill": [

@@ -117,6 +117,30 @@
    "expl": "Prolaktin får melkekjertlene til å produsere melk. Oksytocin presser melken ut (utdrivning).",
    "src": "NOKUT apr. 2018, oppg. 7.10",
    "exonly": true
+  },
+  {
+   "q": "Hvilket utsagn er riktig?",
+   "options": [
+    "Hypothalamus innstilles på en lavere temperatur enn normalt ved feber",
+    "Hypofysen produserer hormoner som skilles ut fra baklappen i hypothalamus",
+    "Hypofysen produserer hormoner som stimulerer frisetting av hormoner fra hypothalamus",
+    "Hypofysen skiller ut åtte ulike hormoner"
+   ],
+   "correct": 3,
+   "expl": "Hypofysen skiller ut åtte hormoner: seks fra forlappen og to (ADH og oksytocin) fra baklappen.",
+   "src": "NOKUT des. 2020, oppg. 65"
+  },
+  {
+   "q": "Hvilket utsagn er riktig?",
+   "options": [
+    "Veksthormon skilles ut fra epifyseskivene i rørknokler",
+    "Veksthormon er et katabolt hormon",
+    "Veksthormon stimulerer glukoneogenesen og senker blodglukosen",
+    "Veksthormon stimulerer celledeling og proteinsyntese"
+   ],
+   "correct": 3,
+   "expl": "Veksthormon fra hypofyseforlappen er anabolt: det stimulerer celledeling og proteinsyntese, og øker blodglukosen.",
+   "src": "NOKUT des. 2020, oppg. 66"
   }
  ],
  "fill": [

@@ -122,6 +122,18 @@
    "expl": "",
    "src": "NOKUT aug. 2021, oppg. 56",
    "exonly": true
+  },
+  {
+   "q": "Hvilken av de følgende endringene reduserer hemoglobinets affinitet til oksygen?",
+   "options": [
+    "Redusert pH og redusert temperatur",
+    "Redusert pH og økt temperatur",
+    "Økt pH og økt temperatur",
+    "Økt pH og redusert temperatur"
+   ],
+   "correct": 1,
+   "expl": "Surere og varmere miljø (som i arbeidende muskler) gjør at hemoglobinet slipper oksygen lettere.",
+   "src": "NOKUT des. 2020, oppg. 56"
   }
  ],
  "tf": [

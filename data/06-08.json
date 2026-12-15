@@ -115,6 +115,18 @@
    "src": "NOKUT apr. 2021, oppg. 94",
    "exonly": true,
    "img": "img/eksx_2021-04_94.jpg"
+  },
+  {
+   "q": "Hvilket utsagn om cerebrum er riktig?",
+   "options": [
+    "Temporallappene er det samme som isselappene",
+    "Oksipitallappene er det samme som bakhodelappene",
+    "Frontallappene er plassert i den bakre delen av hjernen",
+    "Parietallappene er plassert i tinningregionene"
+   ],
+   "correct": 1,
+   "expl": "Oksipitallappen = bakhodelappen. Temporallappen = tinninglappen, parietallappen = isselappen, frontallappen = pannelappen.",
+   "src": "NOKUT des. 2020, oppg. 83"
   }
  ],
  "match": [

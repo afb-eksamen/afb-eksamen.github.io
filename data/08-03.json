@@ -237,6 +237,30 @@
    "expl": "Kortisol bryter ned proteiner slik at aminosyrene kan brukes til å lage glukose. Det øker blodglukosen og demper betennelse.",
    "src": "NOKUT aug. 2021, oppg. 89",
    "exonly": true
+  },
+  {
+   "q": "Hvilket utsagn er riktig?",
+   "options": [
+    "Binyrebarkens hormoner har samme virkninger som det sympatiske nervesystemet",
+    "Binyremargen produserer hovedsakelig noradrenalin",
+    "Adrenalin virker på tverrstripet muskulatur i luftveiene slik at de kontraheres",
+    "Adrenalin øker hjertets minuttvolum og blodtrykket"
+   ],
+   "correct": 3,
+   "expl": "Adrenalin fra binyremargen (som produserer mest adrenalin) øker hjertefrekvens og kontraktilitet, og dermed minuttvolumet og blodtrykket.",
+   "src": "NOKUT des. 2020, oppg. 68"
+  },
+  {
+   "q": "Hvilket utsagn er riktig?",
+   "options": [
+    "Adrenalin fra binyrene stimulerer nedbrytningen av triglyserider",
+    "Acetylkolin fra binyrene øker blodglukosen",
+    "Androgener produseres i binyremargen",
+    "Hypofysen stimulerer binyremargen til å skille ut mer adrenalin"
+   ],
+   "correct": 0,
+   "expl": "Adrenalin stimulerer nedbrytning av triglyserider (og glykogen). Androgener lages i binyrebarken, og binyremargen styres av sympatikus, ikke hypofysen.",
+   "src": "NOKUT des. 2020, oppg. 69"
   }
  ],
  "tf": [

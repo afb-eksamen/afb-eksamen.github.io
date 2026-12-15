@@ -102,6 +102,18 @@
    "expl": "",
    "src": "NOKUT aug. 2021, oppg. 66",
    "exonly": true
+  },
+  {
+   "q": "Hva er en nerve?",
+   "options": [
+    "En bunt av aksoner i det perifere nervesystemet",
+    "En gruppe nerveceller i sentralnervesystemet",
+    "Det samme som en nervecelle",
+    "En bunt aksoner i sentralnervesystemet"
+   ],
+   "correct": 0,
+   "expl": "En nerve er en bunt aksoner i det perifere nervesystemet. En bunt aksoner i sentralnervesystemet kalles en nervebane.",
+   "src": "NOKUT des. 2020, oppg. 90"
   }
  ],
  "match": [

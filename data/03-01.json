@@ -301,6 +301,40 @@
    "src": "NOKUT apr. 2021, oppg. 109",
    "exonly": true,
    "img": "img/eksx_2021-04_108.jpg"
+  },
+  {
+   "q": "Hvilket område av cellen (1–8) inneholder arvestoffet DNA?",
+   "options": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6",
+    "7",
+    "8"
+   ],
+   "correct": 0,
+   "expl": "1 er cellekjernen, som inneholder DNA.",
+   "src": "NOKUT des. 2020, oppg. 122",
+   "img": "img/eks_celle_des20.jpg"
+  },
+  {
+   "q": "I hvilket område i cellen (1–8) produseres energi?",
+   "options": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6",
+    "7",
+    "8"
+   ],
+   "correct": 4,
+   "expl": "5 er et mitokondrie, der det meste av ATP dannes.",
+   "src": "NOKUT des. 2020, oppg. 123",
+   "img": "img/eks_celle_des20.jpg"
   }
  ],
  "match": [

@@ -167,6 +167,54 @@
    "img": "img/eksx_2021-12_22.jpg",
    "exonly": true,
    "expl": ""
+  },
+  {
+   "q": "I hvilket område (1–8) på tegningen stimulerer ADH til reabsorpsjon av H₂O?",
+   "options": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6",
+    "7",
+    "8"
+   ],
+   "correct": 7,
+   "expl": "8 er samlerøret. ADH setter inn vannkanaler (aquaporiner) i samlerørene.",
+   "src": "NOKUT des. 2020, oppg. 107",
+   "img": "img/eks_nefron_des20.jpg"
+  },
+  {
+   "q": "Mellom hvilke to områder (1–8) på tegningen foregår filtrasjon av blod til preurin?",
+   "options": [
+    "Fra 1 til 2",
+    "Fra 6 til 5",
+    "Fra 7 til 4",
+    "Fra 1 til 3",
+    "Fra 4 til 3"
+   ],
+   "correct": 1,
+   "expl": "Filtrasjonen skjer fra glomerulus (6) til Bowmans kapsel (5).",
+   "src": "NOKUT des. 2020, oppg. 108",
+   "img": "img/eks_nefron_des20.jpg"
+  },
+  {
+   "q": "Rundt hvilket område (1–8) av nefronet har vevsvæsken høyest osmolaritet?",
+   "options": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6",
+    "7",
+    "8"
+   ],
+   "correct": 3,
+   "expl": "Osmolariteten i nyremargen er høyest dypest nede, rundt bunnen av Henles sløyfe (4).",
+   "src": "NOKUT des. 2020, oppg. 109",
+   "img": "img/eks_nefron_des20.jpg"
   }
  ],
  "match": [

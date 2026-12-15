@@ -148,6 +148,18 @@
    "expl": "En motorisk enhet er én motorisk nervecelle og alle muskelfibrene den styrer. Hver muskelfiber styres av bare én nervecelle.",
    "src": "NOKUT aug. 2021, oppg. 70",
    "exonly": true
+  },
+  {
+   "q": "Hvordan overføres aksjonspotensialet fra en motorisk nervefiber til en skjelettmuskelcelle?",
+   "options": [
+    "Noradrenalin frisettes og åpner kanaler som er permeable for både Na⁺ og Ca²⁺, og den postsynaptiske membranen depolariseres",
+    "Noradrenalin frisettes og åpner kanaler som er permeable for Ca²⁺, og den postsynaptiske membranen depolariseres",
+    "Acetylkolin frisettes og åpner kanaler som er permeable for Na⁺, og den postsynaptiske membranen depolariseres",
+    "Acetylkolin frisettes og åpner kanaler som er permeable for Ca²⁺, og den postsynaptiske membranen depolariseres"
+   ],
+   "correct": 2,
+   "expl": "I den nevromuskulære synapsen frigjøres acetylkolin. Det åpner kanaler for Na⁺ i muskelcellemembranen, som depolariseres.",
+   "src": "NOKUT des. 2020, oppg. 89"
   }
  ],
  "open": [

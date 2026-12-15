@@ -152,6 +152,62 @@
    "expl": "Galle (fra leveren via galleblæren) og bukspytt tømmes sammen ut i duodenum.",
    "src": "NOKUT aug. 2021, oppg. 62",
    "exonly": true
+  },
+  {
+   "q": "I hvilket organ (1–5) skilles glukagon ut ved lav blodglukose?",
+   "options": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5"
+   ],
+   "correct": 3,
+   "expl": "4 er bukspyttkjertelen. De Langerhanske øyene skiller ut glukagon.",
+   "src": "NOKUT des. 2020, oppg. 110",
+   "img": "img/eks_organer_des20.jpg"
+  },
+  {
+   "q": "I hvilket organ (1–5) produseres galle?",
+   "options": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5"
+   ],
+   "correct": 0,
+   "expl": "1 er leveren, som lager gallen. Galleblæren (2) lagrer den.",
+   "src": "NOKUT des. 2020, oppg. 111",
+   "img": "img/eks_organer_des20.jpg"
+  },
+  {
+   "q": "I hvilket organ (1–5) stimuleres dannelsen av glykogen ved høy blodglukose?",
+   "options": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5"
+   ],
+   "correct": 0,
+   "expl": "1 er leveren. Insulin stimulerer leveren (og musklene) til å lagre glukose som glykogen.",
+   "src": "NOKUT des. 2020, oppg. 112",
+   "img": "img/eks_organer_des20.jpg"
+  },
+  {
+   "q": "I hvilket organ (1–5) aktiveres pepsinogen av HCl?",
+   "options": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5"
+   ],
+   "correct": 4,
+   "expl": "5 er magesekken, der saltsyre gjør pepsinogen om til pepsin.",
+   "src": "NOKUT des. 2020, oppg. 113",
+   "img": "img/eks_organer_des20.jpg"
   }
  ],
  "open": [

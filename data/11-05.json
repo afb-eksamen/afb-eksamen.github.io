@@ -254,5 +254,29 @@
    "src": "NOKUT aug. 2019, oppg. 1e",
    "exonly": true
   }
+ ],
+ "tf": [
+  {
+   "q": "Hvilke utsagn om regulering av blodstrøm gjennom vev er riktige eller gale?",
+   "src": "NOKUT des. 2020, oppg. 10",
+   "items": [
+    [
+     "Sympatisk stimulering av glatt muskulatur i vevets arterioler fører til økt arteriolekonstriksjon",
+     true
+    ],
+    [
+     "Redusert pH og pO₂ rundt vevets arterioler fører til dilatasjon av arteriolene",
+     true
+    ],
+    [
+     "Økt karbondioksid-konsentrasjon rundt vevets arterioler fører til økt arteriolekonstriksjon",
+     false
+    ],
+    [
+     "Parasympatisk stimulering av arteriolene fører til økt arteriolekonstriksjon",
+     false
+    ]
+   ]
+  }
  ]
 }

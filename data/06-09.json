@@ -22,5 +22,32 @@
    "src": "Øvingsoppgave",
    "pts": 1
   }
+ ],
+ "match": [
+  {
+   "q": "Sett sammen anatomisk struktur med funksjon.",
+   "src": "NOKUT des. 2020, oppg. 20",
+   "pairs": [
+    [
+     "Amygdala",
+     "Følelser knyttet til det vi husker"
+    ],
+    [
+     "Retikulærsubstansen",
+     "Regulerer bevissthetsgraden"
+    ],
+    [
+     "Hippocampus",
+     "Hukommelse og læring"
+    ],
+    [
+     "Hypothalamus",
+     "Overordnet kontroll med det autonome nervesystemet og hormonsystemet"
+    ]
+   ],
+   "extra": [
+    "Koordinerer bevegelser og er viktig for balanse"
+   ]
+  }
  ]
 }

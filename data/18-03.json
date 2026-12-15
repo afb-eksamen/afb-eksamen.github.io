@@ -130,5 +130,53 @@
    "exonly": true,
    "pri": 1
   }
+ ],
+ "tf": [
+  {
+   "q": "Den røde kurven viser kroppstemperaturen når «termostaten» i hypothalamus (blå kurve) endres. Hvilke temperaturregulerende prosesser skjer ved punkt W sammenlignet med punkt V?",
+   "src": "NOKUT des. 2020, oppg. 37",
+   "items": [
+    [
+     "Skjelving",
+     true
+    ],
+    [
+     "Svetting",
+     false
+    ],
+    [
+     "Arteriolekonstriksjon i huden",
+     true
+    ],
+    [
+     "Arterioledilatasjon i huden",
+     false
+    ]
+   ],
+   "img": "img/eks_temp_des20.jpg"
+  },
+  {
+   "q": "Den røde kurven viser kroppstemperaturen når «termostaten» i hypothalamus (blå kurve) endres. Hvilke temperaturregulerende prosesser skjer ved punkt Y sammenlignet med punkt X?",
+   "src": "NOKUT des. 2020, oppg. 38",
+   "items": [
+    [
+     "Skjelving",
+     false
+    ],
+    [
+     "Svetting",
+     true
+    ],
+    [
+     "Arterioledilatasjon i huden",
+     true
+    ],
+    [
+     "Arteriolekonstriksjon i huden",
+     false
+    ]
+   ],
+   "img": "img/eks_temp_des20.jpg"
+  }
  ]
 }

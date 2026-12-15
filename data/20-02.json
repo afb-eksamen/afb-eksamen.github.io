@@ -178,6 +178,18 @@
    "expl": "Lengdeveksten skjer i epifyseskivene, ikke i diafysen. Rørknokler har kompakt bein ytterst og spongiøst bein i epifysene. Hos voksne finnes rød beinmarg mest i flate knokler.",
    "src": "NOKUT aug. 2021, oppg. 97",
    "exonly": true
+  },
+  {
+   "q": "Hva heter bindevevshinna som dekker utsiden av knoklene?",
+   "options": [
+    "Periost",
+    "Perikard",
+    "Perineum",
+    "Peritoneum"
+   ],
+   "correct": 0,
+   "expl": "Periost (beinhinnen) dekker utsiden av knoklene. Perikard er hjerteposen, peritoneum er bukhinnen.",
+   "src": "NOKUT des. 2020, oppg. 91"
   }
  ],
  "tf": [

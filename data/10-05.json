@@ -184,6 +184,28 @@
     ]
    ],
    "pts": 2
+  },
+  {
+   "q": "Hvilke utsagn om faktorer som regulerer hjertets slagvolum er riktige eller gale?",
+   "src": "NOKUT des. 2020, oppg. 9",
+   "items": [
+    [
+     "Økt varighet av diastolen vil øke hjertets slagvolum",
+     true
+    ],
+    [
+     "Økt venetrykk vil øke hjertets slagvolum",
+     true
+    ],
+    [
+     "Økt endesystolisk volum vil øke hjertets slagvolum",
+     false
+    ],
+    [
+     "Økt adrenalinnivå i blodet vil øke hjertets slagvolum",
+     true
+    ]
+   ]
   }
  ],
  "fill": [

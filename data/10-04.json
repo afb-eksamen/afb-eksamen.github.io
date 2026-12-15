@@ -143,6 +143,18 @@
    "src": "NOKUT apr. 2021, oppg. 41",
    "exonly": true,
    "img": "img/eks_syklus.jpg"
+  },
+  {
+   "q": "Hvilke klaffer er åpne når ventriklene kontraherer og pumper blod ut i kretsløpene?",
+   "options": [
+    "Pulmonalklaffen og trikuspidalklaffen",
+    "Aortaklaffen og trikuspidalklaffen",
+    "Aortaklaffen og bikuspidalklaffen",
+    "Pulmonalklaffen og aortaklaffen"
+   ],
+   "correct": 3,
+   "expl": "I utdrivningsfasen er seilklaffene (pulmonal- og aortaklaffen) åpne, mens AV-klaffene er lukket.",
+   "src": "NOKUT des. 2020, oppg. 57"
   }
  ],
  "open": [

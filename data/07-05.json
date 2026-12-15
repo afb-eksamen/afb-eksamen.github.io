@@ -179,6 +179,30 @@
    "src": "NOKUT aug. 2021, oppg. 119",
    "exonly": true,
    "img": "img/eksx_2021-08_116.jpg"
+  },
+  {
+   "q": "Hvilket utsagn om hørselssansen er riktig?",
+   "options": [
+    "Trommehinnen reflekterer lydbølgene tilbake til omgivelsene",
+    "Øretrompeten leder lydbølgene gjennom mellomøret",
+    "Hårcellene på basilarmembranen registrerer lydbølger med forskjellige frekvenser",
+    "Hørselsbarken i bakhodelappen (occipitallappen) mottar lydbølger"
+   ],
+   "correct": 2,
+   "expl": "Hårcellene på basilarmembranen i sneglehuset registrerer ulike frekvenser. Hørselsbarken ligger i tinninglappen.",
+   "src": "NOKUT des. 2020, oppg. 116"
+  },
+  {
+   "q": "Hvilket utsagn er riktig?",
+   "options": [
+    "Mellomøreknoklene forsterker trykk og reduserer amplituden til vibrasjonene",
+    "Sneglehuset inneholder en geleaktig membran som er ansvarlig for likevektssansen",
+    "Stigbøylens fotplate sender vibrasjoner til sneglehuset ved å slå mot membranen i det runde vinduet",
+    "Øretrompeten samler og leder vibrasjoner til trommehinnen"
+   ],
+   "correct": 0,
+   "expl": "Mellomøreknoklene overfører vibrasjonene fra den store trommehinnen til det lille ovale vinduet, så trykket forsterkes og utslaget blir mindre.",
+   "src": "NOKUT des. 2020, oppg. 118"
   }
  ],
  "open": [

@@ -187,5 +187,19 @@
    "src": "NOKUT aug. 2017, oppg. 1b",
    "exonly": true
   }
+ ],
+ "quiz": [
+  {
+   "q": "Hvilken del av sirkulasjonssystemet inneholder størst andel av det totale blodvolumet i kroppen?",
+   "options": [
+    "Arteriene",
+    "Kapillærene",
+    "Venene",
+    "Hjertet"
+   ],
+   "correct": 2,
+   "expl": "Venene rommer omtrent to tredjedeler av blodvolumet og fungerer som blodreservoar.",
+   "src": "NOKUT des. 2020, oppg. 62"
+  }
  ]
 }

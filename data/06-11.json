@@ -37,6 +37,11 @@
   {
    "src": "NOKUT des. 2022, oppg. 16",
    "text": "Signaler fra [nociseptorer|fotoreseptorer|baroreseptorer] i huden formidles i en [sensorisk|motorisk|autonom] nervecelle som går inn i [ryggmargen|hjernestammen|lillehjernen]. Signalene ledes over en synapse og videre i en [motorisk|sensorisk|autonom] nervecelle, som danner en synapse med muskel i armen."
+  },
+  {
+   "src": "NOKUT des. 2020, oppg. 18",
+   "text": "Signaler fra [nociseptorer|kjemoreseptorer|fotoreseptorer] i [huden|fingermuskulaturen|fingerknokkelen] formidles i [sensorisk|motorisk|autonom] nerve som trer inn i [ryggmargen|hjernestammen|lillehjernen]. Der dannes en synapse med en [motorisk|sensorisk|autonom] nervefiber, som igjen danner en synapse med [muskel|knokkel|huden] i armen. Du trekker til deg hånda. Dette kalles en [ryggmargsrefleks|hjernestammerefleks|lillehjernerefleks]. Samtidig formidles informasjon til [sensorisk|motorisk|autonom] hjernebark, og du kjenner at det gjør vondt.",
+   "q": "Fyll inn de manglende begrepene i teksten om hva som skjer når du legger hånden din på en varm plate."
   }
  ],
  "match": [
@@ -101,6 +106,20 @@
    "a": "<i>Sensorveiledning (NOKUT august 2017, oppgave 4e, 5 poeng):</i><br>Refleksbuen er som følger:<br>- Sanseceller/sansereseptor i huden<br>- Sensorisk nervefiber<br>- Synapse i ryggmarg (egentlig to synapser, først med internevron, så med motorisk nervefiber, men dette forventes ikke for full uttelling).<br>- Motorisk nervefiber (som går ut til muskel)<br>- Synapse med muskel i arm<br>(Beskrivelse av nervebanen som leder smerter til hjernen ligger utenfor det som det spørres om, men det trekkes ikke ned om dette tas med. Dersom dette er tatt med, er det imidlertid svært viktig at studenten har forstått at hjernen oppfatter smerte etter at hånden er trukket vekk).",
    "src": "NOKUT aug. 2017, oppg. 4e",
    "exonly": true
+  }
+ ],
+ "quiz": [
+  {
+   "q": "Hvilket utsagn om avvergerefleksen/tilbaketrekningsrefleksen er riktig?",
+   "options": [
+    "Et sensorisk nevron er siste del i refleksbuen",
+    "Første del i refleksbuen er nociseptorer i huden",
+    "Fra ryggmargen går signaler gjennom sensorisk nervefiber til muskulatur",
+    "Impulser fra sanseceller overføres via motorisk nevron til ryggmargen"
+   ],
+   "correct": 1,
+   "expl": "Refleksbuen starter med nociseptorer i huden → sensorisk nevron inn til ryggmargen → motorisk nevron ut til muskelen. Det siste leddet er altså motorisk, ikke sensorisk.",
+   "src": "NOKUT des. 2020, oppg. 82"
   }
  ]
 }

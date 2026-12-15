@@ -169,6 +169,30 @@
    "expl": "",
    "src": "NOKUT aug. 2021, oppg. 112",
    "exonly": true
+  },
+  {
+   "q": "Hvilket utsagn er riktig?",
+   "options": [
+    "Fettvev gir mekanisk styrke og sammenbinding",
+    "Løst bindevev gir friksjonsfri bevegelse i synovialledd",
+    "Bruskvev forsterker slimhinnene",
+    "Fast bindevev finnes særlig i sener og leddbånd"
+   ],
+   "correct": 3,
+   "expl": "Fast (tett) bindevev med mye kollagen finnes i sener og leddbånd.",
+   "src": "NOKUT des. 2020, oppg. 127"
+  },
+  {
+   "q": "Hvilket utsagn er riktig?",
+   "options": [
+    "Bruskvev inneholder rikelig med blodårer",
+    "Løst bindevev gir mekanisk styrke til sener og leddbånd",
+    "Bruskvev er slitesterkt og har stor mekanisk styrke",
+    "Fettvev er en form for fast bindevev"
+   ],
+   "correct": 2,
+   "expl": "Brusk er slitesterkt og tåler belastning, men har ikke blodårer.",
+   "src": "NOKUT des. 2020, oppg. 129"
   }
  ],
  "fill": [

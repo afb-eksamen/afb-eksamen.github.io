@@ -194,6 +194,18 @@
    "src": "NOKUT apr. 2021, oppg. 46",
    "exonly": true,
    "img": "img/eksx_2021-04_46.jpg"
+  },
+  {
+   "q": "Hvilken av disse anatomiske strukturene er riktig plassert?",
+   "options": [
+    "Milten ligger øverst til høyre i bukhulen",
+    "Tonsillene ligger øverst i nesehulen",
+    "Binyrene ligger bak brystbeinet",
+    "Skjoldkjertelen ligger foran på halsen"
+   ],
+   "correct": 3,
+   "expl": "Skjoldkjertelen ligger foran på halsen. Milten ligger øverst til venstre i bukhulen, og binyrene ligger på toppen av nyrene.",
+   "src": "NOKUT des. 2020, oppg. 99"
   }
  ],
  "tf": [
@@ -354,6 +366,10 @@
    "src": "NOKUT apr. 2021, oppg. 63",
    "exonly": true,
    "expl": "Fasit fra NOKUTs sensorveiledning."
+  },
+  {
+   "src": "NOKUT des. 2020, oppg. 95",
+   "text": "Clavicula ligger [superiort|kaudalt|medialt|inferiort] for sternum."
   }
  ],
  "match": [

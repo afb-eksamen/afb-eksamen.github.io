@@ -39,5 +39,19 @@
    "src": "Øvingsoppgave",
    "pts": 2
   }
+ ],
+ "quiz": [
+  {
+   "q": "Hvilket utsagn er riktig?",
+   "options": [
+    "Blodstrømmen til hjernen er ikke autoregulert",
+    "Hvis blodtrykket synker, utvider arteriolene i hjernen seg",
+    "Høy konsentrasjon av CO₂ gir arteriolekonstriksjon og økt blodstrøm til hjernen",
+    "Høy konsentrasjon av O₂ gir arteriolekonstriksjon og økt blodstrøm til hjernen"
+   ],
+   "correct": 1,
+   "expl": "Hjernens blodstrøm er autoregulert: faller blodtrykket, utvider arteriolene seg, så blodstrømmen holdes stabil. Høy CO₂ gir dilatasjon.",
+   "src": "NOKUT des. 2020, oppg. 84"
+  }
  ]
 }

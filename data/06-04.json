@@ -112,6 +112,42 @@
    "correct": 3,
    "expl": "",
    "src": "NOKUT apr. 2022, oppg. 39"
+  },
+  {
+   "q": "Hvilket utsagn er riktig?",
+   "options": [
+    "Hjernekapillærer er mer permeable enn kapillærer ellers i kroppen",
+    "Hjernens kapillærer er omgitt av gliaceller som sikrer stabilt miljø rundt nevronene",
+    "Fettløselige stoffer som O₂ og CO₂ kan ikke diffundere gjennom blod-hjerne-barrieren",
+    "Vannløselige forbindelser kan fritt passere blod-hjerne-barrieren"
+   ],
+   "correct": 1,
+   "expl": "Blod-hjerne-barrieren består av tette kapillærer omgitt av gliaceller (astrocytter). Fettløselige stoffer som O₂ og CO₂ passerer lett, vannløselige gjør det ikke.",
+   "src": "NOKUT des. 2020, oppg. 85"
+  },
+  {
+   "q": "Hvilket utsagn er riktig?",
+   "options": [
+    "Cerebrospinalvæsken produseres i hjernens ventrikler, passerer ut i epiduralrommet og dreneres til blodet",
+    "Cerebrospinalvæsken bidrar til å ernære nevronene og demper støt",
+    "Cerebrospinalvæsken produseres av nevroner",
+    "Cerebrospinalvæsken inneholder hvite blodceller"
+   ],
+   "correct": 1,
+   "expl": "Cerebrospinalvæsken lages i plexus choroideus i ventriklene, sirkulerer i subaraknoidalrommet, demper støt og ernærer nevronene.",
+   "src": "NOKUT des. 2020, oppg. 86"
+  },
+  {
+   "q": "Hvilket utsagn er riktig?",
+   "options": [
+    "Dura mater er den tynne hjernehinnen som kler utsiden av cerebrum",
+    "Pia mater er plassert mellom dura mater og arachnoidea",
+    "Arachnoidea kler innsiden av kraniet",
+    "Subarachnoidalrommet befinner seg mellom arachnoidea og pia mater"
+   ],
+   "correct": 3,
+   "expl": "Fra ytterst: dura mater – arachnoidea – pia mater. Subaraknoidalrommet med cerebrospinalvæske ligger mellom arachnoidea og pia mater.",
+   "src": "NOKUT des. 2020, oppg. 87"
   }
  ],
  "open": [

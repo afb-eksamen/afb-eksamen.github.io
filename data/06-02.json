@@ -91,6 +91,30 @@
    "correct": 2,
    "expl": "Når Na⁺-kanaler åpnes, strømmer Na⁺ inn og cellen depolariseres. Åpning av K⁺-kanaler gir repolarisering.",
    "src": "NOKUT aug. 2021, oppg. 69"
+  },
+  {
+   "q": "Hvilket utsagn er riktig?",
+   "options": [
+    "Myelin dannes fra gliaceller og utgjør grå substans i nervevevet",
+    "Myelin danner et fetthylster rundt dendrittene",
+    "Myelin øker hastigheten til de elektriske signalene i aksonet",
+    "Myelin påvirker i liten grad ledningshastigheten i nevroner"
+   ],
+   "correct": 2,
+   "expl": "Myelin fra gliaceller isolerer aksonet, så impulsen hopper mellom Ranviers innsnøringer og ledes raskere. Myelin gir hvit substans.",
+   "src": "NOKUT des. 2020, oppg. 75"
+  },
+  {
+   "q": "Hvilket utsagn er riktig?",
+   "options": [
+    "En nervecelle kan inneholde flere aksoner",
+    "En gliacelle kan produsere nervesignaler",
+    "En dendritt sender signaler til andre celler",
+    "Et akson kan sende signaler til andre celler"
+   ],
+   "correct": 3,
+   "expl": "Aksonet leder signalet bort fra cellekroppen til andre celler. Dendrittene tar imot signaler.",
+   "src": "NOKUT des. 2020, oppg. 76"
   }
  ],
  "match": [

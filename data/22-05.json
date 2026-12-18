@@ -98,7 +98,7 @@
    "correct": 3,
    "expl": "Progesteron er lavt til etter eggløsningen, og LH har en kraftig topp rett før eggløsningen. FSH synker etter eggløsningen, og østrogen svinger.",
    "src": "NOKUT des. 2018, oppg. 7.9",
-   "img": "img/eks_mens.jpg",
+   "img": "img/kommer.svg",
    "pts": 1
   },
   {
@@ -112,7 +112,7 @@
    "correct": 3,
    "expl": "Progesteron er lavt til etter eggløsningen, og LH har en kraftig topp rett før eggløsningen. FSH synker etter eggløsningen, og østrogen svinger.",
    "src": "NOKUT aug. 2019, oppg. 7.9",
-   "img": "img/eks_mens.jpg",
+   "img": "img/kommer.svg",
    "pts": 1
   },
   {
@@ -184,7 +184,7 @@
   {
    "q": "Ta utgangspunkt i figuren",
    "src": "NOKUT des. 2021, oppg. 41",
-   "img": "img/eks_mens.jpg",
+   "img": "img/kommer.svg",
    "items": [
     [
      "Progesteron stiger fra dag 10 til dag 22",
@@ -208,7 +208,7 @@
    "q": "Ta utgangspunkt i figuren. Utsagn om menstruasjonssyklusen",
    "src": "NOKUT apr. 2021, oppg. 14",
    "exonly": true,
-   "img": "img/eks_mens.jpg",
+   "img": "img/kommer.svg",
    "items": [
     [
      "Nivået av FSH stiger fra dag 15 til dag 28 i menstruasjonssyklusen",

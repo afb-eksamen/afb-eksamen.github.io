@@ -159,7 +159,7 @@
    "correct": 6,
    "expl": "Aerob metabolisme (sitronsyresyklusen og elektrontransportkjeden) skjer i mitokondriene (7). Glykolysen, som er anaerob, skjer i cytosol (6).",
    "src": "NOKUT apr. 2022, oppg. 32",
-   "img": "img/eks_celle.jpg"
+   "img": "img/kommer.svg"
   },
   {
    "q": "(Figur av cellen) I hvilket område (1–7) foregår translasjon av mRNA?",
@@ -175,7 +175,7 @@
    "correct": 1,
    "expl": "Translasjon, altså oversettelse av mRNA til protein, skjer på ribosomene (2), enten frie i cytosol eller på ru endoplasmatisk retikulum. Transkripsjonen (DNA til mRNA) skjer i kjernen (3).",
    "src": "NOKUT apr. 2022, oppg. 33",
-   "img": "img/eks_celle.jpg"
+   "img": "img/kommer.svg"
   },
   {
    "q": "Hvilken funksjon har mitokondriene i en celle?",
@@ -228,7 +228,7 @@
    ],
    "correct": 6,
    "src": "NOKUT apr. 2024, oppg. 30",
-   "img": "img/eksx_2024-04_30.jpg",
+   "img": "img/kommer.svg",
    "exonly": true,
    "expl": "7 = Mitokondrie."
   },
@@ -245,7 +245,7 @@
    ],
    "correct": 1,
    "src": "NOKUT apr. 2024, oppg. 31",
-   "img": "img/eksx_2024-04_31.jpg",
+   "img": "img/kommer.svg",
    "exonly": true,
    "expl": "2 = Ribosomer."
   },
@@ -262,7 +262,7 @@
    ],
    "correct": 1,
    "src": "NOKUT apr. 2024, oppg. 32",
-   "img": "img/eksx_2024-04_32.jpg",
+   "img": "img/kommer.svg",
    "exonly": true,
    "expl": "2 = Ribosomer."
   },
@@ -282,7 +282,7 @@
    "expl": "1 = cellekjernen, som inneholder hoveddelen av DNA.",
    "src": "NOKUT apr. 2021, oppg. 108",
    "exonly": true,
-   "img": "img/eksx_2021-04_108.jpg"
+   "img": "img/kommer.svg"
   },
   {
    "q": "I hvilket område (1-8) i cellen foregår aerob glukosemetabolisme?",
@@ -300,7 +300,7 @@
    "expl": "5 = mitokondrie. Her foregår den aerobe glukosemetabolismen.",
    "src": "NOKUT apr. 2021, oppg. 109",
    "exonly": true,
-   "img": "img/eksx_2021-04_108.jpg"
+   "img": "img/kommer.svg"
   },
   {
    "q": "Hvilket område av cellen (1–8) inneholder arvestoffet DNA?",
@@ -317,7 +317,7 @@
    "correct": 0,
    "expl": "1 er cellekjernen, som inneholder DNA.",
    "src": "NOKUT des. 2020, oppg. 122",
-   "img": "img/eks_celle_des20.jpg"
+   "img": "img/kommer.svg"
   },
   {
    "q": "I hvilket område i cellen (1–8) produseres energi?",
@@ -334,7 +334,7 @@
    "correct": 4,
    "expl": "5 er et mitokondrie, der det meste av ATP dannes.",
    "src": "NOKUT des. 2020, oppg. 123",
-   "img": "img/eks_celle_des20.jpg"
+   "img": "img/kommer.svg"
   }
  ],
  "match": [

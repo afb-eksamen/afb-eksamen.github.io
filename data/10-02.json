@@ -131,7 +131,7 @@
    "correct": 1,
    "expl": "2 er trikuspidalklaffen (AV-klaffen mellom høyre atrium og høyre ventrikkel). I systolen er AV-klaffene lukket og hindrer at blodet presses tilbake til atriene.",
    "src": "NOKUT apr. 2023, oppg. 8",
-   "img": "img/eks_hjerte_apr23.jpg?v=2"
+   "img": "img/kommer.svg"
   },
   {
    "q": "Hvilke klaffer er åpne når ventriklene kontraherer og pumper blod ut i kretsløpene?",
@@ -160,7 +160,7 @@
    "expl": "2 = trikuspidalklaffen. AV-klaffene lukkes i systolen og hindrer at blodet strømmer tilbake til atriene.",
    "src": "NOKUT apr. 2021, oppg. 36",
    "exonly": true,
-   "img": "img/eksx_2021-04_36.jpg"
+   "img": "img/kommer.svg"
   },
   {
    "q": "Hvilket av alternativene (1-6) hindrer tilbakestrøm av blod i diastolen?",
@@ -176,7 +176,7 @@
    "expl": "3 = pulmonalklaffen. Lommeklaffene (aorta- og pulmonalklaffen) lukkes i diastolen og hindrer tilbakestrøm til ventriklene.",
    "src": "NOKUT apr. 2021, oppg. 42",
    "exonly": true,
-   "img": "img/eksx_2021-04_36.jpg"
+   "img": "img/kommer.svg"
   }
  ],
  "open": [

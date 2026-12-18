@@ -66,7 +66,7 @@
    "expl": "6 = virvellegemet, som ligger mest ventralt (fremst).",
    "src": "NOKUT apr. 2021, oppg. 48",
    "exonly": true,
-   "img": "img/eksx_2021-04_48.jpg"
+   "img": "img/kommer.svg"
   },
   {
    "q": "I hvilket plan vises ryggvirvelen på illustrasjonen?",
@@ -80,7 +80,7 @@
    "expl": "",
    "src": "NOKUT apr. 2021, oppg. 50",
    "exonly": true,
-   "img": "img/eksx_2021-04_50.jpg"
+   "img": "img/kommer.svg"
   },
   {
    "q": "I hvilket område (1-6) finner vi spinalkanalen?",
@@ -96,7 +96,7 @@
    "expl": "3 = virvelhullet/spinalkanalen (canalis vertebralis).",
    "src": "NOKUT apr. 2021, oppg. 52",
    "exonly": true,
-   "img": "img/eksx_2021-04_48.jpg"
+   "img": "img/kommer.svg"
   }
  ],
  "tf": [
@@ -159,7 +159,7 @@
   {
    "q": "Illustrasjonen viser en ryggvirvel med tilhørende mellomvirvelskive. Koble de nummererte strukturene (1–6) med riktig anatomisk navn. (3 p)",
    "src": "NOKUT apr. 2024, oppg. 43",
-   "img": "img/eks_virvel_apr24.jpg",
+   "img": "img/kommer.svg",
    "pairs": [
     [
      "1",
@@ -190,7 +190,7 @@
   {
    "q": "Illustrasjonen viser en ryggvirvel (vertebra) med tilhørende mellomvirvelskive (discus intervertebralis). Koble tallene (1–6) med riktig struktur. Ett av navnene skal ikke brukes. (3 p)",
    "src": "NOKUT des. 2019, oppg. 4c",
-   "img": "img/eks19d_4c.jpg",
+   "img": "img/kommer.svg",
    "pairs": [
     [
      "1",
@@ -226,7 +226,7 @@
    "q": "Sett inn riktig anatomisk struktur til riktig tall (1–5).",
    "src": "NOKUT aug. 2021, oppg. 7",
    "exonly": true,
-   "img": "img/eksx_2021-08_7.jpg",
+   "img": "img/kommer.svg",
    "pairs": [
     [
      "1",

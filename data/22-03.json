@@ -87,7 +87,7 @@
    "correct": 2,
    "expl": "3 er livmoren. Egget fester seg i slimhinnen innerst (endometriet).",
    "src": "NOKUT des. 2025, oppg. 38",
-   "img": "img/eks_kvinne_des25.jpg"
+   "img": "img/kommer.svg"
   },
   {
    "q": "Hvilket utsagn er riktig?",
@@ -142,7 +142,7 @@
    "expl": "1 = eggstokken (ovariet) produserer eggceller.",
    "src": "NOKUT apr. 2021, oppg. 65",
    "exonly": true,
-   "img": "img/eksx_2021-04_65.jpg"
+   "img": "img/kommer.svg"
   },
   {
    "q": "Hvilken anatomisk struktur (1- 6) bidrar til vekst og utvikling av fosteret?",
@@ -158,7 +158,7 @@
    "expl": "3 = livmoren (uterus).",
    "src": "NOKUT apr. 2021, oppg. 66",
    "exonly": true,
-   "img": "img/eksx_2021-04_65.jpg"
+   "img": "img/kommer.svg"
   },
   {
    "q": "Hvilken anatomisk struktur (1- 6) mottar sædceller og er fødselskanal?",
@@ -174,7 +174,7 @@
    "expl": "4 = skjeden (vagina).",
    "src": "NOKUT apr. 2021, oppg. 68",
    "exonly": true,
-   "img": "img/eksx_2021-04_65.jpg"
+   "img": "img/kommer.svg"
   }
  ],
  "match": [
@@ -220,7 +220,7 @@
     "Tuba uterina"
    ],
    "src": "NOKUT apr. 2024, oppg. 33",
-   "img": "img/eksx_2024-04_33.jpg",
+   "img": "img/kommer.svg",
    "exonly": true,
    "expl": "<i>Sensorveiledning (NOKUT april 2024, oppgave 33, 2,0 poeng):</i><br><b>Riktig svar:</b><br>1 – Ovarium<br>3 – Uterus<br>4 – Vagina<br>6 – Labia majora<br><br>Automatisk rettet 0.5 poeng per riktig."
   }
@@ -229,14 +229,14 @@
   {
    "q": "Navngi de seks nummererte strukturene på figuren av kvinnens kjønnsorganer. (3 p)",
    "src": "NOKUT apr. 2018, oppg. 4d",
-   "img": "img/eks_kvinne_apr18.jpg",
+   "img": "img/kommer.svg",
    "a": "<i>Sensorveiledning (NOKUT april 2018, oppgave 4d, 3 poeng):</i><br>1. Eggstokk / ovarium<br>2. Eggleder / salpinx / tuba uterina<br>3. Livmor / uterus<br>4. Skjede / vagina<br>5. Klitoris / clitoris<br>6. De store kjønnsleppene / labia majora (her godtas også kjønnslepper)"
   },
   {
    "q": "Navngi de seks nummererte strukturene på illustrasjonen av kvinnens forplantningsorganer. Du kan bruke norske og/eller latinske benevnelser. Svarene skrives i nummerert listeform på innleveringspapir.",
    "a": "<i>Sensorveiledning (NOKUT april 2019, oppgave 4c, 3 poeng):</i><br>1. Eggstokk/ovarium<br>2. Eggleder/salpinx/tuba uterina<br>3. Livmor/uterus/livmorkroppen/corpus uteri<br>4. Skjede/vagina<br>5. Klitoris/clitoris<br>6. De store/ytre kjønnsleppene/labia majora (her godtas også kjønnslepper)<br>På nummer 3 kan også myometriet godkjennes. På nummer 6 kan også vulva godkjennes.<br>Det gis følgende poengfordeling:<br>0 – 1 riktige gir 0 poeng<br>2 – 3 riktige gir 1 poeng<br>4 – 5 riktige gir 2 poeng<br>6 riktige gir 3 poeng",
    "src": "NOKUT apr. 2019, oppg. 4c",
-   "img": "img/eks19a_4c.jpg"
+   "img": "img/kommer.svg"
   }
  ]
 }

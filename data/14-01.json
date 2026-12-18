@@ -75,7 +75,7 @@
   {
    "q": "Koble de nummererte strukturene (1–6) med riktig anatomisk betegnelse. Illustrasjonen viser et tverrsnitt av en nyre. (3 p)",
    "src": "NOKUT apr. 2024, oppg. 13",
-   "img": "img/eks_nyre_apr24.jpg",
+   "img": "img/kommer.svg",
    "pairs": [
     [
      "1",
@@ -106,7 +106,7 @@
   {
    "q": "Plasser riktig navn til riktig struktur i illustrasjonen av nyrene, urinveiene og nærliggende strukturer i abdomen (sett forfra). (3 p)",
    "src": "NOKUT aug. 2022, oppg. 22",
-   "img": "img/eks_abdomen_aug22.jpg",
+   "img": "img/kommer.svg",
    "pairs": [
     [
      "Vena renalis dexter",
@@ -149,32 +149,32 @@
   {
    "q": "Sett navn på de fire nummererte strukturene (1–4). Du kan bruke norske og/eller latinske navn. (2 p)",
    "src": "NOKUT apr. 2026, oppg. 31",
-   "img": "img/eks_urin_apr26.jpg",
+   "img": "img/kommer.svg",
    "a": "<i>Sensorveiledning (NOKUT april 2026, oppgave 31, 2 poeng):</i><br>1. Nyre/nyrebekken/ren<br>2. Urinleder/ureter<br>3. Urinblære/vesica urinaria<br>4. Urinrør/urethra<br>0,5 poeng pr riktig."
   },
   {
    "q": "Navngi de fire nummererte strukturene på illustrasjonen. Du kan bruke norske og/eller latinske navn. (2 p)",
    "src": "NOKUT des. 2022, oppg. 37",
-   "img": "img/eks_urin_des22.jpg",
+   "img": "img/kommer.svg",
    "a": "<i>Sensorveiledning (NOKUT desember 2022, oppgave 37, 2 poeng):</i><br>1. Nyre/nyrebekken/ren<br>2. Urinleder/ureter<br>3. Urinblære/vesica urinaria<br>4. Urinrør/urethra<br>Det gis følgende poengfordeling:<br>0 - 1 riktig gir 0 poeng<br>2 - 3 riktige gir 1 poeng 4 riktige gir 2 poeng"
   },
   {
    "q": "(Figur av nyre) Navngi de seks nummererte strukturene. (2 p)",
    "src": "NOKUT apr. 2017, oppg. 2e",
-   "img": "img/eks_nyre_apr17.jpg",
+   "img": "img/kommer.svg",
    "a": "<i>Sensorveiledning (NOKUT april 2017, oppgave 2e, 2 poeng):</i><br>1. Nyremargen / Medulla renalis. Godkjenner også pyramide<br>2. Nyrekapselen. Godkjenner også cortex renalis / nyrebarken<br>3. Nyrearterien / Arteria renalis<br>4. Nyrebekkenet / Pelvis renalis<br>5. Nyrekalk / Calyx (flertall calyces)<br>6. Urinleder / Ureter<br>Hvert riktig svar gir 0,33 poeng"
   },
   {
    "q": "Skriv riktig navn på de merkede strukturene 1-4 i skissen av nyren. Du kan velge om du vil bruke norske og/eller latinske benevnelser.",
    "a": "<i>Sensorveiledning (NOKUT april 2025, oppgave 36, 2 poeng):</i><br>Struktur 1: Urinleder/Ureter Struktur 2: Nyrearterie/Arteria renalis Struktur 3: Nyrebark/Cortex Struktur 4: Nyrepyramide. Nyremarg/ Medulla godtas også.<br>Det gis 0,5 poeng pr riktig svar.",
    "src": "NOKUT apr. 2025, oppg. 36",
-   "img": "img/eks25a_36.jpg"
+   "img": "img/kommer.svg"
   },
   {
    "q": "Navngi de fire nummererte strukturene på illustrasjonen nedenfor. Du kan velge å bruke norske og/eller latinske navn. Skriv svarene i nummerert listeform på innleveringspapir.",
    "a": "<i>Sensorveiledning (NOKUT desember 2019, oppgave 5a, 2 poeng):</i><br>1. Nyre/nyrebekken/ren<br>2. Urinleder/ureter<br>3. Urinblære/vesica urinaria<br>4. Urinrør/urethra<br>Det gis følgende poengfordeling:<br>0 - 1 riktig gir 0 poeng<br>2 - 3 riktige gir 1 poeng<br>4 riktige gir 2 poeng",
    "src": "NOKUT des. 2019, oppg. 5a",
-   "img": "img/eks19d_5a.jpg"
+   "img": "img/kommer.svg"
   }
  ]
 }

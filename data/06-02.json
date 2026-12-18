@@ -140,7 +140,7 @@
   {
    "q": "Koble anatomisk struktur og utsagn til rett sted på figuren (1 eller 2).",
    "src": "NOKUT des. 2025, oppg. 16",
-   "img": "img/eks_nervecelle_des25.jpg",
+   "img": "img/kommer.svg",
    "pairs": [
     [
      "Dendritt",
@@ -163,7 +163,7 @@
   {
    "q": "(Figur av nervecelle) Koble akson, dendritt, myelin og cellekropp til riktig tall (1–4).",
    "src": "NOKUT des. 2024, oppg. 17",
-   "img": "img/eks_nervecelle_des24.jpg",
+   "img": "img/kommer.svg",
    "pairs": [
     [
      "Dendritt",
@@ -226,13 +226,13 @@
   {
    "q": "(Figur av en nervecelle) Navngi og beskriv funksjonene til de nummererte strukturene. (3 p)",
    "src": "NOKUT apr. 2026, oppg. 12",
-   "img": "img/eks_nervecelle_apr26.jpg",
+   "img": "img/kommer.svg",
    "a": "<i>Sensorveiledning (NOKUT april 2026, oppgave 12, 3 poeng):</i><br>1: Dendritter: Utløpere hvor cellen mottar signaler fra andre nerveceller (stimuleres eller hemmes).<br>2: Myelin/gliaceller: Øker hastigheten på nervesignalene.<br>3: Akson/nervefiber: Utløperen hvor en nervecelle sender nervesignal"
   },
   {
    "q": "(Figur av nervecelle) Navngi de fire nummererte strukturene. (2 p)",
    "src": "NOKUT des. 2016, oppg. 3a",
-   "img": "img/eks_nervecelle_des16.jpg",
+   "img": "img/kommer.svg",
    "a": "<i>Sensorveiledning (NOKUT desember 2016, oppgave 3a, 2 poeng):</i><br>1. Dendritt<br>2. Cellekropp/cellelegeme. (Cytoplasma godkjennes også).<br>3. Akson<br>4. Nerveende/aksonende<br>Hvert riktig svar gir 0,5 poeng (maksimalt 2 poeng)"
   },
   {
@@ -240,7 +240,7 @@
    "a": "<i>Sensorveiledning (NOKUT august 2018, oppgave 6a, 2 poeng):</i><br>1. Cellekjerne<br>2. Cellekropp/cellelegeme (Cytoplasma godkjennes også)<br>3. Dendritter<br>4. Akson<br>Hvert riktig svar gir 0,5 poeng (maksimalt 2 poeng)",
    "src": "NOKUT aug. 2018, oppg. 6a",
    "exonly": true,
-   "img": "img/eksx_2018-08_6a.jpg"
+   "img": "img/kommer.svg"
   }
  ]
 }

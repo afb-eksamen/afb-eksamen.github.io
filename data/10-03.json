@@ -104,7 +104,7 @@
    "expl": "P = depolarisering av atriene, PQ = overføring gjennom AV-knuten, QRS = depolarisering av ventriklene, T = repolarisering av ventriklene.",
    "src": "NOKUT des. 2020, oppg. 52",
    "pts": 1.0,
-   "img": "img/eks_ekg_des20.jpg"
+   "img": "img/kommer.svg"
   },
   {
    "q": "Hvilken del av EKG viser depolariseringen av ventriklene?",
@@ -131,7 +131,7 @@
    "expl": "P = depolarisering av atriene, PQ = overføring gjennom AV-knuten, QRS = depolarisering av ventriklene, T = repolarisering av ventriklene.",
    "src": "NOKUT apr. 2021, oppg. 37",
    "exonly": true,
-   "img": "img/eksx_2021-04_37.jpg"
+   "img": "img/kommer.svg"
   },
   {
    "q": "Hvilken del av EKG –kurven svarer til depolariseringen av atriene?",
@@ -145,7 +145,7 @@
    "expl": "P = depolarisering av atriene, PQ = overføring gjennom AV-knuten, QRS = depolarisering av ventriklene, T = repolarisering av ventriklene.",
    "src": "NOKUT apr. 2021, oppg. 40",
    "exonly": true,
-   "img": "img/eksx_2021-04_37.jpg"
+   "img": "img/kommer.svg"
   },
   {
    "q": "Hvilken del av EKG-kurven svarer til impulsoverføringen i AV-knuten?",
@@ -159,7 +159,7 @@
    "expl": "P = depolarisering av atriene, PQ = overføring gjennom AV-knuten, QRS = depolarisering av ventriklene, T = repolarisering av ventriklene.",
    "src": "NOKUT apr. 2021, oppg. 43",
    "exonly": true,
-   "img": "img/eksx_2021-04_37.jpg"
+   "img": "img/kommer.svg"
   },
   {
    "q": "Hvilken del av EKG svarer til depolarisering av myokardcellene i ventriklene?",
@@ -172,7 +172,7 @@
    "correct": 1,
    "expl": "QRS-komplekset (Q til S) er depolariseringen av ventriklene.",
    "src": "NOKUT des. 2020, oppg. 53",
-   "img": "img/eks_ekg_des20.jpg"
+   "img": "img/kommer.svg"
   }
  ],
  "tf": [
@@ -252,7 +252,7 @@
   {
    "q": "(Figur av hjertet med ledningssystemet) Koble de ulike delene av hjertets elektriske ledningssystem til riktig tall (1–5). (2 p)",
    "src": "NOKUT apr. 2023, oppg. 5",
-   "img": "img/eks_ledning_apr23.jpg",
+   "img": "img/kommer.svg",
    "pairs": [
     [
      "AV-knuten",
@@ -292,7 +292,7 @@
     ]
    ],
    "src": "NOKUT aug. 2022, oppg. 6",
-   "img": "img/eksx_2022-08_6.jpg",
+   "img": "img/kommer.svg",
    "exonly": true,
    "expl": "<i>Sensorveiledning (NOKUT august 2022, oppgave 6, 2,0 poeng):</i><br><b>Riktig svar:</b><br>P-takken – Depolarisering av atriene<br>QRS-komplekset – Depolarisering av ventriklene<br>T-takken – Repolarisering av ventriklene<br><br>Manuelt rettet i WISEflow. Automatisk rettet i Inspera. 0,5 poeng per riktig, 2 poeng for alle riktige"
   }

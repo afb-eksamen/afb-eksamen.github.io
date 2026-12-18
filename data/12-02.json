@@ -79,7 +79,7 @@
    ],
    "correct": 0,
    "expl": "Les av kurven: ved pO₂ 6 kPa er oksygenmetningen <b>ca. 80 %</b>. Under ca. 8 kPa er kurven bratt.",
-   "img": "img/eksx_2024-04_4.jpg",
+   "img": "img/kommer.svg",
    "src": "NOKUT apr. 2024, oppg. 4",
    "exonly": true
   },
@@ -108,7 +108,7 @@
    "expl": "Kurven er flat mellom 11 og 13 kPa: hemoglobinet er nesten fullt mettet, så metningen endres ikke.",
    "src": "NOKUT apr. 2021, oppg. 55",
    "exonly": true,
-   "img": "img/eksx_2021-04_55.jpg"
+   "img": "img/kommer.svg"
   },
   {
    "q": "Hvilket utsagn om blodets gassinnhold er riktig?",

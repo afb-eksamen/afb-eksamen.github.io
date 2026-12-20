@@ -26,7 +26,7 @@ window.QZ.push(...[
 "t": "Nervesystemet",
 "s": "Nervecellen",
 "h": "NOKUT des. 2016",
-"img": "img/kommer.svg",
+"img": "img/nerve_des16.webp",
 "q": "Fyll inn: Hva heter struktur *1–4* på figuren av _nervecellen_, og hva gjør de?",
 "c": "1: {{^Dendritt}}. Tar imot signaler fra andre nerveceller og leder dem mot cellekroppen.\n2: {{^Cellekropp|soma}}. Inneholder kjernen og lager proteiner. Signalene summeres her.\n3: {{^Akson|nervetråd|neuritt!terminal|nerveende|synaps}}. Leder aksjonspotensialet bort fra cellekroppen.\n4: {{^Aksonterminal|terminal|nerveende|synapse|endeknapp|endeknopp}}. Her frigjøres signalsubstans til neste celle.",
 "d": "1: Dendritt · 2: Cellekropp (soma) · 3: Akson · 4: Aksonterminal / nerveende (synapseknapp)"
@@ -417,7 +417,7 @@ window.QZ.push(...[
 "t": "Nervesystemet",
 "s": "Nervecellen",
 "h": "NOKUT apr. 2026",
-"img": "img/kommer.svg",
+"img": "img/nerve_apr26.webp",
 "q": "Hva er *struktur 2* på figuren, og hvilken _funksjon_ har den?",
 "k": [
 [

@@ -381,7 +381,7 @@ window.QZ.push(...[
 "t": "Forplantning",
 "s": "Mannens kjønnsorganer",
 "h": "NOKUT des. 2016",
-"img": "img/kommer.svg",
+"img": "img/mann.webp",
 "q": "Fyll inn: Hva heter struktur *1–4* på figuren av _mannens kjønnsorganer_, og hva gjør de?",
 "c": "1: {{^Testikkel|testik|testis|testes!bitestik}}. Lager sædceller og testosteron.\n2: {{^Urinrøret|urinror|urethra|uretra}}. Fører både urin og sæd ut gjennom penis.\n3: {{^Svamplegemet|svamplegem|penis|corpus}}. Ereksjonsvev som fylles med blod.\n4: {{^Sædlederen|saedleder|deferens|vas deferens}}. Frakter sædcellene fra bitestikkelen til urinrøret.",
 "d": "1: Testikkel (testis) · 2: Urinrøret (urethra) · 3: Svamplegemet / penis · 4: Sædlederen (ductus deferens)"
@@ -390,7 +390,7 @@ window.QZ.push(...[
 "t": "Forplantning",
 "s": "Mannens kjønnsorganer",
 "h": "NOKUT des. 2016",
-"img": "img/kommer.svg",
+"img": "img/mann.webp",
 "q": "Fyll inn: Hva heter struktur *5–8* på figuren av _mannens kjønnsorganer_, og hva gjør de?",
 "c": "5: {{^Urinblæren|urinblaere|blaere|vesica!saedblaere|halskjertel|prostata}}. Lagrer urin.\n6: {{^Sædblæren|saedblaere|seminal!leder|deferens}}. Lager mesteparten av sædvæsken, med fruktose som næring.\n7: {{^Prostata|blaerehalskjertel}}. Lager sekret som gjør sædcellene bevegelige og nøytraliserer skjeden.\n8: {{^Bitestikkelen|bitestik|epididym}}. Sædcellene modnes og lagres her.",
 "d": "5: Urinblæren · 6: Sædblæren (vesicula seminalis) · 7: Prostata (blærehalskjertelen) · 8: Bitestikkelen (epididymis)"

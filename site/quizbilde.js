@@ -381,7 +381,7 @@ window.QZ.push(...[
 "t": "Forplantning",
 "s": "Mannens kjønnsorganer",
 "h": "NOKUT des. 2016",
-"img": "img/mann_kjonn2.webp",
+"img": "img/kommer.svg",
 "q": "Fyll inn: Hva heter struktur *1–4* på figuren av _mannens kjønnsorganer_, og hva gjør de?",
 "c": "1: {{^Testikkel|testik|testis|testes!bitestik}}. Lager sædceller og testosteron.\n2: {{^Urinrøret|urinror|urethra|uretra}}. Fører både urin og sæd ut gjennom penis.\n3: {{^Svamplegemet|svamplegem|penis|corpus}}. Ereksjonsvev som fylles med blod.\n4: {{^Sædlederen|saedleder|deferens|vas deferens}}. Frakter sædcellene fra bitestikkelen til urinrøret.",
 "d": "1: Testikkel (testis) · 2: Urinrøret (urethra) · 3: Svamplegemet / penis · 4: Sædlederen (ductus deferens)"
@@ -390,7 +390,7 @@ window.QZ.push(...[
 "t": "Forplantning",
 "s": "Mannens kjønnsorganer",
 "h": "NOKUT des. 2016",
-"img": "img/mann_kjonn2.webp",
+"img": "img/kommer.svg",
 "q": "Fyll inn: Hva heter struktur *5–8* på figuren av _mannens kjønnsorganer_, og hva gjør de?",
 "c": "5: {{^Urinblæren|urinblaere|blaere|vesica!saedblaere|halskjertel|prostata}}. Lagrer urin.\n6: {{^Sædblæren|saedblaere|seminal!leder|deferens}}. Lager mesteparten av sædvæsken, med fruktose som næring.\n7: {{^Prostata|blaerehalskjertel}}. Lager sekret som gjør sædcellene bevegelige og nøytraliserer skjeden.\n8: {{^Bitestikkelen|bitestik|epididym}}. Sædcellene modnes og lagres her.",
 "d": "5: Urinblæren · 6: Sædblæren (vesicula seminalis) · 7: Prostata (blærehalskjertelen) · 8: Bitestikkelen (epididymis)"
@@ -399,7 +399,7 @@ window.QZ.push(...[
 "t": "Forplantning",
 "s": "Kvinnens kjønnsorganer",
 "h": "NOKUT apr. 2018",
-"img": "img/kvinne_kjonn.webp",
+"img": "img/kommer.svg",
 "q": "Fyll inn: Hva heter struktur *1–3* på figuren av _kvinnens kjønnsorganer_, og hva gjør de?",
 "c": "1: {{^Eggstokken|eggstokk|ovari}}. Lager eggceller, østrogen og progesteron.\n2: {{^Egglederen|eggleder|tuba|salping}}. Fanger egget. Befruktningen skjer vanligvis her.\n3: {{^Livmoren|livmor|uterus!eggleder|tuba}}. Her fester det befruktede egget seg og fosteret vokser.",
 "d": "1: Eggstokken (ovarium) · 2: Egglederen (tuba uterina) · 3: Livmoren (uterus)"
@@ -408,7 +408,7 @@ window.QZ.push(...[
 "t": "Forplantning",
 "s": "Kvinnens kjønnsorganer",
 "h": "NOKUT apr. 2018",
-"img": "img/kvinne_kjonn.webp",
+"img": "img/kommer.svg",
 "q": "Fyll inn: Hva heter struktur *4–6* på figuren av _kvinnens kjønnsorganer_, og hva gjør de?",
 "c": "4: {{^Skjeden|skjede|vagina}}. Muskelrør fra vulva til livmorhalsen. Fødselskanal.\n5: {{^Klitoris|clitoris}}. Ereksjonsvev med mange nerveender.\n6: {{^Kjønnsleppene|kjonnslepp|labia|labium}}. Hudfolder som beskytter åpningene til skjeden og urinrøret.",
 "d": "4: Skjeden (vagina) · 5: Klitoris · 6: Kjønnsleppene (labia)"
@@ -627,7 +627,7 @@ window.QZ.push(...[
 "t": "Forplantning",
 "s": "Kvinnens kjønnsorganer",
 "h": "NOKUT des. 2025",
-"img": "img/kvinne_kjonn.webp",
+"img": "img/kommer.svg",
 "q": "I hvilken *struktur (1–6)* skal det befruktede egget normalt feste seg, og hva heter laget det fester seg i?",
 "k": [
 [

@@ -35,7 +35,7 @@ window.QZ.push(...[
 "t": "Nervesystemet",
 "s": "Storhjernen",
 "h": "NOKUT aug. 2017",
-"img": "img/kommer.svg",
+"img": "img/hjerne_farger.webp",
 "q": "Fyll inn: Hva heter struktur *1–4* på figuren av _hjernen_, og hva gjør de?",
 "c": "1: {{^Motorisk bark|motorisk|precentral|presentral!sensorisk}}. Sender signaler til viljestyrte muskler.\n2: {{^Brocas område|broca}}. Taleproduksjon (motorisk talesenter).\n3: {{^Hørselsbarken|horsel|auditiv}}. Tar imot og tolker lyd. Ligger i tinninglappen.\n4: {{^Sensorisk bark|sensorisk|somatosensorisk|postcentral|kroppsfolelse!motorisk}}. Tar imot følelse fra huden og kroppen.",
 "d": "1: Motorisk bark (gyrus precentralis) · 2: Brocas område · 3: Hørselsbarken · 4: Sensorisk bark (gyrus postcentralis)"
@@ -44,7 +44,7 @@ window.QZ.push(...[
 "t": "Nervesystemet",
 "s": "Storhjernen",
 "h": "NOKUT aug. 2017",
-"img": "img/kommer.svg",
+"img": "img/hjerne_farger.webp",
 "q": "Fyll inn: Hva heter struktur *5–8* på figuren av _hjernen_, og hva gjør de?",
 "c": "5: {{^Wernickes område|wernicke}}. Forståelse av språk (sensorisk talesenter).\n6: {{^Synsbarken|syn|visuell|occipital}}. Tolker synsinntrykk. Ligger i bakhodelappen.\n7: {{^Lillehjernen|lillehjern|cerebellum}}. Koordinerer bevegelser og balanse.\n8: {{^Ryggmargen|ryggmarg|medulla|hjernestamme|forlengede marg}}. Forbinder hjernen med resten av kroppen.",
 "d": "5: Wernickes område · 6: Synsbarken · 7: Lillehjernen (cerebellum) · 8: Ryggmargen / hjernestammen"

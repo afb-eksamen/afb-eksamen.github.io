@@ -228,7 +228,7 @@ window.QZ.push(...[
 "t": "Fordøyelse",
 "s": "Fordøyelsessystemet",
 "h": "NOKUT aug. 2020",
-"img": "img/kommer.svg",
+"img": "img/fordoyelse_9.webp",
 "q": "Fyll inn: Hva heter struktur *1–3* på figuren av _fordøyelsessystemet_, og hva gjør de?",
 "c": "1: {{^Spiserøret|spiseror|osofagus|oesophagus|esophagus|osophagus}}. Frakter maten ned til magesekken med peristaltikk.\n2: {{^Leveren|lever|hepar}}. Lager galle, lagrer glykogen og omdanner næringsstoffer og legemidler.\n3: {{^Magesekken|magesekk|ventrik|gaster|mage}}. Blander maten med saltsyre og pepsin.",
 "d": "1: Spiserøret (øsofagus) · 2: Leveren (hepar) · 3: Magesekken (ventrikkelen)"
@@ -237,7 +237,7 @@ window.QZ.push(...[
 "t": "Fordøyelse",
 "s": "Fordøyelsessystemet",
 "h": "NOKUT aug. 2020",
-"img": "img/kommer.svg",
+"img": "img/fordoyelse_9.webp",
 "q": "Fyll inn: Hva heter struktur *4–6* på figuren av _fordøyelsessystemet_, og hva gjør de?",
 "c": "4: {{^Galleblæren|galleblaere|vesica fellea}}. Lagrer og konsentrerer gallen.\n5: {{^Bukspyttkjertelen|bukspytt|pankreas|pancreas}}. Lager fordøyelsesenzymer og bikarbonat, og hormonene insulin og glukagon.\n6: {{^Tolvfingertarmen|tolvfinger|duodenum}}. Første del av tynntarmen. Her kommer galle og bukspytt inn.",
 "d": "4: Galleblæren · 5: Bukspyttkjertelen (pankreas) · 6: Tolvfingertarmen (duodenum)"
@@ -246,7 +246,7 @@ window.QZ.push(...[
 "t": "Fordøyelse",
 "s": "Fordøyelsessystemet",
 "h": "NOKUT aug. 2020",
-"img": "img/kommer.svg",
+"img": "img/fordoyelse_9.webp",
 "q": "Fyll inn: Hva heter struktur *7–9* på figuren av _fordøyelsessystemet_, og hva gjør de?",
 "c": "7: {{^Colon transversum|transversum|tversgående tykktarm|tverrgående tykktarm|tykktarm|tykktarmen|colon|kolon|ascendens!descendens|sigmoid}}. Den tverrgående delen av tykktarmen (sensorveiledningen godtar også «tykktarm/colon»).\n8: {{^Appendix|appendiks|blindtarmsvedheng|blindtarm}}. Lite vedheng på blindtarmen med lymfatisk vev.\n9: {{^Endetarmen|endetarm|rektum|rectum}}. Lagrer avføringen før tømming.",
 "d": "7: Colon transversum (tykktarmen) · 8: Appendix (blindtarmsvedhenget) · 9: Endetarmen (rektum)"
@@ -264,7 +264,7 @@ window.QZ.push(...[
 "t": "Fordøyelse",
 "s": "Tykktarmen",
 "h": "NOKUT des. 2018",
-"img": "img/kommer.svg",
+"img": "img/tykktarm_8.webp",
 "q": "Fyll inn: Hva heter struktur *1–4* på figuren av _tykktarmen_, og hva gjør de?",
 "c": "1: {{^Blindtarmen|blindtarm|cokum|caecum|cecum!vedheng|appendix}}. Første del av tykktarmen, nede til høyre.\n2: {{^Blindtarmsvedhenget|appendix|appendiks|vedheng}}. Lite vedheng med lymfatisk vev.\n3: {{^Colon ascendens|ascendens!descendens}}. Går oppover på høyre side.\n4: {{^Colon transversum|transvers}}. Går på tvers fra høyre til venstre.",
 "d": "1: Blindtarmen (cøkum) · 2: Blindtarmsvedhenget (appendix) · 3: Colon ascendens · 4: Colon transversum"
@@ -273,7 +273,7 @@ window.QZ.push(...[
 "t": "Fordøyelse",
 "s": "Tykktarmen",
 "h": "NOKUT des. 2018",
-"img": "img/kommer.svg",
+"img": "img/tykktarm_8.webp",
 "q": "Fyll inn: Hva heter struktur *5–8* på figuren av _tykktarmen_, og hva gjør de?",
 "c": "5: {{^Colon descendens|descendens!ascendens}}. Går nedover på venstre side.\n6: {{^Colon sigmoideum|sigmoid}}. S-formet del ned i bekkenet.\n7: {{^Endetarmen|endetarm|rektum|rectum}}. Lagrer avføringen før tømming.\n8: {{^Analkanalen|anal|anus}}. Har en indre (ikke viljestyrt) og en ytre (viljestyrt) lukkemuskel.",
 "d": "5: Colon descendens · 6: Colon sigmoideum · 7: Endetarmen (rektum) · 8: Analkanalen / anus"

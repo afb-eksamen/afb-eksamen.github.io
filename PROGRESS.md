@@ -15,3 +15,4 @@
 Metode: for hver side: fetch, legg til deep-kort for hver Notion-seksjon som mangler (tabeller/callouts nesten ordrett), og alle eksamensoppgaver som egne items (en per eksamen, src med oppg.nr). Kap 1 ferdig.
 Ferdige kap i runden: 1 2
 - NY RETNING: siden har kun Eksamen + Flashcards (deep/figurer fjernet fra publisert data; build.py + strip deep). Publisert 1796144610-fe05
+- 20.12: norske figurer (øyet, fordøyelse) i deep-kort via FIG i index.html; nummererte fordøyelsesfigurer (fordoyelse_4/5/9/18, tykktarm_8) i site/img. Artefakt 1797774757-b89d

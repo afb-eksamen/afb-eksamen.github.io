@@ -264,7 +264,7 @@ window.QZ.push(...[
 "t": "Fordøyelse",
 "s": "Tykktarmen",
 "h": "NOKUT des. 2018",
-"img": "img/tykktarm_8.webp",
+"img": "img/tykktarm.webp",
 "q": "Fyll inn: Hva heter struktur *1–4* på figuren av _tykktarmen_, og hva gjør de?",
 "c": "1: {{^Blindtarmen|blindtarm|cokum|caecum|cecum!vedheng|appendix}}. Første del av tykktarmen, nede til høyre.\n2: {{^Blindtarmsvedhenget|appendix|appendiks|vedheng}}. Lite vedheng med lymfatisk vev.\n3: {{^Colon ascendens|ascendens!descendens}}. Går oppover på høyre side.\n4: {{^Colon transversum|transvers}}. Går på tvers fra høyre til venstre.",
 "d": "1: Blindtarmen (cøkum) · 2: Blindtarmsvedhenget (appendix) · 3: Colon ascendens · 4: Colon transversum"
@@ -273,7 +273,7 @@ window.QZ.push(...[
 "t": "Fordøyelse",
 "s": "Tykktarmen",
 "h": "NOKUT des. 2018",
-"img": "img/tykktarm_8.webp",
+"img": "img/tykktarm.webp",
 "q": "Fyll inn: Hva heter struktur *5–8* på figuren av _tykktarmen_, og hva gjør de?",
 "c": "5: {{^Colon descendens|descendens!ascendens}}. Går nedover på venstre side.\n6: {{^Colon sigmoideum|sigmoid}}. S-formet del ned i bekkenet.\n7: {{^Endetarmen|endetarm|rektum|rectum}}. Lagrer avføringen før tømming.\n8: {{^Analkanalen|anal|anus}}. Har en indre (ikke viljestyrt) og en ytre (viljestyrt) lukkemuskel.",
 "d": "5: Colon descendens · 6: Colon sigmoideum · 7: Endetarmen (rektum) · 8: Analkanalen / anus"

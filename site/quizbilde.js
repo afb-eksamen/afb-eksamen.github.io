@@ -53,7 +53,7 @@ window.QZ.push(...[
 "t": "Sanser",
 "s": "Øret",
 "h": "NOKUT apr. 2018",
-"img": "img/kommer.svg",
+"img": "img/oret_6.webp",
 "q": "Fyll inn: Hva heter struktur *1–3* på figuren av _øret_, og hva gjør de?",
 "c": "1: {{^Ytre øregang|oregang|meatus|ytre ore}}. Leder lydbølgene inn til trommehinnen.\n2: {{^Trommehinnen|trommehinne|membrana tympani|tympan}}. Settes i svingninger av lyden og overfører dem til øreknoklene.\n3: {{^Hammeren|hammer|malleus}}. Første øreknokkel, festet til trommehinnen.",
 "d": "1: Ytre øregang · 2: Trommehinnen · 3: Hammeren (malleus)"
@@ -62,7 +62,7 @@ window.QZ.push(...[
 "t": "Sanser",
 "s": "Øret",
 "h": "NOKUT apr. 2018",
-"img": "img/kommer.svg",
+"img": "img/oret_6.webp",
 "q": "Fyll inn: Hva heter struktur *4–6* på figuren av _øret_, og hva gjør de?",
 "c": "4: {{^Ambolten|ambolt|incus!stigboyle|stapes|hammer}}. Overfører og forsterker svingningene til det ovale vinduet.\n5: {{^Hørsels- og likevektsnerven|vestibulocochlear|horselsnerv|horsels og likevekt|nerve}}. Den 8. hjernenerven. Leder signaler fra sneglehuset og likevektsorganet til hjernen.\n6: {{^Sneglehuset|snegle|cochlea|koklea!nerve|vestibulo}}. Inneholder hårcellene som omdanner lyd til nerveimpulser.",
 "d": "4: Ambolten / stigbøylen (øreknoklene) · 5: Hørsels- og likevektsnerven (n. vestibulocochlearis) · 6: Sneglehuset (cochlea)"

@@ -136,7 +136,7 @@
    "expl": "3 = øretrompeten, som utligner trykket i mellomøret.",
    "src": "NOKUT aug. 2021, oppg. 116",
    "exonly": true,
-   "img": "img/kommer.svg"
+   "img": "img/oret_4.webp"
   },
   {
    "q": "Hvilken anatomisk struktur overfører vibrasjoner til det indre øret?",
@@ -150,7 +150,7 @@
    "expl": "1 = stigbøylen (mellomøreknoklene) overfører vibrasjonene til det ovale vinduet og det indre øret.",
    "src": "NOKUT aug. 2021, oppg. 117",
    "exonly": true,
-   "img": "img/kommer.svg"
+   "img": "img/oret_4.webp"
   },
   {
    "q": "Hvilken anatomisk struktur danner skillet mellom det ytre øret og mellomøret?",
@@ -164,7 +164,7 @@
    "expl": "4 = trommehinnen skiller ytre øre fra mellomøret.",
    "src": "NOKUT aug. 2021, oppg. 118",
    "exonly": true,
-   "img": "img/kommer.svg"
+   "img": "img/oret_4.webp"
   },
   {
    "q": "I hvilken anatomisk struktur er sansecellene knyttet til hørselen plassert?",
@@ -178,7 +178,7 @@
    "expl": "2 = sneglehuset (cochlea), der hørselssansecellene sitter.",
    "src": "NOKUT aug. 2021, oppg. 119",
    "exonly": true,
-   "img": "img/kommer.svg"
+   "img": "img/oret_4.webp"
   },
   {
    "q": "Hvilket utsagn om hørselssansen er riktig?",
@@ -215,19 +215,19 @@
   {
    "q": "(Figur av øret) Navngi de seks nummererte strukturene. (3 p)",
    "src": "NOKUT apr. 2018, oppg. 3d",
-   "img": "img/kommer.svg",
+   "img": "img/oret_6.webp",
    "a": "<i>Sensorveiledning (NOKUT april 2018, oppgave 3d, 3 poeng):</i><br>1. Ytre øregang / meatus acusticus externus<br>2. Trommehinnen / membrana tympani<br>3. Hammeren / malleus<br>4. Ambolten / incus<br>5. Hørsels- og likevektsnerven / nervus vestibulocochlearis / hjernenerve VIII<br>6. Sneglehuset / cochlea<br>På 6 godtas hørselsnerven som fullgodt svar."
   },
   {
    "q": "(Figur av øret) Navngi de seks nummererte strukturene, og beskriv funksjonen til hårcellene på basilarmembranen. (5 p)",
    "src": "NOKUT aug. 2020, oppg. 6a",
-   "img": "img/kommer.svg",
+   "img": "img/oret_6b.webp",
    "a": "<i>Sensorveiledning (NOKUT august 2020, oppgave 6a, 3 poeng):</i><br>1. Ytre øregang/meatus acusticus externus<br>2. Trommehinnen/membrana tympani<br>3. Ambolten/incus<br>4. Hørsels- og balansenerven/hørsel- og likevektsnerven/nervus vestibulocochlearis/ hjernenerve VIII<br>5. Sneglehuset/cochlea<br>6. Øretrompeten/tuba auditiva/tuba eustachii<br>På 1 godtas øregangen som fullgodt svar. På 4 godtas hørselsnerven som fullgodt svar.<br>0 - 1 riktige gir 0 poeng<br>2 - 3 riktige gir 1 poeng<br>4 - 5 riktige gir 2 poeng 6 riktige gir 3 poeng"
   },
   {
    "q": "(Figur av øret) Sett navn på de seks nummererte strukturene. (3 p)",
    "src": "NOKUT apr. 2024, oppg. 22",
-   "img": "img/kommer.svg",
+   "img": "img/oret_6.webp",
    "a": "<i>Sensorveiledning (NOKUT april 2024, oppgave 22, 3 poeng):</i><br>1. Ytre øregang / meatus acusticus externus<br>2. Trommehinnen / membrana tympani<br>3. Hammeren / malleus<br>4. Ambolten / incus<br>5. Hørsels- og likevektsnerven / nervus vestibulocochlearis / hjernenerve VIII/ (her godtas hørselsnerven)<br>6. Sneglehuset / cochlea"
   },
   {
@@ -270,7 +270,7 @@
   {
    "q": "(Figur av øret) Koble anatomisk struktur til tallene 1–4. (2 p)",
    "src": "NOKUT aug. 2022, oppg. 37",
-   "img": "img/kommer.svg",
+   "img": "img/oret_4b.webp",
    "pairs": [
     [
      "1",
@@ -330,7 +330,7 @@
     "n. facialis",
     "Stigbøylen"
    ],
-   "img": "img/kommer.svg",
+   "img": "img/oret_6.webp",
    "src": "NOKUT apr. 2025, oppg. 26"
   }
  ]

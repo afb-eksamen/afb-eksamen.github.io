@@ -399,7 +399,7 @@ window.QZ.push(...[
 "t": "Forplantning",
 "s": "Kvinnens kjønnsorganer",
 "h": "NOKUT apr. 2018",
-"img": "img/kommer.svg",
+"img": "img/kvinne_kjonn.webp",
 "q": "Fyll inn: Hva heter struktur *1–3* på figuren av _kvinnens kjønnsorganer_, og hva gjør de?",
 "c": "1: {{^Eggstokken|eggstokk|ovari}}. Lager eggceller, østrogen og progesteron.\n2: {{^Egglederen|eggleder|tuba|salping}}. Fanger egget. Befruktningen skjer vanligvis her.\n3: {{^Livmoren|livmor|uterus!eggleder|tuba}}. Her fester det befruktede egget seg og fosteret vokser.",
 "d": "1: Eggstokken (ovarium) · 2: Egglederen (tuba uterina) · 3: Livmoren (uterus)"
@@ -408,7 +408,7 @@ window.QZ.push(...[
 "t": "Forplantning",
 "s": "Kvinnens kjønnsorganer",
 "h": "NOKUT apr. 2018",
-"img": "img/kommer.svg",
+"img": "img/kvinne_kjonn.webp",
 "q": "Fyll inn: Hva heter struktur *4–6* på figuren av _kvinnens kjønnsorganer_, og hva gjør de?",
 "c": "4: {{^Skjeden|skjede|vagina}}. Muskelrør fra vulva til livmorhalsen. Fødselskanal.\n5: {{^Klitoris|clitoris}}. Ereksjonsvev med mange nerveender.\n6: {{^Kjønnsleppene|kjonnslepp|labia|labium}}. Hudfolder som beskytter åpningene til skjeden og urinrøret.",
 "d": "4: Skjeden (vagina) · 5: Klitoris · 6: Kjønnsleppene (labia)"
@@ -627,7 +627,7 @@ window.QZ.push(...[
 "t": "Forplantning",
 "s": "Kvinnens kjønnsorganer",
 "h": "NOKUT des. 2025",
-"img": "img/kommer.svg",
+"img": "img/kvinne_kjonn.webp",
 "q": "I hvilken *struktur (1–6)* skal det befruktede egget normalt feste seg, og hva heter laget det fester seg i?",
 "k": [
 [

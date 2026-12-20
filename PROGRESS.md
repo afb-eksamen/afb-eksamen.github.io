@@ -18,3 +18,4 @@ Ferdige kap i runden: 1 2
 - 20.12: norske figurer (øyet, fordøyelse) i deep-kort via FIG i index.html; nummererte fordøyelsesfigurer (fordoyelse_4/5/9/18, tykktarm_8) i site/img. Artefakt 1797774757-b89d
 - 20.12: nummererte ørefigurer (oret_6, oret_6b, oret_4, oret_4b) i kap 7 Hørsel. Artefakt 1797776649-1aac
 - 20.12: nummererte skjelettfigurer (skjelett_20, _10, _6) i kap 20-01. Apr. 2026 mangler streker for halsvirvel og korsbein. Artefakt 1797777981-2778
+- 20.12: nummerert nefronfigur (nefron_8) i kap 14-02/14-04 og Nefronet i quizbilde. Artefakt 1797778643-bf0f

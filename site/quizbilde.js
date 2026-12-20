@@ -210,7 +210,7 @@ window.QZ.push(...[
 "t": "Nyrer",
 "s": "Nefronet",
 "h": "NOKUT aug. 2017–2019",
-"img": "img/kommer.svg",
+"img": "img/nefron_8.webp",
 "q": "Fyll inn: Hva heter struktur *1–4* på figuren av _nefronet_, og hva gjør de?",
 "c": "1: {{^Fraførende arteriol|fraforende arteriol|efferent arteriol|efferent|fraforende|arteriol!tilforende|afferent}}. Fører blodet ut fra glomerulus.\n2: {{^Distale tubulus|distal!proksimal|proximal}}. Finjusterer Na⁺ og K⁺ (aldosteron) og vann (ADH). Den ligger inntil arteriolene ved glomerulus.\n3: {{^Tilførende arteriol|tilforende arteriol|afferent arteriol|afferent|tilforende|arteriol!fraforende|efferent}}. Fører blodet inn til glomerulus.\n4: {{^Henles sløyfe|henle}}. Lager høy osmolaritet i nyremargen, slik at urinen kan konsentreres.",
 "d": "1: Fraførende (efferent) arteriol · 2: Distale tubulus · 3: Tilførende (afferent) arteriol · 4: Henles sløyfe"
@@ -219,7 +219,7 @@ window.QZ.push(...[
 "t": "Nyrer",
 "s": "Nefronet",
 "h": "NOKUT aug. 2017–2019",
-"img": "img/kommer.svg",
+"img": "img/nefron_8.webp",
 "q": "Fyll inn: Hva heter struktur *5–8* på figuren av _nefronet_, og hva gjør de?",
 "c": "5: {{^Bowmans kapsel|bowman}}. Omgir glomerulus og samler opp filtratet (primærurin).\n6: {{^Glomerulus|glomerul|kapillarnoste}}. Kapillærnøste der blodet filtreres over til Bowmans rom.\n7: {{^Proksimale tubulus|proksimal|proximal!distal}}. Tar tilbake det meste av vann og salter, og all glukose og aminosyrer.\n8: {{^Samlerør|samleror}}. Samler urin fra mange nefroner. ADH styrer hvor mye vann som tas tilbake.",
 "d": "5: Bowmans kapsel · 6: Glomerulus · 7: Proksimale tubulus · 8: Samlerør"
@@ -576,7 +576,7 @@ window.QZ.push(...[
 "t": "Nyrer",
 "s": "Nefronet",
 "h": "NOKUT des. 2024",
-"img": "img/kommer.svg",
+"img": "img/nefron_8.webp",
 "q": "I hvilket *område (1–8)* foregår _filtrasjon_, og hva er det som filtreres?",
 "k": [
 [
@@ -603,7 +603,7 @@ window.QZ.push(...[
 "t": "Nyrer",
 "s": "Nefronet",
 "h": "NOKUT des. 2024",
-"img": "img/kommer.svg",
+"img": "img/nefron_8.webp",
 "q": "I hvilke *områder (1–8)* foregår _reabsorpsjon_?",
 "k": [
 [

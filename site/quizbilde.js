@@ -71,7 +71,7 @@ window.QZ.push(...[
 "t": "Sanser",
 "s": "Øyet",
 "h": "NOKUT des. 2016",
-"img": "img/kommer.svg",
+"img": "img/oye_6.webp",
 "q": "Fyll inn: Hva heter struktur *1–3* på figuren av _øyet_, og hva gjør de?",
 "c": "1: {{^Hornhinnen|hornhinne|cornea|kornea}}. Klar, krum hinne foran som bryter lyset mest.\n2: {{^Linsen|linse|lens}}. Finjusterer lysbrytningen (akkommodasjon).\n3: {{^Glasslegemet|glasslegeme|vitreum|glasslegem}}. Geléaktig masse som fyller øyeeplet og holder formen.",
 "d": "1: Hornhinnen (cornea) · 2: Linsen · 3: Glasslegemet (corpus vitreum)"
@@ -80,7 +80,7 @@ window.QZ.push(...[
 "t": "Sanser",
 "s": "Øyet",
 "h": "NOKUT des. 2016",
-"img": "img/kommer.svg",
+"img": "img/oye_6.webp",
 "q": "Fyll inn: Hva heter struktur *4–6* på figuren av _øyet_, og hva gjør de?",
 "c": "4: {{^Senehinnen|senehinne|sclera|sklera}}. Den hvite, faste ytterste hinnen.\n5: {{^Netthinnen|netthinne|retina}}. Har staver og tapper som omdanner lys til nerveimpulser.\n6: {{^Synsnerven|synsnerv|opticus|optikus}}. Leder signalene fra netthinnen til hjernen.",
 "d": "4: Senehinnen (sclera) · 5: Netthinnen (retina) · 6: Synsnerven (n. opticus)"

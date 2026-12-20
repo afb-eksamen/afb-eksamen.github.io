@@ -183,7 +183,7 @@ window.QZ.push(...[
 "t": "Nyrer",
 "s": "Nyren",
 "h": "NOKUT apr. 2017",
-"img": "img/kommer.svg",
+"img": "img/nyre_apr17.webp",
 "q": "Fyll inn: Hva heter struktur *1–3* på figuren av _nyren_, og hva gjør de?",
 "c": "1: {{^Nyremargen|nyremarg|medulla|pyramide|nyrepyramide|marg!bark|cortex}}. Indre del (nyrepyramidene) med Henles sløyfer og samlerør.\n2: {{^Nyrekapselen|nyrekapsel|kapsel|nyrebark|nyrebarken|cortex|bark!marg|medulla}}. Bindevevshinnen ytterst rundt nyren (nyrebarken godtas også).\n3: {{^Nyrearterien|nyrearteri|arteria renalis|a renalis|renalis arteri!ven|nyreven|vena}}. Fører oksygenrikt blod fra aorta til nyren.",
 "d": "1: Nyremargen (medulla, nyrepyramide) · 2: Nyrekapselen (nyrebarken/cortex godtas) · 3: Nyrearterien (a. renalis)"
@@ -192,7 +192,7 @@ window.QZ.push(...[
 "t": "Nyrer",
 "s": "Nyren",
 "h": "NOKUT apr. 2017",
-"img": "img/kommer.svg",
+"img": "img/nyre_apr17.webp",
 "q": "Fyll inn: Hva heter struktur *4–6* på figuren av _nyren_, og hva gjør de?",
 "c": "4: {{^Nyrebekkenet|nyrebekken|pelvis renalis|pelvis!bark|cortex|ven|vena|nyreven}}. Samler urinen fra nyrekalkene og leder den til urinlederen.\n5: {{^Nyrekalk|nyrekalken|nyrekalker|calyx|calyces|kalk!bekken|pelvis}}. Samler urinen fra spissen av nyrepyramidene.\n6: {{^Urinlederen|urinleder|ureter!urethra|urinror}}. Fører urinen ned til urinblæren.",
 "d": "4: Nyrebekkenet (pelvis renalis) · 5: Nyrekalk (calyx) · 6: Urinlederen (ureter)"

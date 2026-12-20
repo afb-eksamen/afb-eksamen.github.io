@@ -201,7 +201,7 @@ window.QZ.push(...[
 "t": "Nyrer",
 "s": "Urinveiene",
 "h": "NOKUT apr. 2026",
-"img": "img/kommer.svg",
+"img": "img/urinveier.webp",
 "q": "Fyll inn: Hva heter struktur *1–4* på figuren av _urinveiene_, og hva gjør de?",
 "c": "1: {{^Nyre|ren}}. Lager urin ved filtrasjon, reabsorpsjon og sekresjon.\n2: {{^Urinleder|ureter!urethra|urinror}}. Fører urinen fra nyrebekkenet til blæren med peristaltikk.\n3: {{^Urinblære|urinblaere|blaere|vesica}}. Lagrer urinen til vi tisser.\n4: {{^Urinrør|urinror|urethra|uretra!ureter|urinleder}}. Fører urinen ut av kroppen.",
 "d": "1: Nyre (ren) · 2: Urinleder (ureter) · 3: Urinblære (vesica urinaria) · 4: Urinrør (urethra)"

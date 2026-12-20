@@ -176,7 +176,7 @@
    "expl": "1 = testikkelen produserer sædceller.",
    "src": "NOKUT aug. 2021, oppg. 46",
    "exonly": true,
-   "img": "img/kommer.svg"
+   "img": "img/mann_kjonn3.webp"
   },
   {
    "q": "Hvilken anatomisk struktur (1-8) transporterer sædceller fra epididymis?",
@@ -194,7 +194,7 @@
    "expl": "4 = sædlederen transporterer sædceller fra bitestikkelen.",
    "src": "NOKUT aug. 2021, oppg. 47",
    "exonly": true,
-   "img": "img/kommer.svg"
+   "img": "img/mann_kjonn3.webp"
   },
   {
    "q": "Hvilken anatomisk struktur (1-8) danner sekret som nøytraliserer pH i skjeden?",
@@ -212,7 +212,7 @@
    "expl": "7 = prostata danner sekret som bidrar til å nøytralisere pH i skjeden.",
    "src": "NOKUT aug. 2021, oppg. 48",
    "exonly": true,
-   "img": "img/kommer.svg"
+   "img": "img/mann_kjonn3.webp"
   },
   {
    "q": "Hvilken anatomisk struktur (1-8) modner og lagrer sædceller?",
@@ -230,7 +230,7 @@
    "expl": "8 = bitestikkelen (epididymis) modner og lagrer sædceller.",
    "src": "NOKUT aug. 2021, oppg. 49",
    "exonly": true,
-   "img": "img/kommer.svg"
+   "img": "img/mann_kjonn3.webp"
   }
  ],
  "match": [
@@ -286,7 +286,7 @@
   {
    "q": "Koble de nummererte strukturene på illustrasjonen med riktig anatomisk navn. (2 p)",
    "src": "NOKUT des. 2023, oppg. 40",
-   "img": "img/kommer.svg",
+   "img": "img/mann_kjonn3.webp",
    "pairs": [
     [
      "1",
@@ -313,7 +313,7 @@
   {
    "q": "Koble de nummererte strukturene på illustrasjonen med riktig anatomisk navn. (2 p)",
    "src": "NOKUT des. 2025, oppg. 39",
-   "img": "img/kommer.svg",
+   "img": "img/mann_kjonn3.webp",
    "pairs": [
     [
      "1",
@@ -363,7 +363,7 @@
     "5",
     "6"
    ],
-   "img": "img/kommer.svg",
+   "img": "img/mann_kjonn3.webp",
    "src": "NOKUT apr. 2025, oppg. 48"
   },
   {
@@ -484,7 +484,7 @@
   {
    "q": "Navngi de åtte nummererte strukturene på figuren av mannens kjønnsorganer. (4 p)",
    "src": "NOKUT des. 2016, oppg. 4e",
-   "img": "img/kommer.svg",
+   "img": "img/mann_kjonn3.webp",
    "a": "<i>Sensorveiledning (NOKUT desember 2016, oppgave 4e, 4 poeng):</i><br>1. Testikkel/testis<br>2. Urinrør/uretra<br>3. Svamplegeme. Her godtas også penis som riktig svar.<br>4. Sædleder/ductus deferens<br>5. Urinblære/vesica urinaria<br>6. Sædblære/vesicula seminalis<br>7. Blærehalskjertel/prostata<br>8. Bitestikkel/epididymis<br>Hvert riktig svar gir 0,5 poeng. (Maksimalt 4 poeng)"
   },
   {

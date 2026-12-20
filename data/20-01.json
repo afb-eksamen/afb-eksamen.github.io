@@ -208,7 +208,7 @@
   {
    "q": "Velg tallet (1–10) som peker på knoklene. (5 p)",
    "src": "NOKUT des. 2025, oppg. 28",
-   "img": "img/kommer.svg",
+   "img": "img/skjelett_10.webp",
    "pairs": [
     [
      "Tibia",
@@ -306,7 +306,7 @@
   {
    "q": "Koble knoklene til riktig nummer (1–20) på illustrasjonen. (5 p)",
    "src": "NOKUT aug. 2022, oppg. 38",
-   "img": "img/kommer.svg",
+   "img": "img/skjelett_20.webp",
    "pairs": [
     [
      "Clavicula",
@@ -365,7 +365,7 @@
   {
    "q": "Skriv inn tallet (1–20) som peker på knoklene. (5 p)",
    "src": "NOKUT des. 2022, oppg. 27",
-   "img": "img/kommer.svg",
+   "img": "img/skjelett_20.webp",
    "pairs": [
     [
      "Tibia",
@@ -473,7 +473,7 @@
      "14"
     ]
    ],
-   "img": "img/kommer.svg",
+   "img": "img/skjelett_20.webp",
    "src": "NOKUT apr. 2025, oppg. 43",
    "extra": [
     "3",
@@ -531,13 +531,13 @@
   {
    "q": "Navngi de 20 nummererte strukturene på figuren av skjelettet. (6 p)",
    "src": "NOKUT apr. 2017, oppg. 4a",
-   "img": "img/kommer.svg",
+   "img": "img/skjelett_20.webp",
    "a": "<i>Sensorveiledning (NOKUT april 2017, oppgave 4a, 6 poeng):</i><div class=\"fcols\"><div><b>Venstre side av figuren (1–10)</b><br>1. Skulderbladet / scapula<br>2. Ribbeina / costae<br>3. Ryggvirvler / vertebrae (lumbale)<br>4. Spolebeinet / radius<br>5. Albuebeinet / ulna<br>6. Mellomhåndsknokler / metakarpalknokler<br>7. Kneskjellet / patella<br>8. Vristbeinet / talus<br>9. Tåknokler / falanger<br>10. Hodeskallen / cranium</div><div><b>Høyre side av figuren (11–20)</b><br>11. Kragebeinet / clavicula<br>12. Brystbeinet / sternum (corpus sterni)<br>13. Overarmsbeinet / humerus<br>14. Hoftebeinet / os coxae (tarmbeinet / os ileum godtas også)<br>15. Håndrotsknokler / karpalknokler<br>16. Fingerknokler / falanger<br>17. Lårbeinet / femur<br>18. Skinnebeinet / tibia<br>19. Leggbeinet / fibula<br>20. Mellomfotsknokler / metatarsalknokler</div></div><b>Poeng</b><br>18–20 riktige: 6 poeng<br>15–17 riktige: 5 poeng<br>12–14 riktige: 4 poeng<br>9–11 riktige: 3 poeng<br>6–8 riktige: 2 poeng<br>3–5 riktige: 1 poeng<br>0–2 riktige: 0 poeng"
   },
   {
    "q": "Navngi de seks nummererte knoklene (1–6) på illustrasjonen som viser skjelettet sett forfra. Norske og/eller latinske navn. (3 p)",
    "src": "NOKUT apr. 2023, oppg. 15",
-   "img": "img/kommer.svg",
+   "img": "img/skjelett_6.webp",
    "a": "<i>Sensorveiledning (NOKUT april 2023, oppgave 15, 3 poeng):</i><br>1. hodeskallen/cranium<br>2. brystbeinet/sternum<br>3. hoftebeinet/os coxae<br>4. håndrotsknokler/karpalknokler<br>5. kneskjellet/patella<br>6. skinnebeinet/tibia<br><br>0,5 poeng per riktig svar."
   },
   {

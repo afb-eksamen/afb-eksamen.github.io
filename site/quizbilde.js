@@ -327,7 +327,7 @@ window.QZ.push(...[
 "t": "Muskel og skjelett",
 "s": "Kneleddet",
 "h": "NOKUT des. 2018",
-"img": "img/kommer.svg",
+"img": "img/kne.webp",
 "q": "Fyll inn: Hva heter struktur *1–3* på figuren av _kneleddet_, og hva gjør de?",
 "c": "1: {{^Menisk}}. Halvmåneformet bruskskive mellom femur og tibia. Demper støt.\n2: {{^Menisk}}. Halvmåneformet bruskskive mellom femur og tibia. Demper støt.\n3: {{^Sidebånd|sideband|kollateral|sideligament!kors|menisk}}. Hindrer sideveis bevegelse i kneet.",
 "d": "1: Menisk (medial eller lateral) · 2: Menisk (medial eller lateral) · 3: Sidebånd (kollateralligament)"
@@ -336,7 +336,7 @@ window.QZ.push(...[
 "t": "Muskel og skjelett",
 "s": "Kneleddet",
 "h": "NOKUT des. 2018",
-"img": "img/kommer.svg",
+"img": "img/kne.webp",
 "q": "Fyll inn: Hva heter struktur *4–6* på figuren av _kneleddet_, og hva gjør de?",
 "c": "4: {{^Korsbånd|korsband|cruciat|kors}}. Hindrer at tibia glir fram eller bak i forhold til femur.\n5: {{^Skinnebeinet|tibia|skinnebein!fibula}}. Den tykke knokkelen på innsiden av leggen.\n6: {{^Leggbeinet|fibula|leggbein!tibia}}. Den tynne knokkelen på utsiden av leggen.",
 "d": "4: Korsbånd · 5: Skinnebeinet (tibia) · 6: Leggbeinet (fibula)"

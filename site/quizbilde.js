@@ -129,7 +129,7 @@ window.QZ.push(...[
 "t": "Hjerte og sirkulasjon",
 "s": "Hjertet",
 "h": "NOKUT apr. 2017",
-"img": "img/kommer.svg",
+"img": "img/hjerte_apr17.webp",
 "q": "Fyll inn: Hva heter struktur *1–4* på figuren av _hjertet_, og hva gjør de?",
 "c": "1: {{^Øvre hulvene|ovre hulven|cava superior|vena cava sup|overste hulven!nedre|inferior}}. Fører oksygenfattig blod fra hode og armer til høyre atrium.\n2: {{^Nedre hulvene|nedre hulven|cava inferior|vena cava inf!ovre|superior}}. Fører oksygenfattig blod fra underkroppen til høyre atrium.\n3: {{^Lungearterien|lungearteri|truncus pulmonalis|arteria pulmonalis|pulmonalarteri!vene|klaff}}. Fører oksygenfattig blod fra høyre ventrikkel til lungene.\n4: {{^Aorta!klaff}}. Fører oksygenrikt blod fra venstre ventrikkel ut i kroppen.",
 "d": "1: Øvre hulvene (v. cava superior) · 2: Nedre hulvene (v. cava inferior) · 3: Lungearterien (truncus pulmonalis) · 4: Aorta"
@@ -138,7 +138,7 @@ window.QZ.push(...[
 "t": "Hjerte og sirkulasjon",
 "s": "Hjertet",
 "h": "NOKUT apr. 2017",
-"img": "img/kommer.svg",
+"img": "img/hjerte_apr17.webp",
 "q": "Fyll inn: Hva heter struktur *5–7* på figuren av _hjertet_, og hva gjør de?",
 "c": "5: {{^Lungevenene|lungeven|venae pulmonales|vena pulmonalis|pulmonalven!arteri|klaff|truncus}}. Fører oksygenrikt blod fra lungene til venstre atrium.\n6: {{^Skilleveggen mellom ventriklene|septum|skillevegg}}. Skiller høyre og venstre side av hjertet.\n7: {{^Pulmonalklaffen|pulmonalklaff|pulmonal klaff!aorta}}. Hindrer at blod strømmer tilbake fra lungearterien til høyre ventrikkel.",
 "d": "5: Lungevenene (vv. pulmonales) · 6: Skilleveggen mellom ventriklene (septum) · 7: Pulmonalklaffen"
@@ -147,7 +147,7 @@ window.QZ.push(...[
 "t": "Hjerte og sirkulasjon",
 "s": "Hjertet",
 "h": "NOKUT apr. 2017",
-"img": "img/kommer.svg",
+"img": "img/hjerte_apr17.webp",
 "q": "Fyll inn: Hva heter struktur *8–10* på figuren av _hjertet_, og hva gjør de?",
 "c": "8: {{^Aortaklaffen|aortaklaff!pulmonal}}. Hindrer at blod strømmer tilbake fra aorta til venstre ventrikkel.\n9: {{^Venstre ventrikkel|venstre ventrik|venstre hjertekammer|venstre kammer!hoyre}}. Har tykkest vegg fordi den pumper blodet ut i hele kroppen.\n10: {{^Høyre atrium|hoyre atri|hoyre forkammer|hoyre forgard!venstre}}. Tar imot oksygenfattig blod fra hulvenene.",
 "d": "8: Aortaklaffen · 9: Venstre ventrikkel · 10: Høyre atrium"

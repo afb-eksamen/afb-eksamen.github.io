@@ -191,24 +191,6 @@ window.QZ.push(...[
 {
 "t": "Hjerte og sirkulasjon",
 "s": "Hjertet",
-"h": "NOKUT des. 2018 / des. 2021",
-"img": "img/hjerte_des18.webp",
-"q": "Fyll inn: Hva heter struktur *1–3* på figuren av _hjertet_?",
-"c": "1: {{^Høyre atrium|hoyre atrium|høyre forkammer|forkammer!venstre|ventrikkel}}.\n2: {{^Øvre hulvene|ovre hulvene|vena cava superior|cava superior|hulvene!nedre|inferior}}.\n3: {{^Lungearterien|lungearterie|arteria pulmonalis|pulmonalarterie|truncus pulmonalis!vene}}.",
-"d": "1: Høyre atrium · 2: Øvre hulvene (vena cava superior) · 3: Lungearterien (arteria pulmonalis)"
-},
-{
-"t": "Hjerte og sirkulasjon",
-"s": "Hjertet",
-"h": "NOKUT des. 2018 / des. 2021",
-"img": "img/hjerte_des18.webp",
-"q": "Fyll inn: Hva heter struktur *4–6* på figuren av _hjertet_?",
-"c": "4: {{^Venstre ventrikkel|venstre hjertekammer|ventrikkel|hjertekammer!høyre|hoyre|atrium}}.\n5: {{^Aorta|aortabuen|hovedpulsåren|hovedpulsaren}}.\n6: {{^Lungevenene|lungevener|lungevene|venae pulmonales|pulmonalvener!arterie}}.",
-"d": "4: Venstre ventrikkel · 5: Aorta · 6: Lungevenene (venae pulmonales)"
-},
-{
-"t": "Hjerte og sirkulasjon",
-"s": "Hjertet",
 "h": "NOKUT aug. 2022 / des. 2022 / des. 2024",
 "img": "img/hjerte_aug22.webp",
 "q": "Fyll inn: Hva heter struktur *1–3* på figuren av _hjertet_?",

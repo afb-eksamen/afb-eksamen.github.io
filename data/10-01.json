@@ -47,24 +47,6 @@
    "a": "Papillemusklene i ventrikkelveggen er festet til AV-klaffene med senetråder (chordae tendineae).<br>Når ventriklene trekker seg sammen, <b>holder de AV-klaffene lukket</b> så de ikke slår opp i atriene."
   },
   {
-   "id": "fig-hjerte_des18-1",
-   "q": "Hva heter struktur 1 og 2 på figuren av hjertet?",
-   "a": "<b>1</b> Høyre atrium (forkammer)<br><b>2</b> Øvre hulvene (vena cava superior)",
-   "qimg": "img/hjerte_des18.webp"
-  },
-  {
-   "id": "fig-hjerte_des18-3",
-   "q": "Hva heter struktur 3 og 4 på figuren av hjertet?",
-   "a": "<b>3</b> Lungearterien (arteria pulmonalis)<br><b>4</b> Venstre ventrikkel (hjertekammer)",
-   "qimg": "img/hjerte_des18.webp"
-  },
-  {
-   "id": "fig-hjerte_des18-5",
-   "q": "Hva heter struktur 5 og 6 på figuren av hjertet?",
-   "a": "<b>5</b> Aorta (aortabuen)<br><b>6</b> Lungevenene (venae pulmonales)",
-   "qimg": "img/hjerte_des18.webp"
-  },
-  {
    "id": "fig-hjerte_aug22-1",
    "q": "Hva heter struktur 1 og 2 på figuren av hjertet?",
    "a": "<b>1</b> Aorta<br><b>2</b> Lungevenene (venae pulmonales)",
@@ -129,7 +111,7 @@
    "correct": 3,
    "expl": "4 er lungearterien (truncus pulmonalis), som fører oksygenfattig blod fra høyre ventrikkel til lungene.",
    "src": "NOKUT des. 2023, oppg. 14",
-   "img": "img/hjerte_des23.webp"
+   "img": "img/kommer.svg"
   },
   {
    "q": "Hvilket tall (1–6) peker på området som gir bevisst synsopplevelse?",
@@ -192,7 +174,7 @@
    "correct": 4,
    "expl": "5 er bikuspidalklaffen (mitralklaffen) mellom venstre atrium og venstre ventrikkel. AV-klaffene lukkes i systolen.",
    "src": "NOKUT des. 2020, oppg. 46",
-   "img": "img/hjerte_des20.webp"
+   "img": "img/kommer.svg"
   },
   {
    "q": "Hvilket av alternativene (1–6) leder blod til lungene?",
@@ -207,7 +189,7 @@
    "correct": 3,
    "expl": "4 er truncus pulmonalis (lungearterien), som fører blod fra høyre ventrikkel til lungene.",
    "src": "NOKUT des. 2020, oppg. 47",
-   "img": "img/hjerte_des20.webp"
+   "img": "img/kommer.svg"
   },
   {
    "q": "Hvilket av alternativene (1–6) hindrer tilbakestrøm i diastolen?",
@@ -222,7 +204,7 @@
    "correct": 5,
    "expl": "6 er aortaklaffen. Seilklaffene (aorta- og pulmonalklaffen) lukkes i diastolen.",
    "src": "NOKUT des. 2020, oppg. 48",
-   "img": "img/hjerte_des20.webp"
+   "img": "img/kommer.svg"
   },
   {
    "q": "Hvilket av alternativene (1–6) leder blod fra høyre lunge til venstre atrium?",
@@ -237,7 +219,7 @@
    "correct": 1,
    "expl": "2 er lungevenene fra høyre lunge. De fører oksygenrikt blod til venstre atrium.",
    "src": "NOKUT des. 2020, oppg. 49",
-   "img": "img/hjerte_des20.webp"
+   "img": "img/kommer.svg"
   },
   {
    "q": "Til hvilket av alternativene (1–6) strømmer blod inn fra vena cava?",
@@ -252,7 +234,7 @@
    "correct": 0,
    "expl": "1 er høyre atrium, som mottar blod fra vena cava superior og inferior.",
    "src": "NOKUT des. 2020, oppg. 50",
-   "img": "img/hjerte_des20.webp"
+   "img": "img/kommer.svg"
   },
   {
    "q": "Hvilket av alternativene (1–6) mottar blod fra venstre ventrikkel?",
@@ -267,7 +249,7 @@
    "correct": 2,
    "expl": "3 er aorta, som mottar blod fra venstre ventrikkel.",
    "src": "NOKUT des. 2020, oppg. 51",
-   "img": "img/hjerte_des20.webp"
+   "img": "img/kommer.svg"
   }
  ],
  "open": [
@@ -286,7 +268,7 @@
   {
    "q": "(Figur av hjertet) Navngi de seks nummererte strukturene. (3 p)",
    "src": "NOKUT des. 2018, oppg. 2a",
-   "img": "img/hjerte_des18.webp",
+   "img": "img/kommer.svg",
    "a": "<i>Sensorveiledning (NOKUT desember 2018, oppgave 2a, 3 poeng):</i><br>1. Høyre forkammer/høyre atrium<br>2. Øvre hulvene/vena cava superior<br>3. Lungearterien/arteria pulmonalis/truncus pulmonalis<br>4. Venstre hjertekammer/venstre ventrikkel<br>5. Hovedpulsåre/aorta/aortabuen<br>6. Lungevenene/vv. pulmonales<br>Det gis følgende poengfordeling:<br>0 - 1 riktige gir 0 poeng<br>2 - 3 riktige gir 1 poeng<br>4 - 5 riktige gir 2 poeng 6 riktige gir 3 poeng"
   },
   {
@@ -303,7 +285,7 @@
    "q": "Navngi de seks nummererte strukturene på illustrasjonen av hjertet. Du kan velge å bruke norske og/eller latinske navn. Skriv svarene i nummerert listeform på innleveringspapir.",
    "a": "<i>Sensorveiledning (NOKUT desember 2019, oppgave 1a, 3 poeng):</i><br>1. Øvre hulvene/vena cava superior<br>2. Høyre forkammer/høyre atrium<br>3. Lungearterie/arteria pulmonalis<br>4. Lungevener/vv. pulmonales<br>5. Venstre hjertekammer/venstre ventrikkel<br>6. Hovedpulsåre/aorta/aortabuen<br>0 - 1 riktige gir 0 poeng<br>2 - 3 riktige gir 1 poeng<br>4 - 5 riktige gir 2 poeng<br>6 riktige gir 3 poeng",
    "src": "NOKUT des. 2019, oppg. 1a",
-   "img": "img/hjerte_des19.webp"
+   "img": "img/kommer.svg"
   },
   {
    "q": "Navngi de ti nummererte strukturene på illustrasjonen av hjertet. Du kan velge å bruke norske og/eller latinske benevnelser. Svarene skrives i nummerert listeform på innleveringspapir.",
@@ -465,7 +447,7 @@
     "Hjerteskilleveggen/septum"
    ],
    "src": "NOKUT des. 2021, oppg. 4",
-   "img": "img/hjerte_des18.webp",
+   "img": "img/kommer.svg",
    "exonly": true,
    "expl": "<i>Sensorveiledning (NOKUT desember 2021, oppgave 4, 3,0 poeng):</i><br><b>Riktig svar:</b><br>Høyre forkammer/ høyre atrium – 1<br>Øvre hulvene/vena cava superior – 2<br>Lungearterien/arteria pulmonalis – 3<br>Venstre hjertekammer/venstre ventrikkel – 4<br>Hovedpulsåre/ aorta/aortabuen – 5<br>Lungevenene/vv. pulmonales – 6<br><br>Automatisk rettet. 0,5 poeng pr rett."
   }

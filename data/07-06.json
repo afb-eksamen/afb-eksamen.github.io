@@ -87,9 +87,21 @@
    "a": "<b>Venstre.</b><br><br>(Synsnervefibrene fra nesesiden av netthinnen krysser i synsnervekrysningen (chiasma opticum).)"
   },
   {
-   "id": "fig-oye_6",
-   "q": "Hva heter de nummererte strukturene på figuren av øyet?",
-   "a": "<b>1</b> Hornhinnen (cornea)<br><b>2</b> Linsen<br><b>3</b> Glasslegemet (corpus vitreum)<br><b>4</b> Senehinnen (sklera)<br><b>5</b> Netthinnen (retina)<br><b>6</b> Synsnerven (nervus opticus)",
+   "id": "fig-oye_6-1",
+   "q": "Hva heter struktur 1 og 2 på figuren av øyet?",
+   "a": "<b>1</b> Hornhinnen (cornea)<br><b>2</b> Linsen",
+   "qimg": "img/oye_6.webp"
+  },
+  {
+   "id": "fig-oye_6-3",
+   "q": "Hva heter struktur 3 og 4 på figuren av øyet?",
+   "a": "<b>3</b> Glasslegemet (corpus vitreum)<br><b>4</b> Senehinnen (sklera)",
+   "qimg": "img/oye_6.webp"
+  },
+  {
+   "id": "fig-oye_6-5",
+   "q": "Hva heter struktur 5 og 6 på figuren av øyet?",
+   "a": "<b>5</b> Netthinnen (retina)<br><b>6</b> Synsnerven (nervus opticus)",
    "qimg": "img/oye_6.webp"
   }
  ],

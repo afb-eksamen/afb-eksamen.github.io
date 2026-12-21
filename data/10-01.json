@@ -47,15 +47,39 @@
    "a": "Papillemusklene i ventrikkelveggen er festet til AV-klaffene med senetråder (chordae tendineae).<br>Når ventriklene trekker seg sammen, <b>holder de AV-klaffene lukket</b> så de ikke slår opp i atriene."
   },
   {
-   "id": "fig-hjerte_des18",
-   "q": "Hva heter de nummererte strukturene på figuren av hjertet?",
-   "a": "<b>1</b> Høyre atrium (forkammer)<br><b>2</b> Øvre hulvene (vena cava superior)<br><b>3</b> Lungearterien (arteria pulmonalis)<br><b>4</b> Venstre ventrikkel (hjertekammer)<br><b>5</b> Aorta (aortabuen)<br><b>6</b> Lungevenene (venae pulmonales)",
+   "id": "fig-hjerte_des18-1",
+   "q": "Hva heter struktur 1 og 2 på figuren av hjertet?",
+   "a": "<b>1</b> Høyre atrium (forkammer)<br><b>2</b> Øvre hulvene (vena cava superior)",
    "qimg": "img/hjerte_des18.webp"
   },
   {
-   "id": "fig-hjerte_aug22",
-   "q": "Hva heter de nummererte strukturene på figuren av hjertet?",
-   "a": "<b>1</b> Aorta<br><b>2</b> Lungevenene (venae pulmonales)<br><b>3</b> Hjerteskilleveggen (septum)<br><b>4</b> Trikuspidalklaffen<br><b>5</b> Pulmonalklaffen<br><b>6</b> Øvre hulvene (vena cava superior)",
+   "id": "fig-hjerte_des18-3",
+   "q": "Hva heter struktur 3 og 4 på figuren av hjertet?",
+   "a": "<b>3</b> Lungearterien (arteria pulmonalis)<br><b>4</b> Venstre ventrikkel (hjertekammer)",
+   "qimg": "img/hjerte_des18.webp"
+  },
+  {
+   "id": "fig-hjerte_des18-5",
+   "q": "Hva heter struktur 5 og 6 på figuren av hjertet?",
+   "a": "<b>5</b> Aorta (aortabuen)<br><b>6</b> Lungevenene (venae pulmonales)",
+   "qimg": "img/hjerte_des18.webp"
+  },
+  {
+   "id": "fig-hjerte_aug22-1",
+   "q": "Hva heter struktur 1 og 2 på figuren av hjertet?",
+   "a": "<b>1</b> Aorta<br><b>2</b> Lungevenene (venae pulmonales)",
+   "qimg": "img/hjerte_aug22.webp"
+  },
+  {
+   "id": "fig-hjerte_aug22-3",
+   "q": "Hva heter struktur 3 og 4 på figuren av hjertet?",
+   "a": "<b>3</b> Hjerteskilleveggen (septum)<br><b>4</b> Trikuspidalklaffen",
+   "qimg": "img/hjerte_aug22.webp"
+  },
+  {
+   "id": "fig-hjerte_aug22-5",
+   "q": "Hva heter struktur 5 og 6 på figuren av hjertet?",
+   "a": "<b>5</b> Pulmonalklaffen<br><b>6</b> Øvre hulvene (vena cava superior)",
    "qimg": "img/hjerte_aug22.webp"
   }
  ],

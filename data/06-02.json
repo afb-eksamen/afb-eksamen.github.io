@@ -67,9 +67,15 @@
    "a": "Mange smertefibrer er <b>umyeliniserte</b> og leder saktere."
   },
   {
-   "id": "fig-nerve_des24",
-   "q": "Hva heter de nummererte strukturene på figuren av nervecellen?",
-   "a": "<b>1</b> Dendritt<br><b>2</b> Cellekropp<br><b>3</b> Akson<br><b>4</b> Myelin",
+   "id": "fig-nerve_des24-1",
+   "q": "Hva heter struktur 1 og 2 på figuren av nervecellen?",
+   "a": "<b>1</b> Dendritt<br><b>2</b> Cellekropp",
+   "qimg": "img/nerve_des24.webp"
+  },
+  {
+   "id": "fig-nerve_des24-3",
+   "q": "Hva heter struktur 3 og 4 på figuren av nervecellen?",
+   "a": "<b>3</b> Akson<br><b>4</b> Myelin",
    "qimg": "img/nerve_des24.webp"
   }
  ],

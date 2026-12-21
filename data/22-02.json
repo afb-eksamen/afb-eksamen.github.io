@@ -57,9 +57,27 @@
    "a": "• Utvikling av <b>primære</b> og <b>sekundære</b> mannlige kjønnskarakteristika (f.eks. skjegg, dyp stemme)<br>• <b>Muskeloppbygging</b> (proteinsyntese)<br>• <b>Lengdevekst</b> i puberteten<br>• Stimulerer <b>seksualdrift</b> og <b>spermieproduksjon</b><br>• Påvirker hjernens utvikling og maskulin atferd"
   },
   {
-   "id": "fig-mann_kjonn4",
-   "q": "Hva heter de nummererte strukturene på figuren av mannens kjønnsorganer?",
-   "a": "<b>1</b> Testikkel (testis)<br><b>2</b> Urinrøret (urethra)<br><b>3</b> Svamplegemet (penis)<br><b>4</b> Sædlederen (ductus deferens)<br><b>5</b> Urinblæren<br><b>6</b> Sædblæren (vesicula seminalis)<br><b>7</b> Prostata (blærehalskjertelen)<br><b>8</b> Bitestikkelen (epididymis)",
+   "id": "fig-mann_kjonn4-1",
+   "q": "Hva heter struktur 1 og 2 på figuren av mannens kjønnsorganer?",
+   "a": "<b>1</b> Testikkel (testis)<br><b>2</b> Urinrøret (urethra)",
+   "qimg": "img/mann_kjonn4.webp"
+  },
+  {
+   "id": "fig-mann_kjonn4-3",
+   "q": "Hva heter struktur 3 og 4 på figuren av mannens kjønnsorganer?",
+   "a": "<b>3</b> Svamplegemet (penis)<br><b>4</b> Sædlederen (ductus deferens)",
+   "qimg": "img/mann_kjonn4.webp"
+  },
+  {
+   "id": "fig-mann_kjonn4-5",
+   "q": "Hva heter struktur 5 og 6 på figuren av mannens kjønnsorganer?",
+   "a": "<b>5</b> Urinblæren<br><b>6</b> Sædblæren (vesicula seminalis)",
+   "qimg": "img/mann_kjonn4.webp"
+  },
+  {
+   "id": "fig-mann_kjonn4-7",
+   "q": "Hva heter struktur 7 og 8 på figuren av mannens kjønnsorganer?",
+   "a": "<b>7</b> Prostata (blærehalskjertelen)<br><b>8</b> Bitestikkelen (epididymis)",
    "qimg": "img/mann_kjonn4.webp"
   }
  ],

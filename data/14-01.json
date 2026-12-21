@@ -37,15 +37,33 @@
    "a": "<b>Indre</b>: glatt muskulatur, <b>ikke viljestyrt</b>.<br><b>Ytre</b>: skjelettmuskulatur i bekkenbunnen, <b>viljestyrt</b>."
   },
   {
-   "id": "fig-nyre_apr24",
-   "q": "Hva heter de nummererte strukturene på figuren av nyren?",
-   "a": "<b>1</b> Nyrebarken (cortex renalis)<br><b>2</b> Nyremargen (medulla renalis), nyrepyramide<br><b>3</b> Nyrekapselen<br><b>4</b> Nyrearterien (arteria renalis)<br><b>5</b> Nyrekalk (calyx)<br><b>6</b> Urinlederen (ureter)",
+   "id": "fig-nyre_apr24-1",
+   "q": "Hva heter struktur 1 og 2 på figuren av nyren?",
+   "a": "<b>1</b> Nyrebarken (cortex renalis)<br><b>2</b> Nyremargen (medulla renalis), nyrepyramide",
    "qimg": "img/nyre_apr24.webp"
   },
   {
-   "id": "fig-urinveier",
-   "q": "Hva heter de nummererte strukturene på figuren av urinveiene?",
-   "a": "<b>1</b> Nyren (ren)<br><b>2</b> Urinlederen (ureter)<br><b>3</b> Urinblæren (vesica urinaria)<br><b>4</b> Urinrøret (urethra)",
+   "id": "fig-nyre_apr24-3",
+   "q": "Hva heter struktur 3 og 4 på figuren av nyren?",
+   "a": "<b>3</b> Nyrekapselen<br><b>4</b> Nyrearterien (arteria renalis)",
+   "qimg": "img/nyre_apr24.webp"
+  },
+  {
+   "id": "fig-nyre_apr24-5",
+   "q": "Hva heter struktur 5 og 6 på figuren av nyren?",
+   "a": "<b>5</b> Nyrekalk (calyx)<br><b>6</b> Urinlederen (ureter)",
+   "qimg": "img/nyre_apr24.webp"
+  },
+  {
+   "id": "fig-urinveier-1",
+   "q": "Hva heter struktur 1 og 2 på figuren av urinveiene?",
+   "a": "<b>1</b> Nyren (ren)<br><b>2</b> Urinlederen (ureter)",
+   "qimg": "img/urinveier.webp"
+  },
+  {
+   "id": "fig-urinveier-3",
+   "q": "Hva heter struktur 3 og 4 på figuren av urinveiene?",
+   "a": "<b>3</b> Urinblæren (vesica urinaria)<br><b>4</b> Urinrøret (urethra)",
    "qimg": "img/urinveier.webp"
   }
  ],

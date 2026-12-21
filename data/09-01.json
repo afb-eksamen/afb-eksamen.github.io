@@ -67,9 +67,27 @@
    "a": "<b>Lungene.</b>"
   },
   {
-   "id": "fig-luft_A",
-   "q": "Hva heter de nummererte strukturene på figuren av luftveiene?",
-   "a": "<b>1</b> Pannebihulen (sinus frontalis)<br><b>2</b> Nesehulen (cavum nasi)<br><b>3</b> Svelget (pharynx)<br><b>4</b> Strupelokket (epiglottis)<br><b>5</b> Luftrøret (trachea)<br><b>6</b> Høyre hovedbronkie<br><b>7</b> Bronkie<br><b>8</b> Pleura (pleurahulen)",
+   "id": "fig-luft_A-1",
+   "q": "Hva heter struktur 1 og 2 på figuren av luftveiene?",
+   "a": "<b>1</b> Pannebihulen (sinus frontalis)<br><b>2</b> Nesehulen (cavum nasi)",
+   "qimg": "img/luft_A.webp"
+  },
+  {
+   "id": "fig-luft_A-3",
+   "q": "Hva heter struktur 3 og 4 på figuren av luftveiene?",
+   "a": "<b>3</b> Svelget (pharynx)<br><b>4</b> Strupelokket (epiglottis)",
+   "qimg": "img/luft_A.webp"
+  },
+  {
+   "id": "fig-luft_A-5",
+   "q": "Hva heter struktur 5 og 6 på figuren av luftveiene?",
+   "a": "<b>5</b> Luftrøret (trachea)<br><b>6</b> Høyre hovedbronkie",
+   "qimg": "img/luft_A.webp"
+  },
+  {
+   "id": "fig-luft_A-7",
+   "q": "Hva heter struktur 7 og 8 på figuren av luftveiene?",
+   "a": "<b>7</b> Bronkie<br><b>8</b> Pleura (pleurahulen)",
    "qimg": "img/luft_A.webp"
   }
  ],

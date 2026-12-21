@@ -46,6 +46,12 @@
   {
    "q": "Har en skjelettmuskelcelle én kjerne?",
    "a": "Nei, <b>mange</b>.<br><br>(Skjelettmuskelcellene er dannet ved at mange celler har smeltet sammen, derfor har de mange kjerner.)"
+  },
+  {
+   "id": "fig-motorisk_enhet",
+   "q": "Hva heter de nummererte strukturene på figuren av den motoriske enheten?",
+   "a": "<b>1</b> Dendritter<br><b>2</b> Akson (nervefiber)<br><b>3</b> Myelin<br><b>4</b> Nerveende (motorisk endeplate)<br><b>5</b> Muskelcelle (muskelfiber)",
+   "qimg": "img/motorisk_enhet.webp"
   }
  ],
  "deep": [

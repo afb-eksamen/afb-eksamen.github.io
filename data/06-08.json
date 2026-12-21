@@ -32,6 +32,18 @@
   {
    "q": "Hvorfor har hender og ansikt store områder i sensorisk bark?",
    "a": "<b>Større tetthet av sanseceller</b> per cm² hud.<br><br>(Fingertuppene og leppene trenger presis følelse. Derfor ser «homunculus» ut med store hender og lepper.)"
+  },
+  {
+   "id": "fig-hjerne_farger",
+   "q": "Hva heter de nummererte strukturene på figuren av hjernen?",
+   "a": "<b>1</b> Motorisk bark (gyrus precentralis)<br><b>2</b> Brocas område<br><b>3</b> Hørselsbarken<br><b>4</b> Sensorisk bark (gyrus postcentralis)<br><b>5</b> Wernickes område<br><b>6</b> Synsbarken<br><b>7</b> Lillehjernen (cerebellum)<br><b>8</b> Ryggmargen (medulla spinalis)",
+   "qimg": "img/hjerne_farger.webp"
+  },
+  {
+   "id": "fig-hjerne_snitt",
+   "q": "Hvilket tall på figuren peker på området som gir bevisst synsopplevelse, og hva heter det?",
+   "a": "<b>3</b>: synsbarken, i bakhodelappen (occipitallappen).",
+   "qimg": "img/hjerne_snitt.webp"
   }
  ],
  "deep": [

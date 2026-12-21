@@ -40,6 +40,12 @@
    "id": 6,
    "q": "Hvor ligger eggstokkene (ovaria), og hva lager de?",
    "a": "Ligger på hver side av livmoren. Lager <b>eggceller</b>, <b>østrogen</b> og <b>progesteron</b>."
+  },
+  {
+   "id": "fig-kvinne_kjonn2",
+   "q": "Hva heter de nummererte strukturene på figuren av kvinnens kjønnsorganer?",
+   "a": "<b>1</b> Eggstokken (ovarium)<br><b>2</b> Egglederen (tuba uterina)<br><b>3</b> Livmoren (uterus)<br><b>4</b> Skjeden (vagina)<br><b>5</b> Klitoris<br><b>6</b> Kjønnsleppene (labia)",
+   "qimg": "img/kvinne_kjonn2.webp"
   }
  ],
  "deep": [

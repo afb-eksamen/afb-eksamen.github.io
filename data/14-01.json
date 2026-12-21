@@ -35,6 +35,18 @@
    "id": 7,
    "q": "Hvilke lukkemuskler har urinrøret, og hvordan styres de?",
    "a": "<b>Indre</b>: glatt muskulatur, <b>ikke viljestyrt</b>.<br><b>Ytre</b>: skjelettmuskulatur i bekkenbunnen, <b>viljestyrt</b>."
+  },
+  {
+   "id": "fig-nyre_apr24",
+   "q": "Hva heter de nummererte strukturene på figuren av nyren?",
+   "a": "<b>1</b> Nyrebarken (cortex renalis)<br><b>2</b> Nyremargen (medulla renalis), nyrepyramide<br><b>3</b> Nyrekapselen<br><b>4</b> Nyrearterien (arteria renalis)<br><b>5</b> Nyrekalk (calyx)<br><b>6</b> Urinlederen (ureter)",
+   "qimg": "img/nyre_apr24.webp"
+  },
+  {
+   "id": "fig-urinveier",
+   "q": "Hva heter de nummererte strukturene på figuren av urinveiene?",
+   "a": "<b>1</b> Nyren (ren)<br><b>2</b> Urinlederen (ureter)<br><b>3</b> Urinblæren (vesica urinaria)<br><b>4</b> Urinrøret (urethra)",
+   "qimg": "img/urinveier.webp"
   }
  ],
  "deep": [

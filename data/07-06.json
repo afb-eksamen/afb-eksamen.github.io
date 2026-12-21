@@ -85,6 +85,12 @@
    "id": 14,
    "q": "Hvilken synsbark får inntrykk fra høyre halvdel av synsfeltet?",
    "a": "<b>Venstre.</b><br><br>(Synsnervefibrene fra nesesiden av netthinnen krysser i synsnervekrysningen (chiasma opticum).)"
+  },
+  {
+   "id": "fig-oye_6",
+   "q": "Hva heter de nummererte strukturene på figuren av øyet?",
+   "a": "<b>1</b> Hornhinnen (cornea)<br><b>2</b> Linsen<br><b>3</b> Glasslegemet (corpus vitreum)<br><b>4</b> Senehinnen (sklera)<br><b>5</b> Netthinnen (retina)<br><b>6</b> Synsnerven (nervus opticus)",
+   "qimg": "img/oye_6.webp"
   }
  ],
  "deep": [

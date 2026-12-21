@@ -65,6 +65,12 @@
    "id": 10,
    "q": "Hvorfor kjenner man berøring før smerte når man slår tåen?",
    "a": "Mange smertefibrer er <b>umyeliniserte</b> og leder saktere."
+  },
+  {
+   "id": "fig-nerve_des24",
+   "q": "Hva heter de nummererte strukturene på figuren av nervecellen?",
+   "a": "<b>1</b> Dendritt<br><b>2</b> Cellekropp<br><b>3</b> Akson<br><b>4</b> Myelin",
+   "qimg": "img/nerve_des24.webp"
   }
  ],
  "deep": [

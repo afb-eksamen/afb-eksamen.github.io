@@ -50,6 +50,24 @@ window.QZ.push(...[
 "d": "5: Wernickes område · 6: Synsbarken · 7: Lillehjernen (cerebellum) · 8: Ryggmargen / hjernestammen"
 },
 {
+"t": "Nervesystemet",
+"s": "Storhjernen",
+"h": "NOKUT apr. 2021 / des. 2021",
+"img": "img/hjerne_snitt.webp",
+"q": "Hvilket *tall (1–6)* peker på området som gir _bevisst synsopplevelse_, og i hvilken hjernelapp ligger det?",
+"k": [
+[
+"3"
+],
+[
+"occipital",
+"bakhode"
+]
+],
+"n": 2,
+"d": "3, synsbarken. Den ligger i bakhodelappen (occipitallappen)."
+},
+{
 "t": "Sanser",
 "s": "Øret",
 "h": "NOKUT apr. 2018",
@@ -84,6 +102,15 @@ window.QZ.push(...[
 "q": "Fyll inn: Hva heter struktur *4–6* på figuren av _øyet_, og hva gjør de?",
 "c": "4: {{^Senehinnen|senehinne|sclera|sklera}}. Den hvite, faste ytterste hinnen.\n5: {{^Netthinnen|netthinne|retina}}. Har staver og tapper som omdanner lys til nerveimpulser.\n6: {{^Synsnerven|synsnerv|opticus|optikus}}. Leder signalene fra netthinnen til hjernen.",
 "d": "4: Senehinnen (sclera) · 5: Netthinnen (retina) · 6: Synsnerven (n. opticus)"
+},
+{
+"t": "Sanser",
+"s": "Øyet",
+"h": "NOKUT apr. 2026",
+"img": "img/oye_4.webp",
+"q": "Fyll inn: Hva heter struktur *1–4* på figuren av _øyet_?",
+"c": "1: {{^Regnbuehinnen|regnbuehinne|iris}}.\n2: {{^Linsen|linse|lens}}.\n3: {{^Hornhinnen|hornhinne|cornea}}.\n4: {{^Netthinnen|netthinne|retina}}.",
+"d": "1: Regnbuehinnen (iris) · 2: Linsen · 3: Hornhinnen (cornea) · 4: Netthinnen (retina)"
 },
 {
 "t": "Respirasjon",
@@ -126,6 +153,15 @@ window.QZ.push(...[
 "e": "5) Svelget er felles vei for luft og mat. 6) Det ytre pleurabladet kler innsiden av brystveggen. 7) Det indre pleurabladet sitter fast på lungeoverflaten. Mellom bladene er pleurahulen med litt væske, som gjør at lungene følger med når brystkassa utvider seg. 8) Hovedbronkiene er luftrørets to første greiner. Sensorveiledningen godtar «pleura»/«pleurahulen» på 6 og 7, og «bronkie» på 8."
 },
 {
+"t": "Respirasjon",
+"s": "Luftveiene",
+"h": "NOKUT apr. 2023",
+"img": "img/luft_C.webp",
+"q": "Fyll inn: Hva heter struktur *1–4* på figuren av _luftveiene_?",
+"c": "1: {{^Strupelokket|strupelokk|epiglottis}}.\n2: {{^Pleura|pleurahinnen|pleurahinne|brysthinnen}}.\n3: {{^Hovedbronkie|hovedbronkus|bronkie|bronkus|bronchus!bronkiole}}.\n4: {{^Mellomgulvet|mellomgulv|diafragma|diaphragma}}.",
+"d": "1: Strupelokket (epiglottis) · 2: Pleura · 3: Venstre hovedbronkie · 4: Mellomgulvet (diafragma)"
+},
+{
 "t": "Hjerte og sirkulasjon",
 "s": "Hjertet",
 "h": "NOKUT apr. 2017",
@@ -151,6 +187,42 @@ window.QZ.push(...[
 "q": "Fyll inn: Hva heter struktur *8–10* på figuren av _hjertet_, og hva gjør de?",
 "c": "8: {{^Aortaklaffen|aortaklaff!pulmonal}}. Hindrer at blod strømmer tilbake fra aorta til venstre ventrikkel.\n9: {{^Venstre ventrikkel|venstre ventrik|venstre hjertekammer|venstre kammer!hoyre}}. Har tykkest vegg fordi den pumper blodet ut i hele kroppen.\n10: {{^Høyre atrium|hoyre atri|hoyre forkammer|hoyre forgard!venstre}}. Tar imot oksygenfattig blod fra hulvenene.",
 "d": "8: Aortaklaffen · 9: Venstre ventrikkel · 10: Høyre atrium"
+},
+{
+"t": "Hjerte og sirkulasjon",
+"s": "Hjertet",
+"h": "NOKUT des. 2018 / des. 2021",
+"img": "img/hjerte_des18.webp",
+"q": "Fyll inn: Hva heter struktur *1–3* på figuren av _hjertet_?",
+"c": "1: {{^Høyre atrium|hoyre atrium|høyre forkammer|forkammer!venstre|ventrikkel}}.\n2: {{^Øvre hulvene|ovre hulvene|vena cava superior|cava superior|hulvene!nedre|inferior}}.\n3: {{^Lungearterien|lungearterie|arteria pulmonalis|pulmonalarterie|truncus pulmonalis!vene}}.",
+"d": "1: Høyre atrium · 2: Øvre hulvene (vena cava superior) · 3: Lungearterien (arteria pulmonalis)"
+},
+{
+"t": "Hjerte og sirkulasjon",
+"s": "Hjertet",
+"h": "NOKUT des. 2018 / des. 2021",
+"img": "img/hjerte_des18.webp",
+"q": "Fyll inn: Hva heter struktur *4–6* på figuren av _hjertet_?",
+"c": "4: {{^Venstre ventrikkel|venstre hjertekammer|ventrikkel|hjertekammer!høyre|hoyre|atrium}}.\n5: {{^Aorta|aortabuen|hovedpulsåren|hovedpulsaren}}.\n6: {{^Lungevenene|lungevener|lungevene|venae pulmonales|pulmonalvener!arterie}}.",
+"d": "4: Venstre ventrikkel · 5: Aorta · 6: Lungevenene (venae pulmonales)"
+},
+{
+"t": "Hjerte og sirkulasjon",
+"s": "Hjertet",
+"h": "NOKUT aug. 2022 / des. 2022 / des. 2024",
+"img": "img/hjerte_aug22.webp",
+"q": "Fyll inn: Hva heter struktur *1–3* på figuren av _hjertet_?",
+"c": "1: {{^Aorta|aortabuen|hovedpulsåren|hovedpulsaren}}.\n2: {{^Lungevenene|lungevener|lungevene|venae pulmonales|pulmonalvener!arterie}}.\n3: {{^Septum|hjerteskilleveggen|skilleveggen|skillevegg}}.",
+"d": "1: Aorta · 2: Lungevenene (venae pulmonales) · 3: Septum (hjerteskilleveggen)"
+},
+{
+"t": "Hjerte og sirkulasjon",
+"s": "Hjertet",
+"h": "NOKUT aug. 2022 / des. 2022 / des. 2024",
+"img": "img/hjerte_aug22.webp",
+"q": "Fyll inn: Hva heter struktur *4–6* på figuren av _hjertet_?",
+"c": "4: {{^Trikuspidalklaffen|trikuspidal|tricuspidal|trikuspidalklaff|tricuspidalklaffen!mitral|pulmonal}}.\n5: {{^Pulmonalklaffen|pulmonalklaff|pulmonal!trikuspidal|tricuspidal|aorta}}.\n6: {{^Øvre hulvene|ovre hulvene|vena cava superior|cava superior|hulvene!nedre|inferior}}.",
+"d": "4: Trikuspidalklaffen · 5: Pulmonalklaffen · 6: Øvre hulvene (vena cava superior)"
 },
 {
 "t": "Hjerte og sirkulasjon",
@@ -196,6 +268,24 @@ window.QZ.push(...[
 "q": "Fyll inn: Hva heter struktur *4–6* på figuren av _nyren_, og hva gjør de?",
 "c": "4: {{^Nyrebekkenet|nyrebekken|pelvis renalis|pelvis!bark|cortex|ven|vena|nyreven}}. Samler urinen fra nyrekalkene og leder den til urinlederen.\n5: {{^Nyrekalk|nyrekalken|nyrekalker|calyx|calyces|kalk!bekken|pelvis}}. Samler urinen fra spissen av nyrepyramidene.\n6: {{^Urinlederen|urinleder|ureter!urethra|urinror}}. Fører urinen ned til urinblæren.",
 "d": "4: Nyrebekkenet (pelvis renalis) · 5: Nyrekalk (calyx) · 6: Urinlederen (ureter)"
+},
+{
+"t": "Nyrer",
+"s": "Nyren",
+"h": "NOKUT apr. 2024",
+"img": "img/nyre_apr24.webp",
+"q": "Fyll inn: Hva heter struktur *1–3* på figuren av _nyren_?",
+"c": "1: {{^Nyrebarken|nyrebark|cortex!marg|medulla}}.\n2: {{^Nyremargen|nyremarg|medulla|pyramide|nyrepyramide!bark|cortex}}.\n3: {{^Nyrekapselen|nyrekapsel|kapsel|kapselen}}.",
+"d": "1: Nyrebarken (cortex) · 2: Nyremargen (medulla), nyrepyramide · 3: Nyrekapselen"
+},
+{
+"t": "Nyrer",
+"s": "Nyren",
+"h": "NOKUT apr. 2024",
+"img": "img/nyre_apr24.webp",
+"q": "Fyll inn: Hva heter struktur *4–6* på figuren av _nyren_?",
+"c": "4: {{^Nyrearterien|nyrearterie|arteria renalis|renalis!vene}}.\n5: {{^Nyrekalk|nyrekalken|calyx|calyces|kalk}}.\n6: {{^Urinlederen|urinleder|ureter!urinrør|urinror|urethra}}.",
+"d": "4: Nyrearterien (arteria renalis) · 5: Nyrekalk (calyx) · 6: Urinlederen (ureter)"
 },
 {
 "t": "Nyrer",
@@ -363,7 +453,7 @@ window.QZ.push(...[
 "t": "Muskel og skjelett",
 "s": "Motorisk enhet",
 "h": "NOKUT aug. 2020",
-"img": "img/kommer.svg",
+"img": "img/motorisk_enhet.webp",
 "q": "Fyll inn: Hva heter struktur *1–3* på figuren av _den motoriske enheten_, og hva gjør de?",
 "c": "1: {{^Dendritter|dendritt}}. Tar imot signaler til den motoriske nervecellen.\n2: {{^Ranviers innsnøring|ranvier|innsnoring}}. Mellomrom i myelinet der impulsen hopper (saltatorisk ledning).\n3: {{^Myelinskjede|myelin|schwann}}. Isolerer aksonet og gjør ledningen raskere.",
 "d": "1: Dendritter · 2: Ranviers innsnøring · 3: Myelinskjede"
@@ -372,7 +462,7 @@ window.QZ.push(...[
 "t": "Muskel og skjelett",
 "s": "Motorisk enhet",
 "h": "NOKUT aug. 2020",
-"img": "img/kommer.svg",
+"img": "img/motorisk_enhet.webp",
 "q": "Fyll inn: Hva heter struktur *4–5* på figuren av _den motoriske enheten_, og hva gjør de?",
 "c": "4: {{^Motoriske endeplater|endeplate|synaps|nerveende|nevromuskul|nervemuskel}}. Her frigjøres acetylkolin til muskelfiberen.\n5: {{^Muskelfibre|muskelfib|muskelcelle|muskelfiber|skjelettmuskel}}. Trekker seg sammen når de får signal.",
 "d": "4: Motoriske endeplater (nevromuskulære synapser) · 5: Muskelfibre (skjelettmuskelceller)"
@@ -436,6 +526,15 @@ window.QZ.push(...[
 "n": 2,
 "d": "Myelinskjeden. Den isolerer aksonet, så impulsen hopper mellom Ranviers innsnøringer og går mye raskere.",
 "e": "Saltatorisk ledning: aksjonspotensialet oppstår bare i innsnøringene og «hopper» mellom dem."
+},
+{
+"t": "Nervesystemet",
+"s": "Nervecellen",
+"h": "NOKUT des. 2024",
+"img": "img/nerve_des24.webp",
+"q": "Fyll inn: Hva heter struktur *1–4* på figuren av _nervecellen_?",
+"c": "1: {{^Dendritt|dendritter|dendritten!akson}}.\n2: {{^Cellekropp|cellekroppen|cellelegeme|soma}}.\n3: {{^Akson|aksonet|nervefiber|nervetråd!dendritt}}.\n4: {{^Myelin|myelinskjede|myelinskjeden|schwann}}.",
+"d": "1: Dendritt · 2: Cellekropp · 3: Akson · 4: Myelin"
 },
 {
 "t": "Respirasjon",

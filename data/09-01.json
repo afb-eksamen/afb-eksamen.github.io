@@ -65,6 +65,12 @@
    "id": "pulmones",
    "q": "Pulmones",
    "a": "<b>Lungene.</b>"
+  },
+  {
+   "id": "fig-luft_A",
+   "q": "Hva heter de nummererte strukturene på figuren av luftveiene?",
+   "a": "<b>1</b> Pannebihulen (sinus frontalis)<br><b>2</b> Nesehulen (cavum nasi)<br><b>3</b> Svelget (pharynx)<br><b>4</b> Strupelokket (epiglottis)<br><b>5</b> Luftrøret (trachea)<br><b>6</b> Høyre hovedbronkie<br><b>7</b> Bronkie<br><b>8</b> Pleura (pleurahulen)",
+   "qimg": "img/luft_A.webp"
   }
  ],
  "deep": [

@@ -28,6 +28,12 @@
   {
    "q": "Hva er malleolene?",
    "a": "<b>Ankelknokene:</b> den mediale malleolen nederst på tibia og den laterale nederst på fibula. Ankelens sidebånd fester seg her."
+  },
+  {
+   "id": "fig-kne",
+   "q": "Hva heter de nummererte strukturene på figuren av kneleddet?",
+   "a": "<b>1</b> Mediale menisk (meniscus medialis)<br><b>2</b> Laterale menisk (meniscus lateralis)<br><b>3</b> Sidebånd (kollateralligament)<br><b>4</b> Korsbånd<br><b>5</b> Skinnebeinet (tibia)<br><b>6</b> Leggbeinet (fibula)",
+   "qimg": "img/kne.webp"
   }
  ],
  "deep": [

@@ -35,6 +35,12 @@
    "id": 7,
    "q": "Hva er krøset (mesenteriet), og hva er funksjonen?",
    "a": "Fester <b>tynntarmen til bakre bukvegg</b>. Blodårer, lymfekar og nerver til tarmen går i krøset."
+  },
+  {
+   "id": "fig-tykktarm",
+   "q": "Hva heter de nummererte strukturene på figuren av tykktarmen?",
+   "a": "<b>1</b> Blindtarmen (cøkum)<br><b>2</b> Blindtarmsvedhenget (appendix)<br><b>3</b> Oppstigende tykktarm (colon ascendens)<br><b>4</b> Tversgående tykktarm (colon transversum)<br><b>5</b> Nedstigende tykktarm (colon descendens)<br><b>6</b> S-formet tykktarm (colon sigmoideum)<br><b>7</b> Endetarmen (rektum)<br><b>8</b> Analkanalen (canalis analis)",
+   "qimg": "img/tykktarm.webp"
   }
  ],
  "deep": [
